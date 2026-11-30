@@ -5,7 +5,7 @@ domain: ai-machine-learning
 topic: llm-evaluation
 source: arXiv
 source_url: https://arxiv.org/abs/2611.34617
-date: '2026-11-27'
+date: '2026-11-28'
 keywords:
 - knowledge-base
 - llm-evaluation
@@ -33,8 +33,24 @@ Asgari, Olsthoorn, van Deursen & Panichella (arXiv:2611.34617, submitted 2026-11
 ## When to Use
 CI for agentic products on proprietary models: cheap task-metadata/embedding features for regression dashboards (SR estimation); a judge model for release-gating failure hunts.
 
+## Deeper Detail (from paper full text, verified 2026-11-28)
+- **Problem framing:** each benchmark task is a *test case*, each candidate agent a *system under test*, an unsuccessful task a *failure*. There is no executable test body — the executable procedure is the agent run, and the assertion is the benchmark oracle/success criterion. Selection criteria are re-interpreted over task-side information only: descriptions, benchmark metadata, code snippets, test names, embeddings.
+- **Strategy taxonomy (14 primary + 1 baseline):** 7 strategies adapted from black-box regression testing (category partitioning, boundary-value selection, textual-diversity/IR ranking, clustering, adaptive random testing) + 6 novel task-difficulty strategies (2 heuristic-feature, 4 independent-LLM-as-judge) + random sampling = 14; plus **Historical Mid-Range**, a baseline adapted from agent-leaderboard-ranking work that *does* use recorded outcomes of other agents (never the target's).
+- **Task budgets evaluated:** 10%, 20%, 50% — not just 20%.
+- **Benchmark coverage:** 10 public agent benchmarks spanning repository-level SWE (SWE-bench Verified 500 tasks, SWE-Bench Pro 607, SWE-bench Multilingual), competitive programming, terminal use (Terminal-Bench), tool-using dialogue (τ-Bench), computational reproducibility, general assistant (GAIA), and web browsing (Online-Mind2Web).
+- **Second cost case:** DeepSeek V3.2 on SWE-bench Multilingual — Category Partition executes **60 of 296 tasks**, cutting execution cost **~82%, $114 → $20**, again at **0.8 pp** absolute SR-estimation error.
+- **Second failure-detection case:** GPT-5 in SWE-agent (250-turn limit) on SWE-Bench Pro — LLM-as-judge selection reveals failures on **91.7% of selected tasks vs 64.5%** for random sampling at the 20% budget (~42% more failures found).
+- **Judge-robustness check:** the four LLM-as-judge strategies were re-run with **gpt-4o-mini-2024-07-18** (temperature 0, max 512 output tokens) to control for judge-model choice and possible benchmark contamination.
+- All code and results are released for replication (paper states this explicitly).
+
+## Practical Takeaways
+1. Pick the selection strategy by *objective*, not habit: Category Partition for cheap CI dashboards, LLM-as-judge for release-gate failure hunts — the study's core negative result is that no strategy wins both.
+2. Task-metadata/embedding features need zero agent executions and zero history, so they work for brand-new agent versions (a model/prompt swap invalidates history-based baselines like Historical Mid-Range).
+3. A separate judge model must be genuinely independent of the agent under test; report a second judge (as the authors do with gpt-4o-mini) to rule out judge-specific artifacts.
+
 ## Relevance to Our Domain
 Turns benchmark spending into an engineering decision with measured trade-offs; pairs with Harbor's Oracle/NOP proof discipline ([[tutorial-harbor-coding-agent-evaluation-oracle-nop]]).
 
 ## References
 - Paper: https://arxiv.org/abs/2611.34617
+- Full text: https://arxiv.org/html/2611.34617v1
