@@ -109,5 +109,5 @@ After every change, test the live file: fetch `https://your.site/robots.txt`, ve
 ## References
 
 - [robots.txt AI Block: How to Block or Allow GPTBot, ClaudeBot and Other AI Crawlers (DEV.to)](https://dev.to/mywebrank/robotstxt-ai-block-how-to-block-or-allow-gptbot-claudebot-and-other-ai-crawlers-2h2a)
-- [Overview of OpenAI Crawlers (OpenAI help)](https://help.openai.com/en/articles/10618827)
+- [Overview of OpenAI Crawlers (OpenAI developer docs)](https://developers.openai.com/api/docs/bots)
 - [AI crawlers list: user agents and robots.txt (AI Rank Lab)](https://airanklab.com/ai-crawlers-list/)
