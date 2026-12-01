@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 56.0 808.0 288.0" width="808" height="288">
+<rect x="16.0" y="56.0" width="808.0" height="288.0" fill="#ffffff"/>
+<rect x="40.0" y="80.0" width="220.0" height="110.0" rx="0" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="310.0" y="80.0" width="220.0" height="110.0" rx="0" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="580.0" y="80.0" width="220.0" height="110.0" rx="0" fill="#ffec99" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="310.0" y="250.0" width="490.0" height="70.0" rx="0" fill="#ffc9c9" stroke="#e03131" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 265.0 135.0 L 305.0 135.0"/><line x1="305.0" y1="135.0" x2="292.4" y2="128.9"/><line x1="305.0" y1="135.0" x2="292.4" y2="141.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 535.0 135.0 L 575.0 135.0"/><line x1="575.0" y1="135.0" x2="562.4" y2="128.9"/><line x1="575.0" y1="135.0" x2="562.4" y2="141.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="150.0" y="120.0">1. EXPAND</tspan><tspan x="150.0" y="137.4">Add new column/index</tspan><tspan x="150.0" y="154.9">Code writes both,</tspan><tspan x="150.0" y="172.4">reads old</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="420.0" y="111.2">2. MIGRATE</tspan><tspan x="420.0" y="128.7">Batched backfill</tspan><tspan x="420.0" y="146.2">(FOR UPDATE SKIP LOCKED)</tspan><tspan x="420.0" y="163.7">Code reads new,</tspan><tspan x="420.0" y="181.2">writes both</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="690.0" y="120.0">3. CONTRACT</tspan><tspan x="690.0" y="137.4">Drop old schema</tspan><tspan x="690.0" y="154.9">(after &gt;=1 deploy cycle)</tspan><tspan x="690.0" y="172.4">Code uses new only</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#e03131" text-anchor="middle"><tspan x="555.0" y="287.4">Each phase = independent deploy with its own rollback.</tspan><tspan x="555.0" y="304.9">Never one-shot renames; never drop in the same deploy you stop writing.</tspan></text>
+</svg>

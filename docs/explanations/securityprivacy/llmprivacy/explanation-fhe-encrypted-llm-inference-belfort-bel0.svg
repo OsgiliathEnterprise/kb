@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 6.0 948.0 388.0" width="948" height="388">
+<rect x="16.0" y="6.0" width="948.0" height="388.0" fill="#ffffff"/>
+<rect x="40.0" y="300.0" width="360.0" height="70.0" rx="0" fill="#b2f2bb" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="40.0" y="210.0" width="360.0" height="70.0" rx="0" fill="#d8f5a2" stroke="#74b816" stroke-width="1.5"/>
+<rect x="40.0" y="120.0" width="360.0" height="70.0" rx="0" fill="#ffec99" stroke="#f08c00" stroke-width="1.5"/>
+<rect x="40.0" y="30.0" width="360.0" height="70.0" rx="0" fill="#ffc9c9" stroke="#e03131" stroke-width="1.5"/>
+<rect x="560.0" y="30.0" width="380.0" height="160.0" rx="0" fill="#e7f5ff" stroke="#1971c2" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 430.0 340.0 L 430.0 60.0"/><line x1="430.0" y1="60.0" x2="423.9" y2="72.6"/><line x1="430.0" y1="60.0" x2="436.1" y2="72.6"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#2f9e44" text-anchor="middle"><tspan x="220.0" y="337.4">Local models</tspan><tspan x="220.0" y="354.9">no data leaves the machine; bounded by hardware</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#74b816" text-anchor="middle"><tspan x="220.0" y="247.4">Zero-data-retention cloud APIs</tspan><tspan x="220.0" y="264.9">contractual deletion; provider can read in-flight</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#f08c00" text-anchor="middle"><tspan x="220.0" y="157.4">TEE (Confer, Maple)</tspan><tspan x="220.0" y="174.9">enclave isolation; NOT strict E2EE; TEE.fail risks</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#e03131" text-anchor="middle"><tspan x="220.0" y="67.5">FHE (Bel-0: Llama 3.1 8B)</tspan><tspan x="220.0" y="85.0">true E2EE; &gt;600x cost, ~70x slower (~2 wps)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="445.0" y="181.2">stronger</tspan><tspan x="445.0" y="198.7">guarantee</tspan><tspan x="445.0" y="216.2">less practical</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1971c2" text-anchor="middle"><tspan x="750.0" y="86.2">Bel-0 demo caveat:</tspan><tspan x="750.0" y="103.7">key generation takes ~1 hour -&gt; preview uses</tspan><tspan x="750.0" y="121.2">ONE shared server-side key for all users,</tspan><tspan x="750.0" y="138.7">so the company CAN decrypt in this deployment.</tspan><tspan x="750.0" y="156.2">Per-user keys are what make it real E2EE.</tspan></text>
+</svg>

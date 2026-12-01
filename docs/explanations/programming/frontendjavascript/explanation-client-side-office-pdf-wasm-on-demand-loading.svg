@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 36.0 958.0 258.0" width="958" height="258">
+<rect x="16.0" y="36.0" width="958.0" height="258.0" fill="#ffffff"/>
+<rect x="40.0" y="60.0" width="170.0" height="80.0" rx="0" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="260.0" y="60.0" width="190.0" height="80.0" rx="0" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="500.0" y="60.0" width="210.0" height="80.0" rx="0" fill="#ffec99" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="760.0" y="60.0" width="190.0" height="80.0" rx="0" fill="#d0bfff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="200.0" width="380.0" height="70.0" rx="0" fill="#e7f5ff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="460.0" y="200.0" width="490.0" height="70.0" rx="0" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 215.0 100.0 L 255.0 100.0"/><line x1="255.0" y1="100.0" x2="242.4" y2="93.9"/><line x1="255.0" y1="100.0" x2="242.4" y2="106.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 455.0 100.0 L 495.0 100.0"/><line x1="495.0" y1="100.0" x2="482.4" y2="93.9"/><line x1="495.0" y1="100.0" x2="482.4" y2="106.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 715.0 100.0 L 755.0 100.0"/><line x1="755.0" y1="100.0" x2="742.4" y2="93.9"/><line x1="755.0" y1="100.0" x2="742.4" y2="106.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="125.0" y="102.5">User drops</tspan><tspan x="125.0" y="120.0">.docx / .xlsx</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="355.0" y="102.5">Isolated Web Worker</tspan><tspan x="355.0" y="120.0">(on-demand only)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="605.0" y="93.7">Stream @oxidocs/wasm</tspan><tspan x="605.0" y="111.2">(~24 MB) + verify</tspan><tspan x="605.0" y="128.7">SHA-256 digest</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="855.0" y="102.5">Cache API (verified)</tspan><tspan x="855.0" y="120.0">then execute -&gt; PDF</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1971c2" text-anchor="middle"><tspan x="230.0" y="237.4">Static site core stays small:</tspan><tspan x="230.0" y="254.9">no WASM in initial bundle (0 B uploaded)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#2f9e44" text-anchor="middle"><tspan x="705.0" y="237.4">PDF table path: PDF.js text-item bounding boxes + border lines</tspan><tspan x="705.0" y="254.9">-&gt; geometric row/col grouping -&gt; numeric/currency detection -&gt; xlsx/csv</tspan></text>
+</svg>
