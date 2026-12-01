@@ -225,6 +225,13 @@ def _escape_segment(seg: str) -> str:
     """Escape MDX-hostile < and { } in one plain-text segment."""
     def _angle(m):
         rest = seg[m.end():]
+        # A '<' directly preceded by an identifier character (e.g. the
+        # 'n' in 'Span<char>') is a generic-type reference or prose
+        # comparison, not a JSX/HTML tag start — MDX would parse it as a
+        # tag and fail on the mismatched closing tag. Escape it.
+        prev = seg[m.start() - 1] if m.start() > 0 else ''
+        if prev.isalnum() or prev == '_':
+            return '&lt;'
         if _AUTOURL_PREFIX.match(rest) or _TAG_START.match(rest):
             return m.group(0)
         return '&lt;'

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 788.0 368.0" width="788" height="368">
+<rect x="16.0" y="-4.0" width="788.0" height="368.0" fill="#ffffff"/>
+<rect x="40.0" y="80.0" width="200.0" height="90.0" rx="0" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="300.0" y="70.0" width="240.0" height="110.0" rx="0" fill="#ffd8a8" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="600.0" y="20.0" width="180.0" height="60.0" rx="0" fill="#b2f2bb" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="600.0" y="95.0" width="180.0" height="60.0" rx="0" fill="#ffec99" stroke="#f08c00" stroke-width="1.5"/>
+<rect x="600.0" y="170.0" width="180.0" height="60.0" rx="0" fill="#ffc9c9" stroke="#e03131" stroke-width="1.5"/>
+<rect x="40.0" y="260.0" width="740.0" height="80.0" rx="0" fill="#fff0f0" stroke="#e03131" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 245.0 125.0 L 295.0 125.0"/><line x1="295.0" y1="125.0" x2="282.4" y2="118.9"/><line x1="295.0" y1="125.0" x2="282.4" y2="131.1"/></g>
+<g stroke="#2f9e44" stroke-width="1.5" fill="none"><path d="M 545.0 95.0 L 595.0 35.0"/><line x1="595.0" y1="35.0" x2="582.2" y2="40.7"/><line x1="595.0" y1="35.0" x2="591.7" y2="48.6"/></g>
+<g stroke="#f08c00" stroke-width="1.5" fill="none"><path d="M 545.0 125.0 L 595.0 125.0"/><line x1="595.0" y1="125.0" x2="582.4" y2="118.9"/><line x1="595.0" y1="125.0" x2="582.4" y2="131.1"/></g>
+<g stroke="#e03131" stroke-width="1.5" fill="none"><path d="M 545.0 155.0 L 595.0 215.0"/><line x1="595.0" y1="215.0" x2="591.7" y2="201.4"/><line x1="595.0" y1="215.0" x2="582.2" y2="209.3"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="140.0" y="118.7">Agent (no root)</tspan><tspan x="140.0" y="136.2">writes script +</tspan><tspan x="140.0" y="153.7">stated reason</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#e8590c" text-anchor="middle"><tspan x="420.0" y="118.7">Out-of-band Reviewer</tspan><tspan x="420.0" y="136.2">(narrow job: code == reason?</tspan><tspan x="420.0" y="153.7">deletions/access declared?)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#2f9e44" text-anchor="middle"><tspan x="690.0" y="61.2">pass -&gt; execute</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#f08c00" text-anchor="middle"><tspan x="690.0" y="136.2">ask a human</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#e03131" text-anchor="middle"><tspan x="690.0" y="211.2">reject + why -&gt; fix</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#e03131" text-anchor="middle"><tspan x="410.0" y="293.7">The guard must live OUTSIDE the agent's trust boundary:</tspan><tspan x="410.0" y="311.2">rules in the agent's own config are editable by the agent (directly or via prompt injection).</tspan><tspan x="410.0" y="328.7">Approvals should be bound to a plan hash; reasons generated from the commands themselves.</tspan></text>
+</svg>
