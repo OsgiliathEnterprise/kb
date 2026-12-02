@@ -6,7 +6,7 @@ domain: ai-machine-learning
 topic: agent-architecture
 source: TheNewStack
 source_url: https://thenewstack.io/claude-memory-chat-cowork/
-date: 2026-09-28
+date: 2026-12-01
 keywords:
 - knowledge-base
 - agent-architecture
@@ -38,19 +38,25 @@ chat. Architecturally, the update changes three things:
 ## Sensitive-data handling
 
 By default Claude does **not** store information it considers sensitive —
-health data, religious beliefs, race, ethnicity, gender identity. There is a
+health data, religious beliefs, race, ethnicity, politics, gender identity. There is a
 settings option to include sensitive topics, but it is currently all-or-nothing
 (no per-topic tuning). Some categories never enter memory regardless of
 settings: sensitive identification numbers (SSN, government ID numbers),
 criminal history, immigration status, and anything violating Anthropic's
 Acceptable Use Policy.
 
-## Defaults by plan (verified 2026-09-28)
+## Defaults by plan (verified 2026-12-01)
 
-- **Free / Pro / Max**: unified memory **on by default** across web, desktop,
-  and mobile (Cowork itself is not offered on the Free tier).
-- **Enterprise / Teams**: all memory features **off by default**; admins control
-  availability for their organization.
+- **Free / Pro / Max / Ultra**: unified memory **on by default** across web,
+  desktop, and mobile (Cowork itself is not offered on the Free tier).
+- **Enterprise / Teams**: originally all memory features were **off by default**,
+  with admins controlling availability for their organization. **Update
+  (2026-10-31):** per Anthropic's announcement, memory is now **on by default
+  for members of most Team and Enterprise organizations created on or after
+  October 31, 2026 (PT)**. If a member previously turned memory off using the
+  same account, it stays off; nothing changes for organizations created before
+  that date. Owners can still turn memory off for their organization in
+  Organization settings.
 - **Claude Code keeps its own separate memory** — it was *not* folded into this
   merge (confirmed in follow-up reporting).
 - Anthropic states memory is not used for ad targeting (Claude is ad-free).

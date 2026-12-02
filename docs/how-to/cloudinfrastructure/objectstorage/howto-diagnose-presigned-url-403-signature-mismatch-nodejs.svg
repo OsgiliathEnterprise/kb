@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 908.0 544.0" width="908" height="544">
+<rect x="16.0" y="-4.0" width="908.0" height="544.0" fill="#ffffff"/>
+<rect x="280.0" y="70.0" width="340.0" height="54.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="170.0" width="200.0" height="96.0" rx="8" fill="#d0bfff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="250.0" y="170.0" width="200.0" height="96.0" rx="8" fill="#d0bfff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="460.0" y="170.0" width="200.0" height="96.0" rx="8" fill="#d0bfff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="670.0" y="170.0" width="200.0" height="96.0" rx="8" fill="#d0bfff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="250.0" y="320.0" width="360.0" height="60.0" rx="8" fill="#ffec99" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="440.0" width="830.0" height="76.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 450.0 124.0 L 140.0 170.0"/><line x1="140.0" y1="170.0" x2="153.3" y2="174.2"/><line x1="140.0" y1="170.0" x2="151.5" y2="162.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 450.0 124.0 L 350.0 170.0"/><line x1="350.0" y1="170.0" x2="364.0" y2="170.3"/><line x1="350.0" y1="170.0" x2="358.9" y2="159.2"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 450.0 124.0 L 560.0 170.0"/><line x1="560.0" y1="170.0" x2="550.8" y2="159.5"/><line x1="560.0" y1="170.0" x2="546.0" y2="170.8"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 450.0 124.0 L 770.0 170.0"/><line x1="770.0" y1="170.0" x2="758.4" y2="162.1"/><line x1="770.0" y1="170.0" x2="756.7" y2="174.3"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 580.0 266.0 L 490.0 320.0"/><line x1="490.0" y1="320.0" x2="503.9" y2="318.8"/><line x1="490.0" y1="320.0" x2="497.6" y2="308.3"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 200.0 266.0 L 200.0 440.0"/><line x1="200.0" y1="440.0" x2="206.1" y2="427.4"/><line x1="200.0" y1="440.0" x2="193.9" y2="427.4"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="34.4">Presigned URL 403 — a status, not a diagnosis: classify the failing stage first</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="295.0" y="95.2">403 SignatureDoesNotMatch / AccessDenied</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="52.0" y="191.2">Generation</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="52.0" y="215.6">method | bucket | region</tspan><tspan x="52.0" y="230.6">credentials | object key</tspan><tspan x="52.0" y="245.6">signing time | expiry</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="262.0" y="191.2">Transport</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="262.0" y="215.6">email scanners | JSON handling</tspan><tspan x="262.0" y="230.6">redirectors | reverse proxies</tspan><tspan x="262.0" y="245.6">frontend rewrites</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="472.0" y="191.2">Use</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="472.0" y="215.6">past expiry | bad caller clock</tspan><tspan x="472.0" y="230.6">headers no longer match</tspan><tspan x="472.0" y="245.6">signed set (GET vs HEAD)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="682.0" y="191.2">Policy denial</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="682.0" y="215.6">identity / resource policy</tspan><tspan x="682.0" y="230.6">KMS key permission</tspan><tspan x="682.0" y="245.6">ownership | explicit deny</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="265.0" y="342.4">CORS branch (browser only): OPTIONS</tspan><tspan x="265.0" y="358.6">preflight + storage CORS policy — never explains a server-side 403</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="600.0" y="288.4">browser-only failure?</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="463.2">Controlled comparisons (no credential in logs):  1) fetch stored key via trusted backend identity</tspan><tspan x="55.0" y="480.7">2) fresh link used immediately server-side   3) hash-compare URL through real API   4) browser: GET direct or OPTIONS first</tspan></text>
+</svg>
