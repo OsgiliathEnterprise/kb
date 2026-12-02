@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6.0 -4.0 1224.0 560.0" width="1224" height="560">
+<rect x="6.0" y="-4.0" width="1224.0" height="560.0" fill="#ffffff"/>
+<rect x="120.0" y="100.0" width="380.0" height="160.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="560.0" y="100.0" width="380.0" height="160.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="120.0" y="320.0" width="380.0" height="160.0" rx="8" fill="#ffec99" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="560.0" y="320.0" width="380.0" height="160.0" rx="8" fill="#e9ecef" stroke="#1e1e1e" stroke-width="1.5"/>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="24" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="39.2">Kubernetes CPU: utilization vs PSI pressure (same 2001m usage, different waiting)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="140.0" y="129.4">Run A: HIGH utilization</tspan><tspan x="140.0" y="151.9">LOW pressure (0.33%)</tspan><tspan x="140.0" y="174.4">work fits the CPUs</tspan><tspan x="140.0" y="196.9">-&gt; no problem</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="580.0" y="129.4">Run B: HIGH utilization</tspan><tspan x="580.0" y="151.9">HIGH pressure (99.63%)</tspan><tspan x="580.0" y="174.4">more runnable work than CPU</tspan><tspan x="580.0" y="196.9">-&gt; contention: check placement/requests</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="140.0" y="349.4">Run C: LOW utilization</tspan><tspan x="140.0" y="371.9">HIGH pressure (75.23%)</tspan><tspan x="140.0" y="394.4">node idle but pod throttled</tspan><tspan x="140.0" y="416.9">-&gt; check cfs_throttled counters / CPU limit</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="580.0" y="349.4">LOW utilization</tspan><tspan x="580.0" y="371.9">LOW pressure</tspan><tspan x="580.0" y="394.4">-&gt; nothing to do</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="420.0" y="524.4">CPU pressure (PSI some.avg10)  low ----&gt; high</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="30.0" y="274.4">utilization</tspan><tspan x="30.0" y="296.9">high ^</tspan><tspan x="30.0" y="319.4">     |</tspan><tspan x="30.0" y="341.9">low  v</tspan></text>
+</svg>

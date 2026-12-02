@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 948.0 524.0" width="948" height="524">
+<rect x="16.0" y="-4.0" width="948.0" height="524.0" fill="#ffffff"/>
+<rect x="40.0" y="70.0" width="300.0" height="60.0" rx="8" fill="#bac8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="170.0" width="300.0" height="60.0" rx="8" fill="#d0bfff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="290.0" width="300.0" height="76.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="400.0" y="170.0" width="320.0" height="60.0" rx="8" fill="#d0bfff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="400.0" y="290.0" width="320.0" height="76.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="420.0" width="680.0" height="76.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 190.0 130.0 L 190.0 170.0"/><line x1="190.0" y1="170.0" x2="196.1" y2="157.4"/><line x1="190.0" y1="170.0" x2="183.9" y2="157.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 190.0 230.0 L 190.0 290.0"/><line x1="190.0" y1="290.0" x2="196.1" y2="277.4"/><line x1="190.0" y1="290.0" x2="183.9" y2="277.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 340.0 200.0 L 400.0 200.0"/><line x1="400.0" y1="200.0" x2="387.4" y2="193.9"/><line x1="400.0" y1="200.0" x2="387.4" y2="206.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 560.0 230.0 L 560.0 290.0"/><line x1="560.0" y1="290.0" x2="566.1" y2="277.4"/><line x1="560.0" y1="290.0" x2="553.9" y2="277.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 190.0 366.0 L 250.0 420.0"/><line x1="250.0" y1="420.0" x2="244.8" y2="407.0"/><line x1="250.0" y1="420.0" x2="236.5" y2="416.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 560.0 366.0 L 500.0 420.0"/><line x1="500.0" y1="420.0" x2="513.5" y2="416.1"/><line x1="500.0" y1="420.0" x2="505.2" y2="407.0"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="34.4">Cloudflare Error 522 — read the timeout, find the culprit (DNS already OK)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="96.2">Visitor request -&gt; Cloudflare edge proxy</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="193.2">Phase 1: TCP SYN handshake</tspan><tspan x="55.0" y="210.7">(no SYN+ACK within ~15 s)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="311.2">Phase 1 causes: UFW/iptables/Fail2ban</tspan><tspan x="55.0" y="328.7">dropping CF edge IPs | wrong A record</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="415.0" y="193.2">Phase 2: origin ACK to HTTP request</tspan><tspan x="415.0" y="210.7">(no response within ~90 s)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="415.0" y="311.2">Phase 2 causes: CPU saturation | keepalive off</tspan><tspan x="415.0" y="328.7">| exhausted Nginx/Apache workers</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="443.2">Fixes in order:  1) whitelist Cloudflare IP ranges (UFW + Fail2ban)</tspan><tspan x="55.0" y="460.7">2) enable TCP KeepAlive on origin   3) match SSL mode to origin (Full/Strict =&gt; port 443)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="200.0" y="255.4">SYN+ACK?</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="345.0" y="185.4">yes</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="570.0" y="255.4">no ACK?</tspan></text>
+</svg>
