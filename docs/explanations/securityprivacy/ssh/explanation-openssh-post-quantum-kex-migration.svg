@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36.0 -9.0 898.0 321.0" width="898" height="321">
+<rect x="36.0" y="-9.0" width="898.0" height="321.0" fill="#ffffff"/>
+<rect x="60.0" y="80.0" width="210.0" height="70.0" rx="8" fill="#ffc9c9" stroke="#c2255c" stroke-width="1.5"/>
+<rect x="340.0" y="70.0" width="200.0" height="55.0" rx="8" fill="#ffd8a8" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="340.0" y="150.0" width="200.0" height="55.0" rx="8" fill="#b2f2bb" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="590.0" y="105.0" width="240.0" height="65.0" rx="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="1.5"/>
+<g stroke="#c2255c" stroke-width="1.5" fill="none"><path d="M 270.0 115.0 L 330.0 95.0"/><line x1="330.0" y1="95.0" x2="316.1" y2="93.2"/><line x1="330.0" y1="95.0" x2="320.0" y2="104.8"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 540.0 97.0 L 590.0 122.0"/><line x1="590.0" y1="122.0" x2="581.5" y2="110.9"/><line x1="590.0" y1="122.0" x2="576.0" y2="121.9"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 540.0 178.0 L 590.0 153.0"/><line x1="590.0" y1="153.0" x2="576.0" y2="153.1"/><line x1="590.0" y1="153.0" x2="581.5" y2="164.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="27.8">OpenSSH hybrid post-quantum key exchange (mlkem768x25519-sha256)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="72.0" y="99.6">&quot;Store now, decrypt later&quot;</tspan><tspan x="72.0" y="114.6">attacker harvests ciphertext</tspan><tspan x="72.0" y="129.6">today, decrypts after CRQC</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#c2255c" text-anchor="start"><tspan x="272.0" y="101.6">motivates PQ KEX</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="355.0" y="90.4">ML-KEM 768</tspan><tspan x="355.0" y="106.7">(post-quantum KEM)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="355.0" y="170.4">X25519</tspan><tspan x="355.0" y="186.7">(classical ECDH)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="605.0" y="128.4">mlkem768x25519-sha256</tspan><tspan x="605.0" y="144.7">hybrid KEX - default since 10.0</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1971c2" text-anchor="start"><tspan x="590.0" y="189.6">guarantee: no worse than the classical</tspan><tspan x="590.0" y="204.6">default even if ML-KEM is later broken</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="249.6">Timeline: 9.0 (Apr 2022) sntrup761x25519-sha512 default -&gt; 9.9 adds mlkem768x25519-sha256</tspan><tspan x="60.0" y="264.6">-&gt; 10.0 (Apr 2025) mlkem becomes default -&gt; 10.1 warns on non-PQ kex</tspan><tspan x="60.0" y="279.6">(silence selectively: Match host X / WarnWeakCrypto no-pq-kex)</tspan></text>
+</svg>

@@ -26,6 +26,8 @@ Anthropic and OpenAI charge the same per-token cache multipliers on their curren
 | Longer TTL option | 1 hour at 2.0x write | 12 hours at 2.5x write (Responses API) |
 | Read refreshes the timer | Yes | Yes |
 
+Both defaults are confirmed against provider documentation as of 2026-12-03: Anthropic's prompt-caching docs state "By default, the cache has a 5-minute lifetime" (refreshed at no cost on each read, with an optional 1-hour duration at higher write cost), and OpenAI's docs specify that for GPT-5.6 and later "cache writes cost 1.25× the standard … input-token rate for the default 30-minute lifetime," with a 12-hour minimum lifetime at 2.5× in the Responses API.
+
 While an agent loops autonomously (running tests, editing files), requests arrive every few seconds; each cache read resets the TTL on both providers, so the prefix stays warm and reads cost 0.05x. The bill jumps only when the agent stops and waits for a human: after Claude's 5-minute TTL expires, the next turn pays 1.25x across the entire conversation prefix — 25x what a warm read would have cost. One 8-minute break on a 210,000-token Opus session turns a $0.04 cache read into a $1.05 cache write at list price.
 
 ## Production measurements (30 days of coding-agent traffic)
@@ -69,3 +71,5 @@ Replaying each family's real sessions under different TTLs (same prompts, gaps, 
 
 - [Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses — Requesty](https://www.requesty.ai/blog/claude-5-minute-prompt-cache)
 - [What is prompt caching? How it works on Claude, GPT and Gemini — Requesty](https://www.requesty.ai/blog/what-is-prompt-caching)
+- [Prompt caching — Anthropic/Claude platform docs (5-minute default lifetime, 1-hour option)](https://platform.claude.com/docs/en/build-with-claude/prompt-caching)
+- [Prompt caching — OpenAI API docs (30-minute default for GPT-5.6+, 12-hour at 2.5× via Responses API)](https://developers.openai.com/api/docs/guides/prompt-caching)

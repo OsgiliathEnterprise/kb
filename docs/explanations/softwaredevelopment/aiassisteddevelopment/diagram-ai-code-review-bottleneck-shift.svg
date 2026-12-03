@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="56.0 0.0 668.0 564.0" width="668" height="564">
+<rect x="56.0" y="0.0" width="668.0" height="564.0" fill="#ffffff"/>
+<rect x="80.0" y="70.0" width="340.0" height="64.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="80.0" y="184.0" width="340.0" height="96.0" rx="8" fill="#ffec99" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="80.0" y="330.0" width="340.0" height="64.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="80.0" y="444.0" width="340.0" height="96.0" rx="8" fill="#96f2d7" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 250.0 134.0 L 250.0 184.0"/><line x1="250.0" y1="184.0" x2="256.1" y2="171.4"/><line x1="250.0" y1="184.0" x2="243.9" y2="171.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 250.0 280.0 L 250.0 330.0"/><line x1="250.0" y1="330.0" x2="256.1" y2="317.4"/><line x1="250.0" y1="330.0" x2="243.9" y2="317.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 250.0 394.0 L 250.0 444.0"/><line x1="250.0" y1="444.0" x2="256.1" y2="431.4"/><line x1="250.0" y1="444.0" x2="243.9" y2="431.4"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="140.0" y="38.4">AI Code Review — The Bottleneck Shift</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="250.0" y="104.5">Agents remove the typing-speed limiter</tspan><tspan x="250.0" y="122.0">PRs arrive faster and 3–5x larger</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="250.0" y="225.7">Reviewer becomes the first true reader</tspan><tspan x="250.0" y="243.2">trust tax: same clock time,</tspan><tspan x="250.0" y="260.7">more cognitive effort (36% of devs)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="250.0" y="364.4">Feels ~20% faster / measures ~19% slower</tspan><tspan x="250.0" y="381.9">time-to-production worsens despite more merges</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="250.0" y="485.7">Risk-tiered review · split big PRs before review</tspan><tspan x="250.0" y="503.2">agent pre-review inside authority boundary (no merge)</tspan><tspan x="250.0" y="520.7">measure verification: wait time, PR size, rework</tspan></text>
+</svg>

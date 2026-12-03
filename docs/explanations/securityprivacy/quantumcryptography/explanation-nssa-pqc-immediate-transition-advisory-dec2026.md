@@ -6,7 +6,7 @@ domain: security-privacy
 topic: quantum-cryptography
 source: HackerNews
 source_url: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
-date: 2026-12-02
+date: 2026-12-03
 keywords:
 - knowledge-base
 - quantum-cryptography
@@ -48,9 +48,14 @@ NSS owners and operators must prioritize implementation of **CNSA 2.0** (Commerc
 
 The release's "next steps" reduce to three verbs: **Step 1 inventory → Step 2 assess risk → Step 3 triage and implement**, plus verifying vendor PQC readiness and implementing mitigations now. Further guidance lives at the [NSA Post-Quantum Cryptography Resource Hub](https://www.nsa.gov/Cybersecurity/Post-Quantum-Cryptography-Resource-Hub/).
 
+## Industry response: joint statement from eight frontier companies
+
+On 2 December 2026, **Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle** issued a [joint statement](https://openai.com/index/joint-statement-post-quantum-cryptography/) strongly supporting the U.S. government guidance (CISA) to move to the NIST PQC standards and accelerate migration "as soon as possible," committing to help organizations and governments implement the change across the internet. An ONCD/NSA/CISA [joint statement on recent advances in cryptographic capabilities](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/) accompanied the press release. The breadth of signatories — every major cloud plus the leading AI labs — signals that the migration is now being treated as an industry-wide infrastructure project, not just an NSS compliance item.
+
 ## Reading this in context
 
 - This is an *advisory escalation*: PQC migration has been recommended for years (CNSA 2.0 finalization, NIST PQC standards), but the combination of "immediately accelerate" language with a named actionable PDF and the classical-cryptanalysis disclosure marks a shift from planning horizon to active triage.
+- For the algorithm-level decoding — which primitives are implicated by exclusion, the RFC 10024 hybrid endorsement, and the stopgap hierarchy — see [Decoding the NSA PQC Advisory](explanation-nsa-advisory-pqc-algorithm-level-reading.md).
 - The cryptographic-agility point is the operational bridge to TLS: hybrid key exchange (e.g., ML-KEM alongside X25519) keeps paths open while implementations mature — see [Cloudflare's Merkle Tree Certificates and post-quantum TLS work](../tlsssl/explanation-cloudflare-public-ca-mtc-post-quantum.md) for what PQC-in-TLS deployment looks like at CDN scale.
 - For protocol-level adoption patterns, compare with [post-quantum Wi-Fi key establishment using ML-KEM](../../../how-to/securityprivacy/networksecurity/how-to-post-quantum-wifi-key-establishment-ml-kem.md).
 
@@ -70,3 +75,4 @@ The release's "next steps" reduce to three verbs: **Step 1 inventory → Step 2 
 - [NSA press release — Advises Immediate Transition to Post-Quantum Cryptography (1 Dec 2026)](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
 - [Immediate Actions to Push Toward Post-Quantum (advisory PDF, media.defense.gov)](https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF)
 - [NSA Post-Quantum Cryptography Resource Hub](https://www.nsa.gov/Cybersecurity/Post-Quantum-Cryptography-Resource-Hub/)
+- [Joint statement on transition to post-quantum cryptography — Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle (2 Dec 2026)](https://openai.com/index/joint-statement-post-quantum-cryptography/)

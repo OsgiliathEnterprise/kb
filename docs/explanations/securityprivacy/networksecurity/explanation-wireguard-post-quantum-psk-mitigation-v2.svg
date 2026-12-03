@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36.0 -9.0 1245.5 379.0" width="1246" height="379">
+<rect x="36.0" y="-9.0" width="1245.5" height="379.0" fill="#ffffff"/>
+<rect x="60.0" y="70.0" width="480.0" height="76.0" rx="8" fill="#b2f2bb" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="60.0" y="170.0" width="480.0" height="76.0" rx="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="60.0" y="270.0" width="480.0" height="76.0" rx="8" fill="#ffec99" stroke="#e8590c" stroke-width="1.5"/>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="27.8">WireGuard post-quantum posture (Dec 2026)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="72.0" y="110.1">MITIGATION 1: offline pre-shared 256-bit key (PSK slot)</tspan><tspan x="72.0" y="127.6">security reduces to ChaCha20-256 - no asymmetric primitive in the critical path</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="72.0" y="210.1">MITIGATION 2: run PQ key exchange(s) over an established WireGuard tunnel,</tspan><tspan x="72.0" y="227.6">place the result into the PSK slot (some VPN providers already do this)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="72.0" y="310.1">WIREGUARD v2: in progress - 'versioned crypto' design lets new primitives</tspan><tspan x="72.0" y="327.6">roll out on a version bump; PQ ergonomics are the open challenge</tspan></text>
+</svg>

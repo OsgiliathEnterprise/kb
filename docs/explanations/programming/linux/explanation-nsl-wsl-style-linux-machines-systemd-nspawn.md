@@ -4,14 +4,7 @@ title: NSL — WSL-Style Linux Machines on a Linux Host via systemd-nspawn in a 
 diataxis: Explanation
 domain: programming
 topic: linux
-source: HackerNews
-source_url: https://frostyard.github.io/nsl/
-date: 2026-09-30
-keywords:
-- knowledge-base
-- linux
-- programming
-- explanations
+source: ''
 ---
 # NSL — WSL-Style Linux Machines on a Linux Host via systemd-nspawn in a Shared VM
 

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -9.0 898.0 333.0" width="898" height="333">
+<rect x="16.0" y="-9.0" width="898.0" height="333.0" fill="#ffffff"/>
+<rect x="40.0" y="70.0" width="230.0" height="80.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="350.0" y="70.0" width="230.0" height="80.0" rx="8" fill="#d0bfff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="660.0" y="70.0" width="230.0" height="80.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="230.0" width="230.0" height="70.0" rx="8" fill="#ffec99" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="350.0" y="230.0" width="540.0" height="70.0" rx="8" fill="#d3f9d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 270.0 110.0 L 350.0 110.0"/><line x1="350.0" y1="110.0" x2="337.4" y2="103.9"/><line x1="350.0" y1="110.0" x2="337.4" y2="116.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 580.0 110.0 L 660.0 110.0"/><line x1="660.0" y1="110.0" x2="647.4" y2="103.9"/><line x1="660.0" y1="110.0" x2="647.4" y2="116.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 465.0 150.0 L 155.0 230.0"/><line x1="155.0" y1="230.0" x2="168.7" y2="232.8"/><line x1="155.0" y1="230.0" x2="165.7" y2="220.9"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="27.8">Truss: contract / provider / proof model for agent-written software</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="45.0" y="86.4">Contract</tspan><tspan x="45.0" y="102.7">functions + formally verified</tspan><tspan x="45.0" y="118.9">behavior (requires/ensures/effects,</tspan><tspan x="45.0" y="135.2">memory access, state changes)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="355.0" y="86.4">Provider</tspan><tspan x="355.0" y="102.7">implementation source +</tspan><tspan x="355.0" y="118.9">package.proof (evidence of</tspan><tspan x="355.0" y="135.2">conformance, shipped with pkg)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="270.0" y="97.6">implements</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="665.0" y="86.4">Compiler</tspan><tspan x="665.0" y="102.7">proves translation preserves</tspan><tspan x="665.0" y="118.9">observable behavior; separate-</tspan><tspan x="665.0" y="135.2">compilation rule covers linking</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="45.0" y="249.9">Client program</tspan><tspan x="45.0" y="266.1">binds contract -&gt; provider;</tspan><tspan x="45.0" y="282.4">proof validated (~10x faster than rebuilding)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="355.0" y="258.4">truss proof update emits package.proof; truss verify [pkg] --image &lt;exe&gt; re-checks</tspan><tspan x="355.0" y="274.6">linked code + host bindings with an independent Rust verifier</tspan></text>
+</svg>
