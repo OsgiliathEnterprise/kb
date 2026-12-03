@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36.0 -9.0 868.0 390.0" width="868" height="390">
+<rect x="36.0" y="-9.0" width="868.0" height="390.0" fill="#ffffff"/>
+<rect x="60.0" y="90.0" width="160.0" height="55.0" rx="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="320.0" y="90.0" width="180.0" height="55.0" rx="8" fill="#ffd8a8" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="640.0" y="90.0" width="220.0" height="55.0" rx="8" fill="#b2f2bb" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="60.0" y="240.0" width="160.0" height="55.0" rx="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 220.0 108.0 L 320.0 108.0"/><line x1="320.0" y1="108.0" x2="307.4" y2="101.9"/><line x1="320.0" y1="108.0" x2="307.4" y2="114.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 500.0 108.0 L 640.0 108.0"/><line x1="640.0" y1="108.0" x2="627.4" y2="101.9"/><line x1="640.0" y1="108.0" x2="627.4" y2="114.1"/></g>
+<g stroke="#2f9e44" stroke-width="1.5" fill="none"><path d="M 640.0 132.0 L 500.0 132.0"/><line x1="500.0" y1="132.0" x2="512.6" y2="138.1"/><line x1="500.0" y1="132.0" x2="512.6" y2="125.9"/></g>
+<g stroke="#2f9e44" stroke-width="1.5" fill="none"><path d="M 320.0 132.0 L 220.0 132.0"/><line x1="220.0" y1="132.0" x2="232.6" y2="138.1"/><line x1="220.0" y1="132.0" x2="232.6" y2="125.9"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 220.0 265.0 L 480.0 230.0"/><line x1="480.0" y1="230.0" x2="466.7" y2="225.6"/><line x1="480.0" y1="230.0" x2="468.3" y2="237.8"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 500.0 265.0 L 640.0 230.0"/><line x1="640.0" y1="230.0" x2="626.3" y2="227.1"/><line x1="640.0" y1="230.0" x2="629.3" y2="239.0"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="27.8">Durable MCP execution: request lifetime != business execution lifetime</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="75.0" y="112.4">AI Agent</tspan><tspan x="75.0" y="128.7">(MCP client)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="335.0" y="112.4">MCP server</tspan><tspan x="335.0" y="128.7">tool handler</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="655.0" y="112.4">Temporal service</tspan><tspan x="655.0" y="128.7">(Event History, retries)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="215.0" y="89.6">start_agent_job</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="470.0" y="67.6">start workflow</tspan><tspan x="470.0" y="82.6">(stable ID from request key)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#2f9e44" text-anchor="start"><tspan x="560.0" y="146.6">workflowId</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#2f9e44" text-anchor="start"><tspan x="230.0" y="146.6">executionId: RUNNING</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#c2255c" text-anchor="start"><tspan x="120.0" y="195.4">--- client disconnect / worker crash / redeploy: completed steps are NOT re-run (replayed from Event History) ---</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="75.0" y="262.4">Fresh client</tspan><tspan x="75.0" y="278.6">process (later)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="240.0" y="244.6">get_agent_job(workflowId) - validates tenant binding</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="520.0" y="241.6">reconstruct stub,</tspan><tspan x="520.0" y="256.6">wait / inspect</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#c2255c" text-anchor="start"><tspan x="60.0" y="334.6">Cancellation = explicit cancel_agent_job tool only (cooperative; heartbeats for long activities).</tspan><tspan x="60.0" y="349.6">Disconnect never auto-cancels. Retries are at-least-once: idempotency key = workflowRunId:activityId.</tspan></text>
+</svg>

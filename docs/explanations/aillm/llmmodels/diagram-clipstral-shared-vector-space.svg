@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 0.0 858.0 330.0" width="858" height="330">
+<rect x="16.0" y="0.0" width="858.0" height="330.0" fill="#ffffff"/>
+<rect x="40.0" y="90.0" width="170.0" height="56.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="170.0" width="170.0" height="56.0" rx="8" fill="#96f2d7" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="250.0" width="170.0" height="56.0" rx="8" fill="#ffec99" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="320.0" y="140.0" width="240.0" height="96.0" rx="8" fill="#d0bfff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="650.0" y="90.0" width="200.0" height="56.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="650.0" y="170.0" width="200.0" height="56.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="650.0" y="250.0" width="200.0" height="56.0" rx="8" fill="#e9ecef" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 210.0 118.0 L 320.0 148.0"/><line x1="320.0" y1="148.0" x2="309.5" y2="138.8"/><line x1="320.0" y1="148.0" x2="306.2" y2="150.6"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 210.0 198.0 L 320.0 198.0"/><line x1="320.0" y1="198.0" x2="307.4" y2="191.9"/><line x1="320.0" y1="198.0" x2="307.4" y2="204.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 210.0 278.0 L 320.0 248.0"/><line x1="320.0" y1="248.0" x2="306.2" y2="245.4"/><line x1="320.0" y1="248.0" x2="309.5" y2="257.2"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 560.0 148.0 L 650.0 128.0"/><line x1="650.0" y1="128.0" x2="636.4" y2="124.7"/><line x1="650.0" y1="128.0" x2="639.0" y2="136.7"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 560.0 188.0 L 650.0 188.0"/><line x1="650.0" y1="188.0" x2="637.4" y2="181.9"/><line x1="650.0" y1="188.0" x2="637.4" y2="194.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 560.0 228.0 L 650.0 248.0"/><line x1="650.0" y1="248.0" x2="639.0" y2="239.3"/><line x1="650.0" y1="248.0" x2="636.4" y2="251.3"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="120.0" y="38.4">Clipstral — One Model, One Shared Vector Space</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="125.0" y="120.5">Text</tspan><tspan x="125.0" y="137.9">dozens of languages</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="125.0" y="191.7">Images</tspan><tspan x="125.0" y="209.2">native resolution</tspan><tspan x="125.0" y="226.7">(224–1036 px)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="125.0" y="280.4">Video</tspan><tspan x="125.0" y="297.9">16-frame clips</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="440.0" y="181.7">Clipstral (~1.24B params)</tspan><tspan x="440.0" y="199.2">Apache 2.0, single H100/H200</tspan><tspan x="440.0" y="216.7">shared embedding space</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="750.0" y="120.5">Semantic search</tspan><tspan x="750.0" y="137.9">(bidirectional visual)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="750.0" y="200.4">Zero-shot classification</tspan><tspan x="750.0" y="217.9">(natural-language labels)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="750.0" y="280.4">Data cleaning</tspan><tspan x="750.0" y="297.9">duplicates / captions</tspan></text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36.0 -9.0 1058.0 344.0" width="1058" height="344">
+<rect x="36.0" y="-9.0" width="1058.0" height="344.0" fill="#ffffff"/>
+<rect x="60.0" y="70.0" width="150.0" height="50.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="260.0" y="70.0" width="170.0" height="50.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="480.0" y="70.0" width="200.0" height="50.0" rx="8" fill="#ffec99" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="730.0" y="70.0" width="180.0" height="50.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="60.0" y="185.0" width="230.0" height="90.0" rx="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="310.0" y="185.0" width="230.0" height="90.0" rx="8" fill="#b2f2bb" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="560.0" y="185.0" width="230.0" height="90.0" rx="8" fill="#ffd8a8" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="810.0" y="185.0" width="260.0" height="90.0" rx="8" fill="#ffc9c9" stroke="#c2255c" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 210.0 95.0 L 260.0 95.0"/><line x1="260.0" y1="95.0" x2="247.4" y2="88.9"/><line x1="260.0" y1="95.0" x2="247.4" y2="101.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 430.0 95.0 L 480.0 95.0"/><line x1="480.0" y1="95.0" x2="467.4" y2="88.9"/><line x1="480.0" y1="95.0" x2="467.4" y2="101.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 680.0 95.0 L 730.0 95.0"/><line x1="730.0" y1="95.0" x2="717.4" y2="88.9"/><line x1="730.0" y1="95.0" x2="717.4" y2="101.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="27.8">Moab subminute CI: four themes across the pipeline (median 58.6s)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="75.0" y="88.4">Code push</tspan><tspan x="75.0" y="104.7">shallow fetch only</tspan><tspan x="75.0" y="120.9">git mirror on disk</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="275.0" y="88.4">Runner start</tspan><tspan x="275.0" y="104.7">8-12s (Blacksmith)</tspan><tspan x="275.0" y="120.9">16 vCPU x64</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="495.0" y="86.4">Test execution</tspan><tspan x="495.0" y="102.7">freeze + fork per vCPU</tspan><tspan x="495.0" y="118.9">LPT scheduling, hash partitioning</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="745.0" y="86.4">Results reported</tspan><tspan x="745.0" y="102.7">before runner exits</tspan><tspan x="745.0" y="118.9">cleanup off critical path</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="161.2">The four themes (every second sweated at every layer)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="70.0" y="201.6">Parallelism</tspan><tspan x="70.0" y="216.6">app freeze + fork per vCPU</tspan><tspan x="70.0" y="231.6">LPT across processes</tspan><tspan x="70.0" y="246.6">hash partition for unknowns</tspan><tspan x="70.0" y="261.6">every check = separate job</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="320.0" y="203.6">Caching (persistent volume)</tspan><tspan x="320.0" y="218.6">git mirror + shallow fetch</tspan><tspan x="320.0" y="233.6">Docker images on disk, warmed</tspan><tspan x="320.0" y="248.6">S3 dev-DB snapshot + migrations</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="570.0" y="205.6">Hardware</tspan><tspan x="570.0" y="220.6">Blacksmith runners: start 8-12s</tspan><tspan x="570.0" y="235.6">2x 16 vCPU starts faster</tspan><tspan x="570.0" y="250.6">than 1x 32 vCPU</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="820.0" y="199.6">Elimination</tspan><tspan x="820.0" y="214.6">lazy imports, GC skipped</tspan><tspan x="820.0" y="229.6">diff-only Semgrep, skip no-op steps</tspan><tspan x="820.0" y="244.6">uv / ruff / ty / bun / oxlint / oxfmt</tspan><tspan x="820.0" y="259.6">flush (not commit) fixtures, squashed migrations</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="304.6">Deliberate anti-optimization: every unit test always runs (no PR-diff scoping) - source-of-truth tradeoff</tspan></text>
+</svg>

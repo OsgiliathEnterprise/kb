@@ -6,7 +6,7 @@ domain: programming
 topic: python
 source: HackerNews
 source_url: https://astral.sh/blog/ty-1.0
-date: 2026-12-02
+date: 2026-12-03
 keywords:
 - knowledge-base
 - python
@@ -54,8 +54,13 @@ ty check -c 'analysis.return-type-inference="always"' logs.py
 
 Type-aware linting, dead-code elimination, unused dependency analysis, and type-aware test selection — all built on the incremental type engine.
 
+## Post-1.0 releases
+
+**ty 1.1.0** shipped on 2026-12-03, two days after 1.0 — a bug-fix release with no new features. Notable fixes: Django `pk` and relation `<field>_id` type inference (including `to_field` pointing at another relation), preserving `NewType` through protocols whose methods return `Self` (e.g. `ExitStack.enter_context`) and through class-wrapping `NewType`s, enum member `name`/`value` inference using Python's override rules, reporting `cyclic-class-definition` for every class in an overlapping inheritance cycle regardless of base order, and no longer crashing on an IPython escape command (`!pwd`) where a type is expected in a notebook.
+
 ## References
 
 - [ty 1.0 announcement (Astral blog, 2026-12-01)](https://astral.sh/blog/ty-1.0)
+- [ty releases (GitHub — includes 1.1.0, 2026-12-03)](https://github.com/astral-sh/ty/releases)
 - [ty documentation](https://docs.astral.sh/ty/)
 - [ty on GitHub](https://github.com/astral-sh/ty)

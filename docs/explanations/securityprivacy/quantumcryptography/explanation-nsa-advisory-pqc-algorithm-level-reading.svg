@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36.0 -9.0 831.4 437.0" width="831" height="437">
+<rect x="36.0" y="-9.0" width="831.4" height="437.0" fill="#ffffff"/>
+<rect x="60.0" y="70.0" width="460.0" height="64.0" rx="8" fill="#ffc9c9" stroke="#c2255c" stroke-width="1.5"/>
+<rect x="60.0" y="160.0" width="460.0" height="64.0" rx="8" fill="#ffec99" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="60.0" y="250.0" width="460.0" height="64.0" rx="8" fill="#b2f2bb" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="60.0" y="340.0" width="460.0" height="64.0" rx="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 290.0 134.0 L 290.0 158.0"/><line x1="290.0" y1="158.0" x2="293.7" y2="150.5"/><line x1="290.0" y1="158.0" x2="286.3" y2="150.5"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 290.0 224.0 L 290.0 248.0"/><line x1="290.0" y1="248.0" x2="293.7" y2="240.5"/><line x1="290.0" y1="248.0" x2="286.3" y2="240.5"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 290.0 314.0 L 290.0 338.0"/><line x1="290.0" y1="338.0" x2="293.7" y2="330.5"/><line x1="290.0" y1="338.0" x2="286.3" y2="330.5"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="27.8">Algorithm status after the Dec 2026 NSA PQC advisory</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="72.0" y="104.1">AT RISK: P-256 and Curve25519 family (X25519 / Ed25519) - likely broken or significantly weaker</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="72.0" y="194.1">STOPGAP ONLY: RSA 3072 / P-384 (RSA 2048 last resort) - interim for auth roots</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="72.0" y="284.1">TARGET: ML-KEM + ML-DSA (CNSA 2.0 top level: ML-KEM-1024 / ML-DSA-87) - move ASAP</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="72.0" y="374.1">BRIDGE: X25519MLKEM768 hybrid (RFC 10024) - now explicitly endorsed by NSA for TLS</tspan></text>
+</svg>
