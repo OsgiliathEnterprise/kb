@@ -5,7 +5,7 @@ domain: developer-tools-practices
 topic: ai-coding-agents
 source: DZone AI/ML
 source_url: https://dzone.com/articles/ai-workflow-inventory
-date: 2026-09-27
+date: 2026-12-04
 keywords:
 - knowledge-base
 - ai-coding-agents
@@ -60,6 +60,15 @@ No lifecycle stage or status column. The inventory records **what happens today*
 ## Maintenance cost and payoff
 
 The inventory takes work to maintain but reduces repeated documentation and decision-making: each recurring task is captured once; compatible tasks share one review standard and one routing decision; the number connects a task to every later decision about it. Update the inventory when the work changes or when the team discovers, corrects, or refines what it has recorded.
+
+## Where this fits in the A3 Delegation series
+
+The inventory is the seventh artifact of the A3 Delegation System and deliberately only records *what happens today*. The decisions it feeds live in companion artifacts from the same series (all on age-of-product.com):
+
+- [The AI Delegation Lifecycle](https://age-of-product.com/delegation-lifecycle/) — turns six agile skills into six explicit decisions that govern delegated AI work and produce audit-ready evidence.
+- [The AI Definition of Done](https://age-of-product.com/ai-definition-of-done/) — acceptance standard per task class ("human in the loop" alone is not one).
+- [AI Delegation Audit](https://age-of-product.com/ai-delegation-audit/) — periodic re-check that outputs still meet the DoD and inputs are still trustworthy.
+- [A3 Handoff Canvas](https://age-of-product.com/a3-handoff-canvas/) — handover decisions (who can operate/stop a workflow, under what conditions) once an owner leaves.
 
 ## References
 

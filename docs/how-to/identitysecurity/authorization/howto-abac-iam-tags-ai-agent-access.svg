@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 1176.8 358.0" width="1177" height="358">
+<rect x="16.0" y="-4.0" width="1176.8" height="358.0" fill="#ffffff"/>
+<rect x="40.0" y="90.0" width="190.0" height="80.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="310.0" y="90.0" width="230.0" height="80.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="620.0" y="90.0" width="250.0" height="80.0" rx="8" fill="#ffec99" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="950.0" y="60.0" width="180.0" height="70.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="950.0" y="160.0" width="180.0" height="70.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="310.0" y="260.0" width="560.0" height="70.0" rx="8" fill="#e9ecef" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 230.0 130.0 L 310.0 130.0"/><line x1="310.0" y1="130.0" x2="297.4" y2="123.9"/><line x1="310.0" y1="130.0" x2="297.4" y2="136.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 540.0 130.0 L 620.0 130.0"/><line x1="620.0" y1="130.0" x2="607.4" y2="123.9"/><line x1="620.0" y1="130.0" x2="607.4" y2="136.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 870.0 110.0 L 950.0 95.0"/><line x1="950.0" y1="95.0" x2="936.5" y2="91.3"/><line x1="950.0" y1="95.0" x2="938.8" y2="103.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 870.0 150.0 L 950.0 195.0"/><line x1="950.0" y1="195.0" x2="942.0" y2="183.5"/><line x1="950.0" y1="195.0" x2="936.0" y2="194.2"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="24" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="39.2">ABAC with IAM tags - Claude AI agent access gated by session tag (AWS Lambda)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="48.0" y="123.7">Lambda execution</tspan><tspan x="48.0" y="141.2">role (untrusted)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="318.0" y="115.0">STS AssumeRole</tspan><tspan x="318.0" y="132.4">Tags: project=codeassist</tspan><tspan x="318.0" y="149.9">(session tag)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="628.0" y="115.0">ABAC policy condition</tspan><tspan x="628.0" y="132.4">aws:RequestTag/project</tspan><tspan x="628.0" y="149.9">equals codeassist?</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="958.0" y="88.7">ALLOW</tspan><tspan x="958.0" y="106.2">temp creds + S3/logs</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="958.0" y="188.7">DENY</tspan><tspan x="958.0" y="206.2">AccessDenied (silent)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="210.0" y="117.2">getTaggedCredentials()</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="850.0" y="82.2">tag matches</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="850.0" y="137.2">tag missing/mismatch</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="318.0" y="288.7">Gotcha: condition is evaluated on the ASSUMED session - forget TagSession and</tspan><tspan x="318.0" y="306.2">the request looks tag-less -&gt; silent AccessDenied even though role policy is attached</tspan></text>
+</svg>

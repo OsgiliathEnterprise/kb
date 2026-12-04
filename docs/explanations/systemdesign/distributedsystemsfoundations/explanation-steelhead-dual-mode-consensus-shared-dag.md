@@ -1,17 +1,10 @@
 ---
-title: Steelhead — Interleaving Partially Synchronous and Asynchronous Commit Rules
-  on a Shared DAG
+title: 'Steelhead: Interleaving Partially Synchronous and Asynchronous Commit Rules
+  on a Shared DAG'
 diataxis: Explanation
 domain: system-design
 topic: Distributed-Systems-Foundations
-source: arXiv
-source_url: https://arxiv.org/abs/2609.30163
-date: 2026-09-27
-keywords:
-- knowledge-base
-- Distributed-Systems-Foundations
-- system-design
-- explanations
+source: ''
 ---
 # Steelhead: Interleaving Partially Synchronous and Asynchronous Commit Rules on a Shared DAG
 
@@ -52,3 +45,4 @@ For distributed-systems foundations coverage, Steelhead is a clean example of **
 
 - Paper: https://arxiv.org/abs/2609.30163 (Danezis, De Angeli, Jovanovic, Kokoris-Kogias, Legner, Sonnino — 2026)
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2609.30163
+- Related work: [Hydrozoan: Latency-Adaptive DAG Consensus under Mixed Byzantine/Crash Faults](https://arxiv.org/abs/2609.25918) — first DAG protocol with a dual commit path under a hybrid fault model (f Byzantine + c crashed validators, n = 3f+c+2p+1); same Mysten Labs / UCL research line as Steelhead, and the closest comparable for "dual commit path on one DAG" designs.

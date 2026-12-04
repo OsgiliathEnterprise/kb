@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36.0 -4.0 988.0 498.0" width="988" height="498">
+<rect x="36.0" y="-4.0" width="988.0" height="498.0" fill="#ffffff"/>
+<rect x="60.0" y="90.0" width="215.0" height="100.0" rx="8" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<rect x="295.0" y="90.0" width="215.0" height="100.0" rx="8" fill="#ffe3e3" stroke="#e03131" stroke-width="1.5"/>
+<rect x="530.0" y="90.0" width="215.0" height="100.0" rx="8" fill="#ffe3e3" stroke="#e03131" stroke-width="1.5"/>
+<rect x="765.0" y="90.0" width="215.0" height="100.0" rx="8" fill="#f3d9fa" stroke="#7048e8" stroke-width="1.5"/>
+<rect x="60.0" y="240.0" width="940.0" height="80.0" rx="8" fill="#e7f5ff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="60.0" y="360.0" width="940.0" height="110.0" rx="8" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<g stroke="#868e96" stroke-width="1.5" fill="none"><path d="M 275.0 140.0 L 295.0 140.0"/><line x1="295.0" y1="140.0" x2="287.8" y2="136.5"/><line x1="295.0" y1="140.0" x2="287.8" y2="143.5"/></g>
+<g stroke="#868e96" stroke-width="1.5" fill="none"><path d="M 510.0 140.0 L 530.0 140.0"/><line x1="530.0" y1="140.0" x2="522.8" y2="136.5"/><line x1="530.0" y1="140.0" x2="522.8" y2="143.5"/></g>
+<g stroke="#868e96" stroke-width="1.5" fill="none"><path d="M 745.0 140.0 L 765.0 140.0"/><line x1="765.0" y1="140.0" x2="757.8" y2="136.5"/><line x1="765.0" y1="140.0" x2="757.8" y2="143.5"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="36.0">Silent job failure: exit 0 + HTTP 200 + 'sync complete' while nothing was synced</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="167.5" y="133.7">Nov 20</tspan><tspan x="167.5" y="151.2">token rotated; deploy target</tspan><tspan x="167.5" y="168.7">missing env=BILLING_API_TOKEN</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="402.5" y="133.7">Nov 24, 02:00 UTC</tspan><tspan x="402.5" y="151.2">fetch -&gt; 3x HTTP 401 (WARN)</tspan><tspan x="402.5" y="168.7">error caught, treated as empty day</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="637.5" y="133.7">6 nights in a row</tspan><tspan x="637.5" y="151.2">invoices_synced=0, exit code 0</tspan><tspan x="637.5" y="168.7">health check HTTP 200 every time</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="872.5" y="133.7">Nov 30</tspan><tspan x="872.5" y="151.2">month-end close: ~340 invoices</tspan><tspan x="872.5" y="168.7">missing from accounting</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="530.0" y="282.8">Detection: read the logs across nights and compare with history — 7 nights of zero after a</tspan><tspan x="530.0" y="302.8">~52/night average is not a quiet day; correlate the first 401 with the earlier rotation line</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="530.0" y="397.8">Fixes: (1) fail the run on auth errors — 401 exits non-zero and pages</tspan><tspan x="530.0" y="417.8">(2) alert on zero output vs 7-day average (zero AND avg &gt; threshold)</tspan><tspan x="530.0" y="437.8">(3) check rotation coverage after every token rotation; alert on pending targets &gt; 1h</tspan><tspan x="530.0" y="457.8">(4) daily business-level reconciliation: invoices created vs invoices present</tspan></text>
+</svg>

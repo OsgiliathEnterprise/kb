@@ -5,7 +5,7 @@ domain: AI-LLM
 topic: LLM-Infrastructure
 source: DEV.to Tech News
 source_url: https://dev.to/usamaqadri/free-ai-api-code-build-your-own-llm-gateway-with-fastapi-open-source-4lel
-date: 2026-12-02
+date: 2026-12-03
 keywords:
 - knowledge-base
 - LLM-Infrastructure
@@ -64,7 +64,18 @@ print(reply.choices[0].message.content)
 
 To connect a real model later, put the provider key in `.env` (e.g. `OPENAI_API_KEY`) and request a real model like `gpt-4o-mini` — the rest of the code stays the same. That last property is the point of the gateway pattern: **provider switching is a config change, not a code change**, and rate limiting / retries / cost observability are applied once at the edge instead of in every client.
 
+## Positioning vs. Established Gateways
+
+The `llm-gateway` project is best used to learn the pattern or as a minimal, fully offline edge. Before putting real traffic through it, compare against:
+
+- **LiteLLM AI Gateway** (BerriAI/litellm): the production default for this pattern — one self-hosted OpenAI-compatible endpoint in front of 100+ providers (plus MCP tools and A2A agents). Adds per-user/team/project **virtual keys** with model allowlists, budgets, and rate limits; spend tracking per key/team/user/tag; load balancing, fallbacks, and retries across deployments; guardrails (content filters, PII masking); logging to Langfuse, Datadog, OpenTelemetry, Prometheus; and a browser Admin UI (default port 4000). Deploys via Docker, Helm, or Terraform with Postgres.
+- **Ollama's built-in endpoint**: if the goal is only local models, no gateway is needed — Ollama already serves an OpenAI-compatible subset at `http://localhost:11434/v1` (`/v1/chat/completions` and `/v1/responses`; the client requires an API key value but Ollama ignores it). Cloud models are also reachable directly via `https://ollama.com/v1` with an `OLLAMA_API_KEY`.
+
+Rule of thumb: study `llm-gateway` for the architecture, run it offline with the mock provider to validate your client code, and reach for LiteLLM when you need multi-team budgets, key management, and observability.
+
 ## References
 
 - [Free AI API Code: Build Your Own LLM Gateway with FastAPI (Open Source) (DEV.to)](https://dev.to/usamaqadri/free-ai-api-code-build-your-own-llm-gateway-with-fastapi-open-source-4lel)
 - [nisarahmad78/llm-gateway on GitHub](https://github.com/nisarahmad78/llm-gateway)
+- [LiteLLM AI Gateway documentation](https://docs.litellm.ai/docs/simple_proxy)
+- [Ollama — OpenAI compatibility](https://docs.ollama.com/api/openai-compatibility)

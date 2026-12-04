@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36.0 -4.0 2239.0 358.0" width="2239" height="358">
+<rect x="36.0" y="-4.0" width="2239.0" height="358.0" fill="#ffffff"/>
+<rect x="60.0" y="90.0" width="220.0" height="80.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="380.0" y="90.0" width="340.0" height="80.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="820.0" y="90.0" width="300.0" height="80.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="60.0" y="230.0" width="1060.0" height="100.0" rx="8" fill="#e9ecef" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 280.0 130.0 L 380.0 130.0"/><line x1="380.0" y1="130.0" x2="367.4" y2="123.9"/><line x1="380.0" y1="130.0" x2="367.4" y2="136.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 720.0 130.0 L 820.0 130.0"/><line x1="820.0" y1="130.0" x2="807.4" y2="123.9"/><line x1="820.0" y1="130.0" x2="807.4" y2="136.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 970.0 90.0 L 380.0 90.0"/><line x1="380.0" y1="90.0" x2="392.6" y2="96.1"/><line x1="380.0" y1="90.0" x2="392.6" y2="83.9"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="24" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="39.2">Streaming LLM API: FastAPI + Ollama request flow</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="80.0" y="127.8">Client</tspan><tspan x="80.0" y="147.8">(SSE consumer)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="400.0" y="117.8">FastAPI /v1/chat/stream</tspan><tspan x="400.0" y="137.8">semaphore slot (max_concurrent)</tspan><tspan x="400.0" y="157.8">busy &gt; 10 s -&gt; HTTP 503</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="840.0" y="117.8">Ollama /api/chat</tspan><tspan x="840.0" y="137.8">stream: true</tspan><tspan x="840.0" y="157.8">qwen2.5:7b local</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#e8590c" text-anchor="start"><tspan x="285.0" y="106.2">POST</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#e8590c" text-anchor="start"><tspan x="725.0" y="106.2">shared</tspan><tspan x="725.0" y="123.7">httpx.AsyncClient</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#e8590c" text-anchor="start"><tspan x="500.0" y="51.2">token / error / done SSE events (X-Accel-Buffering: no)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="80.0" y="257.8">Production gotchas: nginx proxy_buffering off | exclude text/event-stream from GZip</tspan><tspan x="80.0" y="277.8">raise proxy read timeout &gt; longest generation | per-worker semaphore (limit = workers x max_concurrent)</tspan><tspan x="80.0" y="297.8">disconnect detection closes Ollama stream and stops model-side generation</tspan></text>
+</svg>

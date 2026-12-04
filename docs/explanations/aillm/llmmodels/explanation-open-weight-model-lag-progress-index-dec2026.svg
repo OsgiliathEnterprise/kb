@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36.0 -4.0 1573.0 415.0" width="1573" height="415">
+<rect x="36.0" y="-4.0" width="1573.0" height="415.0" fill="#ffffff"/>
+<rect x="60.0" y="90.0" width="300.0" height="80.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="480.0" y="90.0" width="300.0" height="80.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="900.0" y="90.0" width="300.0" height="80.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="60.0" y="230.0" width="1140.0" height="110.0" rx="8" fill="#e9ecef" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 360.0 130.0 L 480.0 130.0"/><line x1="480.0" y1="130.0" x2="467.4" y2="123.9"/><line x1="480.0" y1="130.0" x2="467.4" y2="136.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 780.0 130.0 L 900.0 130.0"/><line x1="900.0" y1="130.0" x2="887.4" y2="123.9"/><line x1="900.0" y1="130.0" x2="887.4" y2="136.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="24" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="39.2">Open-weight lag to proprietary frontier (Progress Index v1, Dec 3 2026)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="80.0" y="127.8">Claude Fable 5.2</tspan><tspan x="80.0" y="147.8">score 368 (frontier)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="500.0" y="127.8">Kimi K3.1 Pro (open-weight leader)</tspan><tspan x="500.0" y="147.8">score 337 | 93 days behind</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="920.0" y="127.8">Amazon Ergo (US open-weight leader)</tspan><tspan x="920.0" y="147.8">score 323 | 177 days behind</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#e8590c" text-anchor="start"><tspan x="365.0" y="106.2">93 d</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#e8590c" text-anchor="start"><tspan x="785.0" y="106.2">84 d gap</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="80.0" y="257.8">Lag at weights release (May 2024 - Dec 2026):</tspan><tspan x="80.0" y="277.8">Llama 3.1 405B: 71 d | DeepSeek-R1: 130 d | Kimi K3: 95 d | Amazon Ergo: 175 d</tspan><tspan x="80.0" y="297.8">Kimi K3.1 Pro: 64 d at release (Nov 4), 93 d as of Dec 3</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#495057" text-anchor="start"><tspan x="60.0" y="381.2">Method: for each open-weight release, find the first day a public proprietary model matched/exceeded its score; difference = lag.</tspan></text>
+</svg>

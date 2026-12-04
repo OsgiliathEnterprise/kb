@@ -6,7 +6,7 @@ domain: ai-machine-learning
 topic: multi-agent-systems
 source: DEV.to Tech News
 source_url: https://dev.to/pritha_pal_14bfa4d9871f59/building-an-agentic-fraud-investigation-system-with-tigergraph-and-11-ai-agents-29c7
-date: 2026-09-26
+date: 2026-12-04
 keywords:
 - knowledge-base
 - multi-agent-systems
@@ -119,8 +119,16 @@ The key distinction: traditional systems score *rows* (one transaction at a time
 
 The coordinator + specialist-agent pattern over a graph substrate aligns with an active 2025–2026 research direction: **LLM-enhanced graph fraud detection** (e.g., multi-level LLM-augmented GNN pipelines at ACM MM 2025, LLM-enhanced graph anomaly detection at KDD 2025). The common shape is the same as this example system — a graph model provides relational context, and LLM agents translate that structure into narratives and decisions. A curated paper list tracking this space: [safe-graph/graph-fraud-detection-papers](https://github.com/safe-graph/graph-fraud-detection-papers) (includes an interactive dashboard and a RAG-based chatbot over ~250 papers).
 
+## Related writeups
+
+The same graph + multi-agent shape has since been built independently by other teams — useful for comparing agent splits and evidence-handling choices:
+
+- A second TigerGraph hackathon team built a multi-agent fraud investigation platform emphasizing **explainability**: historical case retrieval, MCP tools, and explicit evidence validation rather than a single scoring pass.
+- Another writeup frames the same pipeline around *defensible action* — what an analyst actually looks at when an alert fires, and how the agent chain produces evidence that survives review.
+
 ## References
 
 - [DEV.to — Building an Agentic Fraud Investigation System with TigerGraph and 11 AI Agents](https://dev.to/pritha_pal_14bfa4d9871f59/building-an-agentic-fraud-investigation-system-with-tigergraph-and-11-ai-agents-29c7)
+- [DEV.to — From Fraud Alert to Defensible Action: Building an Agentic Fraud Investigation System with TigerGraph](https://dev.to/arvind555/from-fraud-alert-to-defensible-action-building-an-agentic-fraud-investigation-system-with-4hcp)
 - [TigerGraph — Fraud Detection with Graph (glossary)](https://www.tigergraph.com/glossary/fraud-detection-with-graph/)
 - [safe-graph/graph-fraud-detection-papers — curated list of graph/LLM fraud detection papers](https://github.com/safe-graph/graph-fraud-detection-papers)
