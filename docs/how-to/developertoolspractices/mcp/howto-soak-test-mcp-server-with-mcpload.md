@@ -32,15 +32,19 @@ Each simulated agent does what a real one does: `initialize` → `tools/list` �
 
 ## Step 1 — Install mcpload
 
-Download the release for your platform from [GitHub Releases](https://github.com/atul121001/mcpload/releases/latest). Linux example:
+Since v0.4.0 the release is a **single `mcpload` program** — the k6 engine (built with xk6-mcpload) is embedded and extracted to the user cache on first use, so there's no separate k6 binary to install. Official one-liners:
 
 ```bash
-curl -fL https://github.com/atul121001/mcpload/releases/download/v0.1.2/mcpload_0.1.2_linux_amd64.tar.gz | tar -xz
-cd mcpload_0.1.2_linux_amd64
-./mcpload version
+# macOS / Linux
+curl -fsSL https://raw.githubusercontent.com/atul121001/mcpload/main/install.sh | sh
+
+# Windows (PowerShell)
+irm https://raw.githubusercontent.com/atul121001/mcpload/main/install.ps1 | iex
 ```
 
-Mac: use `darwin_arm64` (Apple silicon) or `darwin_amd64` (Intel). Windows: download the `.zip`. The folder contains the `mcpload` CLI, a `k6` binary with MCP support built in, and bundled test scenarios.
+Manual download (v0.5.0, latest stable at time of writing): grab `mcpload_0.5.0_linux_amd64.tar.gz` (or `darwin_arm64`, `darwin_amd64`, `windows_amd64.zip`) from [GitHub Releases](https://github.com/atul121001/mcpload/releases/latest), unpack, and run `./mcpload version`. The archive holds the single program plus a `scenarios/` folder for reference; verify with `checksums.txt` (SHA-256). On macOS, if Gatekeeper complains, run `xattr -d com.apple.quarantine mcpload` once.
+
+> **Version note:** this walkthrough was written against v0.1.2, whose archives bundled a separate `k6` binary. The commands below are unchanged in current releases (verified against the v0.6.0 CLI reference) — only the install layout differs.
 
 ## Step 2 — Start the server in Docker
 
@@ -106,6 +110,18 @@ Throughput scaled linearly up to 40 agents; at 80, latency rose sharply but ther
 - **Bursts.** `--scenario burst` floods `initialize` and then ramps to 200 agents at once.
 
 A subtle failure mode worth checking (raised in the article's comments): child-process cleanup on agent cancellation. When an agent times out or crashes mid tool-call, the HTTP transport tears down cleanly but the server often leaves underlying workers (ripgrep, shell) running — memory looks stable while file descriptors and zombie slots run out. An explicit process-tree kill on transport disconnect is the fix; mcpload does not catch this today (it tracks container memory, not processes/fds).
+
+## What's new since this was written (v0.4–v0.6)
+
+The project moved fast after the original article. Worth knowing if you're starting fresh on a current release:
+
+- **`mcpload capacity`** — instead of hand-stepping load like the table above, it binary-searches concurrency (`--from 10 --to 1000`) and reports the estimated number of agents your server can hold within budgets.
+- **Baseline regression checks** — `run --baseline report.json` (path or URL) adds a `regression` verdict with per-tool p95/p99/error-rate/memory deltas; the GitHub Action compares every PR against `main`, and a "soak-tested" badge is available.
+- **Workload profiles** — `--workload profile.yaml` runs weighted business flows with test data and per-flow budgets, replacing ad-hoc `TOOL_MIX` for realistic traffic shapes.
+- **Local stdio servers** (v0.6.0) — `run --command "node server.mjs"` load-tests a server that runs as a subprocess: start-up cost, head-of-line blocking, per-process leaks and stdout pollution, with `--sampler process` tracking RSS and open fds across the live server processes.
+- **Chaos restart** — `--chaos-restart 30s --chaos-container <name>` restarts your own container mid-run to test session recovery (recovery verdict). Never used on containers mcpload didn't name.
+- **`mcpload demo up|down`** — spins up the bundled healthy and deliberately-broken demo servers via embedded compose files, no clone needed.
+- Reports are now `report.json` (stable schema v1) + self-contained `report.html`; `validate`, `render`, `compare` and `upload` subcommands work on the JSON.
 
 ## Run it in CI
 

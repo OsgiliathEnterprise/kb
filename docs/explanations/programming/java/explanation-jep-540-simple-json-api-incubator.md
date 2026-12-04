@@ -80,9 +80,14 @@ $ java  --add-modules jdk.incubator.json Weather
 - **Canonical forms only**: rigorous testing against the [JSON Parsing Test Suite](https://github.com/nst/JSONTestSuite) ensures only canonical RFC 8259 JSON parses/generates, avoiding inconsistencies with other libraries.
 - **Risk acknowledged**: applications already using external JSON libraries may end up mixing both — judged acceptable given the low-ceremony benefit for simple tasks.
 
+## Status as of December 2026: triable on JDK 28 early access
+
+JDK 28 GA is scheduled for March 2027, and the early-access stream already ships the module: **build 26 (2026-11-30)** is the latest at [jdk.java.net/28](https://jdk.java.net/28/). Grab any EA build and the `--add-modules jdk.incubator.json` flow above works as-is — no extra flags. Expect possible API churn before GA: this incubation round is explicitly gathering feedback on the navigation model, exception semantics, numeric conversions, and construction ergonomics.
+
 ## References
 
 - [JEP targeted to JDK 28: 540: Simple JSON API (Incubator) — Inside Java](https://inside.java/2026/10/02/jep549-target-jdk28/)
 - [JEP 540 full text — OpenJDK](https://openjdk.org/jeps/540)
 - [Implementation PR openjdk/jdk#32282 (JDK-8381976)](https://github.com/openjdk/jdk/pull/32282)
 - [InfoQ — JEP 540 Proposed to Target JDK 28 with a Simple JSON API](https://www.infoq.com/news/2026/08/java-native-json-api/)
+- [OpenJDK JDK 28 Early-Access Builds (build 26, 2026-11-30)](https://jdk.java.net/28/)

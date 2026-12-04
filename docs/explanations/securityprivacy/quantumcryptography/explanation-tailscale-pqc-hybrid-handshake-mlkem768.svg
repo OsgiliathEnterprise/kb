@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36.0 -9.0 808.0 379.0" width="808" height="379">
+<rect x="36.0" y="-9.0" width="808.0" height="379.0" fill="#ffffff"/>
+<rect x="60.0" y="70.0" width="760.0" height="76.0" rx="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="60.0" y="170.0" width="760.0" height="76.0" rx="8" fill="#b2f2bb" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="60.0" y="270.0" width="760.0" height="76.0" rx="8" fill="#ffec99" stroke="#e8590c" stroke-width="1.5"/>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="27.8">Tailscale v1.106 hybrid handshake (Dec 2026)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="72.0" y="110.1">BOTH PEERS &gt;= v1.106: standard WireGuard handshake (X25519)</tspan><tspan x="72.0" y="127.6">+ ephemeral ML-KEM-768 (FIPS 203) key agreement step in the same handshake</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="72.0" y="210.1">SESSION KEYS: safe as long as EITHER WireGuard OR ML-KEM-768 holds</tspan><tspan x="72.0" y="227.6">-&gt; harvest-now-decrypt-later protection for recorded tunnel traffic</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="72.0" y="310.1">EITHER PEER &lt; v1.106: automatic fallback to the standard WireGuard handshake</tspan><tspan x="72.0" y="327.6">(no configuration change; protection grows as fleet adoption crosses 100%)</tspan></text>
+</svg>

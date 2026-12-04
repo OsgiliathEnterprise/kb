@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36.0 -4.0 1232.0 418.0" width="1232" height="418">
+<rect x="36.0" y="-4.0" width="1232.0" height="418.0" fill="#ffffff"/>
+<rect x="60.0" y="90.0" width="300.0" height="90.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="440.0" y="90.0" width="380.0" height="90.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="900.0" y="90.0" width="260.0" height="90.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="60.0" y="300.0" width="1100.0" height="90.0" rx="8" fill="#e9ecef" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 360.0 135.0 L 440.0 135.0"/><line x1="440.0" y1="135.0" x2="427.4" y2="128.9"/><line x1="440.0" y1="135.0" x2="427.4" y2="141.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 820.0 135.0 L 900.0 135.0"/><line x1="900.0" y1="135.0" x2="887.4" y2="128.9"/><line x1="900.0" y1="135.0" x2="887.4" y2="141.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="24" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="39.2">748B DeepSeek-V4.1-Flash on one RTX 4090 (Axel Engine)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="80.0" y="127.8">RTX 4090</tspan><tspan x="80.0" y="147.8">22.7 / 24 GiB VRAM active</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="460.0" y="117.8">AMD EPYC 9534 (1 socket)</tspan><tspan x="460.0" y="137.8">468.1 GiB host RAM, 0 B swap</tspan><tspan x="460.0" y="157.8">official FP8 + MXFP4 weights</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="920.0" y="127.8">Client stream</tspan><tspan x="920.0" y="147.8">6,862 tokens / 91.6 s</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#e8590c" text-anchor="start"><tspan x="362.0" y="111.2">weights in RAM,</tspan><tspan x="362.0" y="128.7">hot path on GPU</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#e8590c" text-anchor="start"><tspan x="822.0" y="111.2">SSE</tspan><tspan x="822.0" y="128.7">stream</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="232.8">Pelican-SVG run: TTFT 4.50 s | decode 78.76 tok/s | end-to-end 74.91 tok/s</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="267.8">Short-prompt benchmark (18x256 tokens): 42.81 committed decode tok/s aggregate</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="80.0" y="327.8">128K-token log test (thinking ON): retrieve 3 exact values</tspan><tspan x="80.0" y="347.8">TTFT 196.90 s | 183 output tokens in 3.05 s decode (59.69 tok/s) | total 199.95 s</tspan></text>
+</svg>

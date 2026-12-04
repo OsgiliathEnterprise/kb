@@ -41,5 +41,6 @@ The benchmark is explicitly **not** about programming difficulty: the underlying
 Most coding-agent benchmarks assume a complete, unambiguous spec — a failure mode that dominates real developer experience (vague tickets, contradictory requirements). ClarifySDK gives a standardized way to measure *clarification competence* separately from coding competence, and its devkit makes clarification strategies (when to ask, what to ask) directly comparable. Fits alongside the KB's notes on specification satisficing and agent overclaiming: asking good questions is the upstream defense against both.
 
 ## References
-- Paper: https://arxiv.org/abs/2612.04314
+- Paper: https://arxiv.org/abs/2612.04314 (submitted 2 Dec 2026, cs.SE)
+- DOI: https://doi.org/10.48550/arXiv.2612.04314
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.04314

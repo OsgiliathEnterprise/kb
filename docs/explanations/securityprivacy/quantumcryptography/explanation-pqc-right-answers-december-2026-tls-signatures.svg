@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 1234.4 368.0" width="1234" height="368">
+<rect x="16.0" y="-4.0" width="1234.4" height="368.0" fill="#ffffff"/>
+<rect x="40.0" y="90.0" width="210.0" height="80.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="340.0" y="90.0" width="230.0" height="80.0" rx="8" fill="#ffec99" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="660.0" y="50.0" width="230.0" height="80.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="660.0" y="160.0" width="230.0" height="80.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="980.0" y="50.0" width="200.0" height="80.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="980.0" y="160.0" width="200.0" height="80.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="340.0" y="280.0" width="550.0" height="60.0" rx="8" fill="#e9ecef" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 250.0 130.0 L 340.0 130.0"/><line x1="340.0" y1="130.0" x2="327.4" y2="123.9"/><line x1="340.0" y1="130.0" x2="327.4" y2="136.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 570.0 110.0 L 660.0 90.0"/><line x1="660.0" y1="90.0" x2="646.4" y2="86.7"/><line x1="660.0" y1="90.0" x2="649.0" y2="98.7"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 570.0 150.0 L 660.0 200.0"/><line x1="660.0" y1="200.0" x2="652.0" y2="188.5"/><line x1="660.0" y1="200.0" x2="646.0" y2="199.3"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 890.0 90.0 L 980.0 90.0"/><line x1="980.0" y1="90.0" x2="967.4" y2="83.9"/><line x1="980.0" y1="90.0" x2="967.4" y2="96.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 890.0 200.0 L 980.0 200.0"/><line x1="980.0" y1="200.0" x2="967.4" y2="193.9"/><line x1="980.0" y1="200.0" x2="967.4" y2="206.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="24" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="39.2">Post-quantum right answers (Dec 2026) - TLS key exchange + signatures rollout map</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="48.0" y="116.0">NSA advisory Dec 2026</tspan><tspan x="48.0" y="132.3">+ AI-lab cryptanalysis</tspan><tspan x="48.0" y="148.5">disclosure (P-256/Curve25519?)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="348.0" y="115.0">Know where TLS</tspan><tspan x="348.0" y="132.4">terminates + upgrade</tspan><tspan x="348.0" y="149.9">path per terminator</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="668.0" y="67.9">Key exchange:</tspan><tspan x="668.0" y="84.2">enable X25519MLKEM768</tspan><tspan x="668.0" y="100.4">(TLS 1.3, RFC 10024)</tspan><tspan x="668.0" y="116.7">verify client negotiates</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="668.0" y="177.9">Signatures: ML-DSA</tspan><tspan x="668.0" y="194.2">(FIPS 204) - start with</tspan><tspan x="668.0" y="210.4">hard-to-update verifiers:</tspan><tspan x="668.0" y="226.7">firmware / updates / CAs</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="988.0" y="77.1">Edge first: managed CDN/LB</tspan><tspan x="988.0" y="92.1">~6/10 Tranco top-10k negotiate it</tspan><tspan x="988.0" y="107.1">Cloudflare: 73% human traffic PQ</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="988.0" y="187.1">Harvest-now-decrypt-later:</tspan><tspan x="988.0" y="202.1">prioritize long-lived data</tspan><tspan x="988.0" y="217.1">connections</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="555.0" y="77.2">KEX</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="555.0" y="137.2">SIG</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="348.0" y="303.7">Be ready to switch: inventory every algorithm change point (incl. origin behind CDN)</tspan><tspan x="348.0" y="321.2">and who can change each one - patch one thing, not fifty</tspan></text>
+</svg>
