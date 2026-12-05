@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 1608.0 698.0" width="1608" height="698">
+<rect x="16.0" y="-4.0" width="1608.0" height="698.0" fill="#ffffff"/>
+<rect x="40.0" y="120.0" width="1560.0" height="240.0" rx="8" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<rect x="70.0" y="210.0" width="130.0" height="70.0" rx="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="245.0" y="210.0" width="130.0" height="70.0" rx="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="420.0" y="210.0" width="130.0" height="70.0" rx="8" fill="#ffc9c9" stroke="#e03131" stroke-width="1.5"/>
+<rect x="595.0" y="210.0" width="130.0" height="70.0" rx="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="770.0" y="210.0" width="130.0" height="70.0" rx="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="945.0" y="210.0" width="130.0" height="70.0" rx="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="1120.0" y="210.0" width="130.0" height="70.0" rx="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="1295.0" y="210.0" width="130.0" height="70.0" rx="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="1470.0" y="210.0" width="130.0" height="70.0" rx="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="40.0" y="430.0" width="1560.0" height="120.0" rx="8" fill="#d3f9d8" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="220.0" y="600.0" width="180.0" height="70.0" rx="8" fill="#d0ebff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="570.0" y="600.0" width="180.0" height="70.0" rx="8" fill="#d0ebff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="745.0" y="600.0" width="180.0" height="70.0" rx="8" fill="#d0ebff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="330.0" y="380.0" width="180.0" height="40.0" rx="8" fill="#ffc9c9" stroke="#e03131" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 200.0 245.0 L 245.0 245.0"/><line x1="245.0" y1="245.0" x2="232.4" y2="238.9"/><line x1="245.0" y1="245.0" x2="232.4" y2="251.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 375.0 245.0 L 420.0 245.0"/><line x1="420.0" y1="245.0" x2="407.4" y2="238.9"/><line x1="420.0" y1="245.0" x2="407.4" y2="251.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 550.0 245.0 L 595.0 245.0"/><line x1="595.0" y1="245.0" x2="582.4" y2="238.9"/><line x1="595.0" y1="245.0" x2="582.4" y2="251.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 725.0 245.0 L 770.0 245.0"/><line x1="770.0" y1="245.0" x2="757.4" y2="238.9"/><line x1="770.0" y1="245.0" x2="757.4" y2="251.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 900.0 245.0 L 945.0 245.0"/><line x1="945.0" y1="245.0" x2="932.4" y2="238.9"/><line x1="945.0" y1="245.0" x2="932.4" y2="251.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 1075.0 245.0 L 1120.0 245.0"/><line x1="1120.0" y1="245.0" x2="1107.4" y2="238.9"/><line x1="1120.0" y1="245.0" x2="1107.4" y2="251.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 1250.0 245.0 L 1295.0 245.0"/><line x1="1295.0" y1="245.0" x2="1282.4" y2="238.9"/><line x1="1295.0" y1="245.0" x2="1282.4" y2="251.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 1425.0 245.0 L 1470.0 245.0"/><line x1="1470.0" y1="245.0" x2="1457.4" y2="238.9"/><line x1="1470.0" y1="245.0" x2="1457.4" y2="251.1"/></g>
+<g stroke="#1971c2" stroke-width="1.5" fill="none"><path d="M 310.0 450.0 L 310.0 600.0"/><line x1="310.0" y1="600.0" x2="316.1" y2="587.4"/><line x1="310.0" y1="600.0" x2="303.9" y2="587.4"/></g>
+<g stroke="#1971c2" stroke-width="1.5" fill="none"><path d="M 660.0 450.0 L 660.0 600.0"/><line x1="660.0" y1="600.0" x2="666.1" y2="587.4"/><line x1="660.0" y1="600.0" x2="653.9" y2="587.4"/></g>
+<g stroke="#1971c2" stroke-width="1.5" fill="none"><path d="M 835.0 450.0 L 835.0 600.0"/><line x1="835.0" y1="600.0" x2="841.1" y2="587.4"/><line x1="835.0" y1="600.0" x2="828.9" y2="587.4"/></g>
+<g stroke="#e03131" stroke-width="1.5" fill="none"><path d="M 420.0 380.0 L 420.0 280.0"/><line x1="420.0" y1="280.0" x2="413.9" y2="292.6"/><line x1="420.0" y1="280.0" x2="426.1" y2="292.6"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="28" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="42.4">Deterministic Control Plane for Multi-Agent LLM Code Generation</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#e8590c" text-anchor="start"><tspan x="60.0" y="144.4">CONTROL PLANE — deterministic Python state machine (owns what runs next / whether it passed)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="135.0" y="257.8">input</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="310.0" y="257.8">analyzed</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="485.0" y="247.8">user-</tspan><tspan x="485.0" y="267.8">confirmed</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="660.0" y="257.8">generated</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="835.0" y="257.8">validated</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="1010.0" y="257.8">tested</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="1185.0" y="257.8">dq-ready</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="1360.0" y="257.8">cr-ready</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="1535.0" y="257.8">done</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#2b8a3e" text-anchor="start"><tspan x="60.0" y="454.4">KNOWLEDGE PLANE — skill files (structured markdown): patterns, checklists, edge cases. When the two disagree, the control plane wins.</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="310.0" y="637.8">Analyzer agent</tspan><tspan x="310.0" y="657.8">(read-only catalog grounding)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#5f3dc4" text-anchor="start"><tspan x="238.0" y="505.4">dispatched at gate</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="660.0" y="647.8">Code Writer agent</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#5f3dc4" text-anchor="start"><tspan x="588.0" y="505.4">dispatched at gate</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="835.0" y="637.8">Reviewer agent</tspan><tspan x="835.0" y="657.8">(fresh, deny-by-default)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#5f3dc4" text-anchor="start"><tspan x="763.0" y="505.4">dispatched at gate</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="420.0" y="412.8">HUMAN confirms plan</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#5f3dc4" text-anchor="start"><tspan x="1150.0" y="371.2">retry budget + escalation to human</tspan><tspan x="1150.0" y="388.7">= integer comparison in code,</tspan><tspan x="1150.0" y="406.2">not model discretion</tspan></text>
+</svg>

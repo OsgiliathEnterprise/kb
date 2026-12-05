@@ -52,13 +52,15 @@ All node-group instances must be `Ready` before continuing — Kubeflow's instal
 
 ## Step 3 — Install Kubeflow from the manifests repo
 
-Kubeflow ships as Kustomize overlays in the [kubeflow/manifests](https://github.com/kubeflow/manifests) repo (now branded the "Kubeflow AI Reference Platform"). Since the 1.11.0 era, release versioning is **calendar-based** (Year.Month.Patch) with roughly two base releases per year; as of October 2026 the current release is `26.03.1` (June 2026), CI-tested against Kubernetes 1.36. Clone and check out the release tag you want:
+Kubeflow ships as Kustomize overlays in the [kubeflow/manifests](https://github.com/kubeflow/manifests) repo (now branded the "Kubeflow AI Reference Platform"). Since the 1.11.0 era, release versioning is **calendar-based** (Year.Month.Patch) with roughly two base releases per year; as of December 2026 the current release is `26.10.0` (Nov 2026), CI-tested against Kubernetes 1.35–1.37. Clone and check out the release tag you want:
 
 ```bash
 git clone https://github.com/kubeflow/manifests.git
 cd manifests
-git checkout 26.03.1   # latest as of Oct 2026; older semver tags (v1.10.x, v1.11.0) are still available
+git checkout 26.10.0   # latest as of Dec 2026; older tags (26.03.x, v1.10.x, v1.11.0) are still available
 ```
+
+> **What's new in 26.10 (verified 2026-12-05):** experimental **Helm charts** now provide a 1:1 equivalent of the Kustomize manifests (with full Helm install + e2e integration tests), so you can pick your installer; **Kubeflow Workspaces 2.0.0 (Notebooks v2) is enabled by default** — Notebooks v1 remains optional and is scheduled for removal in 27.03, so pin to a specific release if you depend on the v1 UX; Dashboard is at 2.0.1.
 
 Components have interdependencies that `kubectl apply -k` alone can't always resolve on the first pass (a CRD from one component may not exist yet when another references it). The project's documented workaround is to **retry in a loop** until every resource is created:
 
@@ -102,4 +104,4 @@ Default login is `user@example.com` / `12341234` — treat it as a placeholder t
 
 - [Install and set up Kubeflow for ML on EKS (dev.to)](https://dev.to/rdgmh/install-and-set-up-kubeflow-for-ml-on-eks-4cgm)
 - [kubeflow/manifests repository](https://github.com/kubeflow/manifests)
-- [Kubeflow releases — calendar-versioned community distribution (26.03.x)](https://github.com/kubeflow/community-distribution/releases)
+- [Kubeflow releases — calendar-versioned community distribution (26.10.x)](https://github.com/kubeflow/community-distribution/releases)

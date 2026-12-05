@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6.0 -14.0 958.0 344.0" width="958" height="344">
+<rect x="6.0" y="-14.0" width="958.0" height="344.0" fill="#ffffff"/>
+<rect x="30.0" y="60.0" width="280.0" height="56.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="345.0" y="60.0" width="310.0" height="56.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="690.0" y="60.0" width="250.0" height="56.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="30.0" y="160.0" width="280.0" height="56.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="345.0" y="160.0" width="310.0" height="56.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="690.0" y="160.0" width="250.0" height="56.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="30.0" y="250.0" width="910.0" height="56.0" rx="8" fill="#ffec99" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 310.0 88.0 L 345.0 88.0"/><line x1="345.0" y1="88.0" x2="334.0" y2="82.6"/><line x1="345.0" y1="88.0" x2="334.0" y2="93.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 655.0 88.0 L 690.0 88.0"/><line x1="690.0" y1="88.0" x2="679.0" y2="82.6"/><line x1="690.0" y1="88.0" x2="679.0" y2="93.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 310.0 188.0 L 345.0 188.0"/><line x1="345.0" y1="188.0" x2="334.0" y2="182.6"/><line x1="345.0" y1="188.0" x2="334.0" y2="193.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 655.0 188.0 L 690.0 188.0"/><line x1="690.0" y1="188.0" x2="679.0" y2="182.6"/><line x1="690.0" y1="188.0" x2="679.0" y2="193.4"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="22.8">The 600-second bug: cleanup timer vs active transfer</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle"><tspan x="170.0" y="97.6">t=0 first request arms unconditional 600 s delete timer</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle"><tspan x="500.0" y="97.6">t=600 s job folder deleted mid-stream (Linux: open fd keeps streaming)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle"><tspan x="815.0" y="97.6">resume fails: status file gone -&gt; 409 File not ready</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle"><tspan x="170.0" y="197.6">serving a file stamps the job with last-served time</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle"><tspan x="500.0" y="197.6">timer fires inside a 30-minute window and checks the stamp</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle"><tspan x="815.0" y="197.6">served recently? re-arm : delete (privacy unchanged)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle"><tspan x="485.0" y="287.6">Proof: re-ran the exact 4.1 GB job throttled to ~250 KB/s; at t=600 s all 4,132,314,380 bytes intact; range-resume byte-for-byte match; final checksum identical to server original</tspan></text>
+</svg>

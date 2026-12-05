@@ -5,7 +5,7 @@ domain: developer-tools-practices
 topic: ci-performance
 source: DEV.to Tech News
 source_url: https://dev.to/jantolentino/testing-scheduled-jobs-using-faketime-2b4l
-date: 2026-10-03
+date: 2026-12-05
 keywords:
 - knowledge-base
 - ci-performance
@@ -81,9 +81,20 @@ With `-f`, you can also scale time for the target program: `"+5y x10"` runs 10×
 - **`LD_PRELOAD` limitations:** libfaketime cannot work with statically linked binaries or setuid programs, and is bypassed by runtimes that load system libraries themselves (common in Go programs and some JVMs). For JVM apps, add `FAKETIME_DONT_FAKE_MONOTONIC=1` — without it the Java process usually hangs.
 - **Child processes:** timestamps/offsets propagate to children, but clock *speed* adjustments re-initialize per child (each gets a fresh libfaketime instance), so speed scaling may not behave as expected for spawned subprocesses.
 
+## Project status (verified 2026-12-05)
+
+`libfaketime` is actively maintained — **v0.9.14 released 2026-11-17** (after this note was written). Changes relevant to the caveats above:
+
+- **`--freeze` wrapper mode:** resolves a user-friendly date string once and then uses the resulting absolute timestamp — a cleaner way to get the "start-at" behaviour described in the timestamp-format table without hand-building `@...` strings.
+- **glibc ≥ 2.33 stat coverage fixed:** `stat64`, `lstat64`, `fstat64`, and `fstatat64` now expose one consistent virtual timestamp model. Previously, mixed real/faked file metadata could invalidate timestamp-based caches (e.g. Python bytecode caches) for processes running under faketime — relevant if your scheduled job is a Python worker that recompiles sources on clock jumps.
+- **`FAKETIME_XRESET` rate transitions** are now safe for concurrent readers, with the wall-clock transition contract documented — useful when exercising retry/backoff logic with speed scaling in multi-threaded services.
+
+If you maintain a CI image with faketime pinned, upgrading to ≥ 0.9.14 is worth doing before relying on faked timestamps for cache-sensitive jobs.
+
 ## References
 
 - [Testing scheduled jobs using faketime (DEV.to)](https://dev.to/jantolentino/testing-scheduled-jobs-using-faketime-2b4l)
 - [faketime project page](http://koteng.github.io/projects/faketime/)
 - [libfaketime README — wolfcw/libfaketime](https://github.com/wolfcw/libfaketime/blob/master/README) (LD_PRELOAD mechanics, FAKETIME_NO_CACHE / cache duration, LD_PRELOAD limitations for static/setuid/dynamic-loader runtimes)
+- [libfaketime v0.9.14 release notes (2026-11-17)](https://github.com/wolfcw/libfaketime/releases/tag/v0.9.14) (--freeze mode; glibc ≥ 2.33 stat64/lstat64/fstat64/fstatat64 consistent virtual timestamps; FAKETIME_XRESET concurrency contract)
 - [faketime(1) man page](https://manpages.opensuse.org/Tumbleweed/libfaketime/faketime.1.en.html) (timestamp formats: absolute freeze vs relative offset vs start-at; clock speed `x`/`i` modifiers; NO_FAKE_STAT; child-process caveats)

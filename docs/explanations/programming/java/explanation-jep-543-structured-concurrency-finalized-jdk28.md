@@ -6,7 +6,7 @@ domain: programming
 topic: java
 source: inside java
 source_url: https://openjdk.org/jeps/543
-date: 2026-10-21
+date: 2026-12-04
 keywords:
 - knowledge-base
 - java
@@ -76,11 +76,16 @@ The term "structured concurrency" was coined by **Martin Sústrik** and populari
 
 ## Practical note
 
-If you're running JDK 27 previews today, JEP 543 means **no code changes** to reach the final JDK 28 API — the last breaking changes (static factories, Subtask) landed in JDK 21/25, and the last one (join's exception type parameter) in JDK 27.
+If you're running the JDK 27 preview today, JEP 543 means **no code changes** to reach the final JDK 28 API — the last breaking changes (static factories, Subtask) landed in JDK 21/25, and the last one (join's exception type parameter) in JDK 27.
+
+## Current status (verified 2026-12-04)
+
+As of December 2026, JEP 543 is **Integrated** into JDK 28 with no API changes since the JDK 27 preview — the openjdk.org page still shows Status: Integrated, Release: 28 (last updated 2026-10-17). JDK 28 itself is in **early access**: per the proposed schedule on openjdk.org, Rampdown Phase One lands 2027-01-14 and **General Availability is 2027-03-09** (RC build 2027-03-09). So "finalized" means API-frozen in EA builds; production users get it at GA in March 2027.
 
 ## References
 
 - [JEP 543: Structured Concurrency (openjdk.org)](https://openjdk.org/jeps/543)
+- [JDK 28 project page (release status & schedule, openjdk.org)](https://openjdk.org/projects/jdk/28/)
 - [JEP 453: Structured Concurrency (Preview) — original proposal](https://openjdk.org/jeps/453)
 - [Inside Java: JEP targeted to JDK 28: 543: Structured Concurrency](https://inside.java/2026/10/21/jep543-target-jdk28/)
 - [InfoQ: JEP 543 Finalizes Structured Concurrency in JDK 28](https://www.infoq.com/news/2026/10/jep-543-jdk-28/)

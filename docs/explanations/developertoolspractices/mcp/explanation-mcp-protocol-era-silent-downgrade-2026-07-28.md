@@ -6,7 +6,7 @@ domain: developer-tools-practices
 topic: mcp
 source: DEV.to Tech News
 source_url: https://dev.to/pennyforgehq/title-your-mcp-server-compiles-passes-its-tests-answers-the-inspector-and-still-speaks-the-20lp
-date: 2026-10-10
+date: 2026-12-04
 keywords:
 - knowledge-base
 - mcp
@@ -58,6 +58,15 @@ cannot use this server (typescript-sdk#2977 failure class)
 3. **The stateful HTTP shape has its own trap.** A server built on the SDK's stateful streamable-HTTP pattern (one transport per process) answers exactly **one** `initialize` — ever. A second client gets `400 "Server already initialized"`. That's not a compatibility downgrade; it's a closed door. Worth knowing before your "single server, two clients" demo.
 4. **Real public servers are in the old era too.** Probing a well-known public MCP endpoint (DeepWiki's) showed it serving `2025-11-25`, accepting every 2025 era, and silently downgrading `2026-07-28`. The July revision barely exists in the wild yet — this is a snapshot of where the ecosystem actually is.
 
+## Current state (verified 2026-12-04)
+
+Since that snapshot, the official TypeScript SDK made the opt-in path explicit and documented it. The v2 packages (`@modelcontextprotocol/server`, `@modelcontextprotocol/client`) are now the **stable release line implementing the 2026-07-28 spec** — but the core finding of this note still holds by design: **"Nothing in v2 puts a 2026-07-28 byte on the wire by default."** A hand-constructed `Client` / `Server` / `McpServer` keeps speaking the 2025-era protocol it was written for; serving or speaking `2026-07-28` is always an explicit opt-in:
+
+- **Client side — `ClientOptions.versionNegotiation`:** absent or `mode: 'legacy'` (the default) performs the same 2025 `initialize` handshake as v1.x, byte for byte. `mode: 'auto'` probes with `server/discover` and falls back to the 2025 handshake against a 2025-only server (one extra round trip; on stdio the probe rides a disposable sibling process). `mode: { pin: '2026-07-28' }` is modern-only — no fallback, `connect()` rejects with `SdkError(EraNegotiationFailed)` against a 2025-only server. Probe policy is deliberately conservative: auth statuses (401/403) and 5xx are never era evidence; an HTTP probe timeout rejects rather than misreporting a dead server as legacy.
+- **Server side — new entry points:** the modern streamable-HTTP entry is `createMcpHandler` (`legacy: 'stateless'` also serves 2025); the modern stdio entry is `serveStdio(factory)` (also serves 2025 unless `legacy: 'reject'`). The legacy entries (`*StreamableHTTPServerTransport`, `server.connect(new StdioServerTransport())`) still serve the old era — so upgrading the package alone does not change what your server speaks, exactly the failure class the probe exists to catch.
+
+The practical takeaway is unchanged but now testable against the SDK's own semantics: pin or auto-negotiate explicitly, and keep a per-era probe (or `--strict` CI gate) in the build, because "installed the new major" still does not mean "serving the new era".
+
 ## Using the probe as a CI gate
 
 The point of a probe is to become a check:
@@ -86,3 +95,5 @@ The point of a probe is to become a check:
 - [The 2026-07-28 Specification (MCP blog)](https://blog.modelcontextprotocol.io/posts/2026-07-28/)
 - [MCP Versioning and Compatibility](https://modelcontextprotocol.io/specification/2026-07-28/basic/versioning)
 - [typescript-sdk issue #2977](https://github.com/modelcontextprotocol/typescript-sdk/issues/2977)
+- [Supporting protocol revision 2026-07-28 — official TypeScript SDK migration guide](https://github.com/modelcontextprotocol/typescript-sdk/blob/main/docs/migration/support-2026-07-28.md)
+- [Protocol versions — MCP TypeScript SDK docs](https://github.com/modelcontextprotocol/typescript-sdk/blob/main/docs/protocol-versions.md)

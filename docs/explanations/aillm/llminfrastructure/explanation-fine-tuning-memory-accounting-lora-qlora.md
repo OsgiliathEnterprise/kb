@@ -57,9 +57,19 @@ The three methods are really one question: **which of the 16 bytes per parameter
 
 If someone says their 7B model "needs 14 GB," they're quoting *inference*. Ask about the other 98.
 
+## Current state (verified 2026-12-05)
+
+Two developments have since changed which of the 16 bytes you actually pay:
+
+**GaLore attacks the K term itself.** [GaLore](https://arxiv.org/abs/2403.03507) (Zhao et al., ICML 2024 Oral) keeps *full-parameter* updates but projects each gradient onto a low-rank subspace before the optimizer step, so Adam's fp32 master copy and moments are only stored for the small projection: up to **65.5% less optimizer-state memory** while matching full-precision quality on LLaMA 1B/7B pre-training (C4, up to 19.7B tokens) and RoBERTa GLUE fine-tuning; the 8-bit variant cuts optimizer memory by up to **82.5%** and total training memory by **63.3%** versus a BF16 baseline. The headline result is the first demonstration of **pre-training a 7B model on a single consumer 24 GB GPU (RTX 4090)** with no model parallelism, activation checkpointing, or offloading — in this note's framing, LoRA/QLoRA stop paying for bookkeeping on frozen weights, while GaLore instead compresses the bookkeeping itself and keeps all 7B parameters trainable.
+
+**The dequantization tax has been partly recovered.** The "QLoRA runs slower than LoRA" trade-off narrowed in practice: Unsloth's hand-written Triton kernels (fused quantized GEMM/dequantize) deliver roughly **2x faster LoRA/QLoRA training with 50–70% less VRAM** at HuggingFace-compatible outputs, so QLoRA jobs that used to need a rented A100 now run on consumer 24 GB cards.
+
 ## References
 
 - [Fine-tuning a 7B model needs 112 GB. The model is only 14 GB of it (DEV.to)](https://dev.to/narotra05hp/fine-tuning-a-7b-model-needs-112-gb-the-model-is-only-14-gb-of-it-ieb)
 - [ZeRO paper — arXiv:1910.02054](https://arxiv.org/abs/1910.02054)
 - [LoRA paper — arXiv:2106.09685](https://arxiv.org/abs/2106.09685)
 - [QLoRA paper — arXiv:2305.14314](https://arxiv.org/abs/2305.14314)
+- [GaLore paper — arXiv:2403.03507](https://arxiv.org/abs/2403.03507)
+- [Unsloth (Triton-kernel LoRA/QLoRA training)](https://github.com/unslothai/unsloth)

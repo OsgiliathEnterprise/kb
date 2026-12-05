@@ -6,7 +6,7 @@ domain: programming
 topic: databases
 source: HackerNews
 source_url: https://motherduck.com/blog/why-duckdb-20-is-faster/
-date: 2026-10-11
+date: 2026-12-04
 keywords:
 - knowledge-base
 - databases
@@ -16,6 +16,8 @@ keywords:
 # DuckDB 2.0 — Why It Is Faster: Async I/O, Rewritten Recursive CTEs, and VARIANT Shredding
 
 DuckDB 2.0 (alpha) is faster on remote data not because of a new executor, but because it **overlaps network waiting with CPU work** and stops re-reading tables for recursive queries. All benchmark numbers below are from a single M5 laptop over home internet to us-east-1, so treat them as relative, not absolute.
+
+> **Release status (verified 2026-12-04):** this note was written against the alpha. **DuckDB 2.0.0 LTS "Cinnamon Teal" (*Spatula cyanoptera*) shipped on 2026-10-21** — the announcement calls it the team's biggest feature release so far (polished Quack protocol, async I/O, first-class VARIANT, agent mode, triggers, extensible SQL parser, ~20,000 commits since 1.x). The stable channel now ships everything described here; the benchmark tables below remain alpha-era numbers and should be read as relative.
 
 ## Async I/O — network and CPU busy at the same time
 
@@ -113,11 +115,12 @@ INSERT INTO prod SELECT * FROM moved;
 - `CREATE SECRET s IN CONNECTION (...)` scopes a secret to one connection.
 - **Quack**, the client-server protocol, reaches 1.0 with this release.
 
-Install the alpha:
+Install (stable since 2026-10-21; the alpha flag is no longer needed):
 
 ```bash
-curl https://install.duckdb.org | DUCKDB_VERSION=alpha bash
-~/.duckdb/cli/latest/duckdb -c "SELECT version()"
+curl https://install.duckdb.org | bash
+~/.duckdb/cli/latest/duckdb -c "SELECT version()"   # v2.0.0 or newer
+# historical alpha install (pre-GA): curl https://install.duckdb.org | DUCKDB_VERSION=alpha bash
 ```
 
 ## TL;DR
@@ -133,4 +136,5 @@ curl https://install.duckdb.org | DUCKDB_VERSION=alpha bash
 ## References
 
 - [Why DuckDB 2.0 is faster — MotherDuck](https://motherduck.com/blog/why-duckdb-20-is-faster/)
+- [Announcing DuckDB 2.0.0 LTS "Cinnamon Teal" (official, 2026-10-21)](https://duckdb.org/2026/10/21/announcing-duckdb-200)
 - [DuckDB alpha install page](https://duckdb.org/install/preview)
