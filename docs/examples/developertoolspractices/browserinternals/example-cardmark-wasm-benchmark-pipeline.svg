@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6.0 -14.0 948.0 344.0" width="948" height="344">
+<rect x="6.0" y="-14.0" width="948.0" height="344.0" fill="#ffffff"/>
+<rect x="30.0" y="60.0" width="200.0" height="50.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="260.0" y="60.0" width="200.0" height="50.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="490.0" y="60.0" width="200.0" height="50.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="720.0" y="60.0" width="210.0" height="50.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="30.0" y="160.0" width="290.0" height="56.0" rx="8" fill="#c3fae8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="345.0" y="160.0" width="290.0" height="56.0" rx="8" fill="#c3fae8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="660.0" y="160.0" width="270.0" height="56.0" rx="8" fill="#c3fae8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="30.0" y="250.0" width="900.0" height="56.0" rx="8" fill="#ffec99" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 230.0 85.0 L 260.0 85.0"/><line x1="260.0" y1="85.0" x2="250.6" y2="80.4"/><line x1="260.0" y1="85.0" x2="250.6" y2="89.6"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 460.0 85.0 L 490.0 85.0"/><line x1="490.0" y1="85.0" x2="480.6" y2="80.4"/><line x1="490.0" y1="85.0" x2="480.6" y2="89.6"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 690.0 85.0 L 720.0 85.0"/><line x1="720.0" y1="85.0" x2="710.6" y2="80.4"/><line x1="720.0" y1="85.0" x2="710.6" y2="89.6"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="22.8">Cardmark: 39-line WASM kernel fanned out across Web Workers</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle"><tspan x="130.0" y="94.6">Main thread (UI paused)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle"><tspan x="360.0" y="94.6">N Web Workers (one per core)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle"><tspan x="590.0" y="94.6">xoshiro128** PRNG (bit-identical)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle"><tspan x="825.0" y="94.6">Fisher-Yates shuffle (rejection sampling)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle"><tspan x="175.0" y="197.6">DCE guard: FNV-1a hash of 5 slots after every deck</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle"><tspan x="490.0" y="197.6">Every 1024 decks: 52-bit bitmask verifies all cards present</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle"><tspan x="795.0" y="197.6">Best of 3x1s runs after warm-up; UI animations paused</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle"><tspan x="480.0" y="287.6">Findings (2000+ runs, 195 models): iPhone single-core 10.33M decks/s but multi-core caps at 2.6-2.8x; Snapdragon scales 5.0-6.1x to 48.57M; Oryon cores 3x+ standard ARM on tight 32-bit WASM loops; same phone different browser = up to 22-33% gap; same model spread 32-40% (throttling)</tspan></text>
+</svg>

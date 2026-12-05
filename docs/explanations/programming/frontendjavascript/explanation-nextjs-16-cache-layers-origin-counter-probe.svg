@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 1458.0 448.0" width="1458" height="448">
+<rect x="16.0" y="-4.0" width="1458.0" height="448.0" fill="#ffffff"/>
+<rect x="40.0" y="130.0" width="170.0" height="60.0" rx="8" fill="#e9ecef" stroke="#495057" stroke-width="1.5"/>
+<rect x="290.0" y="100.0" width="230.0" height="120.0" rx="8" fill="#d0ebff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="600.0" y="100.0" width="230.0" height="120.0" rx="8" fill="#d0ebff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="910.0" y="100.0" width="250.0" height="120.0" rx="8" fill="#d0ebff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="1240.0" y="130.0" width="210.0" height="60.0" rx="8" fill="#b2f2bb" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="420.0" y="330.0" width="330.0" height="90.0" rx="8" fill="#e5dbff" stroke="#7048e8" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 210.0 160.0 L 290.0 160.0"/><line x1="290.0" y1="160.0" x2="277.4" y2="153.9"/><line x1="290.0" y1="160.0" x2="277.4" y2="166.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 520.0 160.0 L 600.0 160.0"/><line x1="600.0" y1="160.0" x2="587.4" y2="153.9"/><line x1="600.0" y1="160.0" x2="587.4" y2="166.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 830.0 160.0 L 910.0 160.0"/><line x1="910.0" y1="160.0" x2="897.4" y2="153.9"/><line x1="910.0" y1="160.0" x2="897.4" y2="166.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 1160.0 160.0 L 1240.0 160.0"/><line x1="1240.0" y1="160.0" x2="1227.4" y2="153.9"/><line x1="1240.0" y1="160.0" x2="1227.4" y2="166.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 125.0 190.0 L 455.0 330.0"/><line x1="455.0" y1="330.0" x2="445.8" y2="319.4"/><line x1="455.0" y1="330.0" x2="441.0" y2="330.7"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="36.0">Next.js 16 Cache Layers — Where a Value Can Come From</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="156.2">HTTP GET request</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="305.0" y="131.2">Full Route Cache</tspan><tspan x="305.0" y="148.7">build-time prerender</tspan><tspan x="305.0" y="166.2">x-nextjs-cache: HIT</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="615.0" y="131.2">Data Cache</tspan><tspan x="615.0" y="148.7">reuse across HTTP requests</tspan><tspan x="615.0" y="166.2">(force-cache)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="925.0" y="131.2">Request Memoization</tspan><tspan x="925.0" y="148.7">dedup within one render</tspan><tspan x="925.0" y="166.2">even with no-store</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="1255.0" y="156.2">Origin Server</tspan><tspan x="1255.0" y="173.7">(per-path counter)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="435.0" y="356.2">Router Cache (client-side)</tspan><tspan x="435.0" y="373.7">back button makes no new</tspan><tspan x="435.0" y="391.2">HTTP request — value reused</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="880.0" y="360.4">Diagnose with: build classification + response headers + origin counts</tspan><tspan x="880.0" y="376.6">(no single signal is sufficient)</tspan></text>
+</svg>

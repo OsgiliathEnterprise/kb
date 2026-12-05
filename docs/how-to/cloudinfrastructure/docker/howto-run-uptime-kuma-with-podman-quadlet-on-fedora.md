@@ -5,7 +5,7 @@ domain: cloud-infrastructure
 topic: docker
 source: DEV.to Tech News
 source_url: https://dev.to/jantolentino/uptime-kuma-on-fedora-with-podman-quadlet-92d
-date: 2026-10-17
+date: 2026-12-05
 keywords:
 - knowledge-base
 - docker
@@ -49,7 +49,7 @@ chcon -t container_file_t -R ~/infrastructure/uptime-kuma/data
 
 Create `~/infrastructure/uptime-kuma/uptime-kuma.yaml`:
 
-> **Version note (verified 2026-10-17):** `lscr.io/linuxserver/uptime-kuma:latest` currently tracks Uptime Kuma **2.5.x** — latest is **2.5.6** (released 2026-10-09; 2.5.5 was 2026-09-16). For a long-lived monitoring server, prefer a pinned tag (e.g. `lscr.io/linuxserver/uptime-kuma:2.5.6`) so a routine `podman pull` doesn't silently change the app under you — upgrade deliberately instead.
+> **Version note (verified 2026-12-05):** `lscr.io/linuxserver/uptime-kuma:latest` currently tracks Uptime Kuma **2.5.x** — latest stable is **2.5.13** (released 2026-12-01; prior 2.5.12 was 2026-11-17). For a long-lived monitoring server, prefer a pinned tag (e.g. `lscr.io/linuxserver/uptime-kuma:2.5.13`) so a routine `podman pull` doesn't silently change the app under you — upgrade deliberately instead. **2.5.13 ships security fixes** (dependency updates; Chromium now rejects the eMudhra cert, which mainly affects real-browser monitors), so it's worth upgrading from older 2.5.x pins. Note: **3.0.0 is still in beta** (`3.0.0-beta.x` pre-releases) — don't pin a production monitoring server to a beta tag yet.
 
 ```yaml
 apiVersion: v1

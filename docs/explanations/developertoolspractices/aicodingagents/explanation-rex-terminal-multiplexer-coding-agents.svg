@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 673.0 413.0" width="673" height="413">
+<rect x="16.0" y="-4.0" width="673.0" height="413.0" fill="#ffffff"/>
+<rect x="40.0" y="80.0" width="230.0" height="70.0" rx="8" fill="#d0ebff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="380.0" y="80.0" width="250.0" height="70.0" rx="8" fill="#ffd8a8" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="380.0" y="200.0" width="250.0" height="60.0" rx="8" fill="#d3f9d8" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="40.0" y="200.0" width="230.0" height="70.0" rx="8" fill="#eebefa" stroke="#9c36b5" stroke-width="1.5"/>
+<rect x="380.0" y="310.0" width="250.0" height="75.0" rx="8" fill="#fff3bf" stroke="#f08c00" stroke-width="1.5"/>
+<rect x="40.0" y="310.0" width="230.0" height="75.0" rx="8" fill="#ffe3e3" stroke="#e03131" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 270.0 105.0 L 380.0 105.0"/><line x1="380.0" y1="105.0" x2="367.4" y2="98.9"/><line x1="380.0" y1="105.0" x2="367.4" y2="111.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 505.0 150.0 L 505.0 200.0"/><line x1="505.0" y1="200.0" x2="511.1" y2="187.4"/><line x1="505.0" y1="200.0" x2="498.9" y2="187.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 270.0 235.0 L 380.0 235.0"/><line x1="380.0" y1="235.0" x2="367.4" y2="228.9"/><line x1="380.0" y1="235.0" x2="367.4" y2="241.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 505.0 260.0 L 505.0 310.0"/><line x1="505.0" y1="310.0" x2="511.1" y2="297.4"/><line x1="505.0" y1="310.0" x2="498.9" y2="297.4"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="36.0">Rex: client/server terminal for AI coding agents</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="106.2">Native client (libghostty)</tspan><tspan x="55.0" y="123.7">Apple now; Windows 2027; Linux planned</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="395.0" y="106.2">Rex Server (multiplexer backend)</tspan><tspan x="395.0" y="123.7">Linux / Windows / FreeBSD; no concept of a terminal</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="262.0" y="79.2">attach / disconnect</tspan><tspan x="262.0" y="96.7">(sessions survive)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="395.0" y="223.2">Programs &amp; panes</tspan><tspan x="395.0" y="240.7">(test suites, agents, shells)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="515.0" y="179.2">run / wait / capture</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="223.2">Coding agents (agent skill)</tspan><tspan x="55.0" y="240.7">Claude Code / Codex / OpenCode / Pi</tspan><tspan x="55.0" y="258.2">Lua hooks for process events</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="262.0" y="209.2">CLI + server API</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="395.0" y="331.2">OSC 7501 Program Status Protocol</tspan><tspan x="395.0" y="348.7">idle / working / blocked / done / failed</tspan><tspan x="395.0" y="366.2">(Activity Mode; also in Herdr Core)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="515.0" y="289.2">programs report state</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="331.2">Program Resume Protocol</tspan><tspan x="55.0" y="348.7">rebuild sessions after server restart;</tspan><tspan x="55.0" y="366.2">trust rules; resume cmds stored plain text</tspan></text>
+</svg>

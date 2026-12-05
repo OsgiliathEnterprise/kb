@@ -5,7 +5,7 @@ domain: programming
 topic: esoteric-languages
 source: HackerNews
 source_url: https://hereticpleb.vercel.app/blog/needed-one-plus-one/
-date: 2026-09-30
+date: 2026-12-05
 keywords:
 - knowledge-base
 - esoteric-languages
@@ -128,6 +128,31 @@ collector.
 - Graph evaluator that mutates the current node after eval (graph reduction).
 - Environment table via custom hash table; chunk allocator for nodes.
 - Mark-and-sweep GC with a free list recycling unmarked nodes.
+
+## Current state (verified 2026-12-05)
+
+The project outgrew part one: the repo now describes graphLang as "a minimal,
+fast, functional-leaning Lisp dialect and Virtual Machine written in C"
+(102 commits). Every planned follow-up from the post landed:
+
+- **Lexer/parser**: S-expression syntax that maps 1-to-1 onto the strict binary
+  tree AST — `(define fib (n) (? (< n 2) n (+ (fib (- n 1)) (fib (- n 2)))))`,
+  `lambda`, `let`, `(import "std.lisp")`; comments after `;`.
+- **REPL + scripts**: `make && ./out/graphLang` (interactive) or
+  `./out/graphLang demo.lisp`.
+- **FFI → PluginAPI**: native functions became dynamic shared libraries (`.so`)
+  registering custom evaluation rules; built-ins load at runtime as plugins
+  (`CoreMath.so`, `CoreIO.so`), so semantics are swappable by the user.
+- **GC evolution**: mark-and-sweep now uses a "shadow stack" (`pushRoot`) to
+  protect C-stack temporaries from premature sweeping.
+- New capabilities: `file.read`/`file.write`, a `net.*` socket API
+  (listen/accept/recv/send/close — the README shows an echo server), mutable
+  globals in the hashtable, no boolean type (`1`/`0`), strict call-by-value.
+- **Architecture**: lexical addressing — locals resolve to O(1) indices into an
+  `ENV_FRAME` array allocated on the GC heap at parse time (globals stay
+  string-hashed); closures capture the environment frame as a traced AST node;
+  errors abort evaluation via `longjmp` back to the REPL.
+- v2.0 plans (`ideas.md`): JIT and Actor Model concurrency.
 
 ## Key takeaways
 
