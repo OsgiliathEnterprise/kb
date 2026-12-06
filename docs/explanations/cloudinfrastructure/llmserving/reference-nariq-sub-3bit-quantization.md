@@ -32,6 +32,23 @@ Standard low-bit quantization pipelines calibrate on short web text and judge qu
 | Artifacts | Qwen3.8-27B-NariQ-GGUF (Hugging Face: nari-labs/Qwen3.8-27B-NariQ-GGUF) |
 | Inference | llama.cpp fork (github.com/nari-labs/nari-llama.cpp) |
 
+## Method details (how NariQ differs from standard low-bit PTQ)
+Base recipe: trellis coding per rotated matrix (QTIP-style; trellis codes sit within ~10% of the rate-distortion bound on Gaussianized weights at 2 bits — MSE 0.069 vs 0.063), randomized Hadamard rotations of power-of-two block size, EXL3-style codebook computed from the trellis state (decode inside the matmul), YAQA-style input/output-side rounding compensation (two-sided rounding kept only when it lowers held-out curvature-weighted error ≥5%). On top, four changes:
+1. **Model-written-token loss**: end-to-end KL vs BF16 is masked to tokens the BF16 model itself generated in agent sessions (tool outputs/file contents stay as context but don't count) — avoids long tool dumps dominating the calibration objective.
+2. **Per-module bit-width allocation**: gradient-based estimator of each module's second-order loss term, extrapolated across widths via ℓk ≈ ℓc·rk/rc (trellis MSE falls ~4× per added bit); per-width errors are near-orthogonal (curvature-weighted cosines 0.035/0.009/0.004 for 3-bit vs 2/4/5-bit errors), so the RCO first-order score is unreliable. Allocation = multiple-choice knapsack solved by DP over the bit budget. The estimator fails at 1 bit (moving 12 one-bit modules up to 2 bits cut KL 7.2% for only 0.021 bpw) → all linear layers floor at 2 bits.
+3. **Banded output layer**: vocab 248,320 rows ranked by mean predicted probability into 16 bands (~15,500 rows each), each coded at its own width, every band ≥2 bits to protect rare/multilingual tokens (−12.1% mean per-trial KL at 3.0 bpw); at 2.0 bpw the input embedding is also banded (ranked by input frequency, rare bands may drop to 1 bit).
+4. **Mixed scale tuning**: scales/norm weights tuned on coding-agent traces + BF16 replies to general prompts (math/science/chat/code/long-doc) at 70:30 — coding-only tuning dropped AIME to 77.3% at 2.0 bpw vs BF16's 97.7%; mixed tuning recovered 86.0%.
+Calibration data: the BF16 model's own agent sessions on open-source tasks, split **by repository**, with all repos shared with DeepSWE removed.
+
+## Results (own harness; DeepSWE v1.1 full solves of 113 / Terminal Bench 2.1 mean reward)
+| File | bpw | DeepSWE (% BF16) | Terminal Bench (% BF16) |
+|---|---|---|---|
+| BF16 | 16 | 44 (100%) | 62.6 (100%) |
+| NariQ 3.0 | 3.00 | 47 (107%) | 63.8 (102%) |
+| NariQ 2.5 | 2.50 | 46 (105%) | 60.2 (96%) |
+| NariQ 2.0 | 2.00 | 33 (75%) | 52.4 (84%) |
+Context for the degradation story: a DeepSWE task averages ~150 tool calls and 50 min at median 92K-token context. Near-4-bit files are fine (NVIDIA's NVFP4 Qwen3.8-27B is within 1.6 pts of BF16 on Terminal Bench); at 3.0 bpw GSQ-RCO IQ3_XXS solves only 29/113 (63% of BF16) and EXL3 2.20-bpw only 11 (24%). Offline: at 2.5/3.0 bpw the best published file in each budget group has 1.7–4.9× NariQ's KL at model-written tokens.
+
 ## Key Contribution
 - Agentic-session calibration replaces short-web-text calibration: the quantization grid is fitted to the token distribution the model actually produces during long tool-call loops, not to prose.
 - First published quantizations at ≤3 bits per weight shown to match their full-precision version on long-horizon agentic tasks.

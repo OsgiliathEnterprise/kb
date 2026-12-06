@@ -15,27 +15,36 @@ keywords:
 ---
 # Model Weights, Airlocks and Sandboxes: A Call for Technical Validation of Re-identification Tests under the EDPB Anonymisation Guidelines
 
-**Authors:** Andrew Brännvall, Arvid Källström, Anton Lundqvist, Josep Falconer Borobio, Tobias Kronman, Marcus Norén
+**Authors:** Rickard Brännvall, Henrik Forsgren, Erik Ylipää, Aslak Felin, Michael Popoff, Susanne Stenberg (RISE Research Institutes of Sweden)
 
 ## Overview
-The EDPB's recent anonymisation guidelines (v2.0, adopted 18 December 2025) introduced specific re-identification tests for judging whether data is anonymous — but provide no standardized methodology for *how* to run them. This position paper (arXiv:2611.34859) argues that without validated test procedures, "anonymity is reduced to intuition" under time pressure, and proposes a framework for designing, conducting, and evaluating such tests, illustrated with concrete technical examples.
+The EDPB adopted Guidelines 02/2026 on anonymisation for public consultation on **7 July 2026** (version 1.0, replacing the Article 29 Working Party's 2014 anonymisation opinion; consultation open until 30 October 2026). The guidelines assess anonymity relative to the entities that may access the data and bring AI models into scope, calling for testing (§ 41) — but prescribe no methodology for *how* to design, validate, or bound the evidential weight of a re-identification test. This position paper (arXiv:2611.34859, submitted 25 Nov 2026; 52 pages, 2 figures, 4 tables; extended version of a Privacy Symposium 2027 submission, built on the authors' consultation reply) argues that without validated test procedures, "anonymity is reduced to intuition" — a failed re-identification attempt may mean only that the test was too weak.
 
 ## Problem Statement
-Two regulatory gaps collide: (1) the EDPB tests are underspecified — the paper identifies **seven unresolved questions** whose answers materially change the outcome of a test; (2) the guidelines treat large language models only generically, ignoring the **model weights themselves** as a re-identification attack surface (extraction, memorization probing), even though model weights are increasingly shared and openly released.
+Two regulatory gaps collide: (1) the EDPB tests are underspecified — the guidelines refer to none of the existing privacy-risk/de-identification standards, and the paper identifies **seven unresolved questions** whose answers materially change test outcomes; (2) the guidelines treat AI models only generically, ignoring the **model weights themselves** as a re-identification attack surface (extraction, membership inference, reconstruction), even though weights are increasingly openly released. Supporting context: at least 13 of 62 published replies to the 2025 pseudonymisation-consultation asked for a risk-assessment methodology, and Opinion 28/2024 already notes that successful testing against known attacks "can only be evidence for the resistance to those attacks."
 
 ## Key Contribution
-- Systematic identification of seven open methodological questions in the EDPB re-identification tests.
-- Technical illustrations for three model deployment configurations: **air-gapped LLMs**, **closed-source hosted LLMs**, and **open-source hosted LLMs** — showing how the attack surface (and hence the correct test design) differs in each.
-- Explicit treatment of model weights as an attack surface requiring re-identification testing in its own right.
-- A proposed framework for structuring and validating re-identification tests so anonymity claims become reproducible technical findings rather than expert intuition.
+- A shared legal/technical **framework**: a secure processing environment (SPE) whose outputs are reviewed before release via an **airlock**, distinguishing the forms a release can take and **three types of evidence** — *formal* (e.g. differential privacy), *empirical* (validated attack tests), and *indirect* (documentation of model build, properties of the data).
+- **Seven open questions**, each with a scenario (see below).
+- Technical discussion in the paper's **three settings**: release of model weights, review at an airlock, and regulatory sandboxes (authority-supervised development/testing) — showing how the attack surface, and hence the correct test design, differs in each.
+- A call to validate re-identification tests **as measurement methods**, with stated detection limit, bias and uncertainty, borrowing practice from other regulated fields (in-vitro diagnostics' limit-of-detection requirements, independent model validation in banking).
 
-## Technical Approach
-The paper proceeds by counterexample-style technical analysis: for each deployment configuration it works through what a realistic adversary can do (query access, weight access, training-data inference) and where the EDPB test wording leaves the answer indeterminate. The "airlock" and "sandbox" metaphors in the title capture the two containment regimes whose boundary conditions the tests fail to pin down.
+## The Seven Open Questions
+1. **Test validation** — how to establish and document a test's detection limit, bias and uncertainty when used as evidence of anonymity (a test that misflags 1-in-1000 records cannot see leakage at that rate — that is its detection limit).
+2. **Individual-level evidence** — what an aggregate-over-records test (e.g. membership inference) can conclude about a *single* data subject (matters for erasure obligations; § 87 says success against one individual suffices).
+3. **SPE/airlock perspective** — how the contextual approach applies inside a secure environment and how outputs should be judged at the airlock from the recipients' perspective outside.
+4. **Release form** — how the § 71b with/without-comparison applies to shipped weights (unlimited attack access) vs. a restricted query service (provider controls who/how-much/what).
+5. **Irrevocable releases** — how to account for reasonably foreseeable future attacks (§ 29(e)) at release time, since published weights/datasets cannot be withdrawn; EDPB recommends safety margins (§ 88) but it is unclear if the simplified approach covers not-yet-known attacks.
+6. **Formal guarantees** — under what conditions differential privacy can support No Inference under the simplified approach (DP is not mentioned in the guidelines; no DPA has set parameter values; composition across releases must be accounted; ε=1 lets a 1% belief rise to at most 2.67%, a 50% belief to ~73%).
+7. **Indirect evidence** — when documentation/build properties suffice (e.g. a heavily regularised logistic regression with train≈test performance) without attack testing or a formal guarantee (cf. Findata's release questionnaire, SACRO-ML pre/post-training checks).
+
+The three criteria applied throughout: **No Record Isolation, No Linkage, No Inference** — No Inference being the operative one for aggregate outputs and trained models.
 
 ## Relevance to Our Domain
-Any team shipping models, hosted LLM features, or open weights in the EU needs defensible anonymisation evidence. The seven open questions double as a checklist for designing our own re-identification test plans, and the air-gapped / hosted / open-weights taxonomy maps directly onto common deployment decisions (private inference vs. API vs. released checkpoints).
+Any team shipping models, hosted LLM features, or open weights in the EU needs defensible anonymisation evidence. The seven open questions double as a checklist for designing our own re-identification test plans, and the weights/airlock/sandbox taxonomy maps onto real release decisions (open checkpoints vs. airlock-reviewed outputs vs. supervised pilots). The measurement-validation framing — every anonymity test must state its detection limit, bias and uncertainty, and DP audits report a lower bound on ε in the same units as the guarantee — is the concrete bar for turning "we ran membership inference and it failed" into reproducible evidence.
 
 ## References
 - Paper: https://arxiv.org/abs/2611.34859
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2611.34859
-- EDPB Guidelines v2.0 on anonymisation (adopted 2025-12-18)
+- EDPB Guidelines 02/2026 on anonymisation, v1.0 (adopted for public consultation 2026-07-07): https://www.edpb.europa.eu/system/files_en?file=2026-09%2Fedpb_guidelines_202602_anonymisation_v1_en_0.pdf
+- EDPB consultation news (anonymisation + genAI web scraping): https://www.edpb.europa.eu/news/edpb-sheds-light-on-anonymisation-and-web-scraping-for-generative-ai-and-adopts-final-version_en

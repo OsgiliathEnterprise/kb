@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 1168.0 483.0" width="1168" height="483">
+<rect x="16.0" y="-4.0" width="1168.0" height="483.0" fill="#ffffff"/>
+<rect x="60.0" y="100.0" width="180.0" height="80.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="300.0" y="100.0" width="320.0" height="80.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="680.0" y="100.0" width="160.0" height="80.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="900.0" y="100.0" width="140.0" height="80.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="140.0" y="280.0" width="420.0" height="110.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="640.0" y="280.0" width="460.0" height="110.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 240.0 140.0 L 300.0 140.0"/><line x1="300.0" y1="140.0" x2="287.4" y2="133.9"/><line x1="300.0" y1="140.0" x2="287.4" y2="146.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 620.0 140.0 L 680.0 140.0"/><line x1="680.0" y1="140.0" x2="667.4" y2="133.9"/><line x1="680.0" y1="140.0" x2="667.4" y2="146.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 840.0 140.0 L 900.0 140.0"/><line x1="900.0" y1="140.0" x2="887.4" y2="133.9"/><line x1="900.0" y1="140.0" x2="887.4" y2="146.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 350.0 210.0 L 410.0 270.0"/><line x1="410.0" y1="270.0" x2="405.4" y2="256.8"/><line x1="410.0" y1="270.0" x2="396.8" y2="265.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 900.0 210.0 L 990.0 270.0"/><line x1="990.0" y1="270.0" x2="982.9" y2="257.9"/><line x1="990.0" y1="270.0" x2="976.1" y2="268.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="24" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="39.2">Claude prompt cache TTL: the coffee-break trap (5-min default TTL includes generation time)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="80.0" y="137.8">T=0 request sent</tspan><tspan x="80.0" y="157.8">(cache write 1.25x)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="320.0" y="137.8">model generates (e.g. 4 min)</tspan><tspan x="320.0" y="157.8">TTL clock is RUNNING</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="700.0" y="130.8">~1 min review</tspan><tspan x="700.0" y="150.8">window left</tspan><tspan x="700.0" y="170.8">(TTL = 5 min)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="915.0" y="137.8">TTL expires</tspan><tspan x="915.0" y="157.8">at T=5:00</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="160.0" y="312.8">Reply before expiry:</tspan><tspan x="160.0" y="332.8">cache READ at 0.05x input rate</tspan><tspan x="160.0" y="352.8">$0.04 for 210k tokens (Opus 5.5)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="660.0" y="312.8">Coffee break (8 min): cache MISS -&gt;</tspan><tspan x="660.0" y="332.8">full prefix re-WRITE at 1.25x (5-min) or 2x (1-hour)</tspan><tspan x="660.0" y="352.8">$1.05 = 26x the read. Sonnet 5.5: 81.2% miss after 5-30 min pauses</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="442.8">Fix: choose 1-hour TTL at conversation start for human review cadence; never flip an active cache (full prefix rewrite). 76% of sessions &lt;5 min but &gt;1-hour sessions = 80% of spend.</tspan></text>
+</svg>

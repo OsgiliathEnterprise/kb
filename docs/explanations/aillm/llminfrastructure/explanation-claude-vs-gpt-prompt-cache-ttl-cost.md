@@ -61,6 +61,19 @@ Replaying each family's real sessions under different TTLs (same prompts, gaps, 
    - Switching mid-conversation is worse than useless: a turn sent with 1-hour cache markers after a warm 5-minute read *nothing* and rewrote the whole prompt again at the 1-hour price. Set it from the first request, or switch on the first turn after a pause longer than 5 minutes (when the cache is gone anyway).
 3. **Size expectations correctly**: with caching, production Claude coding bills ran at ~16.7% of list price (83% saved) — but only if the prefix stays warm. The cache hit rate is the number that decides the bill; the TTL cliff determines how often you lose it.
 
+## Anthropic's official position (December 5, 2026)
+
+When The New Stack put the Requesty numbers to Anthropic, the response was effectively "the 5-minute default is deliberate" — with numbers of its own that sharpen, rather than blunt, the finding:
+
+- **Anthropic's own tests (Claude Opus 5.5 / Sonnet 5.5)**: with requests arriving seconds apart — the agentic-loop pattern — **5-minute caching costs 15–19% less than 1-hour caching** (1.25x writes vs 2.0x writes). Quote: *"The 5-minute cache costs less to write, so it's usually the better value when requests come close together, as they often do when an agent is working."*
+- The trap is that human-in-the-loop coding is **not** seconds-apart traffic: **Sonnet 5.5 missed the cache 81.2% of the time after 5–30 minute pauses vs 2.3% for GPT-6.1 Sol** (Requesty, same dataset).
+- Sizing: a **20-person team on Opus 5.5 ≈ $1,380/month** in extra cache rebuilds, assuming four 5–30 minute pauses per developer per workday over a 20-day month.
+- Pricing anchor both providers matched: Sonnet 5.5 and GPT-6.1 Sol both **$2/M input, $10/M output**; writes 1.25x, reads 0.05x.
+- **Claude Code nuance**: inside a subscription's included usage, Claude Code **defaults to the 1-hour cache** for the main conversation. The 5-minute default bites specifically on **API-key auth, cloud routes (Bedrock/Vertex), or paid credits after exceeding subscription allowance** — i.e., precisely the team/API setups Requesty measured.
+- For pauses >30 minutes Anthropic concedes the parity numbers: 7.8% (Claude) vs 8.5% (GPT) of spend — the TTL cliff, not the pricing table, is the difference.
+
+Operational reading: Anthropic is not disputing the measurement; it is selling the 5-minute tier for what it is (cheap writes for tight loops). If your workflow has humans reviewing diffs mid-agent, **opt into 1-hour writes from the first request** (or keep-alive ping) — provider defaults optimize for autonomous loops, not oversight gates.
+
 ## Key takeaways
 
 - When comparing LLM providers for agentic workloads, default cache TTL matters as much as per-token price: identical multipliers, 34x apart on a coffee break in one measured case.
@@ -73,3 +86,5 @@ Replaying each family's real sessions under different TTLs (same prompts, gaps, 
 - [What is prompt caching? How it works on Claude, GPT and Gemini — Requesty](https://www.requesty.ai/blog/what-is-prompt-caching)
 - [Prompt caching — Anthropic/Claude platform docs (5-minute default lifetime, 1-hour option)](https://platform.claude.com/docs/en/build-with-claude/prompt-caching)
 - [Prompt caching — OpenAI API docs (30-minute default for GPT-5.6+, 12-hour at 2.5× via Responses API)](https://developers.openai.com/api/docs/guides/prompt-caching)
+- [Your coffee breaks could be driving up your Claude API bill — Anthropic explains why — The New Stack (Dec 5, 2026; Anthropic's 15–19% figure, 81.2%/2.3% miss rates, Claude Code 1-hour subscription default)](https://thenewstack.io/claude-prompt-cache-costs/)
+- [Optimizing for cost and intelligence — pick the cache duration (Anthropic platform docs)](https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence)

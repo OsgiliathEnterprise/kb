@@ -16,6 +16,8 @@ keywords:
 
 **Authors:** Joy Bose, Srinivas Adyapak (COMSNETS 2025, DOI: 10.1109/COMSNETS67989.2026.11418201)
 
+**Verified metadata (2026-12-06):** arXiv:2611.34868, submitted 2026-11-25; primary category cs.CR (cross-lists cs.AI, cs.CY); 5 pages, 1 figure — a short conference survey, so treat its taxonomy as a map to the longer horizontal surveys rather than a complete reference in itself.
+
 ## Overview
 Telecom operators are folding LLMs into customer service, network analytics, and operational support — a deployment context where the underlying data is unusually sensitive and spans years of user activity. This survey (arXiv:2611.34868) maps the risk surface of that trend and catalogs the safeguards available today, organized around a taxonomy that ties privacy, security, and ethics concerns to concrete telecom use cases.
 
@@ -37,3 +39,4 @@ Telecom is one of the highest-volume industrial adopters of LLMs, and its regula
 - Paper: https://arxiv.org/abs/2611.34868
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2611.34868
 - DOI: https://doi.org/10.1109/COMSNETS67989.2026.11418201
+- Related horizontal surveys for the generic threat model: Privacy Issues in LLMs (https://arxiv.org/abs/2312.06717), Security & Privacy Challenges of LLMs (https://arxiv.org/abs/2402.00888)

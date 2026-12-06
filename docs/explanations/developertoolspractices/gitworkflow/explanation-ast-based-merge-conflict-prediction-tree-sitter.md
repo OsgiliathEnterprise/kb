@@ -5,7 +5,7 @@ domain: developer-tools-practices
 topic: git-workflow
 source: DEV.to Tech News
 source_url: https://dev.to/muhammad_abdullahshah_96/i-built-a-merge-conflict-predictor-that-ignores-lines-and-reads-the-ast-instead-38fh
-date: 2026-10-04
+date: 2026-12-05
 keywords:
 - knowledge-base
 - git-workflow
@@ -42,7 +42,15 @@ Test state at shipping: 9 new tests, 39 passing overall.
 
 Line-based conflict detection answers "did we touch the same text?" — a question that is easy to satisfy and easy to pass while still breaking behavior. Symbol-level overlap answers "did we change the same *thing*?", which is what actually predicts breakage from refactors, call-site additions, and cross-file edits. The cost of the check (parse + set intersection) is trivial compared to a week-later bug report, so it fits naturally into pre-merge CI or branch-compare UIs as an advisory signal — cheap enough to run on every merge request, specific enough that a reviewer can act on the listed symbols instead of trusting a score.
 
+## Current state (December 2026)
+
+- **tree-sitter is at v0.27.2** (released November 2026). The incremental-parsing + query architecture this predictor leans on has been stable for years; recent releases are mostly correctness fixes (e.g., terminal `ERROR` node handling in `ts_node_has_error`, WASM supertype-map copy, a Zig backport). The "missing grammar package" pitfall still stands — the practical mitigation is unchanged: pin a language pack per supported language and degrade to line-level scoring when one is absent.
+- **The formal case for symbol/AST-level merging is now in the literature.** Mori & Hashimoto, *On the Correctness of Software Merge* (arXiv:2607.07987, ASE 2026) give a categorical treatment of merge correctness and survey fine-grained, AST-level tools that handle version pairs line-oriented mergers cannot — independent academic backing for the "lines are the wrong unit" premise.
+- **The planned embeddings step is an active research area.** Symbolic-execution approaches to *semantic* merge conflicts and LLM-based AST-diff conflict resolution both exist as of 2026, so "semantic code ownership with embeddings" is a live direction rather than a speculative one — expect published baselines to compare against.
+
 ## References
 
 - [I built a merge-conflict predictor that ignores lines and reads the AST instead (DEV.to)](https://dev.to/muhammad_abdullahshah_96/i-built-a-merge-conflict-predictor-that-ignores-lines-and-reads-the-ast-instead-38fh)
 - [tree-sitter — incremental parsing for programming tools](https://tree-sitter.github.io/tree-sitter/)
+- [tree-sitter releases (v0.27.2, Nov 2026)](https://github.com/tree-sitter/tree-sitter/releases)
+- [Mori & Hashimoto, On the Correctness of Software Merge (arXiv:2607.07987, ASE 2026)](https://arxiv.org/abs/2607.07987)

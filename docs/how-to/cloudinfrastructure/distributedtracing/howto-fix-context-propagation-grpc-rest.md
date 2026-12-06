@@ -6,7 +6,7 @@ domain: cloud-infrastructure
 topic: distributed-tracing
 source: DEV.to Tech News
 source_url: https://dev.to/freddie_thompson_e0488262/context-propagation-across-grpc-and-rest-one-broken-hop-splits-every-trace-2j9k
-date: 2026-10-05
+date: 2026-12-06
 keywords:
 - knowledge-base
 - distributed-tracing
@@ -131,8 +131,13 @@ Caveat: a parent can be legitimately missing because it was sampled out or is st
 - [ ] Sampler is **ParentBased**, so downstream services inherit the root decision.
 - [ ] Weekly orphan-span query (parent ID doesn't resolve) run over a completed window; watch the *rate*.
 
+## Current state (verified 2026-12-06)
+
+OpenTelemetry Python is at **1.45.3 / 0.66b3** (2026-12-01). Before hand-rolling the interceptors above, check `opentelemetry-instrumentation-grpc` (0.66b2 in the contrib release): it auto-installs client/server interceptors for unary and streaming RPCs, with `OTEL_PYTHON_GRPC_EXCLUDED_SERVICES` to opt services out. The manual interceptors in this note remain the right pattern when you need custom span attributes (e.g. recording `rpc.grpc.status_code` yourself) or run an unpatched gRPC path — and the `detach(token)`-in-`finally` rule applies either way.
+
 ## References
 
 - [Context Propagation Across gRPC and REST: One Broken Hop Splits Every Trace — DEV.to](https://dev.to/freddie_thompson_e0488262/context-propagation-across-grpc-and-rest-one-broken-hop-splits-every-trace-2j9k)
 - [W3C Trace Context specification (traceparent / tracestate)](https://www.w3.org/TR/trace-context/)
 - [OpenTelemetry Python — context propagation](https://opentelemetry-python.readthedocs.io/en/latest/getting-started/core-concepts.html)
+- [OpenTelemetry Python gRPC instrumentation (contrib)](https://opentelemetry-python-contrib.readthedocs.io/en/latest/instrumentation/grpc/grpc.html)

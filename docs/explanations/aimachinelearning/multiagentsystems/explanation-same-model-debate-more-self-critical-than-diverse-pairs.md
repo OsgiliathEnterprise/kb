@@ -6,7 +6,7 @@ domain: ai-machine-learning
 topic: multi-agent-systems
 source: DEV.to Tech News
 source_url: https://dev.to/debashish_ghosal/the-same-model-debating-itself-was-more-self-critical-than-two-different-models-2569
-date: 2026-10-05
+date: 2026-12-06
 keywords:
 - knowledge-base
 - multi-agent-systems
@@ -41,6 +41,16 @@ This aligns with broader literature on multi-agent debate where diversity-aware 
 
 Read together with AdversarialDebate's field data, the pattern is consistent: what drives productive debate pressure is (a) genuine disagreement potential and (b) capability asymmetry — neither of which "different vendor" guarantees. GPT+Gemini at 4% verdict rate suggests those two models simply didn't disagree productively on this corpus; GPT+GPT's 57% verdict rate shows same-model instances *can* diverge enough to pressure each other (cf. Du et al.'s finding that identical models propose diverse answers).
 
+## Follow-up literature (verified 2026-12-06)
+
+Three 2025–2026 studies sharpen exactly the axis this note identified — *when* debate beats ensembling, and what role diversity plays:
+
+- **"Demystifying Multi-Agent Debate: The Role of Confidence and Diversity"** (Findings of ACL 2026, arXiv:2601.19921) — the theoretical counterpart to the field results above: under **homogeneous agents with uniform belief updates**, debate preserves expected correctness, i.e., it *cannot reliably beat majority vote* despite higher compute. Gains appear only when agents combine calibrated **confidence** with genuine **diversity** of beliefs — matching AdversarialDebate's finding that the naive "different vendor = better" heuristic fails and that what matters is whether disagreement is informative.
+- **"Can LLM Agents Really Debate?"** (arXiv:2511.07784) — a controlled study on Knight-Knave-Spy logic puzzles designed to separate *deliberative reasoning* from simple ensembling/majority voting. The methodological point for practitioners: many reported MAD gains are statistically indistinguishable from sampling multiple answers and voting; without a controlled baseline you cannot attribute gains to debate itself.
+- **A-HMAD — Adaptive Heterogeneous Multi-Agent Debate** (Springer, 2025) — on the other side of the ledger: *adaptively* routing among heterogeneous specialized agents does improve factual accuracy and reasoning, supporting the view that heterogeneity helps when it encodes **capability/specialization asymmetry** (Zhang et al.'s reading), not mere vendor diversity.
+
+Synthesis: the field converged on the AdversarialDebate lesson — diversity is a *resource to be measured*, not assumed. Deploy same-model self-debate + confidence-weighted aggregation as the default; add heterogeneity only where it buys a capability the homogeneous pair lacks, and always benchmark against a majority-vote ensemble baseline.
+
 ## Reproducibility
 
 - GitHub: [deghosal-2026/adversarial-debate](https://github.com/deghosal-2026/adversarial-debate)
@@ -56,6 +66,9 @@ Read together with AdversarialDebate's field data, the pattern is consistent: wh
 - [Du et al. 2023: Improving Factuality and Reasoning in Language Models through Multiagent Debate](https://ar5iv.labs.arxiv.org/html/2305.14325) — same-model instance debate ("society of minds")
 - [Liang et al. 2023: Encouraging Divergent Thinking in LLMs through Multi-Agent Debate (MAD)](https://aclanthology.org/2024.emnlp-main.992.pdf) — Degeneration-of-Thought; judge same-model bias
 - [Zhang et al. 2024: Rethinking the Bounds of LLM Reasoning (CMD group discussion)](https://aclanthology.org/2024.acl-long.331.pdf) — strong single agent ≈ multi-agent discussion with demos
+- [Demystifying Multi-Agent Debate: The Role of Confidence and Diversity (Findings of ACL 2026)](https://aclanthology.org/2026.findings-acl.1694.pdf) — homogeneous + uniform updates ⇒ debate ≈ majority vote
+- [Can LLM Agents Really Debate? A Controlled Study](https://arxiv.org/pdf/2511.07784) — Knight-Knave-Spy; debate vs. ensembling baseline
+- [A-HMAD: Adaptive Heterogeneous Multi-Agent Debate (Springer 2025)](https://link.springer.com/article/10.1007/s44443-025-00353-3) — heterogeneity helps via specialization, not vendor diversity
 
 ## Related
 - [[How-to-Run-a-Phantom-Deployment-of-a-New-AI-System]]

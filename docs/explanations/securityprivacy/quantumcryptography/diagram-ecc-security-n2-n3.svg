@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 1168.0 523.0" width="1168" height="523">
+<rect x="16.0" y="-4.0" width="1168.0" height="523.0" fill="#ffffff"/>
+<rect x="60.0" y="120.0" width="512.0" height="40.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="60.0" y="165.0" width="340.0" height="40.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="60.0" y="270.0" width="768.0" height="40.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="60.0" y="315.0" width="512.0" height="40.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="60.0" y="390.0" width="512.0" height="40.0" rx="8" fill="#d0bfff" stroke="#1e1e1e" stroke-width="1.5"/>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="24" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="39.2">Rumored ECC security collapse: N/2 -&gt; N/3 bits (Dec 2026, unconfirmed)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="104.4">256-bit curve (P-256 / secp256k1 / Ed25519)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="70.0" y="142.8">believed: 128 bits</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="70.0" y="187.8">rumored (N/3): ~85 bits</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="254.4">P-384</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="70.0" y="292.8">believed: 192 bits</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="70.0" y="337.8">rumored (N/3): 128 bits = where 256-bit used to be</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="70.0" y="412.8">RSA-3072: unchanged at 128 bits - rumor does not affect RSA</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="482.8">85 bits ~= boil a lake ~= $10M-$1B attack (Cook). Drake: wallets &lt; $10M are economically safe. Attacks only get cheaper.</tspan></text>
+</svg>

@@ -18,6 +18,8 @@ keywords:
 ## Overview
 Hossain et al. (arXiv:2611.33748, submitted 2026-11-25, accepted at DATE 2027) present REFORGE, described as the first LLM-assisted RTL (register-transfer level) repair framework that **accumulates structured repair evidence across iterations** so fixes satisfy functionality, behavioral equivalence, security, and cost simultaneously — rather than reporting a single, unverifiable repair rate.
 
+**Authors:** Tanvir Hossain, Sudipta Paria, Aidan Gleason Myers, Swarup Bhunia, Tamzidul Hoque. **Categories:** cs.AI, cs.SE. **Venue:** DATE 2027 (Design, Automation and Test in Europe), initial author version. DOI: https://doi.org/10.48550/arXiv.2611.33748
+
 ## Problem Statement
 LLMs can write and repair RTL, but a passing compile or testbench run proves neither defect removal, behavioral preservation, security, nor synthesizability. Prior LLM-based RTL repair work reports one repair-rate number without retaining separate evidence per property, blocking reproducible comparison and integration into real hardware design flows.
 
