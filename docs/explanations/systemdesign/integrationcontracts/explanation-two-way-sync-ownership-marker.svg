@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -9.0 808.0 473.0" width="808" height="473">
+<rect x="16.0" y="-9.0" width="808.0" height="473.0" fill="#ffffff"/>
+<rect x="60.0" y="60.0" width="200.0" height="60.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="400.0" y="60.0" width="200.0" height="60.0" rx="8" fill="#d0bfff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="60.0" y="200.0" width="540.0" height="40.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="60.0" y="290.0" width="260.0" height="70.0" rx="8" fill="#d3f9d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="400.0" y="290.0" width="260.0" height="70.0" rx="8" fill="#d3f9d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="60.0" y="390.0" width="600.0" height="50.0" rx="8" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 400.0 80.0 L 260.0 80.0"/><line x1="260.0" y1="80.0" x2="272.6" y2="86.1"/><line x1="260.0" y1="80.0" x2="272.6" y2="73.9"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 260.0 110.0 L 400.0 110.0"/><line x1="400.0" y1="110.0" x2="387.4" y2="103.9"/><line x1="400.0" y1="110.0" x2="387.4" y2="116.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 400.0 170.0 L 260.0 140.0"/><line x1="260.0" y1="140.0" x2="271.0" y2="148.6"/><line x1="260.0" y1="140.0" x2="273.6" y2="136.6"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="29.4">Two-way sync: the echo loop (left) and the ownership-marker fix (right)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="68.0" y="81.4">Your app</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="68.0" y="98.4">(to-dos)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="408.0" y="81.4">External calendar</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="408.0" y="98.4">(Google Calendar)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="68.0" y="219.9">BUG: calendar reports EVERY change, including your own writes</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="68.0" y="307.9">Create request sets marker</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="68.0" y="324.9">in the SAME call (private</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="68.0" y="341.9">extended property)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="408.0" y="307.9">Webhook handler checks marker</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="408.0" y="324.9">present -&gt; skip</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="408.0" y="341.9">absent -&gt; sync in</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="68.0" y="414.9">Check on create AND update AND delete; test with two accounts + real webhooks</tspan></text>
+</svg>

@@ -33,6 +33,14 @@ The original 1970s-era argument was paper-only; its soundness depended on the re
 ## Relevance to Our Domain
 Reference material for anyone implementing or reasoning about distributed snapshots — state recovery, debugging, and live checkpointing in the systems covered by this topic. It also illustrates a pattern worth reusing: taking a classic correctness argument from the literature and closing its last mile with a proof assistant. Sits alongside the Steelhead (dual-mode consensus) and CheckCo (checkpoint-coordinated load balancing) notes in this topic.
 
+## Background: the algorithm being formalized
+The Chandy–Lamport distributed snapshot algorithm (Chandy & Lamport, "Distributed Snapshots: Determining Global States of Distributed Systems", ACM TOPLAS 7(1), 1985) lets an asynchronous distributed system record a *consistent global snapshot* without halting computation: a process that initiates the snapshot records its own state and sends *marker* messages over each outgoing channel; a process records the state of an incoming channel as the sequence of messages received after it recorded its own state and before it receives the marker from the sender. Consistency of the recorded state vector then rests on the reordering argument this paper machine-checks.
+
+## Publication Details
+- Published in the Proceedings of the ACL2 Implementation Workshop (ACL2-2026), arXiv:2612.03645.
+- Journal reference: EPTCS 459, 2026, pp. 104–121; related DOI: https://doi.org/10.4204/EPTCS.459.8
+- Categories: cs.LO (primary), cs.DC. License: CC BY 4.0.
+
 ## References
 - Paper: https://arxiv.org/abs/2612.05748
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.05748

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 768.0 518.0" width="768" height="518">
+<rect x="16.0" y="-4.0" width="768.0" height="518.0" fill="#ffffff"/>
+<rect x="40.0" y="80.0" width="420.0" height="80.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="190.0" width="420.0" height="80.0" rx="8" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="300.0" width="420.0" height="80.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="410.0" width="420.0" height="80.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="500.0" y="410.0" width="260.0" height="80.0" rx="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="1.5"/>
+<g stroke="#e03131" stroke-width="1.5" fill="none"><path d="M 500.0 100.0 L 500.0 480.0"/><line x1="500.0" y1="480.0" x2="506.1" y2="467.4"/><line x1="500.0" y1="480.0" x2="493.9" y2="467.4"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="36.0">P-256 break severity ladder: what does the attack need besides the public key?</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="107.8">1. Pile of signatures from one device</tspan><tspan x="55.0" y="127.8">→ target = specific signer/HSM, not all keys</tspan><tspan x="55.0" y="147.8">   with the domain parameter</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="217.8">2. Public key only, per target</tspan><tspan x="55.0" y="237.8">→ every exposed P-256 cert/key individually</tspan><tspan x="55.0" y="257.8">   at risk at stated work factor</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="327.8">3. Giant precomputed table built once</tspan><tspan x="55.0" y="347.8">→ fixed domain-parameter threat (Logjam-like);</tspan><tspan x="55.0" y="367.8">   standard curves downgraded, custom curves safe</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="437.8">4. Nothing extra + generalizes to Curve25519</tspan><tspan x="55.0" y="457.8">   and pairings</tspan><tspan x="55.0" y="477.8">→ &quot;head for the bunkers&quot;: ECC everywhere</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#e03131" text-anchor="start"><tspan x="515.0" y="282.8">severity + urgency</tspan><tspan x="515.0" y="302.8">increase downward</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="512.0" y="433.2">Known anchor (Dec 2026):</tspan><tspan x="512.0" y="450.7">P-256 &lt; 128-bit security, conjectured</tspan><tspan x="512.0" y="468.2">2^64-2^85 work; no public paper yet</tspan></text>
+</svg>

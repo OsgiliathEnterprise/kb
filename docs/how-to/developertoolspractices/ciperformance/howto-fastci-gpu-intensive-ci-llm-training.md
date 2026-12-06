@@ -5,7 +5,7 @@ domain: developer-tools-practices
 topic: ci-performance
 source: arXiv
 source_url: https://arxiv.org/abs/2610.01967
-date: 2026-10-05
+date: 2026-12-06
 keywords:
 - knowledge-base
 - ci-performance
@@ -53,5 +53,5 @@ A directly applicable pattern for any team whose CI involves expensive GPU workl
 
 ## References
 
-- Paper: https://arxiv.org/abs/2610.01967
+- Paper: https://arxiv.org/abs/2610.01967 — verified 2026-12-06: *"FastCI: Efficient GPU-Intensive CI for LLM Training Frameworks"*, Tianshuo Qiao, Naiqian Zheng, Xiaopeng Liu, Shuguang Wang, Diandian Gu, Xuanzhe Liu, Xin Jin, submitted 2026-10-01, cs.LG (+cs.SE); abstract confirms production integration into the authors' ByteDance LLM training framework CI
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2610.01967

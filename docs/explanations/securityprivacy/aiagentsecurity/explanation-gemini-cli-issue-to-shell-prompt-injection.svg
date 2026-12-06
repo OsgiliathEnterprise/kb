@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -9.0 998.0 353.0" width="998" height="353">
+<rect x="16.0" y="-9.0" width="998.0" height="353.0" fill="#ffffff"/>
+<rect x="40.0" y="80.0" width="200.0" height="70.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="290.0" y="80.0" width="200.0" height="70.0" rx="8" fill="#ffe8cc" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="540.0" y="80.0" width="200.0" height="70.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="790.0" y="80.0" width="200.0" height="70.0" rx="8" fill="#ffa8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="230.0" width="200.0" height="90.0" rx="8" fill="#d3f9d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="290.0" y="230.0" width="200.0" height="90.0" rx="8" fill="#d3f9d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="540.0" y="230.0" width="200.0" height="90.0" rx="8" fill="#d3f9d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="790.0" y="230.0" width="200.0" height="90.0" rx="8" fill="#d3f9d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 290.0 115.0 L 240.0 115.0"/><line x1="240.0" y1="115.0" x2="252.6" y2="121.1"/><line x1="240.0" y1="115.0" x2="252.6" y2="108.9"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 540.0 115.0 L 490.0 115.0"/><line x1="490.0" y1="115.0" x2="502.6" y2="121.1"/><line x1="490.0" y1="115.0" x2="502.6" y2="108.9"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 790.0 115.0 L 740.0 115.0"/><line x1="740.0" y1="115.0" x2="752.6" y2="121.1"/><line x1="740.0" y1="115.0" x2="752.6" y2="108.9"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 140.0 200.0 L 140.0 230.0"/><line x1="140.0" y1="230.0" x2="144.6" y2="220.6"/><line x1="140.0" y1="230.0" x2="135.4" y2="220.6"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 390.0 200.0 L 390.0 230.0"/><line x1="390.0" y1="230.0" x2="394.6" y2="220.6"/><line x1="390.0" y1="230.0" x2="385.4" y2="220.6"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 640.0 200.0 L 640.0 230.0"/><line x1="640.0" y1="230.0" x2="644.6" y2="220.6"/><line x1="640.0" y1="230.0" x2="635.4" y2="220.6"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 890.0 200.0 L 890.0 230.0"/><line x1="890.0" y1="230.0" x2="894.6" y2="220.6"/><line x1="890.0" y1="230.0" x2="885.4" y2="220.6"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="29.4">CVE-2026-85259: issue text -&gt; agent prompt -&gt; shell -&gt; tokens (CVSS 4.0: 10.0)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="48.0" y="97.9">Anyone opens a</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="48.0" y="114.9">GitHub issue</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="48.0" y="131.9">(unauthenticated)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="298.0" y="97.9">Issue title/body fed</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="298.0" y="114.9">into agent prompt</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="298.0" y="131.9">(triage/review workflow)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="548.0" y="106.4">Agent executes shell tools</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="548.0" y="123.4">with job permissions</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="798.0" y="97.9">GITHUB_TOKEN in agent step</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="798.0" y="114.9">+ Git credential persisted</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="798.0" y="131.9">on runner disk</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="48.0" y="249.4">GATE</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="48.0" y="266.4">maintainer label /</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="48.0" y="283.4">author_association check /</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="48.0" y="300.4">manual workflow start</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="298.0" y="257.9">UNTRUSTED INPUT</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="298.0" y="274.9">treat issue text as user</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="298.0" y="291.9">input, not instructions</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="548.0" y="257.9">LEAST PRIVILEGE</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="548.0" y="274.9">no shell tools in triage,</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="548.0" y="291.9">read-only GITHUB_TOKEN</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="798.0" y="257.9">NO CRED ON DISK</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="798.0" y="274.9">persist-credentials: false,</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="798.0" y="291.9">pin action to SHA</tspan></text>
+</svg>

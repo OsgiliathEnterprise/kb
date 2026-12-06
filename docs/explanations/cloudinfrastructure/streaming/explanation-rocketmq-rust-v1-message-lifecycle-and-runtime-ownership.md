@@ -6,7 +6,7 @@ domain: cloud-infrastructure
 topic: streaming
 source: DEV.to Tech News
 source_url: https://dev.to/mxsm/understanding-rocketmq-rust-through-one-message-5d1c
-date: 2026-10-04
+date: 2026-12-06
 keywords:
 - knowledge-base
 - streaming
@@ -89,10 +89,23 @@ Treat this as an experiment plan — a successful build proves one configuration
 - **Operations**: can an operator explain a missing route, rejected write, stalled consumer, or incomplete shutdown using bounded diagnostics?
 - **Compatibility**: exact component versions, enabled features, topology, tested upgrade/rollback paths (retain backups; follow documented downgrade preflight).
 
+## Current state (2026-12-06): v1.1.0 supersedes v1.0.0
+
+**RocketMQ-Rust 1.1.0** was released 2026-11-30 (tag `1e9fbf3`, moving from `9d1285f` to bundle a patched Brotli library before registry publication). It requires **Rust 1.95.0+** and ships **source-breaking changes to stable 1.0.0 APIs** — `^1.0` in Cargo resolves to 1.1.0, so rebuild downstream apps with production feature sets before deploying. Verified highlights from the release notes:
+
+- **Broker/Store**: a write-admission rate cap that caused failures under sustained replicated writes was removed; replicas now acknowledge replicated progress and reconcile divergent logs on rejoin; in Controller mode a Broker starting without a reachable Controller stays isolated and retries registration.
+- **Delayed messages**: default timer engine uses Java-compatible timer files; the optional native engine supports delays up to 400 days (configurable horizon, recall support); Extended Timeline stores need an offline migration to switch engines.
+- **Proxy/Client**: gRPC Proxy can forward concurrent sends to a cluster; the Rust client sends with `SendMessageV2` by default; fixes for static-topic pull offsets, multi-message POP replies, SQL92 filtering.
+- **Upgrade renames**: `MetadataIoCommitOutcome`→`MetadataWritePersistenceStatus`, `ScheduledTaskRegistrationOutcome`→`ScheduledTaskRegistrationStatus`, `OperationWaitOutcome`→`OperationDrainStatus`, `CommitOutcomeUnknown`→`DurabilityUnconfirmed`, `wait_until_outcome`→`wait_for_persistence_status_until`; legacy `Message` constructors replaced by `Message::builder()`; `TransactionCheckListener` folded into `TransactionListener`.
+- **Performance claim**: on 2026-11-28, Rust commit `8bed5224` matched or exceeded Apache RocketMQ Java 5.5.0 throughput in 23 of 26 cross-host workloads (self-funded Alibaba benchmark, per the project's release announcement — treat as project-reported, not independently verified).
+
+The three persistence milestones (accepted bytes / local durability / replicated durability) remain the right mental model in 1.1.0 — though 1.1.0 refines the replica side of it (replicas acknowledge replicated progress and reconcile divergent logs on rejoin); the runtime-ownership model described in this note remains the design basis.
+
 ## References
 
 - [Understanding RocketMQ Rust Through One Message (DEV.to)](https://dev.to/mxsm/understanding-rocketmq-rust-through-one-message-5d1c)
 - [RocketMQ-Rust v1.0.0 release](https://github.com/mxsm/rocketmq-rust/releases/tag/v1.0.0)
+- [RocketMQ-Rust v1.1.0 release (2026-11-30, current)](https://github.com/mxsm/rocketmq-rust/releases/tag/v1.1.0)
 - [Message lifecycle guide (tagged source)](https://github.com/mxsm/rocketmq-rust/blob/v1.0.0/rocketmq-website/docs/architecture/message-lifecycle.md)
 - [Storage design (tagged source)](https://github.com/mxsm/rocketmq-rust/blob/v1.0.0/rocketmq-website/docs/architecture/storage.md)
 - [Runtime design README](https://github.com/mxsm/rocketmq-rust/blob/v1.0.0/rocketmq-runtime/README.md)

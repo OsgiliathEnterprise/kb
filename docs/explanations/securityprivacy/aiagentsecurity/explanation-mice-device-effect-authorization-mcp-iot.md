@@ -40,7 +40,13 @@ MCP lets LLM agents interact with IoT devices through standardized tools. But th
 
 Extends the KB's MCP-security thread (tool misbinding, capability laundering, over-reach) one layer down: from *which tool* is called to *what the call does on hardware*. The stateful-scenario requirement is the methodological takeaway — single-call policy checks structurally cannot catch effects that persist across sessions or devices. For anyone building MCP servers exposing physical systems, the fix direction is effect-level authorization (validate what the device did, not just what was requested).
 
+## Ecosystem Context
+
+MICE lands while the *server-level* half of the same authorization gap is being measured at ecosystem scale: Ox Security's September 2026 audit ["15,465 MCP Servers, 0 Governance"](https://www.ox.security/ebooks/15465-mcp-servers-0-governance/) scanned three registries (official MCP registry, Cline marketplace, GitHub MCP registry) and found no consistent, checkable authorization model — MCP discovery (`tools/list`) is unauthenticated by design in most implementations, so a registry listing and an open port can look identical from outside. WorkOS frames the remedy as a per-lifecycle-stage model (client registration via CIMD, enterprise-managed authorization via ID-JAG, agent registration via auth.md, per-call policy evaluation) rather than per-session consent. MICE adds the missing bottom rung to that stack: even a server that authenticates its clients and gates `tools/call` per session can leak **effect-level** authorization, because policy is checked before execution and never re-checked against what the hardware actually did afterwards. Together the two threads argue that MCP governance must span identity → call → effect.
+
 ## References
 
-- Paper: https://arxiv.org/abs/2612.05686
+- Paper: https://arxiv.org/abs/2612.05686 (cs.SE + cs.CR; v1 submitted 2026-12-03 13:37 UTC; DOI 10.48550/arXiv.2612.05686)
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.05686
+- [What 15,465 ungoverned MCP servers tell us about the authorization gap — WorkOS (Sep 29, 2026)](https://workos.com/blog/mcp-governance-gap)
+- [15,465 MCP Servers, 0 Governance — Ox Security report](https://www.ox.security/ebooks/15465-mcp-servers-0-governance/)

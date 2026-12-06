@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -9.0 808.0 533.0" width="808" height="533">
+<rect x="16.0" y="-9.0" width="808.0" height="533.0" fill="#ffffff"/>
+<rect x="60.0" y="70.0" width="220.0" height="60.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="60.0" y="180.0" width="220.0" height="80.0" rx="8" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="360.0" y="180.0" width="220.0" height="80.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="60.0" y="310.0" width="220.0" height="70.0" rx="8" fill="#d3f9d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="60.0" y="430.0" width="220.0" height="70.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="360.0" y="430.0" width="220.0" height="70.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 170.0 130.0 L 170.0 180.0"/><line x1="170.0" y1="180.0" x2="176.1" y2="167.4"/><line x1="170.0" y1="180.0" x2="163.9" y2="167.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 170.0 260.0 L 170.0 310.0"/><line x1="170.0" y1="310.0" x2="176.1" y2="297.4"/><line x1="170.0" y1="310.0" x2="163.9" y2="297.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 360.0 220.0 L 280.0 220.0"/><line x1="280.0" y1="220.0" x2="292.6" y2="226.1"/><line x1="280.0" y1="220.0" x2="292.6" y2="213.9"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 170.0 380.0 L 170.0 430.0"/><line x1="170.0" y1="430.0" x2="176.1" y2="417.4"/><line x1="170.0" y1="430.0" x2="163.9" y2="417.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 360.0 465.0 L 280.0 465.0"/><line x1="280.0" y1="465.0" x2="292.6" y2="471.1"/><line x1="280.0" y1="465.0" x2="292.6" y2="458.9"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="29.4">CI worker sizing: min(cap 4, requested, affinity, all finite cpu.max quotas) — fallback 1</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="68.0" y="91.4">Job starts</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="68.0" y="108.4">read affinity + /proc/self/cgroup</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="68.0" y="202.9">Layout unambiguous?</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="68.0" y="219.9">1 line '0::/path', membership != /,</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="68.0" y="236.9">exactly 1 cgroup2 mount at /sys/fs/cgroup</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="368.0" y="202.9">NO — refuse to guess</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="368.0" y="219.9">1 worker + reason on stderr</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="368.0" y="236.9">'unknown CPU topology'</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="68.0" y="327.9">Walk leaf -&gt; root</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="68.0" y="344.9">collect every finite cpu.max</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="68.0" y="361.9">e.g. 200000 100000 = 2 CPUs</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="68.0" y="447.9">workers =</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="68.0" y="464.9">min(4, requested, affinity,</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="68.0" y="481.9">*quotas)  (floor 1)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="368.0" y="456.4">mutmut run</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="368.0" y="473.4">--max-children $CHILDREN</tspan></text>
+</svg>
