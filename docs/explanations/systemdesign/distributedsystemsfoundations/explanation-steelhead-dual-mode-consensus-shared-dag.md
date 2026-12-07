@@ -1,10 +1,17 @@
 ---
-title: 'Steelhead: Interleaving Partially Synchronous and Asynchronous Commit Rules
-  on a Shared DAG'
+title: Steelhead — Interleaving Partially Synchronous and Asynchronous Commit Rules
+  on a Shared DAG
 diataxis: Explanation
 domain: system-design
 topic: Distributed-Systems-Foundations
-source: ''
+source: arXiv
+source_url: https://arxiv.org/abs/2609.30163
+date: 2026-12-04
+keywords:
+- knowledge-base
+- Distributed-Systems-Foundations
+- system-design
+- explanations
 ---
 # Steelhead: Interleaving Partially Synchronous and Asynchronous Commit Rules on a Shared DAG
 

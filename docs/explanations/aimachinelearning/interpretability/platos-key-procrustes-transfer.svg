@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 1168.0 408.0" width="1168" height="408">
+<rect x="16.0" y="-4.0" width="1168.0" height="408.0" fill="#ffffff"/>
+<rect x="40.0" y="90.0" width="240.0" height="60.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="320.0" y="90.0" width="260.0" height="60.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="620.0" y="90.0" width="240.0" height="60.0" rx="8" fill="#d5b8ea" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="600.0" y="190.0" width="280.0" height="50.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="290.0" width="820.0" height="90.0" rx="8" fill="#f1f3f5" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 280.0 120.0 L 320.0 120.0"/><line x1="320.0" y1="120.0" x2="307.4" y2="113.9"/><line x1="320.0" y1="120.0" x2="307.4" y2="126.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 580.0 120.0 L 620.0 120.0"/><line x1="620.0" y1="120.0" x2="607.4" y2="113.9"/><line x1="620.0" y1="120.0" x2="607.4" y2="126.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 740.0 150.0 L 740.0 190.0"/><line x1="740.0" y1="190.0" x2="746.1" y2="177.4"/><line x1="740.0" y1="190.0" x2="733.9" y2="177.4"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="120.0" y="36.0">Plato's Key — cross-LLM representation transfer via rotation + scale</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="113.2">DONOR LLM</tspan><tspan x="55.0" y="130.7">prompt: 'The capital of France is'</tspan><tspan x="55.0" y="148.2">extract key at last subject token</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="335.0" y="113.2">MAP (closed form)</tspan><tspan x="335.0" y="130.7">z^B = mu_B + s·R(z_A − mu_A)</tspan><tspan x="335.0" y="148.2">R = U V^T (orthogonal Procrustes)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="635.0" y="113.2">RECIPIENT LLM</tspan><tspan x="635.0" y="130.7">swap key at 'Germany' with</tspan><tspan x="635.0" y="148.2">rotated 'France' key</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="615.0" y="213.2">answer flips: 'Berlin' → 'Paris'</tspan><tspan x="615.0" y="230.7">median transfer accuracy 41%</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="313.2">Findings: chains A→B→C retain 99% of direct rotation · 256 principal components retain 74%</tspan><tspan x="55.0" y="330.7">dark memories: 18% recovered by donor keys (controls &lt;= 1.1%) · mKNN-similar layers do NOT imply functional transfer (4.5% vs 41%)</tspan></text>
+</svg>

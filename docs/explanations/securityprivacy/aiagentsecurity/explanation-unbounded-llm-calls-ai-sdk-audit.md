@@ -6,7 +6,7 @@ domain: security-privacy
 topic: ai-agent-security
 source: DEV.to Tech News
 source_url: https://dev.to/ofri-peretz/i-linted-14-public-ai-sdk-repos-12-ship-a-call-with-no-token-ceiling-2349
-date: 2026-10-07
+date: 2026-12-07
 keywords:
 - knowledge-base
 - ai-agent-security
@@ -75,6 +75,18 @@ export default [
   },
 ];
 ```
+
+## The plugin's full rule set (as of December 2026)
+
+The `eslint-plugin-vercel-ai-security` plugin now ships **19 rules in 5 categories** (prompt-injection prevention, output security, tool & function safety, resource limits, audit & compliance). The audit's three bounds map 1:1 to dedicated rules in the *Resource Limits* category:
+
+| Audit bound | Plugin rule | CWE |
+| --- | --- | --- |
+| Output cap | `require-max-tokens` (accepts `maxTokens` or `maxOutputTokens`) | CWE-770 |
+| Request timeout | `require-request-timeout` | DoS |
+| Abort signal on streams | `require-abort-signal` | cleanup |
+
+Consistent with the audit's credibility discipline above, the step-count bound is covered by `require-max-steps` — but it deliberately targets only *expanded* multi-step tool loops (e.g. `hasToolCall`-only stop conditions, request-controlled step limits), not the safe `stepCountIs(1)` default the audit refused to flag. Enabling all four resource-limit rules gets you the audit's "bounded call" checklist enforced mechanically.
 
 ## Honest limits of the finding
 

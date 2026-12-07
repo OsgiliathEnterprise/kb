@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36.0 -4.0 1048.0 600.0" width="1048" height="600">
+<rect x="36.0" y="-4.0" width="1048.0" height="600.0" fill="#ffffff"/>
+<rect x="60.0" y="70.0" width="300.0" height="150.0" rx="8" fill="#e7f5ff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="440.0" y="70.0" width="290.0" height="150.0" rx="8" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="440.0" y="250.0" width="290.0" height="150.0" rx="8" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="440.0" y="430.0" width="290.0" height="140.0" rx="8" fill="#f8f0fc" stroke="#862e9c" stroke-width="1.5"/>
+<rect x="800.0" y="250.0" width="260.0" height="150.0" rx="8" fill="#fff5f5" stroke="#c92a2a" stroke-width="1.5"/>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="36.0">Verifying '100% client-side': declared contract × three executable layers</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="72.0" y="93.2">Declared contract (falsifiable):</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="72.0" y="115.2">Client-Only-Processing:</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="72.0" y="137.2">mode=strict, egress=none,</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="72.0" y="159.2">sri=?1, isolated=?1, v=1</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="72.0" y="181.2">(RFC 9651 dict syntax —</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="72.0" y="203.2">header alone proves nothing)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="452.0" y="93.2">Layer 1 — CSP3 static parse:</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="452.0" y="115.2">default-src does NOT cover</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="452.0" y="137.2">form-action / base-uri;</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="452.0" y="159.2">img-src https: = beacon hole;</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="452.0" y="181.2">workers enforce own CSP</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="452.0" y="203.2">headers, not document's</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="452.0" y="273.2">Layer 2 — live iframe probe:</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="452.0" y="295.2">sandbox=allow-scripts +</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="452.0" y="317.2">SecurityPolicyViolationEvent;</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="452.0" y="339.2">exfil attempts at .invalid</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="452.0" y="361.2">host; keep 1x1 iframe IN</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="452.0" y="383.2">viewport (Chromium timer</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="452.0" y="405.2">throttling gotcha)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="452.0" y="453.2">Layer 3 — WASM integrity:</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="452.0" y="475.2">crypto.subtle.digest SHA-256</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="452.0" y="497.2">over wasmBytes → base64 vs</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="452.0" y="519.2">manifest; real</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="452.0" y="541.2">WebAssembly.instantiate();</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="452.0" y="563.2">1-bit flip → HASH_MISMATCH</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="812.0" y="273.2">Probe cannot prove:</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="812.0" y="295.2">- WebRTC ICE/STUN lookups</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="812.0" y="317.2">  (connect-src gap)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="812.0" y="339.2">- top-level navigation</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="812.0" y="361.2">  (navigate-to dropped</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="812.0" y="383.2">  from CSP3)</tspan></text>
+</svg>

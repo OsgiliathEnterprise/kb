@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 913.0 452.0" width="913" height="452">
+<rect x="16.0" y="-4.0" width="913.0" height="452.0" fill="#ffffff"/>
+<rect x="40.0" y="80.0" width="230.0" height="64.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="300.0" y="80.0" width="230.0" height="64.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="560.0" y="80.0" width="230.0" height="64.0" rx="8" fill="#ffec99" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="150.0" y="180.0" width="520.0" height="60.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="230.0" y="276.0" width="360.0" height="52.0" rx="8" fill="#d5b8ea" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="360.0" width="750.0" height="64.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 155.0 144.0 L 155.0 180.0"/><line x1="155.0" y1="180.0" x2="160.5" y2="168.7"/><line x1="155.0" y1="180.0" x2="149.5" y2="168.7"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 415.0 144.0 L 415.0 180.0"/><line x1="415.0" y1="180.0" x2="420.5" y2="168.7"/><line x1="415.0" y1="180.0" x2="409.5" y2="168.7"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 675.0 144.0 L 675.0 180.0"/><line x1="675.0" y1="180.0" x2="680.5" y2="168.7"/><line x1="675.0" y1="180.0" x2="669.5" y2="168.7"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 410.0 240.0 L 410.0 276.0"/><line x1="410.0" y1="276.0" x2="415.5" y2="264.7"/><line x1="410.0" y1="276.0" x2="404.5" y2="264.7"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="140.0" y="36.0">Android 17 QPR2 (Dec 2026) — zero-click RCE surfaces</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="103.2">MPEG-2 video file</tspan><tspan x="55.0" y="120.7">CVE-2026-59024 · CVSS 9.8</tspan><tspan x="55.0" y="138.2">impeg2d_dec_i_mb_params</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="315.0" y="103.2">IMS / VoLTE network</tspan><tspan x="315.0" y="120.7">CVE-2026-59039 · CVSS 8.1</tspan><tspan x="315.0" y="138.2">race condition</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="575.0" y="103.2">Adjacent network</tspan><tspan x="575.0" y="120.7">CVE-2026-49928 · CVSS 8.8</tspan><tspan x="575.0" y="138.2">integer overflow</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="170.0" y="203.2">Privileged native parsers in System component</tspan><tspan x="170.0" y="220.7">parse attacker-controlled data BEFORE any user action</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="250.0" y="299.2">Remote code execution — no user interaction</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="383.2">Only defense: security patch level &gt;= 2026-12-01   ·   check: adb shell getprop ro.build.version.security_patch</tspan><tspan x="55.0" y="400.7">(version number is marketing; the patch date is the truth)</tspan></text>
+</svg>

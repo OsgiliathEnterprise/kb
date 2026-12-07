@@ -5,7 +5,7 @@ domain: ai-machine-learning
 topic: multi-agent-systems
 source: arXiv
 source_url: https://arxiv.org/abs/2611.17186
-date: 2026-11-15
+date: 2026-12-07
 keywords:
 - knowledge-base
 - multi-agent-systems
@@ -32,6 +32,15 @@ Federated learning's adoption barrier is rarely the algorithm — it is the surr
 
 The architecture layers agent-mediated coordination above a conventional FL execution substrate. Agents translate user intent into task artifacts, match counterparties, and produce agreements that gate training participation; incentive management is wired into the same loop. The x402 settlement step shows the design targets autonomous, agent-driven economies rather than human-signed contracts. Verification of delivered models closes the trust loop between mutually distrustful participants.
 
+## Concrete Stack Reuse (added by KB enrichment, 2026-12-07)
+Cortex-FL does not build the execution substrate from scratch — it composes existing open components:
+| Concern | Reused component |
+|---|---|
+| FL training substrate | FL Alliance and FLocKit |
+| Machine-to-machine payment | x402 (HTTP-native payments, settled on a blockchain testnet) |
+| Peer/collaborator discovery | AgentaNet |
+The agents layer is therefore a *coordination veneer* over mature FL infrastructure — relevant when assessing how much of the system is novel vs. integration work.
+
 ## Relevance to Our Domain
 
 Cortex-FL is a case study in the "agent-mediated B2B coordination" pattern that generalizes well beyond FL: intent → task spec → discovery → negotiated agreement → verified execution → machine settlement. For our agent-infrastructure coverage it illustrates concrete design requirements — authority separation between coordinating agents and local executors, contract-governed delegation, and payment rails for autonomous agents — that will apply to any multi-party agentic system we build or evaluate.
@@ -39,4 +48,5 @@ Cortex-FL is a case study in the "agent-mediated B2B coordination" pattern that 
 ## References
 
 - Paper: https://arxiv.org/abs/2611.17186
+- Authors: Rui Sun, Jinfeng Peng, Zehua Cheng, Jiahao Sun, Zhipeng Wang (arXiv:2611.17186, cs.AI/cs.MA, submitted 12 Nov 2026, CC BY 4.0; author list and categories verified on arXiv 2026-12-07)
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2611.17186 (citationCount: 0, year 2026 — checked 2026-11-15)

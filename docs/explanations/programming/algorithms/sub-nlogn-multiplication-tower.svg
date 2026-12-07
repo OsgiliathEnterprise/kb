@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="96.0 -4.0 1140.0 590.0" width="1140" height="590">
+<rect x="96.0" y="-4.0" width="1140.0" height="590.0" fill="#ffffff"/>
+<rect x="140.0" y="70.0" width="760.0" height="44.0" rx="8" fill="#e7f5ff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="140.0" y="128.0" width="760.0" height="44.0" rx="8" fill="#e7f5ff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="140.0" y="186.0" width="760.0" height="44.0" rx="8" fill="#f3f0ff" stroke="#6741d9" stroke-width="1.5"/>
+<rect x="140.0" y="244.0" width="760.0" height="44.0" rx="8" fill="#f3f0ff" stroke="#6741d9" stroke-width="1.5"/>
+<rect x="140.0" y="302.0" width="760.0" height="44.0" rx="8" fill="#fff4e6" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="140.0" y="360.0" width="760.0" height="44.0" rx="8" fill="#d3f9d8" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="140.0" y="418.0" width="760.0" height="44.0" rx="8" fill="#d3f9d8" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="140.0" y="476.0" width="760.0" height="44.0" rx="8" fill="#ffe3e3" stroke="#c92a2a" stroke-width="1.5"/>
+<rect x="930.0" y="70.0" width="280.0" height="44.0" rx="8" fill="#f1f3f5" stroke="#495057" stroke-width="1.5"/>
+<rect x="930.0" y="476.0" width="280.0" height="44.0" rx="8" fill="#ffe3e3" stroke="#c92a2a" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 520.0 116.0 L 520.0 126.0"/><line x1="520.0" y1="126.0" x2="523.5" y2="118.8"/><line x1="520.0" y1="126.0" x2="516.5" y2="118.8"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 520.0 174.0 L 520.0 184.0"/><line x1="520.0" y1="184.0" x2="523.5" y2="176.8"/><line x1="520.0" y1="184.0" x2="516.5" y2="176.8"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 520.0 232.0 L 520.0 242.0"/><line x1="520.0" y1="242.0" x2="523.5" y2="234.8"/><line x1="520.0" y1="242.0" x2="516.5" y2="234.8"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 520.0 290.0 L 520.0 300.0"/><line x1="520.0" y1="300.0" x2="523.5" y2="292.8"/><line x1="520.0" y1="300.0" x2="516.5" y2="292.8"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 520.0 348.0 L 520.0 358.0"/><line x1="520.0" y1="358.0" x2="523.5" y2="350.8"/><line x1="520.0" y1="358.0" x2="516.5" y2="350.8"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 520.0 406.0 L 520.0 416.0"/><line x1="520.0" y1="416.0" x2="523.5" y2="408.8"/><line x1="520.0" y1="416.0" x2="516.5" y2="408.8"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 520.0 464.0 L 520.0 474.0"/><line x1="520.0" y1="474.0" x2="523.5" y2="466.8"/><line x1="520.0" y1="474.0" x2="516.5" y2="466.8"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="120.0" y="34.4">Sub-n-log-n multiplication: the tower of (old) lego bricks (galactic constants grow with every layer)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="152.0" y="93.4">Integer multiplication = convolution of base-b digit vectors</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="152.0" y="151.4">FFT / NTT with modulus m &gt; w(b-1)^2  -&gt;  pointwise products, carries at the end</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="152.0" y="209.4">Width = product of distinct primes; hyper-rectangle at (x mod p1..pk); per-axis FFT</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="152.0" y="267.4">Rader / Bluestein sub-FFTs = butterflies of the NOT matrix + diagonal multipliers</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="152.0" y="325.4">Tensor k concurrent dimension-steps  -&gt;  batched k-dim Walsh transforms</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="152.0" y="383.4">Batched Walshes shaved: types/frames, odd-weight even-intersection directions,</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="152.0" y="441.4">side wires + d+1 center wires, 3-shear swap tensored in a cube, reversible borrow</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="152.0" y="499.4">Recurse: dimension -&gt; bucket of dimensions, NOT -&gt; Walsh</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#495057" text-anchor="start"><tspan x="942.0" y="88.4">classic: O(n log(n)^(1+eps))</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#c92a2a" text-anchor="start"><tspan x="942.0" y="494.4">AI result: O(n log(n)^(1 - 2^-182))</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#495057" text-anchor="start"><tspan x="140.0" y="555.2">Each layer = known technique; the DEPTH of the stack is what no human working set (5-9 objects) could hold -&gt; galactic constants.</tspan></text>
+</svg>

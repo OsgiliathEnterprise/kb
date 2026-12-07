@@ -46,7 +46,7 @@ Contrasts with SWE-Bench-style suites (issue → patch, repo access granted) and
 For teams shipping agentic developer tooling, the ≤0.53 fidelity ceiling shows that black-box product reverse-engineering remains far from solved — a caution against claiming "agent can rebuild any app from a URL" capabilities in agent product positioning.
 
 ## References
-- Paper: https://arxiv.org/abs/2611.26311
+- Paper: https://arxiv.org/abs/2611.26311 (Zhiyao Xu, Zhanjie Ding, Hongyao Yu, Jingyu Xiao; arXiv:2611.26311, cs.SE, v1 19 Nov 2026; authors verified on arXiv 2026-12-07)
 - Paper (HTML full text): https://arxiv.org/html/2611.26311
 - Repository: https://github.com/nologistic/recreateanything
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2611.26311

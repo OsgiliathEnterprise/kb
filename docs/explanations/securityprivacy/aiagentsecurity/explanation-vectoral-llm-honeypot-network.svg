@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 948.0 678.0" width="948" height="678">
+<rect x="16.0" y="-4.0" width="948.0" height="678.0" fill="#ffffff"/>
+<rect x="60.0" y="90.0" width="240.0" height="90.0" rx="8" fill="#ffd8a8" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="60.0" y="220.0" width="240.0" height="90.0" rx="8" fill="#d0ebff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="460.0" y="90.0" width="480.0" height="320.0" rx="8" fill="#f8f9fa" stroke="#495057" stroke-width="1.5"/>
+<rect x="60.0" y="380.0" width="240.0" height="70.0" rx="8" fill="#ffe3e3" stroke="#c92a2a" stroke-width="1.5"/>
+<rect x="60.0" y="480.0" width="240.0" height="70.0" rx="8" fill="#ffe3e3" stroke="#c92a2a" stroke-width="1.5"/>
+<rect x="340.0" y="430.0" width="280.0" height="90.0" rx="8" fill="#fff3bf" stroke="#e67700" stroke-width="1.5"/>
+<rect x="60.0" y="590.0" width="880.0" height="60.0" rx="8" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 300.0 135.0 L 420.0 135.0"/><line x1="420.0" y1="135.0" x2="407.4" y2="128.9"/><line x1="420.0" y1="135.0" x2="407.4" y2="141.1"/></g>
+<g stroke="#c92a2a" stroke-width="1.5" fill="none"><path d="M 300.0 415.0 L 340.0 415.0"/><line x1="340.0" y1="415.0" x2="327.4" y2="408.9"/><line x1="340.0" y1="415.0" x2="327.4" y2="421.1"/></g>
+<g stroke="#c92a2a" stroke-width="1.5" fill="none"><path d="M 300.0 515.0 L 340.0 515.0"/><line x1="340.0" y1="515.0" x2="327.4" y2="508.9"/><line x1="340.0" y1="515.0" x2="327.4" y2="521.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="36.0">Vectoral LLM honeypot: 426,832 requests / 11,312 IPs / 4 weeks (first hit in 5h)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="70.0" y="126.2">Decoy inference fleet</tspan><tspan x="70.0" y="143.7">liteLLM / Ollama / vLLM</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="70.0" y="246.2">Central server</tspan><tspan x="70.0" y="263.7">push config, collect captures,</tspan><tspan x="70.0" y="281.2">daily warehouse job</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#343a40" text-anchor="start"><tspan x="480.0" y="112.8">Request taxonomy</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#343a40" text-anchor="start"><tspan x="480.0" y="146.2">76.5%  recon / inventory (9,853 IPs)</tspan><tspan x="480.0" y="163.7"> 7.5%  secret hunting .env .git (1,362)</tspan><tspan x="480.0" y="181.2"> 6.4%  off-target exploits WP/Fortinet</tspan><tspan x="480.0" y="198.7"> 5.8%  unauthorized model use (630)</tspan><tspan x="480.0" y="216.2"> 1.8%  jailbreaks (32 IPs)</tspan><tspan x="480.0" y="233.7"> 1.4%  MCP probes (2,161 IPs)</tspan><tspan x="480.0" y="251.2"> 0.7%  admin-route tampering (342)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="70.0" y="400.4">Ollama mgmt routes (no auth)</tspan><tspan x="70.0" y="416.6">create from /etc/shadow ~40x</tspan><tspan x="70.0" y="432.9">(name probe_read)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="70.0" y="500.4">download route = SSRF</tspan><tspan x="70.0" y="516.6">3 senders pivoted to internal</tspan><tspan x="70.0" y="532.9">network scanning</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="350.0" y="450.4">MOST NOVEL: model swapping</tspan><tspan x="350.0" y="466.6">swap served model -&gt; attacker</tspan><tspan x="350.0" y="482.9">controls tool calls emitted to</tspan><tspan x="350.0" y="499.1">agent clients (client compromise)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#2b8a3e" text-anchor="start"><tspan x="70.0" y="616.2">Takeaway: internet-reachable auth-less inference/admin endpoints are found in minutes; management APIs are root-equivalent (file-read, SSRF, model swap).</tspan></text>
+</svg>

@@ -16,21 +16,23 @@ keywords:
 # E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries
 
 ## Overview
-E2Mem is a small learned *memory manager* for long-term agentic memory. Rather than letting a model freely rewrite its whole memory store each turn (expensive, and prone to destroying the evidence chain that supports a correct answer), it constrains each evolution step to a short list of *semantic operations* applied to a fixed number of memory units.
+E2Mem is an efficient **memory-evolution paradigm** for LLM agents: memory is built from *segments partitioned by semantic boundaries* (not isolated sentences or fixed-length chunks), a reasoning-driven mechanism lets the agent choose its own construction strategy within those boundaries, and RL trains the memory-refinement policy. The payoff on LongMemEval: 2.7× context compression with accuracy gains over strong baselines.
 
 ## Problem Statement
-Existing memory managers either manipulate memory locally (add/overwrite individual entries) or regenerate the entire memory each turn. Both are costly because they lack a principled abstraction for *what* to update and *how much*, and unconstrained rewrites sever the semantic connections between memory items that downstream reasoning depends on.
+Existing **RL-based memory agents** construct memory over pre-defined structures — isolated sentences or fixed-length chunks — which ignores cross-turn semantic dependencies and leads to severe **redundancy and fragmentation** in the stored memory.
 
 ## Key Contribution
-- A **unified semantic-operation space**: memory evolution is expressed as composition of operations at two granularities — *unit-level* (per memory item) and *relation-level* (between items) — each with a controllable scope.
-- **Bounded evolution**: per turn, the manager selects a small set of operations and applies them to a fixed number of memory units, making each update step cheap.
-- The model is trained (RL-style, with a reward over downstream task performance) to *learn* which operations to compose rather than following a hand-coded update policy.
+- **Redefines the basic memory unit**: from isolated chunks to *segments partitioned by semantic boundaries*, ensuring semantic continuity and preserving information integrity during memory construction.
+- **Reasoning-driven memory construction**: the agent autonomously explores optimal memory construction strategies within those semantic boundaries, replacing rigid pre-defined structural constraints.
+- **RL for memory refinement**: reinforcement learning is integrated to train the agent's memory-refinement capability rather than relying on a hand-coded update policy.
 
 ## Technical Approach
-Long-term memory is maintained as discrete units with explicit relations. At each turn the manager (1) reasons over the current memory and dialogue state, (2) picks a short sequence of semantic operations from the fixed space, and (3) applies them only within each operation's defined scope. Because most turns touch only a bounded subset of units, the update cost per turn stays low, while relation-level operations (merge, link) preserve the structure that retrieval and reasoning later need.
+Three layers, per the abstract: (1) segment the dialogue/experience stream at semantic boundaries instead of fixed-length chunking; (2) a reasoning-driven construction mechanism lets the agent decide how to build memory within each boundary ("Reasoning within Semantic Boundaries" is the namesake paradigm); (3) an RL loop rewards better memory refinement, so the construction policy is learned end-to-end.
 
 ## Results
-On five long-term memory benchmarks, E2Mem achieves higher accuracy at lower computational cost than prior memory managers — the paper's headline is the combination of "higher accuracy with lower update cost" rather than accuracy alone.
+Evaluated on **LongMemEval**: E2Mem achieves a **2.7× context compression ratio** while *still outperforming strong baselines in accuracy* — gains of **4.1%–47.0%** depending on baseline/benchmark split. The headline is the combination "smaller memory *and* higher accuracy", not accuracy alone.
+
+*(Metadata verified against the arXiv abstract on 2026-12-07: Haoyue Zhang, Zeyu Liu, Jinghe Zhao, Hualei Zhang, Jie Zhang, Song Guo; submitted 2026-12-03; cs.CL. An earlier version of this note described five benchmarks and a unit/relation operation space — those details did not match the paper and have been corrected.)*
 
 ## Relevance to Our Domain
 Most agent-framework notes in this KB treat memory as prompt-append plus vector retrieval. E2Mem is part of a clear trend (cf. S²Mem, MIRA, EMA, MEMMA in this KB) toward *learned, operation-typed memory policies* — the practical design lesson is that constraining the action space of a memory manager is both a cost lever and a correctness lever: bounding "how much can change per turn" prevents catastrophic memory drift, a failure mode we see in long-running agent deployments.
