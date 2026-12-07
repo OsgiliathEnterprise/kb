@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4.0 -4.0 777.7 440.5" width="778" height="440">
+<rect x="-4.0" y="-4.0" width="777.7" height="440.5" fill="#ffffff"/>
+<rect x="120.0" y="80.0" width="520.0" height="300.0" rx="8" fill="#ffffff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="400.0" y="80.0" width="240.0" height="140.0" rx="8" fill="#e6f1ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="554.7" y="268.0" width="16.0" height="16.0" rx="8" fill="#a3d3d9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="477.8" y="251.2" width="16.0" height="16.0" rx="8" fill="#a3d3d9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="170.4" y="268.0" width="16.0" height="16.0" rx="8" fill="#ced4da" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="310.8" y="247.5" width="16.0" height="16.0" rx="8" fill="#ced4da" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="229.7" y="146.7" width="16.0" height="16.0" rx="8" fill="#ced4da" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="431.6" y="131.7" width="16.0" height="16.0" rx="8" fill="#ced4da" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="200.4" y="165.3" width="16.0" height="16.0" rx="8" fill="#ced4da" stroke="#1e1e1e" stroke-width="1.5"/>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="110.0" y="36.0">MAI Transcribe 2.5 — AA-WER Index vs Speed Factor (Dec 2026)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="430.0" y="99.6">most attractive quadrant</tspan><tspan x="430.0" y="114.6">SF &gt; 250, AA-WER &lt; 2.25%</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="574.7" y="277.6">MAI Transcribe 2.5</tspan><tspan x="574.7" y="292.6">SF 425.7 · 1.95%</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="497.8" y="260.8">MAI Transcribe 2</tspan><tspan x="497.8" y="275.8">SF 351.7 · 2.04%</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="190.4" y="277.6">Scribe v3</tspan><tspan x="190.4" y="292.6">SF 56.2 · 1.95%</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="330.8" y="257.1">Zoom Scribe V2.1 Pro</tspan><tspan x="330.8" y="272.1">SF 191.2 · 2.06%</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="249.7" y="156.3">Gemini 3.5 Transcribe</tspan><tspan x="249.7" y="171.3">SF 113.2 · 2.6%</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="451.6" y="141.3">Rumble-2</tspan><tspan x="451.6" y="156.3">SF 307.3 · 2.68%</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="220.4" y="174.9">StepAudio 3 ASR</tspan><tspan x="220.4" y="189.9">SF 85.0 · 2.5%</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="120.0" y="406.2">Speed factor (higher is better) →</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="20.0" y="99.6">AA-WER</tspan><tspan x="20.0" y="114.6">%  (lower</tspan><tspan x="20.0" y="129.6">is better)</tspan></text>
+</svg>

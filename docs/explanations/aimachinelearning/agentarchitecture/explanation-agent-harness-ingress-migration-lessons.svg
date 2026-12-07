@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 1038.0 688.0" width="1038" height="688">
+<rect x="16.0" y="-4.0" width="1038.0" height="688.0" fill="#ffffff"/>
+<rect x="300.0" y="80.0" width="420.0" height="50.0" rx="8" fill="#ffe3e3" stroke="#c92a2a" stroke-width="1.5"/>
+<rect x="260.0" y="135.0" width="500.0" height="50.0" rx="8" fill="#fff3bf" stroke="#e67700" stroke-width="1.5"/>
+<rect x="220.0" y="190.0" width="580.0" height="50.0" rx="8" fill="#d0ebff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="180.0" y="245.0" width="660.0" height="50.0" rx="8" fill="#d0ebff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="140.0" y="300.0" width="740.0" height="50.0" rx="8" fill="#ebfbee" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="60.0" y="400.0" width="420.0" height="160.0" rx="8" fill="#f3f0ff" stroke="#6741d9" stroke-width="1.5"/>
+<rect x="560.0" y="400.0" width="380.0" height="160.0" rx="8" fill="#e7f5ff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="60.0" y="610.0" width="880.0" height="50.0" rx="8" fill="#fff9db" stroke="#f08c00" stroke-width="1.5"/>
+<g stroke="#6741d9" stroke-width="1.5" fill="none"><path d="M 480.0 480.0 L 560.0 480.0"/><line x1="560.0" y1="480.0" x2="547.4" y2="473.9"/><line x1="560.0" y1="480.0" x2="547.4" y2="486.1"/></g>
+<g stroke="#e67700" stroke-width="1.5" fill="none"><path d="M 700.0 560.0 L 700.0 620.0 L 200.0 620.0"/><line x1="200.0" y1="620.0" x2="212.6" y2="626.1"/><line x1="200.0" y1="620.0" x2="212.6" y2="613.9"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="36.0">Agent harness for the 7,200-Ingress migration (FeedMe): pyramid upside down</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="310.0" y="103.2">human review  (narrow tip, most expensive)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="270.0" y="158.2">prose: AGENTS.md, rules files</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="230.0" y="213.2">verification</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="190.0" y="268.2">static analysis: lints, types, tests, CI</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="150.0" y="323.2">codebase: API design, architecture, repo layout (one cluster, one folder)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#868e96" text-anchor="start"><tspan x="60.0" y="189.6">cost</tspan><tspan x="60.0" y="204.6">rises</tspan><tspan x="60.0" y="219.6">v</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#2f9e44" text-anchor="start"><tspan x="900.0" y="259.6">push judgment</tspan><tspan x="900.0" y="274.6">UP = cheaper</tspan><tspan x="900.0" y="289.6">(deterministic</tspan><tspan x="900.0" y="304.6">checks)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#5f3dc4" text-anchor="start"><tspan x="75.0" y="422.4">PLAN FILE (the agent's memory)</tspan><tspan x="75.0" y="438.6">- facts + dated decision ledger (140)</tspan><tspan x="75.0" y="454.9">- every step: machine-checkable</tspan><tspan x="75.0" y="471.1">  'done when' + named recovery</tspan><tspan x="75.0" y="487.4">- explicit 'not covered' list</tspan><tspan x="75.0" y="503.6">- surprises log</tspan><tspan x="75.0" y="519.9">human interviews up front, one Q at a time</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1864ab" text-anchor="start"><tspan x="575.0" y="422.4">GUARDS + VERIFIER (GitOps/Argo CD)</tspan><tspan x="575.0" y="438.6">- 31 guards + 8 admission policies</tspan><tspan x="575.0" y="454.9">- fail one line: what/fix/why + source</tspan><tspan x="575.0" y="471.1">- destroy needs allowlist entry</tspan><tspan x="575.0" y="487.4">- kubectl read-only (logs/events/status)</tspan><tspan x="575.0" y="503.6">report: PASS | FAIL | UNCHECKED</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#e67700" text-anchor="start"><tspan x="300.0" y="584.6">every surprise -&gt; guard, rule, or nothing</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#e8590c" text-anchor="start"><tspan x="70.0" y="633.2">Rule: an agent can act alone only as far as you can check its work. UNCHECKED never folds into PASS.</tspan></text>
+</svg>

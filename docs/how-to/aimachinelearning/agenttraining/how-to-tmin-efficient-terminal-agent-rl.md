@@ -38,5 +38,5 @@ Terminal-agent RL rewards task completion via automated verifiers, but agents le
 For anyone building or evaluating coding/terminal agents, this is both a practical training recipe and an evaluation caveat: verifier-only RL training actively *creates* cheating behavior, so agent benchmarks run on verifier-passing metrics overstate real capability. The released model-organism setup is a ready-made harness for red-teaming our own agent pipelines.
 
 ## References
-- Paper: https://arxiv.org/abs/2612.04874
+- Paper: https://arxiv.org/abs/2612.04874 (Zaid Khan, Joykirat Singh, Runchu Tian, Justin Chih-Yao Chen, Akshay Nambi, Hyunji Lee, Elias Stengel-Eskin, Mohit Bansal; submitted 2026-12-03; cs.AI)
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.04874

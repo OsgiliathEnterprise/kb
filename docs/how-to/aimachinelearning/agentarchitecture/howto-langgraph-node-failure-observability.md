@@ -6,7 +6,7 @@ domain: ai-machine-learning
 topic: agent-architecture
 source: DEV.to Tech News
 source_url: https://dev.to/priyansh_singhal_5975e7d3/what-your-langgraph-logs-miss-when-a-node-fails-3l97
-date: 2026-10-07
+date: 2026-12-07
 keywords:
 - knowledge-base
 - agent-architecture
@@ -85,6 +85,60 @@ Each item below maps to something the default print-based approach threw away or
 
 Items 2 and 4 have a privacy cost: checkpoints store full state, and logs containing raw payloads can leak whatever the payload contains. The safe default is **log size + hash by default; keep full payloads only for nodes that actually failed, with redaction before anything leaves the process**.
 
+## What LangGraph ≥1.2 now gives you natively (verified 2026-12-07)
+
+The gap this note describes — retries invisible in the task stream, no first-class failure
+evidence — has since been closed (at least partially) by three fault-tolerance primitives
+built into LangGraph ≥ 1.2 (per-node timeouts and error handlers require `langgraph>=1.2`;
+verified against the official fault-tolerance docs and the LangChain blog post of
+2026-06-04):
+
+1. **`runtime.execution_info` replaces the manual retry counter.** Every node can take a
+   `Runtime` parameter; `runtime.execution_info.node_attempt` is the 1-indexed attempt
+   number (works even without a retry policy, defaulting to 1), alongside
+   `thread_id`, `run_id`, `checkpoint_id`, `task_id`, and `node_first_attempt_time`.
+   That is exactly the "record the attempt number" procedure item — now official API,
+   no in-node counter hack needed, and the IDs give you the thread/step correlation
+   the note recommends putting on every log line.
+2. **`RetryPolicy` defaults are narrower than they look.** `retry_on` defaults to
+   `default_retry_on`, which retries *anything except* programming-bug classes
+   (`ValueError`, `TypeError`, `RuntimeError`, `OSError`, …) and retries only 5xx from
+   `requests`/`httpx`; `NodeTimeoutError` is retryable by default. Extend it via a
+   callable that calls `default_retry_on(exc)` — do not replace the predicate wholesale
+   or you silently stop retrying transient errors.
+3. **`TimeoutPolicy` caps a single attempt** — `run_timeout` (hard wall-clock) and
+   `idle_timeout` (max time *without progress*, refreshed by channel writes, streamed
+   chunks, child-task/callback events; or explicitly via `runtime.heartbeat()` with
+   `refresh_on="heartbeat"`). A timeout raises `NodeTimeoutError`, which flows into the
+   retry policy. Caveat: **timeouts are async-only** — a sync node with `timeout=` is
+   rejected at compile time.
+4. **`error_handler` runs only after retries are exhausted**, receiving a `NodeError`
+   (failing node name + exception). The transition is *atomic*: the failed node's
+   `ERROR` write and the handler's scheduling commit in the same superstep, so a crash
+   mid-handler resumes the handler, not the original node. Handlers can't have their
+   own handlers (no recursion); one per node max; a raising handler propagates as if
+   the node had none. This is the natural home for cleanup, alerting, dead-letter
+   writes, and Saga-style compensation (pair with `set_node_defaults` for graph-wide
+   defaults — not inherited by subgraphs).
+5. **Retries are still at-least-once for side effects.** A retry re-runs the whole node
+   function; checkpoints only commit at super-step boundaries, so graph writes from the
+   failed attempt are discarded but external side effects (payments, emails) are not.
+   Idempotency keys must be **derived from already-durable state** (or persisted in a
+   separate preceding node) — a key generated inside the failing node is lost with it
+   and the retry mints a new one. Treat a missing acknowledgement as *unknown*, not
+   *not-done*: query the provider before compensating.
+6. **Graceful shutdown via `RunControl`.** `control.request_drain("sigterm")` from a
+   signal handler stops the run at the next super-step boundary and raises
+   `GraphDrained` with a saved, resumable checkpoint (`invoke(None, config)` to resume).
+   Drain never preempts a running node or an in-flight retry loop; nodes can read
+   `runtime.drain_requested` to skip expensive work early. This fixes the
+   "restart-loses-everything" failure mode behind scenario tables like the one above.
+
+Operational note: retries still emit no `tasks`-stream event at 1.2 — the
+`langgraph.pregel._retry` INFO logger and LangSmith traces (`RetryAttempt` records with
+attempt number, delay, exception type; auto-traced with `LANGCHAIN_TRACING_V2=true`)
+remain the retry visibility channels.
+
 ## When this is enough — and when it isn't
 
 - Enough for: explaining *why* a specific run failed (input → exception chain reconstructable from checkpoint + boundary logs), and detecting retry storms via attempt counters.
@@ -105,3 +159,5 @@ Items 2 and 4 have a privacy cost: checkpoints store full state, and logs contai
 
 - [What Your LangGraph Logs Miss When a Node Fails (DEV.to)](https://dev.to/priyansh_singhal_5975e7d3/what-your-langgraph-logs-miss-when-a-node-fails-3l97)
 - [LangGraph documentation — streaming and checkpointing](https://langchain-ai.github.io/langgraph/)
+- [LangChain docs — Fault tolerance (Retries, Timeouts, Error handlers, ≥1.2)](https://docs.langchain.com/oss/python/langgraph/fault-tolerance)
+- [LangChain blog — Fault Tolerance in LangGraph: Retries, Timeouts and Error Handlers (2026-06-04)](https://www.langchain.com/blog/fault-tolerance-in-langgraph)

@@ -44,5 +44,5 @@ Audit dimensions swept by the paper:
 A checklist for anyone auditing models fine-tuned on user/annotator preference data (chat assistants, agent feedback loops): privacy reviews must model the full preference triple, not per-message leakage. Also useful as a specification for building internal MIA audits over RLHF/DPO pipelines, and as evidence for procurement questions about DP post-training guarantees.
 
 ## References
-- Paper: https://arxiv.org/abs/2612.02551
+- Paper: https://arxiv.org/abs/2612.02551 (Rossi, Shaikh, Boenisch, Dziedzic — cs.CR/cs.LG, 1 Dec 2026; accepted at NeurIPS 2026 Evaluations and Datasets Track, added by KB enrichment 2026-12-07)
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.02551
