@@ -6,7 +6,7 @@ domain: security-privacy
 topic: web-security
 source: DEV.to Tech News
 source_url: https://dev.to/authbyexample1/feature-flags-are-not-authorization-3ld1
-date: 2026-10-01
+date: 2026-12-08
 keywords:
 - knowledge-base
 - web-security
@@ -79,6 +79,17 @@ The note above keeps *rollout* and *authorization* on separate layers. A second,
 - **Stale flags are attack surface**: a deprecated flag left in code is a dormant path that can be reactivated by configuration manipulation; archive release toggles immediately after rollout and audit long-lived kill switches quarterly. (Unleash's write-up of the June 2025 Google Cloud incident cites remediation along the lines of "enforce all changes to critical binaries to be feature-flag protected and disabled by default" — flags increasingly treated as safety barriers, not conveniences.)
 - **PII in targeting context**: flag evaluation contexts carry user attributes (email, ID, region). If you send that context to a third-party evaluator, PII leaves your trust boundary; local/edge evaluation keeps it inside.
 
+## How testers attack it: OWASP WSTG "Feature Flag Security Bypass"
+
+The OWASP Web Security Testing Guide now carries a dedicated test case for this (Feature Flag Security Bypass, Configuration & Deployment Management chapter) — useful as the adversarial mirror of the checklist above. Its key scenarios:
+
+- **Kill-switch stale-assertion bypass**: a kill-switch disables enforcement logic (fraud check, rate limit, step-up MFA) but a downstream service still trusts a parameter or session claim the control used to set — e.g. replaying a captured request with `fraud_checked=true` or reusing a session still carrying `mfa_verified=true` after MFA was switched off. A kill-switch must remove *trust* in such artifacts, not just disable the producer.
+- **Rollback skew**: application code is rolled back without restoring the security configuration tied to that version — enforcement silently reverts to the disabled state. Tie security config to the same deployment/version control as the code.
+- **Partial rollout / canary inconsistency**: instances or services run different flag states simultaneously; response-diffing across repeated requests reveals instances that enforce differently.
+- **Client-side flag manipulation**: flags evaluated or cached client-side (JS object, cookie, localStorage) are tamperable — flipping `{"flags": {"betaAdminPanel": true}}` in a proxy must have zero effect on what the server authorizes. OWASP ASVS 5.0 control 8.3.1 requires authorization at a *trusted service layer*, never controls an untrusted consumer can manipulate.
+- **Flag-service outage**: verify a documented secure fallback for security-relevant flags — fail closed (the same rule as the decision table above).
+- **Stale flags / flag config disclosure**: audit and remove flags (and the code paths they gate) after rollout completes; expose to the client only the flags relevant to the current user and context.
+
 ## Related notes
 
 - [Hardening MCP: A Threat Model and Checklist](../../../how-to/securityprivacy/aiagentsecurity/howto-mcp-security-hardening.md) — capability boundaries for agent tool access
@@ -89,3 +100,5 @@ The note above keeps *rollout* and *authorization* on separate layers. A second,
 - [Feature Flags Are Not Authorization (DEV.to)](https://dev.to/authbyexample1/feature-flags-are-not-authorization-3ld1)
 - [Unleash: Feature flag security best practices](https://www.getunleash.io/blog/feature-flag-security-best-practices) — control-plane RBAC, token hygiene, four-eyes change management, stale-flag risk
 - [OWASP Transaction Authorization Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Transaction_Authorization_Cheat_Sheet.html) — server-side enforcement requirement
+- [OWASP WSTG: Feature Flag Security Bypass](https://wstg.owasp.org/latest/06-Configuration_and_Deployment_Management/13-Feature_Flag_Security_Bypass/) — test objectives, kill-switch/rollback/canary scenarios, remediation
+- [OWASP Authorization Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html) — deny-by-default, per-request validation, server-side enforcement (ASVS)

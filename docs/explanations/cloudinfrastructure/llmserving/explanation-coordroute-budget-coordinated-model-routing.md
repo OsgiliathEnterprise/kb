@@ -40,5 +40,5 @@ On the **Azure Conversation** and **BurstGPT** traces, CoordRoute improves total
 A concrete architecture for cost-controlled LLM gateways serving many agents/workloads under a fixed spending cap or private-cluster capacity: shift from "best model per request" to coordinated allocation that prices each choice against the future queue, with in-generation upgrade/downgrade as the safety valve. The relative-demand trick is reusable wherever absolute gain prediction is unreliable but historical routing decisions are logged.
 
 ## References
-- Paper: https://arxiv.org/abs/2611.34161
+- Paper: https://arxiv.org/abs/2611.34161 (Boning Huangfu, Boxiao Du, Chen Chen — cs.DC, submitted 25 Nov 2026, 20 pages / 20 figures / 10 tables; DOI: 10.48550/arXiv.2611.34161)
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2611.34161
