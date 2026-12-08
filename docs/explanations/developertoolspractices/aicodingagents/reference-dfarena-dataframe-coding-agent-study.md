@@ -26,6 +26,15 @@ An evaluation framework + empirical study for **agentic DataFrame programming**:
 | Backends | pandas, Polars, Ibis, PySpark |
 | Metrics | correctness, human-agent interaction behavior, failure mechanisms, API cost |
 
+## Study Configuration (added by KB enrichment, 2026-12-08)
+- **Two task settings**: NL-driven DataFrame Generation (NLDG: query + dataset + context K → program for backend b) and Pandas Workflow Migration (PWM: code transpilation vs semantic regeneration via recovered q/K).
+- **Models**: closed-source GPT-6 Astra, GPT-6.1 Sol, GPT-5.5; open-weight Kimi K3, GLM-5.3 (no Anthropic credits available). **Harnesses**: Codex and OpenCode, reasoning effort low; isolated Docker, Python 3.11.
+- **Backend versions**: pandas 2.3.3, Polars 1.39.3, PySpark 4.2.0, Ibis 12.0.0 (DuckDB 1.5.1).
+- **Interaction modes** (NLDG): Direct (no questions), Clarified (full curated requirements upfront), Interactive (agent asks; GPT-6 Astra user simulator answers from hidden business rules/domain knowledge).
+- **Scale**: 20,400 NLDG runs (6,240 on 104 DAB tasks; 14,160 on 295 PrepBench tasks) + 876 PWM code-transpilation runs on 73 PandasBench workflows — **576 (65.8%) pass after review**.
+- **Failure taxonomies**: agent-side (NA) vs human-side specification/clarification failures (NH) for NLDG; P1–P6 for transpilation plus P7 (incomplete/ambiguous/distorted recovered specification) for semantic regeneration.
+- **Workload provenance**: DAB = enterprise-inspired analytics (study of six enterprises, 104 curated), PrepBench = Preppin' Data challenges (295, ambiguous requirements + user simulator), PandasBench = real Kaggle notebooks (73, plotting/ML disabled).
+
 ## Headline Findings (lookup table)
 1. **Bottleneck migration with capability**: as models get stronger, failures shift from *code implementation* → *requirement interpretation*. With clarified requirements, backend differences (pandas vs PySpark vs Polars vs Ibis) are a near-non-issue for the strongest model.
 2. **Clarification cuts both ways**: user clarifications help agents resolve vague requests, but **imprecise replies hurt — especially strong models**. A reusable "clarification skill" improved the weaker model's accuracy and gave **zero gain** to the strongest (it apparently already embodies those clarification behaviors).

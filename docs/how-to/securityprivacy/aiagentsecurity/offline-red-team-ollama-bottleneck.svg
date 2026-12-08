@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36.0 36.0 748.0 358.0" width="748" height="358">
+<rect x="36.0" y="36.0" width="748.0" height="358.0" fill="#ffffff"/>
+<rect x="60.0" y="60.0" width="220.0" height="90.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="60.0" y="200.0" width="220.0" height="70.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="60.0" y="310.0" width="220.0" height="60.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="420.0" y="170.0" width="240.0" height="130.0" rx="8" fill="#ffc9c9" stroke="#e03131" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 285.0 105.0 L 415.0 175.0"/><line x1="415.0" y1="175.0" x2="406.8" y2="163.6"/><line x1="415.0" y1="175.0" x2="401.0" y2="174.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 285.0 235.0 L 415.0 230.0"/><line x1="415.0" y1="230.0" x2="402.2" y2="224.4"/><line x1="415.0" y1="230.0" x2="402.7" y2="236.6"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 285.0 340.0 L 415.0 260.0"/><line x1="415.0" y1="260.0" x2="401.1" y2="261.4"/><line x1="415.0" y1="260.0" x2="407.5" y2="271.8"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="80.0" y="97.8">hb attacker LLM</tspan><tspan x="80.0" y="117.8">(6 OWASP conversations)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="90.0" y="232.8">Agent under test</tspan><tspan x="90.0" y="252.8">(own Ollama calls)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="105.0" y="337.8">LLM judge</tspan><tspan x="105.0" y="357.8">(120s call timeout)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="440.0" y="207.8">Ollama single runner</tspan><tspan x="440.0" y="227.8">OLLAMA_NUM_PARALLEL:1</tspan><tspan x="440.0" y="247.8">num_ctx 8192 -&gt; 6 GB GPU</tspan><tspan x="440.0" y="267.8">(131k ctx = 23 GB, CPU spill)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#e03131" text-anchor="start"><tspan x="420.0" y="332.8">Queue overflow -&gt; 120s timeouts -&gt; ungraded judge calls.</tspan><tspan x="420.0" y="352.8">Fix: --debug (serial), OLLAMA_NUM_PARALLEL, LAN vLLM via HB_ENDPOINT.</tspan></text>
+</svg>

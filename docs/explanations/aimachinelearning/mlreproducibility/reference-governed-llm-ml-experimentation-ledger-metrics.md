@@ -49,6 +49,7 @@ Provide a specification-style reference for evaluating agentic ML-experimentatio
 A concrete blueprint for our MLOps and agent-architecture notes: treat the experiment harness — not the model — as the trust boundary. The three governance metrics and the append-only-ledger pattern are directly adoptable in our automated-ML pipelines and in our broader "verifier/process integrity" theme.
 
 ## References
-- Paper: https://arxiv.org/abs/2611.23678
+- Paper: https://arxiv.org/abs/2611.23678 (Dowling Wong, cs.AI/cs.LG/cs.SE, submitted 18 Nov 2026, 22 pages; presented at KDD 2026 ETAAI workshop, non-archival; DOI: 10.48550/arXiv.2611.23678)
+- Code & released trial ledgers: https://github.com/dowlingwong/autoresearch_harness (Zenodo: DOI 10.5281/zenodo.24174991) — added by KB enrichment 2026-12-08
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2611.23678
 - Related: [[how-to-agent-evaluation-framework]]

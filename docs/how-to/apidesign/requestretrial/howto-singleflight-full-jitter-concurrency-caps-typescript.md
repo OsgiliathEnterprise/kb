@@ -6,7 +6,7 @@ domain: api-design
 topic: request-retrial
 source: DEV.to Tech News
 source_url: https://dev.to/vin_lookup_8dbd4710f77e9e/retry-backoff-and-jitter-for-nhtsa-decodevinvalues-without-thundering-herds-29n1
-date: 2026-10-07
+date: 2026-12-07
 keywords:
 - knowledge-base
 - request-retrial
@@ -50,6 +50,8 @@ export function singleFlight<T>(key: string, fn: () => Promise<T>): Promise<T> {
 ```
 
 Wrap the **whole** `fetchWithRetry` in `singleFlight(vin, ...)`, not each attempt separately — otherwise you coalesce attempts but still fan out per key.
+
+> The pattern comes from Go's `golang.org/x/sync/singleflight` (`Group.Do(key, fn)`), the canonical implementation; several faithful TypeScript ports exist (e.g. `p-singleflight`). Note the Go original also has `DoChan` (wait via channel with your own timeout) and forgets the key only after the leader finishes, so a *slow* leader serializes followers behind it — for very slow upstreams consider serving stale cache while revalidating instead.
 
 ## Step 3 — Exponential backoff with full jitter
 
@@ -124,6 +126,28 @@ export async function decodeVinValues(vin: string, signal?: AbortSignal) {
 
 Use `AbortSignal` from the UI so navigating away cancels waits. **Do not retry after an abort.**
 
+## Step 4b — Honor `Retry-After` when the server tells you when to come back
+
+When a `429` or `503` carries a `Retry-After` header (standardized in RFC 9110 §10.2.3, HTTP Semantics), the server's hint beats your local backoff curve: it reflects *actual* upstream state, not your guess. The header has two forms — an integer of delay-seconds (`Retry-After: 120`) or an HTTP-date (`Retry-After: Wed, 21 Oct 2015 07:28:00 GMT`).
+
+```typescript
+function retryAfterMs(res: Response, now: number = Date.now()): number | null {
+  const h = res.headers.get("retry-after");
+  if (!h) return null;
+  const secs = Number(h);
+  if (Number.isFinite(secs)) return Math.max(0, secs * 1000);
+  const date = Date.parse(h);
+  return Number.isNaN(date) ? null : Math.max(0, date - now);
+}
+```
+
+Policy rules of thumb:
+
+- If `Retry-After` is present, **wait at least that long** — but cap it (e.g. 30–60 s) and add a small jitter on top so clients that all received the same header don't return in lockstep. An absurd `Retry-After` (hours) should trigger give-up, not a sleep.
+- If absent, fall back to full jitter as in Step 3.
+- `Retry-After` also appears on redirects (e.g. `301`); parse defensively and never trust it unvalidated (clamp negatives/NaN, as above).
+- Client support is inconsistent across the ecosystem (Googlebot honors it on `503`; many fetch clients ignore it) — do not rely on the *other side* honoring anything you send.
+
 ## Step 5 — Caps that actually prevent herds (retries alone are not enough)
 
 - **Global concurrency limit** on outbound calls (e.g. a process-wide semaphore of 2–5).
@@ -158,3 +182,5 @@ Log/metric per call: `attempt`, `success`, `retry`, `give_up`, status codes, lat
 
 - [Retry, Backoff, and Jitter for NHTSA DecodeVinValues Without Thundering Herds (DEV.to)](https://dev.to/vin_lookup_8dbd4710f77e9e/retry-backoff-and-jitter-for-nhtsa-decodevinvalues-without-thundering-herds-29n1)
 - [AWS Architecture Blog: Exponential Backoff and Jitter](https://aws.amazon.com/blogs/architecture/exponential-backoff-and-jitter/)
+- [MDN: Retry-After header](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Retry-After) / [RFC 9110 §10.2.3 (HTTP Semantics)](https://httpwg.org/specs/rfc9110.html#field.retry-after)
+- [Go `singleflight` package](https://pkg.go.dev/golang.org/x/sync/singleflight) — origin of the coalescing pattern

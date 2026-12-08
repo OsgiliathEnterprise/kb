@@ -44,6 +44,6 @@ Multi-agent orchestration is a core KB topic: treat every inter-agent response a
 
 ## References
 
-- Paper: https://arxiv.org/abs/2611.17883
+- Paper: https://arxiv.org/abs/2611.17883 (Xilong Wang, Xiaoxing Chen, Neil Gong — cs.CR/cs.AI/cs.CL, submitted 13 Nov 2026; DOI: 10.48550/arXiv.2611.17883. Abstract re-verified against arXiv 2026-12-08: all claims in this note confirmed)
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2611.17883
 - Related: `explanation-soteria-verified-llm-agents.md`, `explanation-dga-jailbreak-image-tool-sets.md`

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 928.0 578.0" width="928" height="578">
+<rect x="16.0" y="-4.0" width="928.0" height="578.0" fill="#ffffff"/>
+<rect x="40.0" y="110.0" width="210.0" height="70.0" rx="8" fill="#cfe0f0" stroke="#2b5a8c" stroke-width="1.5"/>
+<rect x="40.0" y="230.0" width="210.0" height="90.0" rx="8" fill="#cfe0f0" stroke="#2b5a8c" stroke-width="1.5"/>
+<rect x="330.0" y="150.0" width="280.0" height="120.0" rx="8" fill="#e6d7f0" stroke="#7a4a9c" stroke-width="1.5"/>
+<rect x="690.0" y="90.0" width="230.0" height="80.0" rx="8" fill="#d7ecd7" stroke="#3d7a3d" stroke-width="1.5"/>
+<rect x="690.0" y="190.0" width="230.0" height="70.0" rx="8" fill="#d7ecd7" stroke="#3d7a3d" stroke-width="1.5"/>
+<rect x="690.0" y="300.0" width="230.0" height="70.0" rx="8" fill="#d7ecd7" stroke="#3d7a3d" stroke-width="1.5"/>
+<rect x="40.0" y="400.0" width="880.0" height="150.0" rx="8" fill="#f5e8d0" stroke="#9c6b2b" stroke-width="1.5"/>
+<g stroke="#555555" stroke-width="1.5" fill="none"><path d="M 250.0 145.0 L 330.0 185.0"/><line x1="330.0" y1="185.0" x2="321.5" y2="173.9"/><line x1="330.0" y1="185.0" x2="316.0" y2="184.9"/></g>
+<g stroke="#555555" stroke-width="1.5" fill="none"><path d="M 250.0 270.0 L 330.0 240.0"/><line x1="330.0" y1="240.0" x2="316.1" y2="238.7"/><line x1="330.0" y1="240.0" x2="320.4" y2="250.2"/></g>
+<g stroke="#555555" stroke-width="1.5" fill="none"><path d="M 610.0 190.0 L 690.0 135.0"/><line x1="690.0" y1="135.0" x2="676.2" y2="137.1"/><line x1="690.0" y1="135.0" x2="683.1" y2="147.2"/></g>
+<g stroke="#555555" stroke-width="1.5" fill="none"><path d="M 610.0 220.0 L 690.0 230.0"/><line x1="690.0" y1="230.0" x2="678.3" y2="222.3"/><line x1="690.0" y1="230.0" x2="676.8" y2="234.5"/></g>
+<g stroke="#555555" stroke-width="1.5" fill="none"><path d="M 805.0 170.0 L 805.0 300.0"/><line x1="805.0" y1="300.0" x2="811.1" y2="287.4"/><line x1="805.0" y1="300.0" x2="798.9" y2="287.4"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="24" fill="#1e1e1e" text-anchor="start"><tspan x="120.0" y="39.2">Jeveration: one forward pass = one joint decision</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="58.0" y="136.2">Text prompt / source image</tspan><tspan x="58.0" y="153.7">(+ task instruction)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="58.0" y="251.2">Decision tokens (N=128)</tspan><tspan x="58.0" y="268.7">init from shared random</tspan><tspan x="58.0" y="286.2">state xi: mask p=0.6,</tspan><tspan x="58.0" y="303.7">uniform codes, noise .1</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="15" fill="#1e1e1e" text-anchor="start"><tspan x="350.0" y="177.0">Frozen Qwen3.5-4B VLM</tspan><tspan x="350.0" y="195.8">+ shared LoRA adapters</tspan><tspan x="350.0" y="214.5">SINGLE forward pass</tspan><tspan x="350.0" y="233.2">(decision tokens attend</tspan><tspan x="350.0" y="252.0">bidirectionally)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="705.0" y="111.2">Image head: codebook</tspan><tspan x="705.0" y="128.7">branch + wide branch</tspan><tspan x="705.0" y="146.2">-&gt; 128 parallel codes</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="705.0" y="211.2">Dense heads: segmentation,</tspan><tspan x="705.0" y="228.7">depth, normals (queries)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="705.0" y="321.2">Frozen TA-TiTok decoder</tspan><tspan x="705.0" y="338.7">(prompt-conditioned)</tspan><tspan x="705.0" y="356.2">-&gt; 512px image, 78 ms</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="424.4">Training (guidance models discarded at inference)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="456.2">Phase 1: masked-code prediction learns the image distribution p(c|y) (VLM frozen).</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="481.2">Phase 2: decision model theta from phase-1; Di[M]O loss sg(p_psi - p_phi)^T l_theta</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="506.2">forces codes to fit together via xi. Correction target refines low-confidence positions.</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="536.2">Independent parallel sampling misses total correlation -&gt; regions do not fit (Fig.2 of paper).</tspan></text>
+</svg>
