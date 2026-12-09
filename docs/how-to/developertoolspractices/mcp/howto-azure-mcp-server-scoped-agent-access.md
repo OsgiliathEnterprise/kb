@@ -5,7 +5,7 @@ domain: developer-tools-practices
 topic: mcp
 source: DZone AI/ML
 source_url: https://dzone.com/articles/supercharging-ai-agents-with-mcp
-date: 2026-10-09
+date: 2026-12-09
 keywords:
 - knowledge-base
 - mcp
@@ -68,11 +68,13 @@ All three modes run the server locally over `stdio` transport. Choose by ecosyst
   "mcpServers": {
     "azure-mcp-server": {
       "command": "npx",
-      "args": ["-y", "@azure/mcp@latest", "server", "start"]
+      "args": ["-y", "@azure/mcp@3.0.3", "server", "start"]
     }
   }
 }
 ```
+
+> ⚠️ Pin the version: `@azure/mcp@latest` has resolved to 4.0 preview builds on npm — let `@latest` into an agent config only deliberately.
 
 **Docker / isolated environments** (requires a local `.env` with Azure Service Principal credentials):
 
@@ -110,6 +112,16 @@ Two production patterns worth copying:
 1. **AKS incident triage** — ask the agent to investigate crash-looping pods; it calls the relevant AKS tools, inspects logs, identifies the misconfiguration, and proposes a fix in seconds instead of dozens of manual diagnostic commands.
 2. **Terraform/compliance audit** — point the agent at your IaC directory; because the server incorporates Azure Terraform best practices, it cross-references configs against live Resource Groups and flags compliance violations or drift before deployment.
 
+## What changed in 3.0 (stable 2026-10-12) — verified Dec 2026
+
+The DZone article predates **Azure MCP Server 3.0** (stable October 12, 2026; 4.0 in beta as of December). Key deltas that affect this howto:
+
+- **The repo moved**: `Azure/azure-mcp` is archived — the server now lives in **`microsoft/mcp`** as `Azure.Mcp.Server`. The npm wrapper still ships as `@azure/mcp`, but beware: the npm `latest` tag has pointed at **4.0.0-beta builds** at times — **pin an explicit version** (e.g. `@azure/mcp@3.0.3`) in agent configs instead of trusting `@latest`.
+- **Tool surface grew well past the original "40+ services / 170+ tools"**: new 3.0 namespaces include Azure Backup (`azurebackup`), Resiliency (`resiliency`), **SRE Agent (`sreagent`, 55 commands)**, Azure Terraform (`azureterraform` — AzureRM/AzAPI docs, Verified Modules, `aztfexport`, `conftest` validation), Optimization (cost recommendations ranked by estimated annual savings), Advisor, Cosmos DB, IoT Hub/IoT Operations, Insights, Compute, App Service, Monitor, Managed Lustre.
+- **Secure-by-default resource creation** (new resources only, existing ones untouched on upgrade): Storage accounts with Shared Key auth disabled; Event Hubs namespaces with local auth disabled; Recovery Services vaults with public networking disabled; NFS shares with `RootSquash` + encryption in transit. Anti-SSRF endpoint validation across data/control planes; `--tool` filtering now matches exposed names exactly.
+- **Governance upgrades relevant to scoping**: `--learn` flag explores commands without executing anything; `operationPlane` metadata (data/control/both/NA) on `tools list`; `--disable-proxy-tools`; read-only mode now also excludes ACS email/SMS send; `advisor recommendation apply` returns IaC rules **rather than touching live resources** — approval flow preserved.
+- **Breaking changes to budget for when upgrading from 2.0**: `azmcp resilience` → `azmcp resiliency` (also `resilience_*` → `resiliency_*` tool-name filters); server settings move under `MicrosoftMcp` in `appsettings.json` and namespaces `Azure.Mcp.Core.*` → `Microsoft.Mcp.Core.*`; unknown tool parameters are now hard errors; MySQL/PostgreSQL query tools are classified destructive/non-read-only (use least-privilege DB creds); VM/VMSS creation requires explicit `--image` (default size `Standard_D2s_v5`); structured output is opt-in via `--structured-output-mode duplicated|compact`; server uses stateless MCP protocol `2026-07-28` (clients on `2025-11-25` keep negotiated backward compat).
+
 ## Pitfalls
 
 - **Credentials scope = blast radius.** The server inherits whatever identity you authenticate with (Service Principal in `.env`, `az login` context). Use a least-privilege SP for agent workloads — the MCP layer scopes *tools*, but not Azure RBAC underneath them.
@@ -119,7 +131,9 @@ Two production patterns worth copying:
 ## References
 
 - [DZone — Supercharging AI Agents with Azure Context Using MCP](https://dzone.com/articles/supercharging-ai-agents-with-mcp) (original source)
-- [Azure/azure-mcp on GitHub](https://github.com/Azure/azure-mcp) (server repository)
+- [Azure MCP Server 3.0 stable release — Azure SDK Blog (Oct 2026)](https://devblogs.microsoft.com/azure-sdk/azure-mcp-server-3-0-stable-release/)
+- [Azure.Mcp.Server CHANGELOG (microsoft/mcp)](https://github.com/microsoft/mcp/blob/main/servers/Azure.Mcp.Server/CHANGELOG.md)
+- [microsoft/mcp — current server repository](https://github.com/microsoft/mcp) (former `Azure/azure-mcp` repo is archived)
 - [What is the Azure MCP Server? — Microsoft Learn overview](https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/overview)
 - [Quickstart: Integrate Azure MCP Server with GitHub Copilot CLI](https://learn.microsoft.com/en-us/azure/developer/azure-mcp-server/how-to/github-copilot-cli) (alternative client integration)
 - Related KB notes: [[Tool Descriptions Are the Contract]] and [[How to Map HTTP API Parameters into MCP Tool Schemas]] — tool design principles that apply when you extend beyond Azure's built-in tools.

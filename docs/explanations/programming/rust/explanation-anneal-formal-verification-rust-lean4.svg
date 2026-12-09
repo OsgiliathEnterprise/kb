@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36.0 -4.0 1038.0 498.0" width="1038" height="498">
+<rect x="36.0" y="-4.0" width="1038.0" height="498.0" fill="#ffffff"/>
+<rect x="60.0" y="100.0" width="200.0" height="60.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="300.0" y="100.0" width="200.0" height="60.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="540.0" y="100.0" width="220.0" height="60.0" rx="8" fill="#ffe8cc" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="300.0" y="220.0" width="460.0" height="70.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="60.0" y="220.0" width="190.0" height="160.0" rx="8" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="300.0" y="340.0" width="460.0" height="60.0" rx="8" fill="#e5dbff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="820.0" y="220.0" width="230.0" height="70.0" rx="8" fill="#ffd8d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 260.0 130.0 L 300.0 130.0"/><line x1="300.0" y1="130.0" x2="287.4" y2="123.9"/><line x1="300.0" y1="130.0" x2="287.4" y2="136.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 500.0 130.0 L 540.0 130.0"/><line x1="540.0" y1="130.0" x2="527.4" y2="123.9"/><line x1="540.0" y1="130.0" x2="527.4" y2="136.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 650.0 160.0 L 650.0 220.0"/><line x1="650.0" y1="220.0" x2="656.1" y2="207.4"/><line x1="650.0" y1="220.0" x2="643.9" y2="207.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 250.0 260.0 L 300.0 260.0"/><line x1="300.0" y1="260.0" x2="287.4" y2="253.9"/><line x1="300.0" y1="260.0" x2="287.4" y2="266.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 530.0 290.0 L 530.0 340.0"/><line x1="530.0" y1="340.0" x2="536.1" y2="327.4"/><line x1="530.0" y1="340.0" x2="523.9" y2="327.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 760.0 255.0 L 820.0 255.0"/><line x1="820.0" y1="255.0" x2="807.4" y2="248.9"/><line x1="820.0" y1="255.0" x2="807.4" y2="261.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="24" fill="#1e1e1e" text-anchor="start"><tspan x="140.0" y="39.2">Anneal: find proofs outside the TCB, check them inside it</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="160.0" y="132.4">Rust program</tspan><tspan x="160.0" y="149.9">(+ unsafe)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="400.0" y="132.4">Formal specification</tspan><tspan x="400.0" y="149.9">Lean 4 statements</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="650.0" y="132.4">Untrusted proof search</tspan><tspan x="650.0" y="149.9">tactics / AI agents / libs</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="15" fill="#1e1e1e" text-anchor="middle"><tspan x="530.0" y="257.6">Lean 4 kernel (small, first-principles typechecker)</tspan><tspan x="530.0" y="276.4">false proofs fail here; they cannot pass</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="middle"><tspan x="155.0" y="279.6">TCB: trusted/</tspan><tspan x="155.0" y="294.6">1. rustc MIR capture</tspan><tspan x="155.0" y="309.6">2. boundary/spec audit</tspan><tspan x="155.0" y="324.6">3. receipt integrity</tspan><tspan x="155.0" y="339.6">4. MIR semantics</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="middle"><tspan x="530.0" y="372.3">Grounding: refinement proofs vs lean-miri + MiniRust;</tspan><tspan x="530.0" y="388.5">differential fuzzing vs rustc and Miri (blocking CI)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="935.0" y="257.4">Receipt: proven /</tspan><tspan x="935.0" y="274.9">assumed / not proven</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#495057" text-anchor="start"><tspan x="60.0" y="441.2">cargo check -&gt; types;  cargo anneal verify -&gt; types + specs (UB-free + contract conformance).</tspan><tspan x="60.0" y="458.7">FFI / inline asm stay outside the Rust Abstract Machine and must be axiomatized.</tspan></text>
+</svg>

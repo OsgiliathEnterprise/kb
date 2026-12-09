@@ -6,7 +6,7 @@ domain: cloud-infrastructure
 topic: streaming
 source: HackerNews
 source_url: https://blog.janestreet.com/scaling-and-benchmarking-a-critical-message-bus/
-date: 2026-10-09
+date: 2026-12-09
 keywords:
 - knowledge-base
 - streaming
@@ -16,6 +16,8 @@ keywords:
 # Jane Street Aria — Scaling a Critical Message Bus with Topic-Partition Indexing and Adaptive Subtree Splitting
 
 Aria is Jane Street's internal messaging framework and hosted system that processes multiple terabytes of data per day. Clients subscribe to get a live stream of messages; topics form a hierarchical namespace like a file system (e.g. `app/codestore/commits`), and clients can subscribe to an individual topic or an entire subtree (globstar-style). This note explains the two re-architectures that let Aria scale as client count grew: **topic-partition indexing** for cheap tip recovery, and **adaptive subtree splitting** for fast initial recovery.
+
+The work was done by summer intern **Theodor Totev** with the Aria team, written up by Nicholas Yang (Jane Street blog, 2026-10-05) as part of the "What the interns have wrought" 2026 intern-project series — a useful data point that intern-scale projects with cheap experimentation loops can land changes in a critical-path production system.
 
 ## The problem: filtering was overloading servers
 
@@ -47,6 +49,14 @@ Aria persists messages in chronological segments per topic partition, then split
 
 The replacement combines a **greedy clustering algorithm with binary search**: topics with many messages get their own subtree store, while smaller topics are folded into shared stores. In one example tree, a 2.72 GB topic previously sat in the same store as 10 MB and 28.5 MB topics; after adaptive splitting it gets its own store while the small topics bundle together.
 
+## How the algorithms were evaluated
+
+Both halves of the project followed the same explore-then-measure loop, which is the transferable methodology:
+
+- **Tip recovery:** Theodor first built a profiling tool for recovery scenarios that could vary the number of topic partitions, the degree of message interleaving, and the number of readers — only then did he implement the initial topic-partition index and profile it (which is how the min-heap bottleneck was found).
+- **Splitting:** he collected message-volume data from real Aria sessions, implemented several candidate splitting algorithms, and scored them on "wasted bytes" lenses: bytes ignored when reading one topic, total wasted bytes across all topics, worst single topic by absolute waste, and worst total-to-useful byte ratio.
+- **LLM-assisted exploration:** beyond the five parallel heap implementations, LLMs were used to quickly "vibe-code" a web UI that visualized the candidate splitting algorithms over real datasets — visualization made the heuristic's failure modes obvious.
+
 ## Verification strategy
 
 Because dropping or reordering a message is catastrophic, the team layered multiple testing strategies:
@@ -71,5 +81,6 @@ The transferable lessons:
 ## References
 
 - [Jane Street — Scaling and benchmarking a critical message bus using a new indexing strategy](https://blog.janestreet.com/scaling-and-benchmarking-a-critical-message-bus/) (original source)
+- [Jane Street — Getting from tested to battle-tested](https://blog.janestreet.com/getting-from-tested-to-battle-tested/) (Aria's broader testing stack: Antithesis, quickcheck, AFL fuzzing, chaos testing; explains why the team holds correctness here to such a high bar)
 - [Aria: state-machine replication and why you should care](https://signalsandthreads.com/state-machine-replication-and-why-you-should-care/) (background on Aria's hosted-system design)
 - Related KB note: [[PicoMQ: Durable Streams over HTTP on Object Storage]] — a contrasting "durable log on object storage" approach to the same streaming problem.

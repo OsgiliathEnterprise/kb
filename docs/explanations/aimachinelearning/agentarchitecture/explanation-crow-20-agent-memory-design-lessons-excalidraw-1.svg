@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36.0 36.0 988.0 408.0" width="988" height="408">
+<rect x="36.0" y="36.0" width="988.0" height="408.0" fill="#ffffff"/>
+<rect x="60.0" y="220.0" width="200.0" height="80.0" rx="0" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="380.0" y="220.0" width="240.0" height="80.0" rx="0" fill="#ffe066" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="380.0" y="60.0" width="240.0" height="70.0" rx="0" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="740.0" y="220.0" width="260.0" height="80.0" rx="0" fill="#d0bfff" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 260.0 260.0 L 380.0 260.0"/><line x1="380.0" y1="260.0" x2="367.4" y2="253.9"/><line x1="380.0" y1="260.0" x2="367.4" y2="266.1"/></g>
+<g stroke="#2f9e44" stroke-width="1.5" fill="none"><path d="M 500.0 220.0 L 500.0 130.0"/><line x1="500.0" y1="130.0" x2="493.9" y2="142.6"/><line x1="500.0" y1="130.0" x2="506.1" y2="142.6"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 620.0 270.0 L 740.0 270.0"/><line x1="740.0" y1="270.0" x2="727.4" y2="263.9"/><line x1="740.0" y1="270.0" x2="727.4" y2="276.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="middle"><tspan x="160.0" y="262.3">Agent</tspan><tspan x="160.0" y="278.5">wiki.remember(...)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="middle"><tspan x="500.0" y="262.3">Append-only journal</tspan><tspan x="500.0" y="278.5">fdatasync / F_FULLFSYNC</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="middle"><tspan x="500.0" y="97.3">receipt: queued (~8 ms)</tspan><tspan x="500.0" y="113.5">visible as pending:&lt;id&gt;</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="middle"><tspan x="870.0" y="262.3">Background filing</tspan><tspan x="870.0" y="278.5">classifier routes, LLM writes note</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="392.8">Crash rule: replay reads stop at the first invalid record, never skip. 200 kill -9 runs: 0 confirmed memories lost.</tspan></text>
+</svg>

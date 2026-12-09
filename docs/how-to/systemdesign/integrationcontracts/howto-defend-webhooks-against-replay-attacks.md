@@ -5,7 +5,7 @@ domain: system-design
 topic: Integration-Contracts
 source: DEV.to Tech News
 source_url: https://dev.to/toai/building-a-defensive-guardrail-against-webhook-replay-attacks-37j7
-date: 2026-11-13
+date: 2026-12-08
 keywords:
 - knowledge-base
 - Integration-Contracts
@@ -70,6 +70,19 @@ def process_webhook(raw_body: bytes, signature: str):
 ```
 
 Test all three paths: happy path → `success`; replay of the same body/signature → `409`; old timestamp re-signed correctly → drift `ValueError`.
+
+## The industry-reference design: sign the timestamp itself (Stripe)
+
+Stripe's `Stripe-Signature` header (verified against docs.stripe.com) shows the hardened variant of Steps 1–2 — the timestamp lives **inside the signed material**, so it cannot be swapped like a payload field:
+
+```text
+Stripe-Signature: t=1798765432, v1=<hex HMAC-SHA256 of "1798765432.<raw body>" keyed by endpoint secret>
+```
+
+- **Signed string = `{t}.{raw body}`** (timestamp, literal dot, unmodified HTTP body). Changing the timestamp invalidates the HMAC — the drift check of Step 2 becomes tamper-evident, not just schema-enforced.
+- **Default tolerance is 300 s** in Stripe's official libraries (`DEFAULT_TOLERANCE = 300`), matching the ±300 s window above; a tolerance of `0` disables the recency check entirely — never use it. NTP-sync the receiver's clock.
+- **Accept only the known scheme.** Ignore unknown/fake schemes (`v0` is sandbox-only) and debug entries (`secret`, `destination`, `payload` are *unsigned* — an attacker can forge them to match a forged request). On retry, Stripe re-signs with a fresh timestamp and signature, so a legitimate redelivery is never blocked by the replay cache for the wrong reason.
+- Takeaways for your own scheme: put the timestamp in the HMAC input (not just the payload), allowlist the signature scheme/version, and re-sign on every delivery attempt.
 
 ## Invariants to keep straight
 
