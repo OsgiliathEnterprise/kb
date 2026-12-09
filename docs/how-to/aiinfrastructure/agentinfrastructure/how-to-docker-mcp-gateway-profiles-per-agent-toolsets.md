@@ -55,6 +55,16 @@ Stabilise discovery by disabling dynamic management tools in `profiles/docker-co
 { "features": { "dynamic-tools": "disabled" } }
 ```
 
+CLI equivalents (enable the feature first with `docker mcp feature enable profiles`, or the `MCPWorkingSets` flag on Docker Desktop):
+
+```bash
+docker mcp profile tools production --disable-all github
+docker mcp profile tools production --enable github.list_repos --enable github.search_code
+docker mcp gateway run --profile production   # mutually exclusive with --servers / --enable-all-servers
+```
+
+Gotcha: OAuth credentials are an exception to profile isolation — they are **shared across all profiles**. Listing a tool in `tools` only makes it discoverable; argument-level checks need an interceptor (§4).
+
 ## 2. Setup and verification commands
 
 ```bash
@@ -100,7 +110,7 @@ Caveat documented by the author: this does **not** deny outbound network or forc
 
 ## 4. Argument-level policy with an interceptor
 
-Keep a tool discoverable while rejecting specific arguments. Wrapper flag: `--interceptor=before:exec:/lab/scripts/policy.sh` (`before` = pre-execution check; `exec` = runs inside the gateway container where the checkout is mounted at `/lab`).
+Keep a tool discoverable while rejecting specific arguments. Wrapper flag: `--interceptor=before:exec:/lab/scripts/policy.sh` (`before` = pre-execution check; `exec` = runs inside the gateway container where the checkout is mounted at `/lab`). Flag grammar is `when:type:path` with `when ∈ {before, after}` and `type ∈ {exec, docker, http}`; the `exec` script runs via `/bin/sh -c` inside the gateway container.
 
 `scripts/policy.sh` contract (per the v0.44.3 interceptor implementation): request JSON arrives on **stdin**; **empty stdout = allow**; an **MCP tool-result object on stdout replaces the call**; diagnostics must go to **stderr** (stdout output would replace the response):
 
@@ -153,4 +163,10 @@ For registry images, pin **digests** in both `image` and `snapshot.server.image`
 - [How to Give Each AI Agent Its Own Toolset With Docker MCP Gateway Profiles (DZone, Dec 2026)](https://dzone.com/articles/docker-mcp-agent-toolsets)
 - [Example lab repository at pinned commit f673d82 (GitHub)](https://github.com/ag-chirag/docker-mcp-profiles-lab/tree/f673d820e0c9cbebe14c8364f16c82754dc1638e)
 - [Docker MCP Gateway docs](https://docs.docker.com/ai/mcp-catalog-and-toolkit/mcp-gateway/)
+- [Docker — MCP profiles (official docs)](https://docs.docker.com/ai/mcp-catalog-and-toolkit/profiles/)
+- [Docker — `docker mcp gateway run` flag reference](https://docs.docker.com/reference/cli/docker/mcp/gateway/run/)
+- [docker/mcp-gateway — interceptor examples README](https://github.com/docker/mcp-gateway/blob/main/examples/interceptors/README.md)
+- [docker/mcp-gateway — profiles docs](https://github.com/docker/mcp-gateway/blob/main/docs/profiles.md)
 - [Interceptor implementation v0.44.3 (GitHub)](https://github.com/docker/mcp-gateway/blob/v0.44.3/pkg/interceptors/interceptors.go)
+
+Related notes: [[howto-readonly-sql-server-mcp-for-ai-assistants]], [[explanation-mcp-context-tax-tool-schema-tokens]]

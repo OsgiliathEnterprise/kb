@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36.0 -4.0 1118.0 448.0" width="1118" height="448">
+<rect x="36.0" y="-4.0" width="1118.0" height="448.0" fill="#ffffff"/>
+<rect x="60.0" y="90.0" width="200.0" height="70.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="330.0" y="90.0" width="240.0" height="70.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="640.0" y="90.0" width="220.0" height="70.0" rx="8" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="930.0" y="90.0" width="200.0" height="70.0" rx="8" fill="#ffd8d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="330.0" y="260.0" width="330.0" height="70.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="720.0" y="260.0" width="330.0" height="70.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 260.0 125.0 L 330.0 125.0"/><line x1="330.0" y1="125.0" x2="317.4" y2="118.9"/><line x1="330.0" y1="125.0" x2="317.4" y2="131.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 570.0 125.0 L 640.0 125.0"/><line x1="640.0" y1="125.0" x2="627.4" y2="118.9"/><line x1="640.0" y1="125.0" x2="627.4" y2="131.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 860.0 125.0 L 930.0 125.0"/><line x1="930.0" y1="125.0" x2="917.4" y2="118.9"/><line x1="930.0" y1="125.0" x2="917.4" y2="131.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 750.0 160.0 L 560.0 260.0"/><line x1="560.0" y1="260.0" x2="574.0" y2="259.6"/><line x1="560.0" y1="260.0" x2="568.3" y2="248.7"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 1000.0 160.0 L 900.0 260.0"/><line x1="900.0" y1="260.0" x2="913.2" y2="255.4"/><line x1="900.0" y1="260.0" x2="904.6" y2="246.8"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="24" fill="#1e1e1e" text-anchor="start"><tspan x="130.0" y="39.2">Kueue x Karpenter: CapacityBuffer admission check (v0.21 alpha)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="15" fill="#1e1e1e" text-anchor="middle"><tspan x="160.0" y="127.6">Workload</tspan><tspan x="160.0" y="146.4">(Job / JobSet)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="15" fill="#1e1e1e" text-anchor="middle"><tspan x="450.0" y="127.6">Kueue</tspan><tspan x="450.0" y="146.4">ClusterQueue quota check</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="15" fill="#1e1e1e" text-anchor="middle"><tspan x="750.0" y="127.6">CapacityBuffer</tspan><tspan x="750.0" y="146.4">(pod-shape reservation)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="15" fill="#1e1e1e" text-anchor="middle"><tspan x="1030.0" y="127.6">Karpenter</tspan><tspan x="1030.0" y="146.4">launches nodes</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1971c2" text-anchor="start"><tspan x="330.0" y="185.4">1-2. reserve quota,</tspan><tspan x="330.0" y="201.7">create CapacityBuffer</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1971c2" text-anchor="start"><tspan x="640.0" y="185.4">3. Karpenter makes</tspan><tspan x="640.0" y="201.7">room (adds nodes)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="15" fill="#1e1e1e" text-anchor="middle"><tspan x="495.0" y="297.6">buffer has room -&gt; ADMIT</tspan><tspan x="495.0" y="316.4">pods start on reserved capacity</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="15" fill="#1e1e1e" text-anchor="middle"><tspan x="885.0" y="297.6">timeout -&gt; RELEASE quota,</tspan><tspan x="885.0" y="316.4">requeue and retry later</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="15" fill="#495057" text-anchor="start"><tspan x="60.0" y="372.0">Quota is a budget, not nodes: without the check, admitted jobs hold quota while pods sit Pending;</tspan><tspan x="60.0" y="390.8">distributed-training workers idle on expensive GPUs waiting for the rest of their nodes.</tspan></text>
+</svg>

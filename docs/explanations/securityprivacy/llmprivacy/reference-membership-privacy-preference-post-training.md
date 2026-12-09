@@ -43,6 +43,12 @@ Audit dimensions swept by the paper:
 ## Relevance to Our Domain
 A checklist for anyone auditing models fine-tuned on user/annotator preference data (chat assistants, agent feedback loops): privacy reviews must model the full preference triple, not per-message leakage. Also useful as a specification for building internal MIA audits over RLHF/DPO pipelines, and as evidence for procurement questions about DP post-training guarantees.
 
+## Audit Design Notes (KB enrichment 2026-12-09, verified against paper abstract)
+- MIA base are strong **reference-model** attacks adapted to the full triple; the three audited statistics (preferred-only, dispreferred-only, joint/pair) are complementary, not redundant — report all three, never just one.
+- Failure mode being corrected: audits that collapse the triple to a single input-output sequence **systematically under-report** leakage; risk between preferred and dispreferred sides is *imbalanced*, so single-side audits are biased, not merely less powerful.
+- Paper's conclusion motivates **formal** privacy methods (DP) that protect complete preference records while preserving post-training utility — a stated open problem, since evaluated PEFT/DP mitigations show widely varying privacy-utility trade-offs with no uniform winner.
+- Metadata: v1 submitted 2026-12-01; CC BY 4.0; DOI 10.48550/arXiv.2612.02551; NeurIPS 2026 Evaluations & Datasets Track.
+
 ## References
 - Paper: https://arxiv.org/abs/2612.02551 (Rossi, Shaikh, Boenisch, Dziedzic — cs.CR/cs.LG, 1 Dec 2026; accepted at NeurIPS 2026 Evaluations and Datasets Track, added by KB enrichment 2026-12-07)
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.02551

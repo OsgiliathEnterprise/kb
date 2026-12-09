@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="96.0 36.0 948.0 388.0" width="948" height="388">
+<rect x="96.0" y="36.0" width="948.0" height="388.0" fill="#ffffff"/>
+<rect x="120.0" y="200.0" width="220.0" height="80.0" rx="0" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="440.0" y="80.0" width="240.0" height="80.0" rx="0" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="440.0" y="320.0" width="240.0" height="80.0" rx="0" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="800.0" y="200.0" width="220.0" height="80.0" rx="0" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 340.0 220.0 L 440.0 120.0"/><line x1="440.0" y1="120.0" x2="426.8" y2="124.6"/><line x1="440.0" y1="120.0" x2="435.4" y2="133.2"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 560.0 160.0 L 560.0 320.0"/><line x1="560.0" y1="320.0" x2="566.1" y2="307.4"/><line x1="560.0" y1="320.0" x2="553.9" y2="307.4"/></g>
+<g stroke="#e8590c" stroke-width="1.5" fill="none"><path d="M 680.0 360.0 L 340.0 240.0"/><line x1="340.0" y1="240.0" x2="349.8" y2="250.0"/><line x1="340.0" y1="240.0" x2="353.9" y2="238.4"/></g>
+<g stroke="#2f9e44" stroke-width="1.5" fill="none"><path d="M 340.0 240.0 L 800.0 240.0"/><line x1="800.0" y1="240.0" x2="787.4" y2="233.9"/><line x1="800.0" y1="240.0" x2="787.4" y2="246.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="middle"><tspan x="230.0" y="242.3">nodeSendInput</tspan><tspan x="230.0" y="258.5">call model with input</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="middle"><tspan x="560.0" y="122.3">nodeExecuteTool</tspan><tspan x="560.0" y="138.5">run requested tool calls</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="middle"><tspan x="560.0" y="362.3">nodeSendToolResult</tspan><tspan x="560.0" y="378.5">send results back</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="middle"><tspan x="910.0" y="242.3">end</tspan><tspan x="910.0" y="258.5">answer converted to output type</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="160.0" y="72.8">cycle: model asks for more tools (bounded by iteration budget, default 100 node executions)</tspan></text>
+</svg>

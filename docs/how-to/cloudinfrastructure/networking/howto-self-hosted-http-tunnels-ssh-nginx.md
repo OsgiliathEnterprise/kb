@@ -5,7 +5,7 @@ domain: cloud-infrastructure
 topic: networking
 source: HackerNews
 source_url: https://vincent.bernat.ch/en/blog/2026-http-over-ssh
-date: 2026-10-08
+date: 2026-12-09
 keywords:
 - knowledge-base
 - networking
@@ -153,9 +153,18 @@ Now `ssh http-over-ssh` prints ready-to-share signed URLs. The complete script (
 - **OpenSSH version detail:** since OpenSSH 9.8, the session helper is named `sshd-session`; on older versions the helper is just `sshd`, so adjust the process-tree walk accordingly. The `sudo` requirement for `ss --processes` exists because `sshd-session` drops privileges and its `/proc/PID/fd` becomes root-owned (not dumpable).
 - **Community discussion** ([HN thread](https://news.ycombinator.com/item?id=49958569)): alternatives raised include [sish](https://github.com/anderspitman/sish) (dedicated SSH tunnel server with automatic TLS and a request console), Tailscale serve, and mTLS client certificates; concerns raised about tunnel enumeration and abandoned sessions.
 
+## Update (October 2026): the author moved from nginx to Caddy
+
+After the post was widely discussed on Hacker News and Lobsters, Bernat replaced the nginx layer with **Caddy**. Caddy ships no module equivalent to `ngx_http_secure_link_module`, so the check moves out of process: Caddy's `forward_auth` directive queries a small **local Go HTTP service** that validates the `(expires, port, secret)` hash. Two consequences worth knowing if you copy this design:
+
+- Authorization becomes a reusable external service (any language, any policy — revocation lists, per-port secrets, audit logging) instead of nginx `map` + `if` gymnastics.
+- Because the check no longer piggybacks on basic-auth username parsing, the token can go **in the domain name itself** (e.g. `https://<token>-<expires>.p41535.ssh.luffy.cx/`), which is friendlier to URL-shorteners and chat clients that mangle userinfo-in-URL.
+
+The security posture is otherwise unchanged: same low-entropy ephemeral port problem, same "limit `server_name` to the ephemeral range" mitigation, same secret rotation to revoke all links.
+
 ## References
 
-- [Self-hosted HTTP tunnels with SSH and nginx — Vincent Bernat](https://vincent.bernat.ch/en/blog/2026-http-over-ssh)
+- [Self-hosted HTTP tunnels with SSH and nginx — Vincent Bernat](https://vincent.bernat.ch/en/blog/2026-http-over-ssh) (incl. 2026-10 update on the Caddy/`forward_auth` variant)
 - [Complete helper script (nixops-take1)](https://github.com/vincentbernat/nixops-take1/blob/master/tags/http-over-ssh.sh)
 - [nginx ngx_http_secure_link_module](https://nginx.org/en/docs/http/ngx_http_secure_link_module.html)
 - [Let's Encrypt DNS-01 challenge types](https://letsencrypt.org/docs/challenge-types/#dns-01-challenge)

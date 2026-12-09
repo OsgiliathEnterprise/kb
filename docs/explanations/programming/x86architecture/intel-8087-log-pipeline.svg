@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4.0 -12.0 948.0 316.0" width="948" height="316">
+<rect x="-4.0" y="-12.0" width="948.0" height="316.0" fill="#ffffff"/>
+<rect x="20.0" y="70.0" width="200.0" height="70.0" rx="8" fill="#d0bfff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="280.0" y="70.0" width="230.0" height="70.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="570.0" y="70.0" width="220.0" height="70.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="570.0" y="210.0" width="220.0" height="70.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="280.0" y="210.0" width="230.0" height="70.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="20.0" y="210.0" width="200.0" height="70.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 220.0 105.0 L 280.0 105.0"/><line x1="280.0" y1="105.0" x2="267.4" y2="98.9"/><line x1="280.0" y1="105.0" x2="267.4" y2="111.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 510.0 105.0 L 570.0 105.0"/><line x1="570.0" y1="105.0" x2="557.4" y2="98.9"/><line x1="570.0" y1="105.0" x2="557.4" y2="111.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 680.0 140.0 L 680.0 210.0"/><line x1="680.0" y1="210.0" x2="686.1" y2="197.4"/><line x1="680.0" y1="210.0" x2="673.9" y2="197.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 565.0 245.0 L 510.0 245.0"/><line x1="510.0" y1="245.0" x2="522.6" y2="251.1"/><line x1="510.0" y1="245.0" x2="522.6" y2="238.9"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="20.0" y="26.4">Intel 8087 logarithm: pseudo-division -&gt; pseudo-multiplication -&gt; Pade remainder</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="30.0" y="94.2">x (80-bit</tspan><tspan x="30.0" y="111.7">temporary real)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="290.0" y="85.2">Pseudo-division</tspan><tspan x="290.0" y="102.7">15x: try x*(1+2^-i) &gt;1? keep q_i</tspan><tspan x="290.0" y="120.2">in 16-bit CORDIC shift register</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="580.0" y="85.2">Pseudo-multiplication</tspan><tspan x="580.0" y="102.7">pop q_i in reverse (small first)</tspan><tspan x="580.0" y="120.2">sum scaled log2(1+2^-k), ROM</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="580.0" y="234.2">Pade approx of remainder</tspan><tspan x="580.0" y="251.7">(1-product, scaled by 2^i)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="290.0" y="225.2">result: y * log2(x)</tspan><tspan x="290.0" y="242.7">(FYL2X / FYL2XP1,</tspan><tspan x="290.0" y="260.2">differ at bit 3)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1971c2" text-anchor="start"><tspan x="684.0" y="129.6">remainder</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="30.0" y="234.2">HW budget: 69-bit adder,</tspan><tspan x="30.0" y="251.7">fast shifter, 42-const ROM</tspan></text>
+</svg>

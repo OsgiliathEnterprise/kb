@@ -46,6 +46,18 @@ JDK 28 entered **ramp-down phase 1** in early December 2026 — the feature set 
 
 - **JEP 541** made the Amber interlude — but **primitive patterns were withdrawn** from the Amber scope (amber-spec-experts thread), so no `int i:`-style pattern matching in this cycle. When reading late-2026 Amber speculation, discount it.
 
+## Quality Outreach update (Dec 8, 2026 — David Delabassee)
+
+New details from the final 2026 OpenJDK Quality Outreach newsletter, on top of Newscast #118:
+
+- **GA date confirmed: March 9, 2027**; JDK 28 is in Rampdown Phase One — feature set frozen, only low-risk enhancements considered.
+- **Value classes (JEP 401) compatibility guidance**: with preview enabled, **30 JDK classes become value classes** (incl. `Integer`, `Double`) — existing code picks them up with *no source changes*. Expect three change classes: (1) expected identity-vs-value semantic differences, (2) **new compilation errors in existing record constructors**, (3) unexpected JDK behavior → report to valhalla-dev. Recommended: **two separate build/test runs, preview disabled and enabled**. With previews off (the default) the JDK should behave exactly as before — any difference there is itself a bug worth filing.
+- **Primitive patterns preview discontinued** (was previewed since JEP 455, JDK 23): source using them no longer compiles in ea 27+; refactor required.
+- **jlink `--strip-debug` now removes external native debug files** from the runtime image (previously copied in for JDKs built with `--with-native-debug-symbols=external`). Default release builds unaffected.
+- **New jlink `security-properties` plugin**: `--security-properties=filename` supplies a properties file that updates/appends entries in the image's `conf/security/java.security` — custom runtime security configuration without post-hoc image surgery.
+- **jlink hardening watch-list** (all reported by the Byte Buddy team): JDK-8392531 (nondeterministic `lib/modules` per run), JDK-8390284 (`javac --patch-module` ignores automatic-module exports), JDK-8390505 (jlink not thread-safe via `ToolProvider` API) — relevant if you script jlink in Gradle/Maven plugins.
+- The integrated-JEP list in the outreach matches the table above; note the outreach labels **535 as "Shenandoah GC: Generational Mode by Default"** and **541 as "Deprecate the macOS/x64 Port for Removal"** — worth re-checking against the JEP index before quoting numbers in a planning doc. Other notable build changes: hybrid TLS key exchange provider support (JDK-8385968), ML-DSA performance work (JDK-8381223), `X509Certificate` Instant-returning methods (JDK-8377979), PKCS12 default MAC → PBMAC1 (JDK-8370245).
+
 ## Planning implications
 
 - **GA target: March 2027** — JDK 28 is *not* an LTS by the every-2-LTS rhythm (JDK 25 was the 2025 LTS; JDK 29 is the expected 2027 LTS candidate). For adoption strategy see `howto-plan-java-version-adoption-with-lts-cycle.md`.
@@ -54,6 +66,7 @@ JDK 28 entered **ramp-down phase 1** in early December 2026 — the feature set 
 
 ## References
 
+- [OpenJDK Quality Outreach — JDK 28 Rampdown, Value Classes, and More Heads-up (David Delabassee, Dec 8, 2026)](https://inside.java/2026/12/09/quality-heads-up/)
 - [Everything Great in JDK 28 — Inside Java Newscast #118 (Nicolai Parlog, Dec 5, 2026)](https://inside.java/newscast/118/)
 - [JDK 28 early-access builds](https://jdk.java.net/28/)
 - JEP index: [542](https://openjdk.org/jeps/542), [543](https://openjdk.org/jeps/543), [544](https://openjdk.org/jeps/544), [545](https://openjdk.org/jeps/545), [546](https://openjdk.org/jeps/546), [535](https://openjdk.org/jeps/535), [401](https://openjdk.org/jeps/401), [539](https://openjdk.org/jeps/539), [547](https://openjdk.org/jeps/547), [540](https://openjdk.org/jeps/540), [548](https://openjdk.org/jeps/548)

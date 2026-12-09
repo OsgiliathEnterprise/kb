@@ -47,7 +47,15 @@ Lower trust in hardware = reimplementing more arithmetic in software = more over
 - The tiered-trust architecture is a reusable design pattern: make the determinism/performance dial explicit by parameterizing *how much hardware arithmetic you're willing to trust*.
 - Practical guidance today: expect to pay ~20–45% throughput for full-stack determinism; plan capacity accordingly rather than assuming free reproducibility.
 
+## Prior Art: Determinism in Production Runtimes (enriched 2026-12-09)
+SamePath's baseline is meaningful only against what today's stacks offer:
+- **vLLM batch invariance** (`VLLM_BATCH_INVARIANT=1`, beta, tracking issue #27433): deterministic output regardless of batch size/order. Supported on NVIDIA (CC ≥ 8.0), AMD Instinct (gfx90a/942/950), Intel XPU (Triton attention). Implementation: persistent batch-invariant Triton matmul + `rms_norm_batch_invariant`, fixed-order custom all-reduce under TP (FlashInfer/AITER/QuickReduce disabled), LoRA shrink split into 8 fixed K chunks instead of atomics. Caveat: TP all-reduces not multiple of 16 bytes fall back to NCCL and break the guarantee.
+- **Thinking Machines `batch_invariant_ops`**: torch.Library kernel-swap library from the "Defeating Nondeterminism in LLM Inference" blog — 1000 random vLLM completions went from 18 unique samples to 1 with batch-invariant mm/addmm/log_softmax/mean kernels.
+- Key gap SamePath fills: these runtime features guarantee determinism **within one GPU model**; the guarantee shatters across generations/vendors — exactly the tiered Family/Cross/XV contribution.
+
 ## References
 - Paper: https://arxiv.org/abs/2612.11575 (cs.DC, cs.OS)
 - Code: https://github.com/Afterglow231/SamePath
+- vLLM batch invariance: https://docs.vllm.ai/en/stable/features/batch_invariance/
+- batch_invariant_ops: https://github.com/thinking-machines-lab/batch_invariant_ops
 - Related in vault: `explanation-tritify-deterministic-integer-inference.md` (determinism as compiler primitive), ml-reproducibility topic

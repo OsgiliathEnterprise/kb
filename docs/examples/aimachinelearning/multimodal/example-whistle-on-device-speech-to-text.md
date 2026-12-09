@@ -5,7 +5,7 @@ domain: ai-machine-learning
 topic: multimodal
 source: HackerNews
 source_url: https://cactuscompute.com/blog/whistle
-date: 2026-10-09
+date: 2026-12-09
 keywords:
 - knowledge-base
 - multimodal
@@ -18,7 +18,7 @@ Whistle is an open speech recognition model from Cactus Compute targeting mobile
 
 ## What it does (all on-device)
 
-- **Transcription**: 16 kHz mono audio, up to 30 s per pass; language auto-detected unless forced.
+- **Transcription**: 16 kHz mono audio of any length — one pass up to 30 s, windowed beyond it; language auto-detected unless forced.
 - **Word timestamps**: every word with start/end/probability, aligned from the decoder's own attention.
 - **Speech embedding**: encoder output as one row per 80 ms frame, without decoding a transcript (`embed`).
 
@@ -45,13 +45,13 @@ WER highlights: Whistle leads on LibriSpeech test-clean/test-other, SPGISpeech, 
 
 ## Usage examples
 
-**CLI — one binary does speech, text, or both:**
+**CLI — one binary does speech, text, or both** (Cactus 4 API — renamed from the launch-day `needle` CLI):
 
 ```bash
-needle --model whistle.cact --audio clip.wav
-needle --model needle3.cact --tools tools.json --prompt "turn off the kitchen lights"
+cactus --model whistle.cact --audio clip.wav
+cactus --model needle3.cact --tools tools.json --prompt "turn off the kitchen lights"
 # Speech in → tool calls out: transcribe, answer against tools, return one JSON object
-needle --model needle3.cact --model whistle.cact --tools tools.json --audio clip.wav
+cactus --model needle3.cact --model whistle.cact --tools tools.json --audio clip.wav
 ```
 
 The combined mode returns a single JSON object with `function_calls` plus speech fields prefixed `audio_`:
@@ -66,32 +66,37 @@ The combined mode returns a single JSON object with `function_calls` plus speech
 **Python:**
 
 ```python
-pip install cactus-needle   # [mic] extra adds soxr + sounddevice for non-16 kHz / mic capture
+pip install cactus-compute   # [mic] extra adds soxr + sounddevice for non-16 kHz / mic capture
 
-import needle
-print(needle.transcribe("clip.wav")["text"])          # turn off the kitchen lights
+import cactus
+print(cactus.transcribe("clip.wav")["text"])     # turn off the kitchen lights
 # word_timestamps=True → per-word times + probability
 # keywords=["Siobhan"] → Aho-Corasick log-prob biasing during search
 # language="de" → force instead of detect
+w = cactus.Whistle()         # model as an object, for embed(audio) or a tuned .cact
 ```
 
-**Deploy:** prebuilt for 17 targets (macOS, Linux, Android, iOS, watchOS, Windows on ARM, RISC-V, MIPS, browser/WASI). Each folder holds a `needle` binary, `libneedle.a`, and `needle.h`; the whole speech C API is `needle_load`, `needle_transcribe`, `needle_embed`. No environment variables — every behavior is a compiled default or an explicit flag.
+Every call returns text, language, ms-to-first-token and post-first-token decode rate. Two CLI conveniences: `cactus whistle playground` transcribes from the microphone in the terminal; `cactus whistle compare` runs one clip through Whistle, Whisper and Moonshine side by side with timings.
+
+**Deploy:** prebuilt for 17 targets (macOS, Linux, Android, iOS, watchOS, Windows on ARM, RISC-V, MIPS, browser/WASI). Native desktop/Linux/Android folders hold a `cactus` runner, `libcactus.a` and `cactus.h`; Apple mobile targets ship library + header, browser/WASI their own artifacts. The whole speech C API is `cactus_load`, `cactus_transcribe`, `cactus_embed`. No environment variables — every behavior is a compiled default or an explicit flag.
 
 ```bash
-needle download macos-arm64
-needle download whistle
-./macos-arm64/needle --model whistle.cact --audio clip.wav --audio-word-timestamps
+cactus download macos-arm64
+cactus download whistle
+./macos-arm64/cactus --model whistle.cact --audio clip.wav --audio-word-timestamps
 ```
 
 ## When to reach for it (and when not)
 
 - **Reach for it**: latency-sensitive on-device voice (wearables, robots, automotive), keyword-biased command recognition, or a single-binary pipeline where speech feeds directly into tool calls.
-- **Not yet**: long-form transcription beyond 30 s per pass, English-heavy academic/telephone corpora where Whisper base still wins (TED-LIUM, AMI), or if you need the multilingual breadth of larger Whisper checkpoints — Whistle covers seven languages only.
+- **Not yet**: English-heavy academic/telephone corpora where Whisper base still wins (TED-LIUM, AMI), or if you need the multilingual breadth of larger Whisper checkpoints — Whistle covers seven languages only. Long-form is now handled: beyond 30 s the engine windows the audio, each window keeping text up to its last full sentence and the next window starting there.
 
 ## References
 
 - [Cactus Compute — Whistle: Speech to Text in 16.9 MB](https://cactuscompute.com/blog/whistle) (original source)
-- [Whistle weights on Hugging Face](https://huggingface.co/Cactus-Compute/whistle)
-- [Needle engine + platform folders (Cactus-Compute/needle3)](https://huggingface.co/Cactus-Compute/needle3)
+- [Getting the Most out of Whistle](https://cactuscompute.com/blog/whistle-best-practices) (input/windowing/language guidance)
+- [Porting Whistle](https://cactuscompute.com/blog/porting-whistle) (2026-10-19: reproducing `whistle.cact` from the public checkpoint — CQ4 for `embedding` + the six `mhc_phi` lane maps, CQ2 for everything else; public `cactus whistle build` packs all matrices at 4 bits → 29.3 MB fine-tunes; reference numbers on engine 3.3.3, Cactus 4 API)
+- [Whistle weights on Hugging Face](https://huggingface.co/Cactus-Compute/whistle) (`whistle.cact` + float32 `checkpoints/whistle.safetensors`)
+- [Engine + platform folders (Cactus-Compute/cactus)](https://huggingface.co/Cactus-Compute/cactus)
 - [cactus-compute/needle source on GitHub](https://github.com/cactus-compute/needle)
 - Comparison targets: [openai/whisper](https://github.com/openai/whisper), [moonshine-ai/moonshine](https://github.com/moonshine-ai/moonshine)
