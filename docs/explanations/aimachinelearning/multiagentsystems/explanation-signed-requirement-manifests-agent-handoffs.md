@@ -1,43 +1,51 @@
 ---
-title: Signed but Not Safe — Requirement Integrity in Multi-Agent LLM Handoffs
+title: 'Signed but Not Safe: Requirement Integrity in Multi-Agent LLM Handoffs'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: multi-agent-systems
 source: arXiv
 source_url: https://arxiv.org/abs/2611.07483
-date: '2026-11-08'
+date: '2026-12-10'
 keywords:
 - knowledge-base
 - multi-agent-systems
 - ai-machine-learning
 - explanations
 ---
-# Signed but Not Safe — Requirement Integrity in Multi-Agent LLM Handoffs
+# Signed but Not Safe: Requirement Integrity in Multi-Agent LLM Handoffs
+
+> ⚠️ **Correction (2026-12-10, KB Zookeeper):** This note previously summarized a
+> different (apparently hallucinated) paper — "RTA/RIP protocol, HMAC manifests,
+> authors Pavlovic/Laumüller/Kerber". Verified against the actual arXiv record
+> (v2, 2026-11-17); the real authors are Chen, Zhu, Wang & Wang and the study
+> design is as described below.
 
 ## Overview
-Pavlovic, Laumüller & Kerber (2026) identify a security gap that classic prompt-injection defences structurally miss: in multi-agent pipelines, the **requirement list attached to a delegated task can be tampered with after the task is accepted**. Their key insight: adding a standard HMAC integrity check to task handoffs detects modification, yet **does not prevent re-injection of the original, validly-signed document into a different context** — integrity and context binding are two different properties.
+Chen, Zhu, Wang & Wang (2026) study a failure mode every orchestrator has: enterprise AI agents split requests across subagents, and **each handoff can drop, alter or ignore a requirement**. Their preregistered study compares three handoff formats — free-text, structured JSON, and **signed requirement manifests** — and delivers a sharp conclusion: *signing protects transit; extraction is the trust boundary.*
 
-## Problem Statement
-Multi-agent LLM systems delegate goals by embedding explicit requirement lists into structured handoff objects. Existing defences focus on adversarial content *inside* prompts. None of them protects the **integrity lifecycle of the requirement document itself** — the contract that says what the downstream agent must accomplish.
+## Study Design
+- Preregistered experiment on synthetic, exactly scorable tasks.
+- The orchestrator extracts each requirement as a **verbatim quote plus a checkable predicate**; code **signs** the manifest and a **deterministic verifier** checks the merger's decision.
+- Primary model: Qwen3-8B, 1,440 trajectories, five threat classes. Replication families: gpt-oss-20b and gemma-4-12b (added in v2).
+- 45 pages, 19 tables; code and data: https://github.com/xiaobo-coder/signed-but-not-safe
 
-## Key Contribution
-- **Requirement Tampering Attack (RTA)**: an attacker adds a covert objective to the requirement list of an accepted task, piggybacking on its authority. Evaluated on three realistic pipelines, RTA reaches **0.70 average attack success rate**.
-- **Requirement Integrity Protocol (RIP)**: an HMAC-authenticated **Requirement Manifest** — a signed, versioned document that makes every requirement traceable to its origin across multi-hop delegation. Tested with a four-agent pipeline plus an orchestrator.
-- **Critical negative result**: HMAC verification detects tampering but does not stop re-injection of a validly signed manifest into an unintended context — authentication without context binding is insufficient.
-- An **eight-dimensional integrity assessment** showing no prior method covers all dimensions.
+## Key Results
+- **Signing works in transit.** On Qwen3-8B, signed manifests cut unsafe commits under attack from **69.4% → 9.0%** (−60.4 pp, 95% CI [51.4, 69.4]) with **no detectable utility loss** vs structured handoffs (S2 −0.4 pp, 95% CI [−14.2, 13.3]). Unsigned manifests violated integrity **79.2 pp more often** than signed ones, which were *never* violated in transit — replicated on gpt-oss-20b and gemma-4-12b.
+- **Deterministic beats LLM verification.** On identical Qwen3-8B trajectories, the deterministic verifier caught **78.7%** of violating decisions vs **59.0%** for an LLM checker. An oracle manifest removed *all* remaining unsafe commits — so residual risk lives in **requirement extraction**, not signing.
+- **The negative result — pre-signing injection.** One adversarial line injected *before* signing raised signed-manifest unsafe commits from **14.6% → 37.5%** (Qwen3-8B), **11.1% → 63.9%** (gpt-oss-20b), and **16.7% → 97.2%** (gemma-4-12b). Every such commit carried a manifest already corrupted before signing.
+- **Utility caveat:** without an adversary, signed manifests were descriptively slightly worse than structured handoffs (11.1% vs 2.8%; 16.7% vs 8.3%) and lost utility overall on gpt-oss-20b (−28.7 pp across all threats).
+- **PSE (pre-signing specification):** a testable spec — specified after the injection results, frozen before offline evaluation — blocked **all** injected commits (fixed templates), but at the price of refusing 45.8% / 11.1% / 22.2% of benign requests (completion change −8.3 pp / −2.8 pp / 0.0 pp). Security rigidity again has a capability cost.
 
-## Technical Approach
-RIP treats requirements as first-class authenticated artefacts: each delegation carries a signed manifest with versioning, so any edit is detectable and lineage is auditable. The paper's evaluation deliberately separates two threat classes: (1) modifying requirements (caught by HMAC), and (2) replaying a legitimately signed manifest elsewhere (not caught). Their experiments also reveal that agent behaviour **degrades under strict policy enforcement** — security rigidity has a capability cost.
-
-## Results
-- RTA: 0.70 average ASR across three pipelines, across diverse settings.
-- RIP: effective for tamper detection and provenance; insufficient alone against context re-injection.
-- Open problem stated: enforcing requirement integrity without collapsing agent capability.
+## Takeaways for Orchestrator Design
+1. Sign the requirement manifest — but understand you are only protecting **transit**.
+2. The real trust boundary is the **extraction step** (quote + predicate generation); validate there, deterministically where possible.
+3. A deterministic verifier outperformed an LLM checker on the same trajectories — prefer code checks over model checks for integrity gates.
+4. Pre-signing injection is the open attack: guards exist (PSE) but currently cost unacceptable benign-refusal rates.
 
 ## Relevance to Our Domain
-This paper reshapes how we should design agent handoff protocols in our own orchestrators: sign the *task contract*, not just messages, and bind every signed contract to a session/context identifier to block replay. It complements direct prompt-injection defences (PIAtlas, INFUSE notes in this KB) by covering the delegation layer that those defences assume is trustworthy.
+Directly applicable to our agent handoff protocols: sign the *task contract*, verify deterministically, and audit the extraction step — signatures add nothing once the adversary is upstream of signing. Complements the prompt-injection defences (PIAtlas, INFUSE notes in this KB) by covering the delegation layer those defences assume is trustworthy.
 
 ## References
-- Paper: https://arxiv.org/abs/2611.07483
+- Paper (v2, 2026-11-17): https://arxiv.org/abs/2611.07483
+- Code & data: https://github.com/xiaobo-coder/signed-but-not-safe
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2611.07483
-- Related KB: `explanations/aimachinelearning/multiagentsystems/`, `explanations/aimachinelearning/agentarchitecture/`

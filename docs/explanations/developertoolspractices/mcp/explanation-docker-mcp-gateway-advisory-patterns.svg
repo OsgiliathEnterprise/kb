@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="96.0 -4.0 1222.8 618.0" width="1223" height="618">
+<rect x="96.0" y="-4.0" width="1222.8" height="618.0" fill="#ffffff"/>
+<rect x="120.0" y="90.0" width="460.0" height="110.0" rx="8" fill="#d0ebff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="640.0" y="90.0" width="560.0" height="110.0" rx="8" fill="#f8f9fa" stroke="#868e96" stroke-width="1.5"/>
+<rect x="120.0" y="225.0" width="460.0" height="110.0" rx="8" fill="#ffe3e3" stroke="#e03131" stroke-width="1.5"/>
+<rect x="640.0" y="225.0" width="560.0" height="110.0" rx="8" fill="#f8f9fa" stroke="#868e96" stroke-width="1.5"/>
+<rect x="120.0" y="360.0" width="460.0" height="110.0" rx="8" fill="#d3f9d8" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="640.0" y="360.0" width="560.0" height="110.0" rx="8" fill="#f8f9fa" stroke="#868e96" stroke-width="1.5"/>
+<rect x="120.0" y="500.0" width="1080.0" height="90.0" rx="8" fill="#fff3bf" stroke="#f08c00" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 580.0 145.0 L 640.0 145.0"/><line x1="640.0" y1="145.0" x2="627.4" y2="138.9"/><line x1="640.0" y1="145.0" x2="627.4" y2="151.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 580.0 280.0 L 640.0 280.0"/><line x1="640.0" y1="280.0" x2="627.4" y2="273.9"/><line x1="640.0" y1="280.0" x2="627.4" y2="286.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 580.0 415.0 L 640.0 415.0"/><line x1="640.0" y1="415.0" x2="627.4" y2="408.9"/><line x1="640.0" y1="415.0" x2="627.4" y2="421.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="24" fill="#1e1e1e" text-anchor="start"><tspan x="120.0" y="39.2">Docker MCP Gateway: 10 advisories (2025-12 -&gt; 2026-10) collapse into 3 root-cause classes</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1971c2" text-anchor="start"><tspan x="140.0" y="118.0">Input validation at the sink,</tspan><tspan x="140.0" y="143.0">not at the parse boundary</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="17" fill="#1e1e1e" text-anchor="start"><tspan x="660.0" y="115.6">SSRF (CVE-2026-76093) - file:// read (CVE-2026-76095)</tspan><tspan x="660.0" y="136.8">tool-name shadowing (CVE-2026-76097)</tspan><tspan x="660.0" y="158.1">case-variant bypass (GHSA-qg99, fixed 0.44.1)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#e03131" text-anchor="start"><tspan x="140.0" y="253.0">Config trusted because</tspan><tspan x="140.0" y="278.0">it comes from config</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="17" fill="#1e1e1e" text-anchor="start"><tspan x="660.0" y="250.6">bind mount RCE (CVE-2026-76099)</tspan><tspan x="660.0" y="271.9">image signature check off by default (CVE-2026-76094)</tspan><tspan x="660.0" y="293.1">OCI label YAML injection (CVE-2026-55887)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#2f9e44" text-anchor="start"><tspan x="140.0" y="388.0">Control never installed -</tspan><tspan x="140.0" y="413.0">silently absent, not broken</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="17" fill="#1e1e1e" text-anchor="start"><tspan x="660.0" y="385.6">unauthenticated /sse + /mcp (CVE-2026-76092)</tspan><tspan x="660.0" y="406.9">DNS rebinding (CVE-2025-64443)</tspan><tspan x="660.0" y="428.1">AWS: policy checks skipped after init failure (CVE-2026-16584)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="19" fill="#1e1e1e" text-anchor="start"><tspan x="140.0" y="525.2">Version numbers, config flags and log volume are claims about INTENT, not runtime evidence.</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="19" fill="#1e1e1e" text-anchor="start"><tspan x="140.0" y="560.2">GHSA-qg99 affects &gt;= 0.43.1 - the version that fixed the July batch: fixes did not converge.</tspan></text>
+</svg>

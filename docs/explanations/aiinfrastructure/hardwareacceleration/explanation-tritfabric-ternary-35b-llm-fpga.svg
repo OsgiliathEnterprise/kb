@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="96.0 -4.0 1129.4 518.0" width="1129" height="518">
+<rect x="96.0" y="-4.0" width="1129.4" height="518.0" fill="#ffffff"/>
+<rect x="120.0" y="90.0" width="420.0" height="250.0" rx="8" fill="#d0ebff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="760.0" y="90.0" width="420.0" height="250.0" rx="8" fill="#d3f9d8" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="120.0" y="380.0" width="1060.0" height="110.0" rx="8" fill="#fff3bf" stroke="#f08c00" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 540.0 170.0 L 760.0 170.0"/><line x1="760.0" y1="170.0" x2="747.4" y2="163.9"/><line x1="760.0" y1="170.0" x2="747.4" y2="176.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 760.0 250.0 L 540.0 250.0"/><line x1="540.0" y1="250.0" x2="552.6" y2="256.1"/><line x1="540.0" y1="250.0" x2="552.6" y2="243.9"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="26" fill="#1e1e1e" text-anchor="start"><tspan x="120.0" y="40.8">TritFabric: CPU remembers, FPGA computes (35B ternary MoE, no GPU)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="22" fill="#1971c2" text-anchor="start"><tspan x="150.0" y="122.6">Host CPU (i7-5820K, 32 GB DDR4)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="150.0" y="159.4">- Full Q8 KV cache (&lt;11.8 GiB @128K)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="150.0" y="189.4">- Recurrent state + sparse-attention</tspan><tspan x="150.0" y="211.9">  indexer with exact Top-K</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="150.0" y="249.4">- Cold MoE experts</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="150.0" y="279.4">- Kernels JIT'd with Xbyak,</tspan><tspan x="150.0" y="301.9">  bit-exact vs llama.cpp (L2 err=0)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="22" fill="#2f9e44" text-anchor="start"><tspan x="790.0" y="122.6">FPGA (Arria 10 10AX115, ~$50 used)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="790.0" y="159.4">- Descriptor-driven matrix core</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="790.0" y="189.4">- Weights in its own 4.5 GiB DDR4</tspan><tspan x="790.0" y="211.9">  (hot routed experts + trunk)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="790.0" y="249.4">- Weights never cross PCIe</tspan><tspan x="790.0" y="271.9">  per token</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="790.0" y="309.4">- ~25 W (Quartus estimate)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="560.0" y="157.8">PCIe Gen3 x8</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="560.0" y="202.8">~6.9 MB activations</tspan><tspan x="560.0" y="222.8">+ partial sums / token</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="150.0" y="409.4">Measured decode (64K ctx): llama.cpp 5.0 -&gt; host-only 15.3 -&gt; host+FPGA 20.9 tok/s; 30.4 tok/s w/ lossless n-gram speculation.</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="150.0" y="449.4">Cold prefill 32K: 35.5 min -&gt; 9.05 min -&gt; 5.49 min. 1.68 GB prefix snapshot restores in 0.78 s.</tspan></text>
+</svg>

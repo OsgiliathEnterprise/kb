@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36.0 -4.0 1048.0 378.0" width="1048" height="378">
+<rect x="36.0" y="-4.0" width="1048.0" height="378.0" fill="#ffffff"/>
+<rect x="60.0" y="80.0" width="260.0" height="120.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="400.0" y="90.0" width="70.0" height="50.0" rx="8" fill="#74c0fc" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="490.0" y="90.0" width="70.0" height="50.0" rx="8" fill="#74c0fc" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="580.0" y="90.0" width="70.0" height="50.0" rx="8" fill="#74c0fc" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="670.0" y="90.0" width="70.0" height="50.0" rx="8" fill="#74c0fc" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="790.0" y="80.0" width="270.0" height="120.0" rx="8" fill="#ffe8cc" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="60.0" y="260.0" width="430.0" height="90.0" rx="8" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="530.0" y="260.0" width="530.0" height="90.0" rx="8" fill="#ebfbee" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 325.0 140.0 L 395.0 115.0"/><line x1="395.0" y1="115.0" x2="381.1" y2="113.5"/><line x1="395.0" y1="115.0" x2="385.2" y2="125.0"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 760.0 115.0 L 785.0 120.0"/><line x1="785.0" y1="120.0" x2="777.9" y2="114.6"/><line x1="785.0" y1="120.0" x2="776.4" y2="122.3"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="32.8">Distributed Shor (arXiv 2612.13694): primed fleet cuts post-key ECC key recovery to ONE windowed group op (~21s for secp256k1)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="15" fill="#1971c2" text-anchor="start"><tspan x="80.0" y="107.0">PRE-KEY phase (priming)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="80.0" y="130.4">depends only on group + generator</tspan><tspan x="80.0" y="146.7">(expensive, done in advance,</tspan><tspan x="80.0" y="162.9">primed state re-usable)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="15" fill="#1971c2" text-anchor="start"><tspan x="420.0" y="72.0">Fleet of primed machines</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#0b3d66" text-anchor="start"><tspan x="412.0" y="116.2">Q1</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#0b3d66" text-anchor="start"><tspan x="502.0" y="116.2">Q2</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#0b3d66" text-anchor="start"><tspan x="592.0" y="116.2">Q3</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#0b3d66" text-anchor="start"><tspan x="682.0" y="116.2">Q4</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="400.0" y="160.4">...at most 13 (quantum-net) / 37 (classical-net)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#495057" text-anchor="start"><tspan x="320.0" y="184.6">entangle ~m/w machines ONCE</tspan><tspan x="320.0" y="199.6">before priming; no quantum comms after</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="15" fill="#d9480f" text-anchor="start"><tspan x="810.0" y="107.0">POST-KEY phase (per target)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="810.0" y="130.4">depends on target public key</tspan><tspan x="810.0" y="146.7">~m/w windowed group ops single-machine</tspan><tspan x="810.0" y="162.9">-&gt; 1 op split across primed fleet</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#92400e" text-anchor="start"><tspan x="80.0" y="283.2">On-spend attacks (primed states reused per target)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="80.0" y="308.4">Bitcoin success ~61% -&gt; ~96%  |  Ethereum on-spend</tspan><tspan x="80.0" y="324.6">threat for the first time | recovery ~21s &lt; block times</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#2b8a3e" text-anchor="start"><tspan x="550.0" y="283.2">Two fleet recipes</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="550.0" y="308.4">Classical-only: every machine primes itself + Ekera multi-run</tspan><tspan x="550.0" y="324.6">tradeoffs (lattice post-proc limits m-scaling) | Quantum-net:</tspan></text>
+</svg>

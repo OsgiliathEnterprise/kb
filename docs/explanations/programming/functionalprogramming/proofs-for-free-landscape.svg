@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 1068.0 488.0" width="1068" height="488">
+<rect x="16.0" y="-4.0" width="1068.0" height="488.0" fill="#ffffff"/>
+<rect x="40.0" y="70.0" width="300.0" height="150.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="390.0" y="70.0" width="300.0" height="150.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="740.0" y="70.0" width="320.0" height="150.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="285.0" width="240.0" height="130.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="300.0" y="285.0" width="240.0" height="130.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="560.0" y="285.0" width="240.0" height="130.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="820.0" y="285.0" width="240.0" height="130.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 160.0 220.0 L 160.0 285.0"/><line x1="160.0" y1="285.0" x2="166.1" y2="272.4"/><line x1="160.0" y1="285.0" x2="153.9" y2="272.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 420.0 220.0 L 420.0 285.0"/><line x1="420.0" y1="285.0" x2="426.1" y2="272.4"/><line x1="420.0" y1="285.0" x2="413.9" y2="272.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 680.0 220.0 L 680.0 285.0"/><line x1="680.0" y1="285.0" x2="686.1" y2="272.4"/><line x1="680.0" y1="285.0" x2="673.9" y2="272.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 940.0 220.0 L 940.0 285.0"/><line x1="940.0" y1="285.0" x2="946.1" y2="272.4"/><line x1="940.0" y1="285.0" x2="933.9" y2="272.4"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="34.4">Three ways to prove things about programs (Czaplicki, Elm, Dec 2026)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="48.0" y="89.2">1. Testing: prove YOUR program wrong</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="48.0" y="115.6">proof-by-contradiction: search for a counter-example</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="48.0" y="133.6">Dijkstra 1970: shows presence, never absence, of bugs</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="48.0" y="151.6">Cheap to set up; strongest in unsafe languages</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="398.0" y="89.2">2. Proof assistants: prove YOUR program right</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="398.0" y="115.6">Lean / Rocq: arbitrary theorems</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="398.0" y="133.6">Proofs hard to construct; must know technique UP FRONT</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="398.0" y="151.6">Sweet spot: crypto, compression (encrypt/decrypt round-trips)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="398.0" y="169.6">Risk: true theorem != theorem you wanted</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="748.0" y="89.2">3. Language design: prove ALL programs correct</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="748.0" y="115.6">Milner ML lineage (1973) -&gt; OCaml, Haskell, Elm, Lean, Rocq</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="748.0" y="133.6">Author pays once; every user gets it free</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="748.0" y="151.6">Easiest path per the article</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="262.8">The four 'proofs for free' (landmark ML-family results):</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="48.0" y="304.2">1 Type soundness</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="48.0" y="330.6">Progress + Preservation</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="48.0" y="348.6">(Wright &amp; Cardelli technique)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="48.0" y="366.6">Linear-time inference (1976)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="48.0" y="384.6">=&gt; programs never crash on</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="48.0" y="402.6">unexpected data</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="308.0" y="304.2">2 ADTs + exhaustiveness</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="308.0" y="330.6">Hope, 1980</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="308.0" y="348.6">null -&gt; Maybe, throw -&gt; Result</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="308.0" y="366.6">=&gt; no null / uncaught exceptions</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="308.0" y="384.6">'proof for cheap': design types</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="308.0" y="402.6">to rule out invalid states</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="568.0" y="304.2">3 Immutability</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="568.0" y="330.6">no mutation =&gt; no aliasing</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="568.0" y="348.6">Heisenbugs eliminated by</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="568.0" y="366.6">construction</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="568.0" y="384.6">Purely Functional Data</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="568.0" y="402.6">Structures (Okasaki 1996)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="828.0" y="304.2">4 Managed effects</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="828.0" y="330.6">side effects as Cmd/Task DATA</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="828.0" y="348.6">(Launchbury 1993)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="828.0" y="366.6">=&gt; auditable: no Cmd/Task in API</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="828.0" y="384.6">= no side effects; packages must</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="828.0" y="402.6">be 100% Elm (no JS)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="449.6">HN critique: 'correct' here = SAFETY (no bad thing X), not correctness (right answer). modBy 0 still throws. Dependent types (Lean/Rocq) close the gap via Curry-Howard.</tspan></text>
+</svg>
