@@ -1,19 +1,21 @@
 ---
-title: Small Open-Weight Decision Models for Vulnerability Discovery at Scale — 187
-  Confirmed Findings Campaign
+title: 'Look Here, Then Decide: Small Decision Models in a Harness Find Memory-Safety
+  Vulnerabilities at Scale on Commodity GPUs'
 diataxis: Explanation
 domain: security-privacy
 topic: detection
 source: arXiv
 source_url: https://arxiv.org/abs/2611.16565
-date: '2026-11-13'
+date: '2026-12-10'
 keywords:
 - knowledge-base
 - detection
 - security-privacy
 - explanations
 ---
-# Small Decision Models for Vulnerability Discovery at Scale
+# Look Here, Then Decide — Small Decision Models for Vulnerability Discovery at Scale
+
+*(De Wachter, Volkov, Gkogkou & Huysman, arXiv:2611.16565, 12 Nov 2026 — title/authors verified by KB Zookeeper 2026-12-10.)*
 
 ## Overview
 This paper reports a large-scale, end-to-end vulnerability-discovery campaign over open-source C/C++ driven by a **4B-parameter open-weight decision model** — a model that answers a typed question in one forward pass, returning scores for permitted answers rather than text — with **no frontier model anywhere in the loop**. The finding is nuanced: the small model is weak as a binary classifier but genuinely useful as a *ranker*, and the surrounding deterministic harness (incomplete-fix miners, shape localizers) does most of the work of deciding where to look.

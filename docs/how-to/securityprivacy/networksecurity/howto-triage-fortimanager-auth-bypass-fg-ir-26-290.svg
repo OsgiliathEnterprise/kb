@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 16.0 648.0 398.0" width="648" height="398">
+<rect x="16.0" y="16.0" width="648.0" height="398.0" fill="#ffffff"/>
+<rect x="40.0" y="40.0" width="240.0" height="70.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="180.0" width="240.0" height="70.0" rx="8" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="380.0" y="180.0" width="260.0" height="70.0" rx="8" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="210.0" y="320.0" width="300.0" height="70.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 160.0 110.0 L 160.0 180.0"/><line x1="160.0" y1="180.0" x2="166.1" y2="167.4"/><line x1="160.0" y1="180.0" x2="153.9" y2="167.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 280.0 215.0 L 380.0 215.0"/><line x1="380.0" y1="215.0" x2="367.4" y2="208.9"/><line x1="380.0" y1="215.0" x2="367.4" y2="221.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 160.0 250.0 L 300.0 320.0"/><line x1="300.0" y1="320.0" x2="291.5" y2="308.9"/><line x1="300.0" y1="320.0" x2="286.0" y2="319.9"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 510.0 250.0 L 450.0 320.0"/><line x1="450.0" y1="320.0" x2="462.8" y2="314.4"/><line x1="450.0" y1="320.0" x2="453.5" y2="306.5"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="160.0" y="77.8">FortiManager / FortiAnalyzer</tspan><tspan x="160.0" y="97.8">8.0.1-8.0.2 or 7.6.8?</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="160.0" y="207.8">Check IOCs:</tspan><tspan x="160.0" y="227.8">/tmp/a_auth_keys.bak</tspan><tspan x="160.0" y="247.8">(diagnose system filesystem list tmp)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="510.0" y="217.8">Check admin access logs</tspan><tspan x="510.0" y="237.8">for IOC IPs</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="360.0" y="347.8">Upgrade: 8.0.3+ / 7.6.9+</tspan><tspan x="360.0" y="367.8">Apply local-in-policy</tspan><tspan x="360.0" y="387.8">whitelist if not patchable</tspan></text>
+</svg>

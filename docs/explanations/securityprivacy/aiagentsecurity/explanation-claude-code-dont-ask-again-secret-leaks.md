@@ -6,7 +6,7 @@ domain: security-privacy
 topic: ai-agent-security
 source: HackerNews
 source_url: https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again
-date: 2026-11-08
+date: 2026-12-10
 keywords:
 - knowledge-base
 - ai-agent-security
@@ -66,6 +66,25 @@ Search your GitHub org for `.claude/settings.local.json` and `.claude/settings.j
 4. **Keep secrets off the command line**: reference `$VAR` from a secrets manager so the saved rule holds the name, not the value. Caveat from independent testing (Claude Code 2.1.319): rules containing unresolvable variables may keep prompting ("A variable in this command can't be checked before it runs") — pushing users back to inline values. Better: let the tool find its own credential (`~/.pgpass` with `chmod 0600` for psql; SSH keys instead of `sshpass -p`; a fixed-purpose wrapper script approved as `Bash(./scripts/db-query.sh *)` — with no free-form input and a least-privilege login).
 5. **Approve patterns, not exact commands** — e.g. `Bash(npm run:*)`. Note the flip side: Bash rules match command *text*, so a wildcard grant (`curl *`, `mysql *`) authorizes far more than the one command on screen.
 
+## Prevention: four layers in front of the agent (added Dec 2026)
+
+Ignore files alone are not enough — an agent that can read the file can paste its contents into a prompt, a log, or a commit suggestion. Stack four independent layers so no single miss is the incident (astralgeek, dev.to, Dec 9 2026):
+
+1. **Ignore**: put `.env*`, `*.pem`, `*.key` in `.claudeignore` / `.cursorignore`. Weakest layer — ignore semantics differ across tools and can be overridden by explicit requests.
+2. **Hard read-denial** in the agent's permission config — the file becomes unreadable even if the model is asked to open it directly:
+   ```json
+   {
+     "permissions": {
+       "deny": ["Read(./.env)", "Read(./.env.*)", "Read(./**/*.pem)", "Read(./**/*.key)"]
+     }
+   }
+   ```
+   This is the layer the Apiiro incident implicitly argues for: a deny rule is enforced by the *harness*, not by the model's judgment, so secrets can never enter command text — hence never enter a saved allowlist rule.
+3. **Pre-commit scan**: a small script grepping key prefixes (`sk-`, `ghp_`, `AKIA`) and private-key headers (`-----BEGIN ... PRIVATE KEY`) before every commit catches most accidents; combine with the gitleaks/trufflehog sweeps above for history.
+4. **Template separation**: commit only a values-empty `.env.example`, and instruct (CLAUDE.md: "edit example files only") so the agent is never pointed at the live file.
+
+Layer 2 + 4 stop secrets *entering* the agent's context; layer 3 stops them *leaving* via git. This matches the vault-wide pattern: enforce in the harness/code, not in the prompt.
+
 ## Related in this vault
 
 - [[The Miasma Worm: How AI Coding Agents Became a Supply Chain Attack Surface]] — agents as the execution vector for secret theft
@@ -81,3 +100,4 @@ Search your GitHub org for `.claude/settings.local.json` and `.claude/settings.j
 - **Claude Code settings precedence docs (global git excludes mechanism)**: https://code.claude.com/docs/en/settings
 - **Independent reproduction + detection/mitigation commands (Claude Code 2.1.319)**: https://max.nardit.com/articles/claude-code-settings-local-json-secrets
 - **Claude Code GitHub issues reporting this since Aug 2025**: https://github.com/anthropics/claude-code/issues/5544
+- **Four-layer .env protection for AI coding tools (astralgeek, dev.to, Dec 9 2026)**: https://dev.to/astralgeek/ai-koding-dogue-env-ga-seoggiji-anhge-magneun-4dangye-16pc
