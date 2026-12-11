@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 1368.0 528.0" width="1368" height="528">
+<rect x="16.0" y="-4.0" width="1368.0" height="528.0" fill="#ffffff"/>
+<rect x="60.0" y="100.0" width="360.0" height="90.0" rx="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="540.0" y="100.0" width="360.0" height="90.0" rx="8" fill="#d0ebff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="1020.0" y="100.0" width="340.0" height="90.0" rx="8" fill="#ffc9c9" stroke="#e03131" stroke-width="1.5"/>
+<rect x="1020.0" y="260.0" width="340.0" height="90.0" rx="8" fill="#ffc9c9" stroke="#e03131" stroke-width="1.5"/>
+<rect x="540.0" y="260.0" width="360.0" height="90.0" rx="8" fill="#ffe8cc" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="60.0" y="260.0" width="360.0" height="90.0" rx="8" fill="#ffe8cc" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="60.0" y="420.0" width="840.0" height="80.0" rx="8" fill="#b2f2bb" stroke="#2f9e44" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 420.0 145.0 L 540.0 145.0"/><line x1="540.0" y1="145.0" x2="527.4" y2="138.9"/><line x1="540.0" y1="145.0" x2="527.4" y2="151.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 900.0 145.0 L 1020.0 145.0"/><line x1="1020.0" y1="145.0" x2="1007.4" y2="138.9"/><line x1="1020.0" y1="145.0" x2="1007.4" y2="151.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 1190.0 190.0 L 1190.0 260.0"/><line x1="1190.0" y1="260.0" x2="1196.1" y2="247.4"/><line x1="1190.0" y1="260.0" x2="1183.9" y2="247.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 1020.0 305.0 L 900.0 305.0"/><line x1="900.0" y1="305.0" x2="912.6" y2="311.1"/><line x1="900.0" y1="305.0" x2="912.6" y2="298.9"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 540.0 305.0 L 420.0 305.0"/><line x1="420.0" y1="305.0" x2="432.6" y2="311.1"/><line x1="420.0" y1="305.0" x2="432.6" y2="298.9"/></g>
+<g stroke="#2f9e44" stroke-width="1.5" fill="none"><path d="M 480.0 350.0 L 480.0 420.0"/><line x1="480.0" y1="420.0" x2="486.1" y2="407.4"/><line x1="480.0" y1="420.0" x2="473.9" y2="407.4"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="22" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="37.6">NemesIIS CVE-2026-142748: pre-auth RCE via ASP.NET dynamic compilation</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="240.0" y="138.7">Unauthenticated attacker</tspan><tspan x="240.0" y="156.2">HTTP GET: path &gt;259 chars, encoded quotes /</tspan><tspan x="240.0" y="173.7">line separators / Unicode, cookieless session token</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="720.0" y="138.7">IIS native request pipeline</tspan><tspan x="720.0" y="156.2">(fault is in the platform, not the hosted app;</tspan><tspan x="720.0" y="173.7">default site on stock IIS + ASP.NET is vulnerable)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="1190.0" y="138.7">ASP.NET dynamic compilation</tspan><tspan x="1190.0" y="156.2">injected code breaks out of compiler directives</tspan><tspan x="1190.0" y="173.7">in generated source (CWE-94)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="1190.0" y="298.7">RCE as the web app / IIS worker process</tspan><tspan x="1190.0" y="316.2">affects Exchange (unauth), SharePoint (auth'd),</tspan><tspan x="1190.0" y="333.7">RD Web Access, WSUS</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="720.0" y="298.7">Persistence: steal ASP.NET machine keys</tspan><tspan x="720.0" y="316.2">(works even after patching) + webshells in</tspan><tspan x="720.0" y="333.7">system_web / Config</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="240.0" y="298.7">Payloads: Mallox ransomware (.rox),</tspan><tspan x="240.0" y="316.2">Cobalt Strike, miners, cloud secret theft</tspan><tspan x="240.0" y="333.7">(AWS / GCP / Azure)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="480.0" y="453.7">Fix: Dec 8 2026 .NET Framework update + restart,</tspan><tspan x="480.0" y="471.2">then ROTATE machine keys; Azure WAF rules = temporary</tspan><tspan x="480.0" y="488.7">mitigation only; ASP.NET Core / .NET 5+ unaffected</tspan></text>
+</svg>

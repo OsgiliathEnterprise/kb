@@ -6,7 +6,7 @@ domain: developer-tools-practices
 topic: nix-determinism
 source: HackerNews
 source_url: https://fzakaria.com/2026/10/07/nix-wrote-half-of-my-debugger
-date: 2026-10-11
+date: 2026-12-11
 keywords:
 - knowledge-base
 - nix-determinism
@@ -119,8 +119,23 @@ $ nix run github:fzakaria/rewindvm -- check github:fzakaria/rewindvm#bank
 
 ![Nix derivation closure → deterministic VM → schedule perturbation → race localization](nix-rewind-deterministic-debugging.svg)
 
+## Project status (verified 2026-12-11)
+
+- `fzakaria/rewindvm` is under heavy active development: latest release **v0.19.0
+  (Dec 1, 2026)**, 1,100+ commits, MIT, mostly Rust, with a KVM-based guest and a
+  gpui front end; site: rewindvm.dev. Tagline: "Deterministic Linux VMs you can
+  scrub, rewind and fork. Find and replay flaky builds and tests."
+- The schedule-perturbation idea got two follow-up posts worth reading after this
+  one: "Dafuq is a deterministic VM?" (Oct 24, 2026) and "Why does shuffling the
+  schedule find so many bugs?" (Nov 3, 2026), plus "Rewinding by fast-forwarding"
+  (Nov 5, 2026).
+- Source availability note: the article URL below intermittently returns GitHub
+  Pages 404s (observed 2026-12-11); the link is still listed on the fzakaria.com
+  index, so this is a deploy/cache hiccup, not a removed post.
+
 ## References
 
 - [Nix wrote half of my debugger — Farid Zakaria](https://fzakaria.com/2026/10/07/nix-wrote-half-of-my-debugger)
 - [Rewind VM — the preceding post on the deterministic VM itself](https://fzakaria.com/2026/10/03/rewind-vm-a-flaky-build-you-only-catch-once)
 - [debuginfod — fetching debug info and sources by build ID](https://fedoraproject.org/wiki/Debuginfod)
+- [fzakaria/rewindvm on GitHub](https://github.com/fzakaria/rewindvm) · [rewindvm.dev](https://rewindvm.dev/)

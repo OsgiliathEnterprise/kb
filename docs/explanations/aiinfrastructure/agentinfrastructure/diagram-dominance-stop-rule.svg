@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 1308.0 598.0" width="1308" height="598">
+<rect x="16.0" y="-4.0" width="1308.0" height="598.0" fill="#ffffff"/>
+<rect x="60.0" y="100.0" width="260.0" height="70.0" rx="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="380.0" y="100.0" width="200.0" height="70.0" rx="8" fill="#d0ebff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="640.0" y="100.0" width="320.0" height="70.0" rx="8" fill="#d0ebff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="640.0" y="230.0" width="320.0" height="70.0" rx="8" fill="#ffe8cc" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="640.0" y="360.0" width="320.0" height="70.0" rx="8" fill="#b2f2bb" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="1020.0" y="230.0" width="280.0" height="90.0" rx="8" fill="#ffc9c9" stroke="#e03131" stroke-width="1.5"/>
+<rect x="60.0" y="360.0" width="460.0" height="80.0" rx="8" fill="#e5dbff" stroke="#5f3dc4" stroke-width="1.5"/>
+<rect x="60.0" y="500.0" width="900.0" height="70.0" rx="8" fill="#e5dbff" stroke="#5f3dc4" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 320.0 135.0 L 380.0 135.0"/><line x1="380.0" y1="135.0" x2="367.4" y2="128.9"/><line x1="380.0" y1="135.0" x2="367.4" y2="141.1"/></g>
+<g stroke="#2f9e44" stroke-width="1.5" fill="none"><path d="M 580.0 135.0 L 640.0 135.0"/><line x1="640.0" y1="135.0" x2="627.4" y2="128.9"/><line x1="640.0" y1="135.0" x2="627.4" y2="141.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 800.0 170.0 L 800.0 230.0"/><line x1="800.0" y1="230.0" x2="806.1" y2="217.4"/><line x1="800.0" y1="230.0" x2="793.9" y2="217.4"/></g>
+<g stroke="#2f9e44" stroke-width="1.5" fill="none"><path d="M 800.0 300.0 L 800.0 360.0"/><line x1="800.0" y1="360.0" x2="806.1" y2="347.4"/><line x1="800.0" y1="360.0" x2="793.9" y2="347.4"/></g>
+<g stroke="#e03131" stroke-width="1.5" fill="none"><path d="M 960.0 265.0 L 1020.0 265.0"/><line x1="1020.0" y1="265.0" x2="1007.4" y2="258.9"/><line x1="1020.0" y1="265.0" x2="1007.4" y2="271.1"/></g>
+<g stroke="#5f3dc4" stroke-width="1.5" fill="none"><path d="M 640.0 400.0 L 520.0 400.0"/><line x1="520.0" y1="400.0" x2="532.6" y2="406.1"/><line x1="520.0" y1="400.0" x2="532.6" y2="393.9"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="22" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="37.6">Dominance Stop Rule: return the incumbent answer before over-searching degrades it</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="190.0" y="146.2">Agent makes a tool call</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="480.0" y="137.4">Candidate answer</tspan><tspan x="480.0" y="154.9">changed?</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="800.0" y="137.4">Snapshot its confidence score</tspan><tspan x="800.0" y="154.9">(logprobs / judge call / state probe)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="800.0" y="267.4">Dominance test:</tspan><tspan x="800.0" y="284.9">score &gt; incumbent + margin?</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="800.0" y="397.4">New incumbent,</tspan><tspan x="800.0" y="414.9">reset stale counter</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="1160.0" y="268.7">stale += 1;</tspan><tspan x="1160.0" y="286.2">if stale &gt;= patience:</tspan><tspan x="1160.0" y="303.7">RETURN incumbent and stop</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="290.0" y="402.4">Keep the ledger: every snapshot next to the call</tspan><tspan x="290.0" y="419.9">that produced it -&gt; cost per correct answer</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="510.0" y="537.5">Reality: confidence in the gold answer peaks mid-path then</tspan><tspan x="510.0" y="555.0">falls while the agent keeps searching (ParetoPush, arXiv 2612.14034)</tspan></text>
+</svg>

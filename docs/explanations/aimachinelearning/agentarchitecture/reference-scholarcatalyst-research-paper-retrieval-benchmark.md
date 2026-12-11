@@ -5,7 +5,7 @@ domain: ai-machine-learning
 topic: agent-architecture
 source: arXiv
 source_url: https://arxiv.org/abs/2610.02202
-date: 2026-10-10
+date: 2026-12-11
 keywords:
 - knowledge-base
 - agent-architecture
@@ -45,6 +45,7 @@ The pipeline scales author annotation automatically, then constructs a retrieval
 - **Retriever comparison**: general-purpose dense retrievers perform best, yet place only ~39% of author-identified inspiration papers in the top 20 for CoreQ; scientific-document retrievers (SPECTER2, OpenScholar) trail by ≥16 points on CoreQ and ≥27 on SubQ at Recall@20.
 - **Data pipeline**: needs only a source paper's arXiv ID to produce author-reviewable draft data (arXiv API metadata + full-text parse → one-hop citation graph), so the benchmark can be refreshed with newly published papers as older instances leak into newer models' training data — keeping it ahead of model knowledge cutoffs.
 - **Code & project page**: [github.com/stanford-iris-lab/ScholarCatalyst](https://github.com/stanford-iris-lab/ScholarCatalyst) · [ohmyksh.github.io/project/ScholarCatalyst/](https://ohmyksh.github.io/project/ScholarCatalyst/)
+- **Re-verified 2026-12-11**: repo and all headline numbers above confirmed against the live arXiv HTML (2610.02202) and GitHub; benchmark content unchanged, still current.
 
 ## Relevance to Our Domain
 

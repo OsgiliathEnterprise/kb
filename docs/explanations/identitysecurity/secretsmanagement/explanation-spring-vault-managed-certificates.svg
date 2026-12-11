@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36.0 -4.0 1088.0 468.0" width="1088" height="468">
+<rect x="36.0" y="-4.0" width="1088.0" height="468.0" fill="#ffffff"/>
+<rect x="60.0" y="110.0" width="240.0" height="120.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="420.0" y="110.0" width="240.0" height="120.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="780.0" y="110.0" width="260.0" height="120.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="420.0" y="340.0" width="240.0" height="100.0" rx="8" fill="#e5dbff" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 305.0 170.0 L 415.0 170.0"/><line x1="415.0" y1="170.0" x2="402.4" y2="163.9"/><line x1="415.0" y1="170.0" x2="402.4" y2="176.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 665.0 170.0 L 775.0 170.0"/><line x1="775.0" y1="170.0" x2="762.4" y2="163.9"/><line x1="775.0" y1="170.0" x2="762.4" y2="176.1"/></g>
+<g stroke="#6741d9" stroke-width="1.5" fill="none"><path d="M 540.0 235.0 L 540.0 335.0"/><line x1="540.0" y1="335.0" x2="546.1" y2="322.4"/><line x1="540.0" y1="335.0" x2="533.9" y2="322.4"/></g>
+<g stroke="#6741d9" stroke-width="1.5" fill="none"><path d="M 665.0 390.0 L 915.0 270.0"/><line x1="915.0" y1="270.0" x2="901.0" y2="269.9"/><line x1="915.0" y1="270.0" x2="906.3" y2="281.0"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="24" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="39.2">Managed certificate lifecycle with Spring Vault (no PEM, no keytool)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="15" fill="#1e1e1e" text-anchor="start"><tspan x="75.0" y="142.0">Application startup</tspan><tspan x="75.0" y="160.8">@Bean ManagedCertificate</tspan><tspan x="75.0" y="179.5">.issue(name, role, req)</tspan><tspan x="75.0" y="198.2">or @Bean .trust(...)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="15" fill="#1e1e1e" text-anchor="start"><tspan x="435.0" y="142.0">Vault PKI engine</tspan><tspan x="435.0" y="160.8">issues certificate</tspan><tspan x="435.0" y="179.5">for role + common-name</tspan><tspan x="435.0" y="198.2">(trust anchor / leaf)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="15" fill="#1e1e1e" text-anchor="start"><tspan x="795.0" y="142.0">CertificateContainer</tspan><tspan x="795.0" y="160.8">-&gt; KeyStore / TrustStore</tspan><tspan x="795.0" y="179.5">-&gt; SslBundleRegistry</tspan><tspan x="795.0" y="198.2">(Spring Boot SslBundle)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="15" fill="#1e1e1e" text-anchor="start"><tspan x="435.0" y="367.0">Rotation scheduler</tspan><tspan x="435.0" y="385.8">expiry-threshold fires</tspan><tspan x="435.0" y="404.5">BEFORE expiry -&gt; reissue</tspan><tspan x="435.0" y="423.2">-&gt; swap live KeyStore</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#495057" text-anchor="start"><tspan x="60.0" y="351.2">mTLS: same bundle + CA role flags</tspan><tspan x="60.0" y="368.7">(server_flag / client_flag);</tspan><tspan x="60.0" y="386.2">server.ssl.client-auth: need</tspan></text>
+</svg>
