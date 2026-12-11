@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 1209.5 428.0" width="1209" height="428">
+<rect x="16.0" y="-4.0" width="1209.5" height="428.0" fill="#ffffff"/>
+<rect x="240.0" y="90.0" width="771.7" height="34.0" rx="8" fill="#ffc9c9" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="240.0" y="150.0" width="341.0" height="34.0" rx="8" fill="#b2f2bb" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="240.0" y="210.0" width="330.9" height="34.0" rx="8" fill="#b2f2bb" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="240.0" y="270.0" width="277.6" height="34.0" rx="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="1.5"/>
+<g stroke="#868e96" stroke-width="1.5" fill="none"><path d="M 240.0 324.0 L 1011.7 324.0"/><line x1="1011.7" y1="324.0" x2="999.1" y2="317.9"/><line x1="1011.7" y1="324.0" x2="999.1" y2="330.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="24" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="39.2">Raw tokens per task (same M4 checkpoint, 8 harnesses, 230 tasks)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="110.8">Claude Code</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="1016.7" y="110.8">48.23M tok  |  58.18%</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="170.8">Codex</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="586.0" y="170.8">21.31M tok  |  56.9%</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="230.8">MiniMax Code</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="575.9" y="230.8">20.68M tok  |  57.59%</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="290.8">pi (OSS)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="522.6" y="290.8">17.35M tok  |  54.19%</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="352.8">Score spread: ~4 pp.   Token spread: ~2.8x  -&gt;  the HARNESS drives the bill, not the model.</tspan><tspan x="40.0" y="372.8">Savings levers: on-demand BM25 tool search (&gt;64 MCP tools) | programmatic tool calls (QuickJS WASM)</tspan><tspan x="40.0" y="392.8">one-line-per-element page snapshots | action batching (browser 15.9M -&gt; 1.43M tok, 132 -&gt; 26 requests)</tspan></text>
+</svg>

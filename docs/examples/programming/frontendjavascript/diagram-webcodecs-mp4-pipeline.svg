@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 1912.7 488.0" width="1913" height="488">
+<rect x="16.0" y="-4.0" width="1912.7" height="488.0" fill="#ffffff"/>
+<rect x="40.0" y="90.0" width="170.0" height="90.0" rx="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="240.0" y="90.0" width="170.0" height="90.0" rx="8" fill="#d0ebff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="440.0" y="90.0" width="170.0" height="90.0" rx="8" fill="#b2f2bb" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="640.0" y="90.0" width="170.0" height="90.0" rx="8" fill="#ffe8cc" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="840.0" y="90.0" width="170.0" height="90.0" rx="8" fill="#fff3bf" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="240.0" y="260.0" width="330.0" height="80.0" rx="8" fill="#e5dbff" stroke="#7048e8" stroke-width="1.5"/>
+<rect x="620.0" y="260.0" width="320.0" height="90.0" rx="8" fill="#ffe3e3" stroke="#e03131" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 210.0 135.0 L 240.0 135.0"/><line x1="240.0" y1="135.0" x2="230.6" y2="130.4"/><line x1="240.0" y1="135.0" x2="230.6" y2="139.6"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 410.0 135.0 L 440.0 135.0"/><line x1="440.0" y1="135.0" x2="430.6" y2="130.4"/><line x1="440.0" y1="135.0" x2="430.6" y2="139.6"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 610.0 135.0 L 640.0 135.0"/><line x1="640.0" y1="135.0" x2="630.6" y2="130.4"/><line x1="640.0" y1="135.0" x2="630.6" y2="139.6"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 810.0 135.0 L 840.0 135.0"/><line x1="840.0" y1="135.0" x2="830.6" y2="130.4"/><line x1="840.0" y1="135.0" x2="830.6" y2="139.6"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 405.0 240.0 L 405.0 220.0"/><line x1="405.0" y1="220.0" x2="401.5" y2="227.2"/><line x1="405.0" y1="220.0" x2="408.5" y2="227.2"/></g>
+<g stroke="#e03131" stroke-width="1.5" fill="none"><path d="M 700.0 200.0 L 830.0 240.0"/><line x1="830.0" y1="240.0" x2="819.8" y2="230.4"/><line x1="830.0" y1="240.0" x2="816.2" y2="242.2"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="24" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="39.2">Client-side MP4: canvas scene -&gt; WebCodecs -&gt; muxer (no server, no DB)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="50.0" y="110.4">scene.draw(t)</tspan><tspan x="50.0" y="126.7">canvas 2D scene</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="250.0" y="110.4">new VideoFrame(canvas,</tspan><tspan x="250.0" y="126.7"> timestamp=i*1e6/FPS)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="450.0" y="110.4">VideoEncoder.encode(</tspan><tspan x="450.0" y="126.7"> keyFrame=i%60==0)</tspan><tspan x="450.0" y="142.9">backpressure: queue&gt;6 -&gt; wait</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="650.0" y="110.4">mp4-muxer</tspan><tspan x="650.0" y="126.7">fastStart:'in-memory'</tspan><tspan x="650.0" y="142.9">(index at front)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="850.0" y="110.4">MP4 file</tspan><tspan x="850.0" y="126.7">(H.264 + raw AAC)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="252.0" y="280.4">Audio: no encoding! existing AAC tracks:</tspan><tspan x="252.0" y="296.6">strip 7-9 byte ADTS header per frame,</tspan><tspan x="252.0" y="312.9">hand raw AAC frames to the muxer</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="632.0" y="278.4">Fallback (no VideoEncoder / slow phone):</tspan><tspan x="632.0" y="294.6">Durable Object spawns internet-isolated</tspan><tspan x="632.0" y="310.9">Cloudflare container: same scene code +</tspan><tspan x="632.0" y="327.1">ffmpeg (~110s CPU ~$0.005), 2nd DO = daily counter -&gt; 429</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="411.2">H.264 profile probe: try 5 configs in order, first accepted by</tspan><tspan x="40.0" y="428.7">VideoEncoder.isConfigSupported wins (phone profile support varies).</tspan></text>
+</svg>

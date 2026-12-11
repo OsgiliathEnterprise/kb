@@ -5,7 +5,7 @@ domain: AI-LLM
 topic: LLM-Infrastructure
 source: DEV.to Tech News
 source_url: https://dev.to/m_t_ramkrushna/count-tokens-before-you-call-the-llm-tiktoken-encodings-token-budgets-and-chunking-with-real-d7e
-date: 2026-11-19
+date: 2026-12-10
 keywords:
 - knowledge-base
 - LLM-Infrastructure
@@ -90,6 +90,20 @@ fits = chat_tokens(messages, enc) + MAX_OUTPUT <= CONTEXT      # pre-flight chec
 cost = est_tokens / 1e6 * price_per_mtok                        # cost estimate
 ```
 
+## Learning BPE internals
+
+`tiktoken` ships an educational submodule for experimenting with BPE from scratch — useful when reasoning about why chunk boundaries land where they do:
+
+```python
+from tiktoken._educational import *
+
+enc = train_simple_encoding()                      # train a tiny BPE tokenizer
+enc = SimpleBytePairEncoding.from_tiktoken("cl100k_base")
+enc.encode("hello world aaaaaaaaaaaa")             # inspect merge steps
+```
+
+Performance note: the Rust core is measured **3–6x faster** than `GPT2TokenizerFast` (tokenizers/transformers) on 1 GB of text — at scale, tokenizer choice alone changes pipeline latency. BPE compresses to ~4 bytes/token on average, which is exactly why the "4 chars/token" guess fails on non-English/code (see measured 2.5–6.0 above).
+
 ## Pitfalls checklist
 
 - [ ] Encoding chosen matches the target model family (`o200k_base` vs `cl100k_base` counts differ on the same text).
@@ -103,4 +117,5 @@ cost = est_tokens / 1e6 * price_per_mtok                        # cost estimate
 
 - [Count tokens before you call the LLM: tiktoken encodings, token budgets and chunking (DEV.to)](https://dev.to/m_t_ramkrushna/count-tokens-before-you-call-the-llm-tiktoken-encodings-token-budgets-and-chunking-with-real-d7e)
 - [tiktoken on GitHub](https://github.com/openai/tiktoken)
+- [tiktoken on PyPI](https://pypi.org/project/tiktoken/) — 0.14.0 is the latest release (2026-08-17); Python ≥3.9
 - [OpenAI Cookbook: How to count tokens with tiktoken](https://cookbook.openai.com/examples/how_to_count_tokens_with_tiktoken)

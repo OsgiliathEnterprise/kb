@@ -5,7 +5,7 @@ domain: ai-machine-learning
 topic: training-optimization
 source: DEV.to Tech News
 source_url: https://dev.to/aheadmintofficial/my-loss-curve-wouldnt-go-down-a-debugging-checklist-for-learning-rate-momentum-and-adam-1jib
-date: 2026-12-09
+date: 2026-12-10
 keywords:
 - knowledge-base
 - training-optimization
@@ -61,6 +61,19 @@ Typical result: tiny-LR SGD barely moves; momentum at the same LR is noticeably 
 - **Momentum** keeps a velocity: consistent directions accumulate speed, noisy back-and-forth directions cancel.
 - **Adam** tracks per-parameter averages of the gradient *and* the squared gradient, so every weight gets an effective per-parameter step size — forgiving by default; well-tuned SGD+momentum still tends to generalize better.
 
+## When the curve goes NaN: gradient clipping
+
+If the zig-zag escalates to `inf`/`nan`, gradients are exploding between steps — clip them right after `backward()` and before `step()`:
+
+```python
+loss.backward()
+torch.nn.utils.clip_grad_norm_(model.parameters(), max_norm=1.0)  # rescales the
+                                                                    # whole grad vector if ‖g‖ > max_norm
+opt.step()
+```
+
+`clip_grad_norm_` preserves gradient *direction* (scales to `max_norm` only when the norm exceeds it); `clip_grad_value_` clamps each element instead and distorts direction — prefer norm-clipping. `max_norm=1.0` is the common default; RNN/transformer training often uses 0.5–5. Clipping masks symptoms though: persistent clipping usually means LR is still too high or the loss scale/init is off — fix the cause first.
+
 ## The checklist (ordered — do not skip ahead)
 
 1. **Confirm loss can go down at all: overfit a batch of 10 examples to ~0.** If it can't, the bug is plumbing, not hyperparameters.
@@ -78,3 +91,4 @@ Typical result: tiny-LR SGD barely moves; momentum at the same LR is noticeably 
 
 - **DEV.to — My Loss Curve Wouldn't Go Down: A Debugging Checklist for Learning Rate, Momentum and Adam** (aheadmint, 2026-12-09): [https://dev.to/aheadmintofficial/my-loss-curve-wouldnt-go-down-a-debugging-checklist-for-learning-rate-momentum-and-adam-1jib](https://dev.to/aheadmintofficial/my-loss-curve-wouldnt-go-down-a-debugging-checklist-for-learning-rate-momentum-and-adam-1jib)
 - Related in this KB: `tutorial-tipsweep-learning-rate-transfer.md`, `explanation-muon-complexity-separation-sgd.md`, `explanation-halfbit-optimizer-state-fault-tolerance.md`
+- [Gradient clipping in PyTorch (GeeksforGeeks)](https://www.geeksforgeeks.org/deep-learning/gradient-clipping-in-pytorch-methods-implementation-and-best-practices/) — clip_grad_norm_ vs clip_grad_value_, best practices

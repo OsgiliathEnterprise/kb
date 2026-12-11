@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 1168.0 528.0" width="1168" height="528">
+<rect x="16.0" y="-4.0" width="1168.0" height="528.0" fill="#ffffff"/>
+<rect x="60.0" y="100.0" width="320.0" height="90.0" rx="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="60.0" y="260.0" width="320.0" height="90.0" rx="8" fill="#d0ebff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="440.0" y="260.0" width="320.0" height="90.0" rx="8" fill="#ffe8cc" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="820.0" y="260.0" width="340.0" height="90.0" rx="8" fill="#ffc9c9" stroke="#e03131" stroke-width="1.5"/>
+<rect x="440.0" y="100.0" width="320.0" height="90.0" rx="8" fill="#ffe8cc" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="820.0" y="100.0" width="340.0" height="90.0" rx="8" fill="#ffc9c9" stroke="#e03131" stroke-width="1.5"/>
+<rect x="60.0" y="420.0" width="1100.0" height="80.0" rx="8" fill="#e5dbff" stroke="#5f3dc4" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 220.0 190.0 L 220.0 260.0"/><line x1="220.0" y1="260.0" x2="226.1" y2="247.4"/><line x1="220.0" y1="260.0" x2="213.9" y2="247.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 380.0 305.0 L 440.0 305.0"/><line x1="440.0" y1="305.0" x2="427.4" y2="298.9"/><line x1="440.0" y1="305.0" x2="427.4" y2="311.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 760.0 305.0 L 820.0 305.0"/><line x1="820.0" y1="305.0" x2="807.4" y2="298.9"/><line x1="820.0" y1="305.0" x2="807.4" y2="311.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 600.0 190.0 L 600.0 260.0"/><line x1="600.0" y1="260.0" x2="606.1" y2="247.4"/><line x1="600.0" y1="260.0" x2="593.9" y2="247.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 760.0 145.0 L 820.0 145.0"/><line x1="820.0" y1="145.0" x2="807.4" y2="138.9"/><line x1="820.0" y1="145.0" x2="807.4" y2="151.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="22" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="37.6">God Mode at the Border: API compromise path into national immigration systems</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="220.0" y="138.7">OSINT discovery</tspan><tspan x="220.0" y="156.2">Bing search: 'backoffice admin login'</tspan><tspan x="220.0" y="173.7">subdomain enum + port scans</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="220.0" y="298.7">Consumer passport portal</tspan><tspan x="220.0" y="316.2">self-registered account,</tspan><tspan x="220.0" y="333.7">Keycloak tokens stored as cookies</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="600.0" y="298.7">Client-side JS patching</tspan><tspan x="600.0" y="316.2">Keycloak failure path -&gt; success path,</tspan><tspan x="600.0" y="333.7">hardcoded backoffice roles + profile</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="990.0" y="298.7">Backoffice unlocked</tspan><tspan x="990.0" y="316.2">view + APPROVE 830k intl / 2.47M domestic</tspan><tspan x="990.0" y="333.7">passport applications, set fees, refunds</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="600.0" y="138.7">BMIS (vibe-coded border system)</tspan><tspan x="600.0" y="156.2">unauthenticated AES API + patched login handler:</tspan><tspan x="600.0" y="173.7">any credentials = successful login</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="990.0" y="138.7">Border command centre</tspan><tspan x="990.0" y="156.2">watchlist (1,278), real-time travelers, 5M API records,</tspan><tspan x="990.0" y="173.7">deportations, investigations, eGates</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="610.0" y="453.7">Other countries: Ethiopia 1.3M e-visas (admin portal),</tspan><tspan x="610.0" y="471.2">Fiji 24k, Sri Lanka 40k, Zambia search-by-name,</tspan><tspan x="610.0" y="488.7">Ghana 1.5M visas + unsalted MD5 passwords</tspan></text>
+</svg>

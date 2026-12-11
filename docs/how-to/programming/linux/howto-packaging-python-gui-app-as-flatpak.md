@@ -5,7 +5,7 @@ domain: programming
 topic: linux
 source: DEV.to Tech News
 source_url: https://dev.to/virajsh/how-to-create-a-flatpak-of-a-python-gui-project-4fln
-date: 2026-10-29
+date: 2026-12-10
 keywords:
 - knowledge-base
 - linux
@@ -230,9 +230,10 @@ rm -rf ~/.var/app/io.github.viraj_sh.uniclare_client
 rm -rf .flatpak-builder
 ```
 
-## Version status (2026-10-29)
+## Version status (verified 2026-12-10 by KB Zookeeper)
 
-- `org.gnome.Platform//51` and `org.gnome.Sdk//51` are available from Flathub (confirmed by multiple 2026 app projects using them) — the manifest above is current.
+- `org.gnome.Platform//51` and `org.gnome.Sdk//51` remain the current flatpak runtime line. **GNOME 52 "Terengganu" is scheduled for March 17, 2027** — until then, no 52 runtime exists on Flathub; pin `runtime-version: '51'`.
+- After GNOME 52 ships, remember the flatpak grace period: runtimes are marked end-of-life shortly after the next release's point-one, so plan a 51→52 manifest migration around mid-2027.
 - The `node26` SDK extension is the current Node extension line.
 - Runtime note: the 32-bit compatibility extension was dropped with GNOME 49 — the runtime is 64-bit/ARM64-only, which is fine for this manifest (no `x86`-specific assumptions).
 
@@ -240,3 +241,5 @@ rm -rf .flatpak-builder
 
 - [How to create a flatpak of a python gui project (DEV.to)](https://dev.to/virajsh/how-to-create-a-flatpak-of-a-python-gui-project-4fln)
 - [flatpak-builder documentation](https://docs.flatpak.org/en/latest/)
+- [GNOME 52 "Terengganu" release schedule (9to5Linux)](https://9to5linux.com/gnome-52-terengganu-desktop-environment-is-scheduled-for-march-17th-2027)
+- [GNOME Release Calendar](https://release.gnome.org/calendar/)
