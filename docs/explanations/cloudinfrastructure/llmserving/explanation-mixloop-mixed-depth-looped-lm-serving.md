@@ -1,16 +1,16 @@
 ---
 title: 'MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design'
 diataxis: Explanation
-domain: ai-llm
-topic: llm-infrastructure
+domain: cloud-infrastructure
+topic: llm-serving
 source: 'arXiv: MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System
   Co-Design (arXiv:2612.15467)'
 source_url: https://arxiv.org/abs/2612.15467
 date: 2026-12-13
 keywords:
 - knowledge-base
-- llm-infrastructure
-- ai-llm
+- llm-serving
+- cloud-infrastructure
 - explanations
 ---
 # MixLoop: Mixed-Depth Serving of Looped Language Models
