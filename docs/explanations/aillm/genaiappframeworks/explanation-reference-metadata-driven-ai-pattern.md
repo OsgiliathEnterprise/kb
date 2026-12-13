@@ -1,5 +1,6 @@
 ---
-title: 'Metadata-Driven AI: An Architectural Pattern for Sustainable Data Analysis'
+title: 'Metadata-Driven AI: An Architectural Pattern for Sustainable Data Analysis
+  with LLMs'
 diataxis: Explanation
 domain: AI-LLM
 topic: GenAI-App-Frameworks

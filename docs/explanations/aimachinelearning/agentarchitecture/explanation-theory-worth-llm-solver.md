@@ -1,5 +1,6 @@
 ---
 title: What Is a Theory Worth to an LLM Solver? Measuring, Inducing, and Merging Theories
+  in Context
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture

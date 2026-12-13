@@ -1,5 +1,6 @@
 ---
-title: 'Claude Prompt-Cache TTL Economics: The Five-Minute Trap, 1-Hour Writes, and'
+title: 'Claude Prompt-Cache TTL Economics: The Five-Minute Trap, 1-Hour Writes, and
+  Keep-Alive Requests'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: resource-optimization

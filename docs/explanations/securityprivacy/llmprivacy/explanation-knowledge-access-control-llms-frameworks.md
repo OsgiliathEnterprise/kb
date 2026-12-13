@@ -1,5 +1,6 @@
 ---
-title: 'Knowledge Access Control for Large Language Models: Foundations, Frameworks,'
+title: 'Knowledge Access Control for Large Language Models: Foundations, Frameworks,
+  and Techniques'
 diataxis: Explanation
 domain: security-privacy
 topic: llm-privacy

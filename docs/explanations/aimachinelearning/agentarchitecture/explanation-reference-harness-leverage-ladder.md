@@ -1,5 +1,6 @@
 ---
-title: 'Harness Leverage Across Model Size: A Ladder of Five Local Agent Harnesses'
+title: 'Harness Leverage Across Model Size: A Ladder of Five Local Agent Harnesses
+  from 0.75B to 4.7B'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture

@@ -1,5 +1,6 @@
 ---
-title: 'UNAGI: An Operational Framework for Measuring Developer Performance in Agentic'
+title: 'UNAGI: An Operational Framework for Measuring Developer Performance in Agentic
+  Coding'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents

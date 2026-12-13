@@ -1,5 +1,6 @@
 ---
-title: 'RSInfer: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable'
+title: 'RSInfer: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable
+  Self-Improvement'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

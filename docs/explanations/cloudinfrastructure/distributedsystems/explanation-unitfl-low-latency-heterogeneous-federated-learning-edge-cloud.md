@@ -1,5 +1,6 @@
 ---
-title: 'UnitFL: Low-Latency Heterogeneous Federated Learning across the Edge-Cloud'
+title: 'UnitFL: Low-Latency Heterogeneous Federated Learning across the Edge-Cloud
+  Continuum'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: distributed-systems

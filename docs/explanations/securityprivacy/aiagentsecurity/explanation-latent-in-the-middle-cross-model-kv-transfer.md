@@ -1,5 +1,6 @@
 ---
-title: 'Latent-in-the-Middle: On the Security of Cross-Model Latent Communication'
+title: 'Latent-in-the-Middle: On the Security of Cross-Model Latent Communication
+  in Multi-Agent Systems'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security

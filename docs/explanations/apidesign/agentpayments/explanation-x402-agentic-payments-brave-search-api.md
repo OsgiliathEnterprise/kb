@@ -1,5 +1,6 @@
 ---
-title: 'x402 and the Brave Search API: HTTP 402 as a Pay-Per-Request Auth Model for'
+title: 'x402 and the Brave Search API: HTTP 402 as a Pay-Per-Request Auth Model for
+  Agents'
 diataxis: Explanation
 domain: api-design
 topic: agent-payments

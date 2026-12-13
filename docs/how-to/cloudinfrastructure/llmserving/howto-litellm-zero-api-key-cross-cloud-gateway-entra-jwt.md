@@ -1,5 +1,6 @@
 ---
-title: 'Zero-API-Key Cross-Cloud LiteLLM Gateway: Entra Agent ID JWTs + Workload Identity'
+title: 'Zero-API-Key Cross-Cloud LiteLLM Gateway: Entra Agent ID JWTs + Workload Identity
+  Federation'
 diataxis: How-to Guide
 domain: cloud-infrastructure
 topic: llm-serving

@@ -1,5 +1,6 @@
 ---
-title: 'Distributed MoE Pretraining with DiLoCo: Routing Stability Under Infrequent'
+title: 'Distributed MoE Pretraining with DiLoCo: Routing Stability Under Infrequent
+  Synchronization — Why MoE Layers Must Sync in Lockstep'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: distributed-systems

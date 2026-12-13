@@ -1,5 +1,6 @@
 ---
 title: A Runtime System for Mitigating Crossbar Port Contention on SM-Partitioned
+  GPUs
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: gpu-compute

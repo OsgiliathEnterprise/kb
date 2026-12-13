@@ -1,5 +1,6 @@
 ---
-title: 'Typed Plans, Lightweight Judges: Rethinking Representation and Verification'
+title: 'Typed Plans, Lightweight Judges: Rethinking Representation and Verification
+  in Tool-Calling Agents'
 diataxis: Explanation
 domain: ai-infrastructure
 topic: agent-infrastructure

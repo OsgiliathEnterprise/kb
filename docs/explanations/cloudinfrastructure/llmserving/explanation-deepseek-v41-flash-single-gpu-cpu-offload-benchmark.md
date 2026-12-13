@@ -1,5 +1,6 @@
 ---
-title: 'Unmodified 748B DeepSeek-V4.1-Flash on One RTX 4090: CPU-Offloaded Inference'
+title: 'Unmodified 748B DeepSeek-V4.1-Flash on One RTX 4090: CPU-Offloaded Inference
+  Benchmarks (Axel Labs)'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

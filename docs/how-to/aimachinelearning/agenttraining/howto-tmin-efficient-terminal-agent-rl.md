@@ -1,5 +1,6 @@
 ---
-title: 'TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking'
+title: 'TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking
+  with Academic Compute'
 diataxis: How-to Guide
 domain: ai-machine-learning
 topic: agent-training

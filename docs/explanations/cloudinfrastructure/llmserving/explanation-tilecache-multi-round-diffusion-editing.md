@@ -1,5 +1,6 @@
 ---
-title: 'TileCache: Serving Multi-Round Diffusion Image Editing with Compressed Activation'
+title: 'TileCache: Serving Multi-Round Diffusion Image Editing with Compressed Activation
+  Caches'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

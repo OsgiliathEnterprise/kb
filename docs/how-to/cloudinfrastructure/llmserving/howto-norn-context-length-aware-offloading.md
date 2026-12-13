@@ -1,5 +1,6 @@
 ---
-title: 'Norn: Context-Length-Aware Optimization of Weight and KV Cache Placement for'
+title: 'Norn: Context-Length-Aware Optimization of Weight and KV Cache Placement for
+  Offloaded LLM Inference'
 diataxis: How-to Guide
 domain: cloud-infrastructure
 topic: llm-serving

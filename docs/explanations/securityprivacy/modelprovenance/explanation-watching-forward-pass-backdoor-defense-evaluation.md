@@ -1,5 +1,6 @@
 ---
-title: 'Watching the Forward Pass: Planted Sparse Payloads under Weight Audits, Excision'
+title: 'Watching the Forward Pass: Planted Sparse Payloads under Weight Audits, Excision
+  and a Runtime Activation Monitor in Small Language Models'
 diataxis: Explanation
 domain: security-privacy
 topic: model-provenance

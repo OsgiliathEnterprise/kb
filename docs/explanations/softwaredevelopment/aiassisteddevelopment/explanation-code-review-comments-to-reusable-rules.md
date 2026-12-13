@@ -1,5 +1,6 @@
 ---
-title: 'From Code Review Comments to Reuse in Production: An Industrial Study of Extracted'
+title: 'From Code Review Comments to Reuse in Production: An Industrial Study of Extracted
+  Rules'
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development

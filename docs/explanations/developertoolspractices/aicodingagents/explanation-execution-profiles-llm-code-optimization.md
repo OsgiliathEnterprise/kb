@@ -1,5 +1,6 @@
 ---
 title: Do Execution Profiles Help LLMs Optimize Code? A Controlled Study with Open-Weight
+  Models
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents

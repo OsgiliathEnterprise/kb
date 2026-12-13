@@ -1,5 +1,6 @@
 ---
-title: 'Correct but Unsafe: Memory- and Thread-Safety Violations in LLM-Generated'
+title: 'Correct but Unsafe: Memory- and Thread-Safety Violations in LLM-Generated
+  CUDA Kernels'
 diataxis: How-to Guide
 domain: software-development
 topic: ai-assisted-development

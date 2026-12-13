@@ -1,5 +1,6 @@
 ---
-title: 'One Prior, Two Dynamics: Repurposing Video Diffusion Transformers for Self-Supervised'
+title: 'One Prior, Two Dynamics: Repurposing Video Diffusion Transformers for Self-Supervised
+  Latent Action Learning'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: multimodal

@@ -1,5 +1,6 @@
 ---
-title: 'Agent Smith in Action: Internet-scale, Automated Security Analysis of MCP'
+title: 'Agent Smith in Action: Internet-scale, Automated Security Analysis of MCP
+  Tools'
 diataxis: How-to Guide
 domain: security-privacy
 topic: ai-agent-security

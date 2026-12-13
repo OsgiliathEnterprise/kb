@@ -1,5 +1,6 @@
 ---
-title: 'Collect for Coverage, Replay with Evidence: Adaptive and Efficient On-Policy'
+title: 'Collect for Coverage, Replay with Evidence: Adaptive and Efficient On-Policy
+  Distillation for Long-Horizon Agents'
 diataxis: How-to Guide
 domain: ai-machine-learning
 topic: agent-training

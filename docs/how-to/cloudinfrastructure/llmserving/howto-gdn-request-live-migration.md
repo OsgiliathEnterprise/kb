@@ -1,5 +1,6 @@
 ---
-title: 'Live Migration of Gated DeltaNet Requests: Exact Catch-Up and the Cost of'
+title: 'Live Migration of Gated DeltaNet Requests: Exact Catch-Up and the Cost of
+  Log Backlog'
 diataxis: How-to Guide
 domain: cloud-infrastructure
 topic: llm-serving

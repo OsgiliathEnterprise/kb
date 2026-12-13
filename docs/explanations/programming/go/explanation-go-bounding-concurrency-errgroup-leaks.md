@@ -6,7 +6,7 @@ domain: programming
 topic: go
 source: DEV.to Tech News
 source_url: https://dev.to/rosgluk/bounding-concurrency-in-go-errgroup-worker-pools-and-backpressure-1eh4
-date: 2026-10-10
+date: 2026-12-11
 keywords:
 - knowledge-base
 - go
@@ -103,6 +103,31 @@ for _, item := range items {
 }
 err := g.Wait()
 ```
+
+## Verified API facts (golang.org/x/sync v0.25.0, docs checked 2026-12-11)
+
+- `WithContext` returns a Group plus a derived Context that "is canceled the first
+  time a function passed to Go returns a non-nil error **or the first time Wait
+  returns**, whichever occurs first" — so `Wait` itself is a cancellation trigger,
+  which is why an unowned producer parked on a send survives it unnoticed.
+- `Go` "blocks until the new goroutine can be added without the number of
+  goroutines in the group exceeding the configured limit" — the backpressure
+  mechanism named in the decision table. The first call to `Go` must happen before
+  any `Wait`.
+- `SetLimit(n)`: negative = no limit; **zero prevents any new goroutine from being
+  added**; and "the limit must not be modified while any goroutines in the group
+  are active" — reconfiguration races are your bug, not the library's.
+- `TryGo(f) bool` is the non-blocking sibling: it starts the goroutine only if the
+  group is below its limit and reports whether it did. Prefer it when dropping
+  excess work is acceptable and blocking the submitter is not (semaphore-style
+  admission control without a hand-rolled channel).
+- `Wait` returns only the **first** non-nil error — fail-fast by design, another
+  reason the "keep partial results" row of the table needs `WaitGroup` +
+  `errors.Join`, not an errgroup.
+- `goleak` is v1/SemVer (latest release v1.3.0): `IgnoreAnyFunction` matches a
+  function anywhere in the stack; built-in ignores cover `testing.RunTests` and
+  fuzzing entry points. Wire it via `goleak.VerifyTestMain(m)` or
+  `goleak.VerifyNone(t)` in CI.
 
 ## Design rules distilled
 

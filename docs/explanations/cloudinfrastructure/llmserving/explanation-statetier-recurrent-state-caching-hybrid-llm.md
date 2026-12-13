@@ -1,5 +1,6 @@
 ---
-title: 'Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid'
+title: 'Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid
+  LLM Serving'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

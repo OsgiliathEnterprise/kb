@@ -1,5 +1,6 @@
 ---
-title: 'AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side'
+title: 'AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side
+  Optimization for LLM Agent Systems'
 diataxis: Explanation
 domain: ai-infrastructure
 topic: agent-infrastructure

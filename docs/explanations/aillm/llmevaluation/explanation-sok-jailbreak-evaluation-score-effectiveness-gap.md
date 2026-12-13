@@ -1,5 +1,6 @@
 ---
-title: 'SoK: Understanding the Gap Between Jailbreak Evaluation Scores and Attack'
+title: 'SoK: Understanding the Gap Between Jailbreak Evaluation Scores and Attack
+  Effectiveness'
 diataxis: Explanation
 domain: AI-LLM
 topic: LLM-Evaluation

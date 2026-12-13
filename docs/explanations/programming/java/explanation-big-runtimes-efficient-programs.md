@@ -1,5 +1,6 @@
 ---
 title: Big Runtimes Make Efficient Programs — Why JIT and Moving GC Beat Compile-Time
+  Decisions at Scale
 diataxis: Explanation
 domain: programming
 topic: java

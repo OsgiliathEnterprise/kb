@@ -1,5 +1,6 @@
 ---
-title: 'Beyond the Drafting Boundary: Bi-Grained Self-Speculative Decoding via Verifier-Aligned'
+title: 'Beyond the Drafting Boundary: Bi-Grained Self-Speculative Decoding via Verifier-Aligned
+  Draft Subnets'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

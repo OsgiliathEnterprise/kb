@@ -1,5 +1,6 @@
 ---
-title: 'CARTA: Coordinating Session Admission, Context Compaction, and Cache Eviction'
+title: 'CARTA: Coordinating Session Admission, Context Compaction, and Cache Eviction
+  for Memory-Constrained LLM Agent Serving'
 diataxis: How-to Guide
 domain: cloud-infrastructure
 topic: llm-serving

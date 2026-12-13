@@ -1,5 +1,6 @@
 ---
-title: 'The Rise of AI Slop Pull Requests: A Large-Scale Study in Open-Source Python'
+title: 'The Rise of AI Slop Pull Requests: A Large-Scale Study in Open-Source Python
+  Projects'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents

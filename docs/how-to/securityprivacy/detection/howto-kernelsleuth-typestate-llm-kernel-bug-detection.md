@@ -1,5 +1,6 @@
 ---
-title: 'KernelSleuth: A Typestate-Guided Agent with Multi-Dimensional Kernel Knowledge'
+title: 'KernelSleuth: A Typestate-Guided Agent with Multi-Dimensional Kernel Knowledge
+  for Cost-Effective Bug Detection'
 diataxis: How-to Guide
 domain: security-privacy
 topic: detection

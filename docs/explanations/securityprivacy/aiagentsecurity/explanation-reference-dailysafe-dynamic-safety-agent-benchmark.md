@@ -1,5 +1,6 @@
 ---
-title: 'DailySafe: Benchmarking Dynamic Safety Awareness in Everyday Multi-Turn Multimodal'
+title: 'DailySafe: Benchmarking Dynamic Safety Awareness in Everyday Multi-Turn Multimodal
+  Interactions'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security

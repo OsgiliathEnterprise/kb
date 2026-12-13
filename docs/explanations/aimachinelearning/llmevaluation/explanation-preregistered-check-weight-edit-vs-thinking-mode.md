@@ -1,5 +1,6 @@
 ---
 title: How Much of a Weight-Space Edit's Gain Does an Inference Configuration Recover?
+  A Preregistered Check on Qwen3.5-0.8B
 diataxis: Explanation
 domain: ai-machine-learning
 topic: llm-evaluation

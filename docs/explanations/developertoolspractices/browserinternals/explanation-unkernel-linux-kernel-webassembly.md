@@ -1,5 +1,6 @@
 ---
-title: 'unkernel: A Real Linux Kernel Compiled to WebAssembly, Running in a Browser'
+title: 'unkernel: A Real Linux Kernel Compiled to WebAssembly, Running in a Browser
+  Tab'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: browser-internals

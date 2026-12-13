@@ -1,5 +1,6 @@
 ---
-title: 'Preserving Developer Intent in AI-Assisted Software Engineering: A Vision'
+title: 'Preserving Developer Intent in AI-Assisted Software Engineering: A Vision
+  and a Research Roadmap'
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development

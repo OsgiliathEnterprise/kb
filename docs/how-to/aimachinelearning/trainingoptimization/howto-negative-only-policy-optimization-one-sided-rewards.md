@@ -1,5 +1,6 @@
 ---
 title: NOPO — Training LLMs with One-Sided Verifiable Rewards (Negative-Only Policy
+  Optimization)
 diataxis: How-to Guide
 domain: ai-machine-learning
 topic: training-optimization

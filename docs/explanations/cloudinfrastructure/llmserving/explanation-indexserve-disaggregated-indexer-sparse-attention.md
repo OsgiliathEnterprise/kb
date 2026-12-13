@@ -1,5 +1,6 @@
 ---
-title: 'IndexServe: Disaggregating the Indexer as a Service for Efficient Sparse-Attention'
+title: 'IndexServe: Disaggregating the Indexer as a Service for Efficient Sparse-Attention
+  LLM Serving'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

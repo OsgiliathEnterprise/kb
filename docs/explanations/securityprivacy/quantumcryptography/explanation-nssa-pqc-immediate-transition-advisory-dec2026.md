@@ -1,5 +1,6 @@
 ---
 title: NSA Advises Immediate Transition to Post-Quantum Cryptography — CNSA 2.0, Firmware
+  Roots of Trust, and the New Classical Threat
 diataxis: Explanation
 domain: security-privacy
 topic: quantum-cryptography

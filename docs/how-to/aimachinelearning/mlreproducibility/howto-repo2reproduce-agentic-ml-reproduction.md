@@ -1,5 +1,6 @@
 ---
-title: 'Repo2Reproduce: An Agentic System Guided by Skills and Tools for Reproducing'
+title: 'Repo2Reproduce: An Agentic System Guided by Skills and Tools for Reproducing
+  ML Research on AMD ROCm'
 diataxis: How-to Guide
 domain: ai-machine-learning
 topic: ml-reproducibility

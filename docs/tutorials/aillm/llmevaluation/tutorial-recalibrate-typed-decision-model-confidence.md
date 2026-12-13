@@ -1,5 +1,6 @@
 ---
 title: Recalibrating a Typed-Decision Model in an Afternoon — A Five-Step Confidence-Calibration
+  Recipe
 diataxis: Tutorial
 domain: AI-LLM
 topic: LLM-Evaluation

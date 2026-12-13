@@ -1,5 +1,6 @@
 ---
-title: 'Live Frontier Model Benchmark (Nov 2026): Pricing Inversions, Thinking-Token'
+title: 'Live Frontier Model Benchmark (Nov 2026): Pricing Inversions, Thinking-Token
+  Traps and the Harness Gap'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: llm-evaluation

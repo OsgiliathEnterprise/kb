@@ -1,5 +1,6 @@
 ---
-title: 'Durable Agent Execution in ~40 Lines: SQLite Write-Ahead Log, Intents, and'
+title: 'Durable Agent Execution in ~40 Lines: SQLite Write-Ahead Log, Intents, and
+  Checkpoints'
 diataxis: Example
 domain: ai-machine-learning
 topic: agent-architecture

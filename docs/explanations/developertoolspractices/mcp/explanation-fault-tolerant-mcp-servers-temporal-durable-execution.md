@@ -1,5 +1,6 @@
 ---
-title: 'Fault-Tolerant MCP Servers with Temporal: Durable Execution for Long-Running'
+title: 'Fault-Tolerant MCP Servers with Temporal: Durable Execution for Long-Running
+  Agent Tools'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: mcp

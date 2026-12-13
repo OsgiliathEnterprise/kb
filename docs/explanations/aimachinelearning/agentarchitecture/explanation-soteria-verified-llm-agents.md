@@ -1,5 +1,6 @@
 ---
 title: Soteria — Formally Verified Planning with Runtime Enforcement for Safe LLM
+  Agents
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture

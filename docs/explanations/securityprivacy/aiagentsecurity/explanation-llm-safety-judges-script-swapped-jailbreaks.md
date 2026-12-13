@@ -1,5 +1,6 @@
 ---
-title: 'Same Request, Another Script, Opposite Verdicts: LLM Safety Judges on Script-Swapped'
+title: 'Same Request, Another Script, Opposite Verdicts: LLM Safety Judges on Script-Swapped
+  Jailbreaks'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security

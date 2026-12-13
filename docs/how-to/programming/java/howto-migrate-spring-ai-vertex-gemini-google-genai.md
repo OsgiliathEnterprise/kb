@@ -1,5 +1,6 @@
 ---
 title: How to Migrate Spring AI from the Vertex AI Gemini Module to the Google GenAI
+  SDK
 diataxis: How-to Guide
 domain: programming
 topic: java

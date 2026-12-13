@@ -1,5 +1,6 @@
 ---
-title: 'GC-MoE on SM120: Overlapping Expert-Parallel Token Dispatch with Warp-Level'
+title: 'GC-MoE on SM120: Overlapping Expert-Parallel Token Dispatch with Warp-Level
+  FP8xFP4 Block-Scaled MMA on Consumer Blackwell'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: gpu-compute

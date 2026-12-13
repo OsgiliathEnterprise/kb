@@ -1,5 +1,6 @@
 ---
-title: 'Where Self-Hosted Fine-Tuning Overtakes Frontier In-Context Learning: A Measured'
+title: 'Where Self-Hosted Fine-Tuning Overtakes Frontier In-Context Learning: A Measured
+  Crossover on a Bounded Classification Task'
 diataxis: How-to Guide
 domain: ai-machine-learning
 topic: ml-ops

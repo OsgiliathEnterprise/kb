@@ -1,5 +1,6 @@
 ---
-title: 'Post-Quantum Migration of Wi-Fi Key Establishment: A Hybrid ML-KEM Design'
+title: 'Post-Quantum Migration of Wi-Fi Key Establishment: A Hybrid ML-KEM Design
+  for OWE and FILS, Validated on OWE with hostapd'
 diataxis: How-to Guide
 domain: security-privacy
 topic: network-security

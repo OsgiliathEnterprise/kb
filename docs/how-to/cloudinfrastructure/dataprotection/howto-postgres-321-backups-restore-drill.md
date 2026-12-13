@@ -1,5 +1,6 @@
 ---
-title: 'Postgres 3-2-1 Backups With restic: Append-Only Off-Site Copies and a Monthly'
+title: 'Postgres 3-2-1 Backups With restic: Append-Only Off-Site Copies and a Monthly
+  Restore Drill'
 diataxis: How-to Guide
 domain: cloud-infrastructure
 topic: data-protection

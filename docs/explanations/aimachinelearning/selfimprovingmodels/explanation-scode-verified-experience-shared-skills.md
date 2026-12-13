@@ -1,5 +1,6 @@
 ---
 title: Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding
+  Agents
 diataxis: Explanation
 domain: ai-machine-learning
 topic: self-improving-models

@@ -1,5 +1,6 @@
 ---
-title: 'Treat AI Agents Like Long-Running Background Jobs: The Seven Operational Concerns'
+title: 'Treat AI Agents Like Long-Running Background Jobs: The Seven Operational Concerns
+  That Actually Break Them'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture

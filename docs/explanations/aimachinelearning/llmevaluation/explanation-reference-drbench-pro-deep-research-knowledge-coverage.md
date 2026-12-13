@@ -1,5 +1,6 @@
 ---
-title: 'DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research'
+title: 'DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research
+  Agents'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: llm-evaluation

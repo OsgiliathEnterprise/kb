@@ -1,5 +1,6 @@
 ---
 title: Building Zero-Login Printable Utilities in WordPress With Conditional Asset
+  Loading and @media print
 diataxis: Example
 domain: developer-tools-practices
 topic: browser-internals

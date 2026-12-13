@@ -1,5 +1,6 @@
 ---
-title: 'IndexerStage: Staging Indexer-K across Memory Tiers for Sparse-Attention LLM'
+title: 'IndexerStage: Staging Indexer-K across Memory Tiers for Sparse-Attention LLM
+  Serving'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

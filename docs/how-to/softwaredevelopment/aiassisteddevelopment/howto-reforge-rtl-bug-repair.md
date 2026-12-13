@@ -1,5 +1,6 @@
 ---
-title: 'REFORGE: LLM-Assisted RTL Bug Repair with Structured Context and Verification'
+title: 'REFORGE: LLM-Assisted RTL Bug Repair with Structured Context and Verification
+  Feedback'
 diataxis: How-to Guide
 domain: software-development
 topic: ai-assisted-development

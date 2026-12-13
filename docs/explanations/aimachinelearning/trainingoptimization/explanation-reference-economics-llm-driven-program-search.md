@@ -1,5 +1,6 @@
 ---
-title: 'The Economics of LLM-Driven Program Search: What Model, Method, and Budget'
+title: 'The Economics of LLM-Driven Program Search: What Model, Method, and Budget
+  Achieve'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: training-optimization

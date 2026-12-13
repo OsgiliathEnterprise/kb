@@ -1,5 +1,6 @@
 ---
-title: 'WireGuard''''s Post-Quantum Response: the 256-bit PSK Mitigation and WireGuard'
+title: 'WireGuard''s Post-Quantum Response: the 256-bit PSK Mitigation and WireGuard
+  v2'
 diataxis: Explanation
 domain: security-privacy
 topic: network-security

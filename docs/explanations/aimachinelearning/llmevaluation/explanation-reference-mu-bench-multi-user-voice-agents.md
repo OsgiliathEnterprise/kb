@@ -1,5 +1,6 @@
 ---
-title: '$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice'
+title: '$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice
+  Agents'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: llm-evaluation

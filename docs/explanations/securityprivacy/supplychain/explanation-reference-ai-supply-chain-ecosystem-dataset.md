@@ -1,5 +1,6 @@
 ---
-title: 'Mapping the AI Supply Chain: Dependencies, Vulnerabilities, and Market Concentration'
+title: 'Mapping the AI Supply Chain: Dependencies, Vulnerabilities, and Market Concentration
+  in the AI Ecosystem'
 diataxis: Explanation
 domain: security-privacy
 topic: supply-chain

@@ -1,5 +1,6 @@
 ---
-title: 'Agentic-Level Adversarial Purification: Revisiting Diffusion Purifiers on'
+title: 'Agentic-Level Adversarial Purification: Revisiting Diffusion Purifiers on
+  Native-Resolution Agentic Inputs'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security

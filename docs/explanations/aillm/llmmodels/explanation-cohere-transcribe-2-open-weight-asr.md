@@ -1,5 +1,6 @@
 ---
-title: 'Cohere Transcribe 2: Benchmark Anatomy of the Top Open-Weight ASR Model (and'
+title: 'Cohere Transcribe 2: Benchmark Anatomy of the Top Open-Weight ASR Model (and
+  its 450M Nano)'
 diataxis: Explanation
 domain: AI-LLM
 topic: LLM-Models

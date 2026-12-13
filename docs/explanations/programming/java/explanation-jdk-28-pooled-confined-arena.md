@@ -5,7 +5,7 @@ domain: programming
 topic: java
 source: inside java
 source_url: https://inside.java/2026/10/05/confined-pools/
-date: 2026-10-08
+date: 2026-12-08
 keywords:
 - knowledge-base
 - java
@@ -76,6 +76,19 @@ On an Apple M4, pooled `alloc_confined` for 5 bytes measured ~1.05 ns/op vs ~15.
 
 ![Diagram 1 — explanation-jdk-28-pooled-confined-arena](explanation-jdk-28-pooled-confined-arena-excalidraw-1.svg)
 
+## Release status and official release note (verified 2026-12-08)
+
+JDK-8385697 was **resolved Fixed for JDK 28** (resolved 2026-09-03, resolved in build b15). JDK 28 is currently in **Rampdown Phase One** (branched from mainline 2026-12-03); feature set is frozen, General Availability is scheduled for **2027-03-09** (RC build 2027-02-16).
+
+The official draft release note (JDK-8397029, in the JDK 28 EA release notes) reads: *"Confined Arenas May Retain Native Memory After Closing to Speed up Small Allocations"* — with the default configuration, **cached pools retain at most 256 bytes per platform or carrier thread** (pool size × pool count = 64 B × 4), excluding allocator overhead and memory owned by open arenas. Practical consequence for ops: **Native Memory Tracking (NMT), profilers, and OS memory metrics may report memory as retained after an arena is closed** — this is expected, not a leak.
+
+Additional details from the approved CSR (JDK-8390770, behavioral / low risk):
+
+- If no cached pool is available, the arena allocates a **local pool of its own**; on close it is either added to the cache or freed.
+- **Pooling is disabled when direct-memory page alignment is requested**, and can be turned off entirely via JDK-internal properties (setting the pool size to 0).
+- Observable behavioral differences flagged for tooling: native addresses may be reused differently, native allocation-failure timing can shift slightly, and tools relying on per-allocation `malloc`/`free` hooks, poisoning, or guard pages have reduced ability to detect native code retaining pointers after arena closure.
+- No API signatures or normative API text changed — the behavior is permitted by the existing `Arena.close()` specification.
+
 ## Follow-up: JDK-8391909 (pool-return fast path)
 
 A follow-up RFR ([JDK-8391909](https://www.mail-archive.com/core-libs-dev@openjdk.org/msg75457.html)) improves the pool *return* path: confined arenas now remember which platform-pool array and index they acquired, so on close the pool can be returned directly to that slot instead of scanning for an empty one (the scan remains as fallback when the remembered slot is occupied).
@@ -93,6 +106,9 @@ These benefits apply **only** to confined arenas — not the other arena types (
 ## References
 
 - [Making Arena.ofConfined() Even Cheaper in JDK 28 — Inside Java (Per-Ake Minborg)](https://inside.java/2026/10/05/confined-pools/)
+- [Allocating Off-Heap Memory: Typically 6-18x Faster in JDK 28 — Inside Java, follow-up (2026-10-23)](https://inside.java/2026/10/23/confined-pools/)
+- [JDK 28 Early-Access Release Notes (draft, JDK-8385697 release note)](https://jdk.java.net/28/release-notes)
+- [JDK 28 project page — schedule and JEP list](https://openjdk.org/projects/jdk/28/)
 - [JDK-8385697: Add a Pooled Confined Arena](https://bugs.openjdk.org/browse/JDK-8385697)
 - [OpenJDK PR #31365 (benchmark config + raw results)](https://github.com/openjdk/jdk/pull/31365)
 - [CSR JDK-8390770](https://bugs.openjdk.org/browse/JDK-8390770)

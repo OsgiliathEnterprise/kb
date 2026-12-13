@@ -1,5 +1,6 @@
 ---
 title: Infrastructure for Verifiable AI — Where ZK Proof Costs Go and How Hardware
+  Can Help
 diataxis: Explanation
 domain: security-privacy
 topic: model-provenance

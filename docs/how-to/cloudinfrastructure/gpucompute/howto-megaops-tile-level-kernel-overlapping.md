@@ -1,5 +1,6 @@
 ---
 title: MegaOps — Tile-Level Dependency Enforcement for Kernel Overlapping with Megakernel
+  Performance
 diataxis: How-to Guide
 domain: cloud-infrastructure
 topic: gpu-compute

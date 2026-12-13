@@ -1,5 +1,6 @@
 ---
-title: 'Bounded Autonomy: A Trust-Anchored Defense Against Resource-Exhaustion Attacks'
+title: 'Bounded Autonomy: A Trust-Anchored Defense Against Resource-Exhaustion Attacks
+  on Tool-Augmented LLM Agents'
 diataxis: How-to Guide
 domain: security-privacy
 topic: ai-agent-security

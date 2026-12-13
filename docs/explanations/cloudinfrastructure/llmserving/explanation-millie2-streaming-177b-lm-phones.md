@@ -1,5 +1,6 @@
 ---
-title: 'Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token'
+title: 'Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token
+  Context'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

@@ -1,5 +1,6 @@
 ---
-title: 'Repairing Model Context Protocol Software: Fix Patterns, Benchmark, and Agent'
+title: 'Repairing Model Context Protocol Software: Fix Patterns, Benchmark, and Agent
+  Evaluation'
 diataxis: How-to Guide
 domain: developer-tools-practices
 topic: mcp

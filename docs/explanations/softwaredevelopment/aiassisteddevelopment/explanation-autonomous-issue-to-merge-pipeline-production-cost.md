@@ -1,5 +1,6 @@
 ---
-title: 'Measuring an Autonomous Issue-to-Merge Pipeline in Production: Cost, Autonomy,'
+title: 'Measuring an Autonomous Issue-to-Merge Pipeline in Production: Cost, Autonomy,
+  and What the Instrumentation Missed'
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development

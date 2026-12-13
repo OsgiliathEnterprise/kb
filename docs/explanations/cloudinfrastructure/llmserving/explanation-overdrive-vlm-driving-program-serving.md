@@ -1,5 +1,6 @@
 ---
-title: 'OverDrive: Fast and Fresh Serving of Vision-Language Driving Programs on Camera'
+title: 'OverDrive: Fast and Fresh Serving of Vision-Language Driving Programs on Camera
+  Streams'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

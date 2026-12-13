@@ -1,5 +1,6 @@
 ---
-title: 'When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation'
+title: 'When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation
+  in AI Agents'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security

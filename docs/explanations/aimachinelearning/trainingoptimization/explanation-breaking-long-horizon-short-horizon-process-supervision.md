@@ -1,5 +1,6 @@
 ---
-title: 'Breaking the Long Horizon: Short-Horizon Process Supervision for Long-Form'
+title: 'Breaking the Long Horizon: Short-Horizon Process Supervision for Long-Form
+  Generation in LLMs'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: training-optimization

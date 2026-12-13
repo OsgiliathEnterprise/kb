@@ -1,5 +1,6 @@
 ---
 title: An AI-Native Multi-Agent Resource Provisioning Framework for Right-Sizing Agentic
+  AI Workloads on Kubernetes
 diataxis: How-to Guide
 domain: cloud-infrastructure
 topic: kubernetes

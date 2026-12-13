@@ -1,5 +1,6 @@
 ---
-title: 'Fast to Start, Slow to Finish: Revisiting Position-Independent Caching for'
+title: 'Fast to Start, Slow to Finish: Revisiting Position-Independent Caching for
+  Reasoning Models'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

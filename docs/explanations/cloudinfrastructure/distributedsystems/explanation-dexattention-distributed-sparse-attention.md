@@ -1,5 +1,6 @@
 ---
-title: 'DexAttention: Distributed Sparse Attention through Rapid Online Planning and'
+title: 'DexAttention: Distributed Sparse Attention through Rapid Online Planning and
+  Persistent GPU Execution'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: distributed-systems

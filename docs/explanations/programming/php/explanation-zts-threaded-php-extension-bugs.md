@@ -1,5 +1,6 @@
 ---
-title: 'Why ZTS Breaks PHP Extensions Written for php-fpm: Shared State, Thread Lifecycle,'
+title: 'Why ZTS Breaks PHP Extensions Written for php-fpm: Shared State, Thread Lifecycle,
+  and the memory_limit Trap'
 diataxis: Explanation
 domain: programming
 topic: php

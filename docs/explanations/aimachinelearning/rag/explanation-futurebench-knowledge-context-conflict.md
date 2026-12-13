@@ -1,5 +1,6 @@
 ---
-title: 'FutureBench: A Renewable Framework for Evaluating Knowledge-Context Conflict'
+title: 'FutureBench: A Renewable Framework for Evaluating Knowledge-Context Conflict
+  in LLMs'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: rag

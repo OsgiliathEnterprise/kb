@@ -1,5 +1,6 @@
 ---
-title: 'When Agent Skills Go Stale: Runtime Behavior and Selective Maintenance in'
+title: 'When Agent Skills Go Stale: Runtime Behavior and Selective Maintenance in
+  Evolving Environments'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture

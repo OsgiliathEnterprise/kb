@@ -1,5 +1,6 @@
 ---
-title: 'What a Dependency Audit Actually Costs: Cold vs Warm Timings, Cache TTLs,'
+title: 'What a Dependency Audit Actually Costs: Cold vs Warm Timings, Cache TTLs,
+  and Honest Exit Codes in Dep-Vet'
 diataxis: Explanation
 domain: security-privacy
 topic: supply-chain

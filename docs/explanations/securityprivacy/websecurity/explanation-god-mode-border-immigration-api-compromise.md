@@ -1,5 +1,6 @@
 ---
-title: 'God Mode at the Border: How Client-Side Trust and Unauthenticated APIs Exposed'
+title: 'God Mode at the Border: How Client-Side Trust and Unauthenticated APIs Exposed
+  Six National Immigration Systems'
 diataxis: Explanation
 domain: security-privacy
 topic: web-security

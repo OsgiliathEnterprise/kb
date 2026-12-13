@@ -1,5 +1,6 @@
 ---
-title: 'From Local Errors to System Failures: Modeling and Benchmarking Error Propagation'
+title: 'From Local Errors to System Failures: Modeling and Benchmarking Error Propagation
+  in Multi-Agent LLM Systems'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: multi-agent-systems

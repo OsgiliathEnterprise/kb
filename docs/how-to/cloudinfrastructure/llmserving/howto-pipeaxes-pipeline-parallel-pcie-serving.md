@@ -1,5 +1,6 @@
 ---
-title: 'PipeAxes: Decoupling Compute and Communication Granularities for Pipeline-Parallel'
+title: 'PipeAxes: Decoupling Compute and Communication Granularities for Pipeline-Parallel
+  LLM Serving'
 diataxis: How-to Guide
 domain: cloud-infrastructure
 topic: llm-serving

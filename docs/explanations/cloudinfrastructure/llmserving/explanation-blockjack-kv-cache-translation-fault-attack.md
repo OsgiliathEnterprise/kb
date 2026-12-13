@@ -1,5 +1,6 @@
 ---
-title: 'BlockJack: Cross-Tenant Redirection Fault Attacks on Paged KV Cache Address'
+title: 'BlockJack: Cross-Tenant Redirection Fault Attacks on Paged KV Cache Address
+  Translation in LLM Serving'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

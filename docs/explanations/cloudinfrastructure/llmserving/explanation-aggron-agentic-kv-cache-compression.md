@@ -1,5 +1,6 @@
 ---
-title: 'Aggron: Aggressive Compression of Agentic KV Caches during Head-of-Line Stalls'
+title: 'Aggron: Aggressive Compression of Agentic KV Caches during Head-of-Line Stalls
+  in the Request Queue'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

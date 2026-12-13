@@ -1,5 +1,6 @@
 ---
-title: 'SMR vs CMR Hard Drives: Shingled Tracks, Read-Modify-Write Stalls, and Zoned'
+title: 'SMR vs CMR Hard Drives: Shingled Tracks, Read-Modify-Write Stalls, and Zoned
+  Storage'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: storage-hardware

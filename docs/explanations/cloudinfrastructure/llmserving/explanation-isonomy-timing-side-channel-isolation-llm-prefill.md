@@ -1,5 +1,6 @@
 ---
-title: 'Isonomy: Isolating Every Request from Timing Side Channels at Nearly Full-Sharing'
+title: 'Isonomy: Isolating Every Request from Timing Side Channels at Nearly Full-Sharing
+  Throughput in Multi-Instance LLM Prefill'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

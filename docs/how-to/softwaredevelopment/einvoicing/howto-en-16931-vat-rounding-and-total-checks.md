@@ -1,5 +1,6 @@
 ---
 title: Fixing the EN 16931 Validation Errors That Reject Most E-Invoices (BR-CO-10/13/14/15/16/17,
+  BR-S-02/08)
 diataxis: How-to Guide
 domain: software-development
 topic: e-invoicing

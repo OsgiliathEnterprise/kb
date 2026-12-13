@@ -1,5 +1,6 @@
 ---
-title: 'The Geometry of Lies: Knowledge and Persona Directions for Detecting Deception'
+title: 'The Geometry of Lies: Knowledge and Persona Directions for Detecting Deception
+  in Large Language Models'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: interpretability

@@ -1,5 +1,6 @@
 ---
-title: 'StateForge: Synthesizing Verifiable Long-Horizon Data for Tool-Using Agents'
+title: 'StateForge: Synthesizing Verifiable Long-Horizon Data for Tool-Using Agents
+  via State-Change Supervision'
 diataxis: How-to Guide
 domain: ai-machine-learning
 topic: agent-training

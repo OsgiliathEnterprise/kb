@@ -1,5 +1,6 @@
 ---
-title: 'GitLab 19.6: Per-Tool MCP Governance, Scheduled Agent Automations, and the'
+title: 'GitLab 19.6: Per-Tool MCP Governance, Scheduled Agent Automations, and the
+  Upgrade Traps'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: mcp

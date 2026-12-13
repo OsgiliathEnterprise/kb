@@ -6,7 +6,7 @@ domain: programming
 topic: databases
 source: DEV.to Tech News
 source_url: https://dev.to/sharefun2023/postgresql-vs-mysql-7-syntax-differences-that-break-migrations-4d52
-date: 2026-09-29
+date: 2026-12-02
 keywords:
 - knowledge-base
 - databases
@@ -112,6 +112,29 @@ Practical rule: pick lowercase snake_case for every identifier and never rely on
 
 PostgreSQL's `LIKE` is case-sensitive; MySQL's `LIKE` follows the column collation, which is case-insensitive by default for `utf8mb4_0900_ai_ci`. The same filter returns different row counts. PostgreSQL's `ILIKE` gives you the case-insensitive behaviour explicitly.
 
+## Type mapping cheat sheet
+
+Beyond booleans and auto-increment (sections 3 and 6), the type differences that most often break a ported schema:
+
+| MySQL | PostgreSQL | Notes |
+|---|---|---|
+| `INT AUTO_INCREMENT` | `GENERATED ALWAYS AS IDENTITY` (or legacy `SERIAL`) | see section 3 |
+| `TINYINT(1)` | `BOOLEAN` | MySQL stores 0/1; Postgres stores TRUE/FALSE |
+| `UNSIGNED INT` | `INTEGER` + `CHECK (col >= 0)` | PostgreSQL has no `UNSIGNED` modifier — the range must be enforced explicitly, or negative values that were impossible in MySQL become legal silently |
+| `ENUM('a','b')` | `CREATE TYPE ... AS ENUM` or `VARCHAR` + `CHECK` | Postgres enum types are rigid (adding a value is an `ALTER TYPE`); VARCHAR+CHECK is more flexible for evolving value sets |
+| `LONGTEXT` / `MEDIUMTEXT` | `TEXT` | PostgreSQL `TEXT` has no length limit — collapse all the `*TEXT` variants to one type |
+| `FLOAT(M,D)` | `NUMERIC(M,D)` | use `NUMERIC` for exact precision; plain `FLOAT` is approximate in both engines but `DOUBLE PRECISION` in Postgres |
+| `DATETIME` | `TIMESTAMP` (or `TIMESTAMPTZ`) | Postgres `TIMESTAMP` is timezone-naive by default; if the MySQL app was storing UTC, prefer `TIMESTAMPTZ` to make that explicit |
+
+## Migration tooling
+
+The checklist below is manual work — but for the data itself you should not be hand-writing COPY statements:
+
+- **pgloader** is the standard open-source tool for one-shot MySQL → PostgreSQL migrations. It converts the schema and loads the data in one pass, with built-in type casting and data sanitizing (the parts that break most other tools). Sweet spot: a database up to a few hundred GB where source and target are on the same network.
+- **AWS DMS** is the alternative when you need change data capture (CDC): it keeps MySQL and PostgreSQL in sync during an extended cutover window, which is how you get near-zero-downtime switches — and it's the path of least resistance for RDS-to-RDS moves or terabyte-scale databases where parallel load matters.
+
+Rule of thumb: small/medium one-time move on your own network → pgloader; long cutover window, CDC, or TB scale (especially AWS) → DMS.
+
 ## Checklist before you migrate
 
 1. Replace backticks with double quotes (and audit every existing double-quoted string in MySQL).
@@ -131,3 +154,5 @@ PostgreSQL's `LIKE` is case-sensitive; MySQL's `LIKE` follows the column collati
 
 - [PostgreSQL vs MySQL: 7 syntax differences that break migrations (DEV.to)](https://dev.to/sharefun2023/postgresql-vs-mysql-7-syntax-differences-that-break-migrations-4d52)
 - [PostgreSQL vs MySQL syntax differences — full comparison table](https://sqlformat.io/blog/postgresql-vs-mysql-syntax-differences)
+- [pgloader — Migrating from MySQL to PostgreSQL (official docs)](https://pgloader.readthedocs.io/en/latest/tutorial/mysql.html)
+- [How to Migrate MySQL to PostgreSQL: Schema, Data Types & pgloader (AI2SQL, 2026)](https://builder.ai2sql.io/blog/mysql-to-postgresql-migration)

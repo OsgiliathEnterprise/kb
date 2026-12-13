@@ -1,5 +1,6 @@
 ---
 title: Dependency-Aware Task Decomposition and Parallel Multi-LLM Execution on Serverless
+  Workflows
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

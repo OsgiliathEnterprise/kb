@@ -1,5 +1,6 @@
 ---
 title: Can LLM Agents Program Model Safety? Exploring Autonomous Safety Control in
+  Weight Space
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture

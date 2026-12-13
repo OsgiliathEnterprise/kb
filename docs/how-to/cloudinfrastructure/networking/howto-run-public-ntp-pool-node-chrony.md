@@ -1,5 +1,6 @@
 ---
-title: 'Running a Public NTP Pool Node: Chrony, PHC Hardware Timestamping, and the'
+title: 'Running a Public NTP Pool Node: Chrony, PHC Hardware Timestamping, and the
+  Two-Tier Time Architecture'
 diataxis: How-to Guide
 domain: cloud-infrastructure
 topic: networking

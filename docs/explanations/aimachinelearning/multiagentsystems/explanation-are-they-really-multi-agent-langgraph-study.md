@@ -1,5 +1,6 @@
 ---
 title: Are They Really Multi-Agent? Architectures, Claims, and Containers in LangGraph
+  Systems
 diataxis: Explanation
 domain: ai-machine-learning
 topic: multi-agent-systems

@@ -1,5 +1,6 @@
 ---
-title: 'Visual Authority Drift: How GUI Choice Architecture Induces Authorization'
+title: 'Visual Authority Drift: How GUI Choice Architecture Induces Authorization
+  Failures in Agents'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security

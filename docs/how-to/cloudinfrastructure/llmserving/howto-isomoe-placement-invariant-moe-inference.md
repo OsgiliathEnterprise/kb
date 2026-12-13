@@ -1,5 +1,6 @@
 ---
-title: 'IsoMoE: Placement-Invariant Hybrid CPU-GPU MoE Inference with Lossless 12-bit'
+title: 'IsoMoE: Placement-Invariant Hybrid CPU-GPU MoE Inference with Lossless 12-bit
+  Experts'
 diataxis: How-to Guide
 domain: cloud-infrastructure
 topic: llm-serving

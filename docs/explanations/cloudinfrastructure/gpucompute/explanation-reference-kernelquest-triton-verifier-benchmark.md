@@ -1,5 +1,6 @@
 ---
-title: 'Red-Teaming the Reward: A Verifier and Benchmark for Triton Kernel Optimization'
+title: 'Red-Teaming the Reward: A Verifier and Benchmark for Triton Kernel Optimization
+  Agents'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: gpu-compute

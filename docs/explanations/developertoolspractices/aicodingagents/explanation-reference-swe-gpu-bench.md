@@ -1,5 +1,6 @@
 ---
-title: 'SWE-GPU-Bench: Can Language Models Solve Real-World GPU Software Engineering'
+title: 'SWE-GPU-Bench: Can Language Models Solve Real-World GPU Software Engineering
+  Tasks?'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents

@@ -1,5 +1,6 @@
 ---
-title: 'Spring AI Agent: Type-Safe Graph Agents for the JVM (ModelGraphAgent, Checkpoints,'
+title: 'Spring AI Agent: Type-Safe Graph Agents for the JVM (ModelGraphAgent, Checkpoints,
+  A2A)'
 diataxis: Explanation
 domain: programming
 topic: java

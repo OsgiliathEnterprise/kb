@@ -1,5 +1,6 @@
 ---
-title: 'Budget Internalization: Fixed-Budget RLVR Trades Test-Time Scaling for In-Budget'
+title: 'Budget Internalization: Fixed-Budget RLVR Trades Test-Time Scaling for In-Budget
+  Accuracy'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-training

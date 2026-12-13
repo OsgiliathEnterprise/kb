@@ -1,5 +1,6 @@
 ---
 title: A Traceable, Machine-Checkable RACI Matrix for the Lifecycle of Predictive,
+  Generative and Agentic AI Systems
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture

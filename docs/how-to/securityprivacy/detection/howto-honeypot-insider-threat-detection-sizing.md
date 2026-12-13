@@ -1,5 +1,6 @@
 ---
-title: 'When Suspicion Adds Up: Stochastic Sizing of Honeypot-Based Insider-Threat'
+title: 'When Suspicion Adds Up: Stochastic Sizing of Honeypot-Based Insider-Threat
+  Detection'
 diataxis: How-to Guide
 domain: security-privacy
 topic: detection

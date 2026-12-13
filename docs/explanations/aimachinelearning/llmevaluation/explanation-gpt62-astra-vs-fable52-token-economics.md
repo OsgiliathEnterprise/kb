@@ -1,5 +1,6 @@
 ---
-title: 'Reasoning Effort Dominates Cost: GPT-6.2 Astra vs Claude Fable 5.2 on Production'
+title: 'Reasoning Effort Dominates Cost: GPT-6.2 Astra vs Claude Fable 5.2 on Production
+  Billing Tasks'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: llm-evaluation

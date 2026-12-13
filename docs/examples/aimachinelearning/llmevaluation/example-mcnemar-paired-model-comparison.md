@@ -1,5 +1,6 @@
 ---
 title: McNemar's Test for Model Comparison on a Fixed Eval Set (Exact p-value in 15
+  Lines)
 diataxis: Example
 domain: ai-machine-learning
 topic: llm-evaluation

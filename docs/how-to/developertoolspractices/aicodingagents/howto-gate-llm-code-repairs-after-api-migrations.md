@@ -1,5 +1,6 @@
 ---
 title: Gating LLM Code Repairs after API Migrations — Catching Silent Failures with
+  Release-Note Edge Inputs
 diataxis: How-to Guide
 domain: developer-tools-practices
 topic: ai-coding-agents

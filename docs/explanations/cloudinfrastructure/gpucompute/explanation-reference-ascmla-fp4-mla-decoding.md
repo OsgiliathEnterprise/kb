@@ -1,5 +1,6 @@
 ---
-title: 'AscMLA: Unlocking FP4 Efficiency for Long-Context MLA Decoding through Asymmetric'
+title: 'AscMLA: Unlocking FP4 Efficiency for Long-Context MLA Decoding through Asymmetric
+  Scaling'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: gpu-compute

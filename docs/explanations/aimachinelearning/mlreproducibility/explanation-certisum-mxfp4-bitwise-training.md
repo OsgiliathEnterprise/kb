@@ -1,5 +1,6 @@
 ---
-title: 'CertiSum: Bitwise-Identical MXFP4 Training Across Platforms and Parallelism'
+title: 'CertiSum: Bitwise-Identical MXFP4 Training Across Platforms and Parallelism
+  Layouts'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: ml-reproducibility

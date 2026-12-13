@@ -1,5 +1,6 @@
 ---
-title: 'The Agent Containment Stack: Isolation, Default-Deny Egress, Provenance, Budgets,'
+title: 'The Agent Containment Stack: Isolation, Default-Deny Egress, Provenance, Budgets,
+  Audit'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security

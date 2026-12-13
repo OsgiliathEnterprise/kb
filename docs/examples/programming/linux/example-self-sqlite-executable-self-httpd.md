@@ -5,7 +5,7 @@ domain: programming
 topic: linux
 source: HackerNews
 source_url: https://fzakaria.com/2026/08/24/actually-queryable-executables
-date: 2026-09-28
+date: 2026-12-07
 keywords:
 - knowledge-base
 - linux
@@ -100,6 +100,28 @@ Swap the file, restart, and the visitor log survives the new build. Deployment
 becomes `scp` of a single file.
 
 ![Diagram 1 — example-self-sqlite-executable-self-httpd](example-self-sqlite-executable-self-httpd-excalidraw-1.svg)
+
+## Under the hood (verified 2026-12-07 from the selfdb README)
+
+- **SELF** = *Structured Executable & Linkable Format*. The file is an ordinary
+  SQLite database whose 4-byte `application_id` header field (offset 68) is
+  stamped `0x53454c46` ("SELF"), so `binfmt_misc` only matches these files and
+  never a regular database: `file hello` reports
+  `SQLite 3.x database, application id 0x53454c46`.
+- **It inverts sqlelf** (same author, [arXiv:2405.03883](https://arxiv.org/abs/2405.03883)),
+  which put a SQL *view over* ELF. Here the rows *are* the format, so binary
+  tooling collapses into SQL:
+  `sqlite3 hello 'SELECT soname FROM ldd'` (ldd as a query),
+  `sqlite3 hello 'DELETE FROM sections; VACUUM'` (strip as a transaction —
+  and the program still runs afterwards).
+- **`self-exec` has three execution modes**: `memfd` (rebuild an ELF in memory
+  → `execveat`), `native` (map segments and hand off to ld.so), and `selfld`
+  (the loader *is* the dynamic linker, binding symbols via SQL). A companion
+  `libself-audit.so` uses `LD_AUDIT` to make stock glibc load `.self` shared
+  libraries resolved through SQL.
+- The project ships a NixOS module (`programs.self`) and a `self-vm` target —
+  a whole system slice running on SELF files. The self-httpd demo is live at
+  [https://selfdb.exe.xyz](https://selfdb.exe.xyz); editing the live site is literally an `UPDATE`.
 
 ## Caveats
 

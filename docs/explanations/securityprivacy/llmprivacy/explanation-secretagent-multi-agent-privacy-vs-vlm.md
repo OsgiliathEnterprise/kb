@@ -1,5 +1,6 @@
 ---
-title: 'SecretAgent: A Multi-Agent Framework for Privacy Protection against Vision'
+title: 'SecretAgent: A Multi-Agent Framework for Privacy Protection against Vision
+  Language Models'
 diataxis: Explanation
 domain: security-privacy
 topic: llm-privacy

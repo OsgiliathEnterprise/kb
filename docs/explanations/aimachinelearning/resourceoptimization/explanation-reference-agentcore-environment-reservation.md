@@ -1,5 +1,6 @@
 ---
-title: 'Held While Waiting: What LLM Agent Sessions Reserve on Serverless and Agent'
+title: 'Held While Waiting: What LLM Agent Sessions Reserve on Serverless and Agent
+  Runtimes'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: resource-optimization

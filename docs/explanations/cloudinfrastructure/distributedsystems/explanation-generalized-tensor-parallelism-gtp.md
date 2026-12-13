@@ -1,5 +1,6 @@
 ---
-title: 'Generalized Tensor Parallelism: Powering Trillion-Parameter LLM Training at'
+title: 'Generalized Tensor Parallelism: Powering Trillion-Parameter LLM Training at
+  10+ EFLOP/s'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: distributed-systems

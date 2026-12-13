@@ -1,5 +1,6 @@
 ---
-title: 'Guarding the Kingdom of Skill-Based Agents in the AI Dynasty of Computation:'
+title: 'Guarding the Kingdom of Skill-Based Agents in the AI Dynasty of Computation:
+  Control-Flow Integrity for Agent Skills'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security

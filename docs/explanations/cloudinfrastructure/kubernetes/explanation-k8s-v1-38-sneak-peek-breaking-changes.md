@@ -1,5 +1,6 @@
 ---
-title: 'Kubernetes v1.38 Sneak Peek: CRI cgroup Driver, kuberc GA, Pod-Level Resources,'
+title: 'Kubernetes v1.38 Sneak Peek: CRI cgroup Driver, kuberc GA, Pod-Level Resources,
+  DRA Partitions'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: kubernetes

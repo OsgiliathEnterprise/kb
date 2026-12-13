@@ -1,5 +1,6 @@
 ---
-title: 'zk-Sable: Per-Client Zero-Knowledge Proofs of Batched, Bit-Exact LLM Inference'
+title: 'zk-Sable: Per-Client Zero-Knowledge Proofs of Batched, Bit-Exact LLM Inference
+  with Open Weights'
 diataxis: Explanation
 domain: security-privacy
 topic: model-provenance

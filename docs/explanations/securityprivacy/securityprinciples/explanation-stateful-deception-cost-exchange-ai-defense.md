@@ -1,5 +1,6 @@
 ---
-title: 'Make the Adversary Spend More: Stateful Deception as a Cost-Exchange Primitive'
+title: 'Make the Adversary Spend More: Stateful Deception as a Cost-Exchange Primitive
+  for AI-Era Cyber Defense'
 diataxis: Explanation
 domain: security-privacy
 topic: security-principles

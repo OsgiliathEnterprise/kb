@@ -48,6 +48,12 @@ A warm invocation = routing to a compute node, entering the MicroVM, running the
 
 Unikraft positions Firecracker as "a VMM, not a platform": the open-source project gives you the isolation boundary; everything above it (guest OS, snapshots, orchestration, density) is what you'd otherwise build yourself. Their claims for the platform layer: cold boot and stateful scale-to-zero resume in under 10 ms, ~10 ms live-VM fork/branching, 100K+ microVMs per standard server (shared-memory networking instead of tap devices at that density), a Dockerfile-derived minimal Linux guest that boots in milliseconds versus ~330 ms for a stock Linux guest on raw Firecracker, and **Kraftlet** — a Virtual Kubelet-based node that schedules ordinary Kubernetes pods as strongly-isolated microVMs (demo: 100k pods on one box). Netlify's blog is the production reference case for this stack at edge scale.
 
+## Current state (verified 2026-12-02)
+
+- The developer-facing runtime remains a **Deno-based Web API environment** (URL imports, npm packages, Node built-ins); the MicroVM swap stays invisible to function authors.
+- Published operation limits: **50 ms CPU execution time per request**, 20 MB code size after compression, 512 MB memory per set of deployed functions, 40 s response header timeout.
+- Feature limitations worth knowing before relying on edge functions: sites with Netlify Split Testing enabled do not execute them; cached edge functions shadow real static files on the same path; and Edge Functions are excluded from Netlify's HIPAA-compliant hosting offering.
+
 ## Diagram
 
 See [netlify-edge-functions-microvm-request-path.excalidraw](netlify-edge-functions-microvm-request-path.svg) for the request path from client to MicroVM and back.
@@ -58,3 +64,5 @@ See [netlify-edge-functions-microvm-request-path.excalidraw](netlify-edge-functi
 - [Unikraft's account of the Netlify migration](https://unikraft.com/blog/netlify-edge-functions)
 - [A VMM does not make an entire platform (Unikraft vs Firecracker)](https://unikraft.com/blog/unikraft-vs-firecracker)
 - [Millisecond, microVM Kubernetes — Kraftlet architecture (Unikraft)](https://unikraft.com/blog/millisecond-microvm-kubernetes)
+- [Edge Functions overview (Netlify docs)](https://docs.netlify.com/build/edge-functions/overview/)
+- [Edge Functions limits (Netlify docs)](https://docs.netlify.com/build/edge-functions/limits/)

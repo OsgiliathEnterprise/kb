@@ -1,5 +1,6 @@
 ---
-title: 'Breaking HDCP 2.x Part 1: Receiver Keys Extracted from Public Firmware and'
+title: 'Breaking HDCP 2.x Part 1: Receiver Keys Extracted from Public Firmware and
+  Rebuilt on an FPGA'
 diataxis: Explanation
 domain: security-privacy
 topic: iot-firmware-security

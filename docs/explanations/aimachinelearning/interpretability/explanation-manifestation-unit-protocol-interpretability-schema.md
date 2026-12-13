@@ -1,5 +1,6 @@
 ---
 title: The Manifestation Unit Protocol — a Typed Schema That Makes Interpretability
+  Findings Reusable
 diataxis: Explanation
 domain: ai-machine-learning
 topic: interpretability

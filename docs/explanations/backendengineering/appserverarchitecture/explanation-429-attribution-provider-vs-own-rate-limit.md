@@ -1,5 +1,6 @@
 ---
-title: 'Attributing a 429: Provider Rate Limit vs Your Own Limiter, Read the Headers'
+title: 'Attributing a 429: Provider Rate Limit vs Your Own Limiter, Read the Headers
+  First'
 diataxis: Explanation
 domain: backend-engineering
 topic: app-server-architecture

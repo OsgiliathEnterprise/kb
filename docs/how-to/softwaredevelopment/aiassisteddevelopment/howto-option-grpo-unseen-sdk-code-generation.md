@@ -1,5 +1,6 @@
 ---
-title: 'Option-GRPO: Hierarchical RL Against AI Slop in Code Generation for Unseen'
+title: 'Option-GRPO: Hierarchical RL Against AI Slop in Code Generation for Unseen
+  SDKs'
 diataxis: How-to Guide
 domain: software-development
 topic: ai-assisted-development

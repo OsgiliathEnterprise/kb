@@ -1,5 +1,6 @@
 ---
-title: 'SmartIntent: A Serverless Edge Intelligence Architecture with Local LLMs for'
+title: 'SmartIntent: A Serverless Edge Intelligence Architecture with Local LLMs for
+  Building Automation'
 diataxis: How-to Guide
 domain: cloud-infrastructure
 topic: edge-compute

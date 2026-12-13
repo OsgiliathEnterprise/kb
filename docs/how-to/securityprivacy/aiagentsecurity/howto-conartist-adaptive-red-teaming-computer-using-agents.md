@@ -1,5 +1,6 @@
 ---
-title: 'Conartist: Adaptive Agentic Red-Teaming of Computer-Using Agents against Multi-Step'
+title: 'Conartist: Adaptive Agentic Red-Teaming of Computer-Using Agents against Multi-Step
+  Prompt Injection'
 diataxis: How-to Guide
 domain: security-privacy
 topic: ai-agent-security

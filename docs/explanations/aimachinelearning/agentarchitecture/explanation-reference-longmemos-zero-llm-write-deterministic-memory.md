@@ -1,5 +1,6 @@
 ---
-title: 'LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI'
+title: 'LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI
+  Agents'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture

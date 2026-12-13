@@ -1,5 +1,6 @@
 ---
-title: 'Rethinking Agent Skill Orchestration: Do we Need to Compile Skills Before'
+title: 'Rethinking Agent Skill Orchestration: Do we Need to Compile Skills Before
+  Each Execution?'
 diataxis: Explanation
 domain: ai-infrastructure
 topic: agent-infrastructure

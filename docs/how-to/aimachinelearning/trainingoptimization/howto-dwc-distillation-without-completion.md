@@ -1,5 +1,6 @@
 ---
-title: 'Distillation Without Completion: Decoupling On-Policy Distillation from Full'
+title: 'Distillation Without Completion: Decoupling On-Policy Distillation from Full
+  Vocabularies and Full Rollouts'
 diataxis: How-to Guide
 domain: ai-machine-learning
 topic: training-optimization

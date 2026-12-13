@@ -1,5 +1,6 @@
 ---
-title: 'Verify the Verifier: Specification-Grounded LLM Cross-Checking for Bugs That'
+title: 'Verify the Verifier: Specification-Grounded LLM Cross-Checking for Bugs That
+  Escape UVM Scoreboards'
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development

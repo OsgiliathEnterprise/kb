@@ -1,5 +1,6 @@
 ---
 title: Locality-Aware Scheduling for Stream Processing Applications in Serverless
+  Environments
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: distributed-systems

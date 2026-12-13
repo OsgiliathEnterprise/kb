@@ -1,5 +1,6 @@
 ---
-title: 'Clopper-Pearson in Pure Python: Three Silent Failure Modes and the Numbers'
+title: 'Clopper-Pearson in Pure Python: Three Silent Failure Modes and the Numbers
+  That Catch Them'
 diataxis: Example
 domain: data-science
 topic: ab-testing

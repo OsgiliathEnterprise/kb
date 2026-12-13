@@ -1,5 +1,6 @@
 ---
-title: 'The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced,'
+title: 'The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced,
+  or Validated'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: llm-evaluation

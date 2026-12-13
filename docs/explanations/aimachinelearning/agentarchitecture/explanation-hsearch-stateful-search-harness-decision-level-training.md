@@ -1,5 +1,6 @@
 ---
-title: 'How Harnesses Reshape Agentic Search: Training Stateless Large Reasoning Models'
+title: 'How Harnesses Reshape Agentic Search: Training Stateless Large Reasoning Models
+  for Stateful Search'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture

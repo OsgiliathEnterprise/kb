@@ -1,5 +1,6 @@
 ---
 title: Serverless Media Watermarking with S3 Event Notifications, Lambda, Sharp, and
+  an FFmpeg Layer
 diataxis: How-to Guide
 domain: cloud-infrastructure
 topic: aws

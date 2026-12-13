@@ -1,5 +1,6 @@
 ---
-title: 'Agent Trust Infrastructure (ATI): A Federated Identity, Trust, Attestation,'
+title: 'Agent Trust Infrastructure (ATI): A Federated Identity, Trust, Attestation,
+  and Accountability Architecture for Cross-Organization Autonomous AI Agents'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: multi-agent-systems

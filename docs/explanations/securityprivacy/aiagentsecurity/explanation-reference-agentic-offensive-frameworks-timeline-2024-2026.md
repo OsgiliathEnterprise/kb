@@ -1,5 +1,6 @@
 ---
-title: 'Cyber Security in the Age of Attack Agents: A Timeline and Analysis of Agentic'
+title: 'Cyber Security in the Age of Attack Agents: A Timeline and Analysis of Agentic
+  Offensive Frameworks, 2024 to 2026'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security

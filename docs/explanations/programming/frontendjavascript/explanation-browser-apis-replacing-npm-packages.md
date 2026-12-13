@@ -5,7 +5,7 @@ domain: programming
 topic: frontend-javascript
 source: DEV.to Tech News
 source_url: https://dev.to/loknath_patel_aafc07267d5/10-browser-apis-that-can-replace-npm-packages-and-when-they-cant-1gl3
-date: 2026-10-11
+date: 2026-12-11
 keywords:
 - knowledge-base
 - frontend-javascript
@@ -49,7 +49,7 @@ const copy = structuredClone(user);
 const id = crypto.randomUUID(); // '36b8f84d-df4e-4d49-b662-bcde71a8764f'
 ```
 
-**Request with timeout** (`AbortSignal.timeout()` is Baseline Newly available since April 2024 — Chrome 124, Firefox 100, Safari 16; expected Widely available 18 Oct 2026):
+**Request with timeout** (`AbortSignal.timeout()` is **Baseline Widely available since 18 Oct 2026** — Newly available April 2024: Chrome/Edge 124, Firefox 100, Safari 16; confirmed against WebDX Baseline data 2026-12-11):
 
 ```js
 try {

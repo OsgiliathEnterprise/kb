@@ -5,7 +5,7 @@ domain: system-design
 topic: Scaling-Foundations
 source: DEV.to Tech News
 source_url: https://dev.to/delehq/the-cache-stampede-problem-why-a-popular-cache-key-can-take-down-your-backend-1jol
-date: 2026-10-07
+date: 2026-12-07
 keywords:
 - knowledge-base
 - Scaling-Foundations
@@ -57,6 +57,29 @@ return value
 
 The Internet Archive's RedisConf 2017 harness (`stampede.php`) benchmarks four strategies: plain `fetch`, `locked`, `xfetch`, and `xlocked` (XFetch + a lock that "ducks out" — if the lock is held but a value exists, return it instead of waiting). Findings: `fetch` collapses under load; `locked` fixes stampede but starves workers behind slow recomputes; `xfetch` handles most situations with occasional simultaneous recomputes; `xlocked` gives zero misses and no simultaneous recomputes at the cost of extra stored state.
 
+### Lock implementation details that matter (Redis, verified 2026-12-07)
+
+A naive `SET NX` lock is not enough — the operational details are where stampede fixes
+turn into outage fixes (cross-checked against the OneUptime Redis stampede guide):
+
+- **Double-check the cache *after* acquiring the lock.** Between "read miss" and
+  "acquire lock" another writer may already have populated the key; re-read before
+  paying for the recompute.
+- **Release with an owner token + atomic compare-and-delete.** Set the lock to a random
+  UUID with a short expiry (`SET lock:key uuid NX EX 10`); release only via a Lua
+  `if get==ARGV[1] then del` script. A plain `DEL` lets a slow holder whose lock already
+  expired delete *someone else's* freshly-acquired lock — reintroducing the herd.
+- **Bounded wait with jitter, then degrade.** Losers poll the cache (~50 ms intervals
+  plus random jitter, up to a few seconds); on wait timeout, **fetch directly anyway**
+  (a degraded-mode miss for one request beats a deadlock) rather than failing the user.
+- **Always set a lock TTL.** A holder that crashes must not leave the key permanently
+  locked.
+- **Split strategy by key temperature:** lock (or `xlocked`) for *cold* keys where
+  nobody holds a stale value to serve, and early-refresh/SWR for *warm* keys where a
+  slightly stale read is always available as fallback — "lock for cold, XFetch/SWR for
+  warm" is the pattern production guides converge on; the techniques compose rather
+  than compete.
+
 ### Choosing between them
 
 - **Jitter** is close to free — add it almost anywhere many entries share a TTL.
@@ -80,3 +103,4 @@ The Internet Archive's RedisConf 2017 harness (`stampede.php`) benchmarks four s
 - [The Cache Stampede Problem: Why a Popular Cache Key Can Take Down Your Backend (DEV.to)](https://dev.to/delehq/the-cache-stampede-problem-why-a-popular-cache-key-can-take-down-your-backend-1jol)
 - [Optimal Probabilistic Cache Stampede Prevention — Vattani, Chierichetti, Lowenstein (VLDB 2015)](https://www.vldb.org/pvldb/vol8/p886-vattani.pdf)
 - [Internet Archive: Preventing cache stampede with Redis & XFetch (RedisConf 2017 harness)](https://github.com/internetarchive/xfetch/)
+- [OneUptime: How to Handle Cache Stampede (Thundering Herd) in Redis (2026-01, rev. 2026-06)](https://oneuptime.com/blog/post/2026-01-21-redis-cache-stampede/view) — lock double-check, owner-token Lua release, jittered polling, degraded fallback

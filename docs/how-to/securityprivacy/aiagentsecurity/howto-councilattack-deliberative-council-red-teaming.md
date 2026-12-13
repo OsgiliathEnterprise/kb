@@ -1,5 +1,6 @@
 ---
-title: 'CouncilAttack: Red Teaming LLMs with a Deliberative Council over Fabricated'
+title: 'CouncilAttack: Red Teaming LLMs with a Deliberative Council over Fabricated
+  Multi-Turn Dialogues'
 diataxis: How-to Guide
 domain: security-privacy
 topic: ai-agent-security

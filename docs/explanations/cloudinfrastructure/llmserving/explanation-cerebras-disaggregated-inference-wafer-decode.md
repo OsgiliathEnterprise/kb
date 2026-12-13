@@ -1,5 +1,6 @@
 ---
-title: 'Cerebras Disaggregated Inference: GPU Prefill + Wafer-Scale Decode for 5x'
+title: 'Cerebras Disaggregated Inference: GPU Prefill + Wafer-Scale Decode for 5x
+  Tokens per Megawatt'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

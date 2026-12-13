@@ -1,5 +1,6 @@
 ---
-title: 'Self-Evolve Safely: Quantifying and Mitigating Misevolution in Multimodal'
+title: 'Self-Evolve Safely: Quantifying and Mitigating Misevolution in Multimodal
+  Agents with Uncertainty and Intent'
 diataxis: How-to Guide
 domain: ai-machine-learning
 topic: self-improving-models

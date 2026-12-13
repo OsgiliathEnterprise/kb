@@ -1,5 +1,6 @@
 ---
-title: 'ShellBench: What Matters More for AI Agents, Models, or Harness for Everyday'
+title: 'ShellBench: What Matters More for AI Agents, Models, or Harness for Everyday
+  Tasks'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents

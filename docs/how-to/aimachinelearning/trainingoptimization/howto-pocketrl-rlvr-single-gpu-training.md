@@ -1,5 +1,6 @@
 ---
-title: 'PocketRL: Training a 7B Language Model with Reinforcement Learning on One'
+title: 'PocketRL: Training a 7B Language Model with Reinforcement Learning on One
+  RTX 5090'
 diataxis: How-to Guide
 domain: ai-machine-learning
 topic: training-optimization

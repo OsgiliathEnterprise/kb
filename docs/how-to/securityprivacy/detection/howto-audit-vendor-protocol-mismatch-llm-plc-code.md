@@ -1,5 +1,6 @@
 ---
-title: 'Real Package, Wrong Controller: Static Auditing of Vendor--Protocol Mismatches'
+title: 'Real Package, Wrong Controller: Static Auditing of Vendor--Protocol Mismatches
+  in LLM-Generated PLC Code'
 diataxis: How-to Guide
 domain: security-privacy
 topic: detection

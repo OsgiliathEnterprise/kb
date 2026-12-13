@@ -1,5 +1,6 @@
 ---
-title: 'ZAYA1.5-8B-Diffusion: Single-Forward Self-Speculative Decoding with a Shared'
+title: 'ZAYA1.5-8B-Diffusion: Single-Forward Self-Speculative Decoding with a Shared
+  Draft Canvas'
 diataxis: Explanation
 domain: AI-LLM
 topic: diffusion-language-models

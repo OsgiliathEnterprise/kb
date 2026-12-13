@@ -1,5 +1,6 @@
 ---
-title: 'Compose: Orchestrating Coding Agents for Large-Scale Multi-Repository Code'
+title: 'Compose: Orchestrating Coding Agents for Large-Scale Multi-Repository Code
+  Migrations'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents

@@ -1,5 +1,6 @@
 ---
-title: 'ScaleBench: An Extensible and Reproducible Experimental Platform for Kubernetes'
+title: 'ScaleBench: An Extensible and Reproducible Experimental Platform for Kubernetes
+  Autoscaling Research'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: kubernetes

@@ -1,5 +1,6 @@
 ---
-title: 'UltraSim: Simulating Large-Scale AI Clusters at Packet Level on GPUs — GPU-Native'
+title: 'UltraSim: Simulating Large-Scale AI Clusters at Packet Level on GPUs — GPU-Native
+  Packet-Level Cluster Simulator'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: distributed-systems

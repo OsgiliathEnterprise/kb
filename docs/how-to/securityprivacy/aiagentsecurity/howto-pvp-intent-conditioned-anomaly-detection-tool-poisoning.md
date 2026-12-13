@@ -1,5 +1,6 @@
 ---
-title: 'PvP: Intent-Conditioned Anomaly Detection Against Tool Poisoning Attacks in'
+title: 'PvP: Intent-Conditioned Anomaly Detection Against Tool Poisoning Attacks in
+  Agentic AI'
 diataxis: How-to Guide
 domain: security-privacy
 topic: ai-agent-security

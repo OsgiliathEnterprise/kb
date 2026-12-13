@@ -1,5 +1,6 @@
 ---
 title: Serverless Client-Side Encryption Vault Design — Web Crypto, Weak Key Material,
+  and the Drive appdata Scope
 diataxis: Explanation
 domain: security-privacy
 topic: web-security

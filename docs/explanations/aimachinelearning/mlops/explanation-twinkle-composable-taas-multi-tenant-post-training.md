@@ -1,5 +1,6 @@
 ---
-title: 'Twinkle: A Composable Training-as-a-Service Infrastructure for Multi-Tenant'
+title: 'Twinkle: A Composable Training-as-a-Service Infrastructure for Multi-Tenant
+  Post-Training'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: ml-ops

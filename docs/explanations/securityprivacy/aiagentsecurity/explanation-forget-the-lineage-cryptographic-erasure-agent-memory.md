@@ -1,5 +1,6 @@
 ---
-title: 'Forget the Lineage: Forward-Secure, Lineage-Complete Cryptographic Erasure'
+title: 'Forget the Lineage: Forward-Secure, Lineage-Complete Cryptographic Erasure
+  for LLM-Agent Memory'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security

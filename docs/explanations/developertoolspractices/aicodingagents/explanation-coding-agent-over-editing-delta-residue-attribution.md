@@ -1,5 +1,6 @@
 ---
 title: How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded
+  Edits in Repository-Level Agent Patches
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents

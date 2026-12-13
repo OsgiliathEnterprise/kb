@@ -1,5 +1,6 @@
 ---
-title: 'Locally Correct, Globally Wrong: The Defects Humans Had to Catch in an Agent-Built'
+title: 'Locally Correct, Globally Wrong: The Defects Humans Had to Catch in an Agent-Built
+  System'
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development

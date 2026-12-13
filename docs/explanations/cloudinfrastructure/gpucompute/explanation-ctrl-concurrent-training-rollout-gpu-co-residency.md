@@ -1,5 +1,6 @@
 ---
-title: 'CTRL: Concurrent Training and Rollout for LLM Reinforcement Learning via GPU'
+title: 'CTRL: Concurrent Training and Rollout for LLM Reinforcement Learning via GPU
+  Co-Residency'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: gpu-compute

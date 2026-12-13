@@ -1,5 +1,6 @@
 ---
-title: 'Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider'
+title: 'Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider
+  Study of Code Mode'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents

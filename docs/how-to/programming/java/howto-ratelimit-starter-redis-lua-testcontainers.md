@@ -1,5 +1,6 @@
 ---
-title: 'Building a Rate-Limiting Spring Boot Starter: AOP + SpEL, Atomic Redis Lua,'
+title: 'Building a Rate-Limiting Spring Boot Starter: AOP + SpEL, Atomic Redis Lua,
+  and Testcontainers'
 diataxis: How-to Guide
 domain: programming
 topic: java

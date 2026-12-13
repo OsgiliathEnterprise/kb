@@ -5,7 +5,7 @@ domain: ai-machine-learning
 topic: agent-architecture
 source: DZone AI/ML
 source_url: https://dzone.com/articles/progressive-disclosure-ai-agents
-date: 2026-09-29
+date: 2026-12-02
 keywords:
 - knowledge-base
 - agent-architecture
@@ -56,6 +56,8 @@ public NegotiatedCapabilities negotiate(
 ```
 
 MCP provides a useful reference model even when MCP is not used directly. In the 2026-07-28 specification, `server/discover` returns supported versions and server capabilities, while requests carry protocol version and client capability metadata; the same release adds `ttlMs` and `cacheScope` to cacheable discovery results plus change notifications for tool lists. These matter because production capability catalogs are dynamic — tools disappear due to permissions, outages, tenancy, or deployments — so cached discovery needs explicit freshness semantics.
+
+Two October 2026 developments sharpen this picture. First, **SEP-2127 (MCP Server Cards) reached Final** (merged 2026-10-06): a static JSON document describing a remote server *before* anyone connects — name, version, transport endpoints, supported protocol versions — served by convention at `<streamable-http-url>/server-card`, with an optional domain-level AI Catalog at `/.well-known/ai-catalog.json` that links to or embeds cards. That is exactly Level-1 descriptor disclosure applied at the protocol layer: capability metadata available pre-connection, live negotiation still authoritative (clients must prefer a live `server/discover` result when it disagrees with a card). Second, the MCP maintainers accepted a **fixed release calendar** (2026-10-14): specification revisions ship in March and September, with the planned December 2026 revision moving to late March 2027 — so freshness semantics for cached discovery can now assume a known, semi-annual spec cadence rather than open-ended drift.
 
 A practical registry keeps a small cacheable index of descriptors and version pointers while storing full skill bodies separately. Version pinning prevents an active run from silently switching behavior mid-task; long-lived business state stays outside the prompt as structured run state, artifact references, or domain records (OpenAI's Agents documentation treats history, continuation identifiers, interruptions, and resumable state as explicit runtime surfaces rather than one text transcript).
 
@@ -113,3 +115,4 @@ As evidence accumulates, stable instructions leave the monolithic prompt and bec
 - [From Giant Prompts to On-Demand Skills: Build an Extensible AI Agent With Progressive Disclosure (DZone)](https://dzone.com/articles/progressive-disclosure-ai-agents)
 - [Equipping agents for the real world with Agent Skills (Anthropic Engineering)](https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills)
 - [Agent Skills overview — Claude Platform Docs](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview)
+- [What changed in MCP, October 2026 (SEP-2127 Server Cards final, release calendar)](https://mcptest.io/learn/mcp-changes-2026-10)

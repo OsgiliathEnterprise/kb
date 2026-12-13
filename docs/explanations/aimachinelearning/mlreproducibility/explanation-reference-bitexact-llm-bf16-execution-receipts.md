@@ -1,5 +1,6 @@
 ---
-title: 'BitExact LLM: Cross-Hardware Bit-Identical BF16 Inference with Cryptographic'
+title: 'BitExact LLM: Cross-Hardware Bit-Identical BF16 Inference with Cryptographic
+  Execution Receipts'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: ml-reproducibility

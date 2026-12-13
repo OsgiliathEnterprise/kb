@@ -1,5 +1,6 @@
 ---
 title: Visual Attribution Limits and Graded Provenance Auditing in Commercial Video-Generation
+  APIs
 diataxis: Explanation
 domain: security-privacy
 topic: model-provenance

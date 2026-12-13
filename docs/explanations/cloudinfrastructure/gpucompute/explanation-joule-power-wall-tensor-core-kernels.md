@@ -1,5 +1,6 @@
 ---
-title: 'Joule is FLOP: Optimizing Tensor-Core Kernels Beyond Latency Hiding at the'
+title: 'Joule is FLOP: Optimizing Tensor-Core Kernels Beyond Latency Hiding at the
+  GPU Power Wall'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: gpu-compute

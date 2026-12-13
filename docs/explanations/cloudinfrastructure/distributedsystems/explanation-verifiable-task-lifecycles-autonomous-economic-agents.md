@@ -1,5 +1,6 @@
 ---
 title: Verifiable Task Lifecycles for Autonomous Economic Agents Using Distributed
+  Ledgers
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: distributed-systems

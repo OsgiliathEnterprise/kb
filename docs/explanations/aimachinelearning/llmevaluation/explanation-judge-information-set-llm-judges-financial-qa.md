@@ -1,5 +1,6 @@
 ---
-title: 'What the Judge Sees Decides What It Measures: Checking Training Labels with'
+title: 'What the Judge Sees Decides What It Measures: Checking Training Labels with
+  LLM Judges on Verifiable Financial QA'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: llm-evaluation

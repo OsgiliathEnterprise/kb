@@ -1,5 +1,6 @@
 ---
 title: CapLite — Defending Small Language Model Agents from Prompt Injection Without
+  Model-Written Security Artifacts
 diataxis: How-to Guide
 domain: security-privacy
 topic: ai-agent-security

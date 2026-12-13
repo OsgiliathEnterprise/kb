@@ -5,7 +5,7 @@ domain: programming
 topic: linux
 source: DEV.to Tech News
 source_url: https://dev.to/jantolentino/suspend-background-disown-3hj1
-date: 2026-10-03
+date: 2026-12-07
 keywords:
 - knowledge-base
 - linux
@@ -64,6 +64,32 @@ Consequences worth knowing:
 
 Nothing is wrong with `nohup`. The difference: `nohup` must be used **before** you start the process (`nohup ./long_job.sh &`). The suspend/`bg`/`disown` trick lets you do it **after** a process is already running. For long-lived, resumable sessions, detached `tmux` sessions are still the better tool; this sequence is for quick one-off detaches on minimal servers.
 
+## The missing third tool: `setsid` (real detachment)
+
+`nohup` and `disown` both leave the process **in the original session** — they only dodge the signal (ignore it, or not send it). `setsid` uses a fundamentally different mechanism: it starts the command in a **brand-new session** as session leader with **no controlling terminal at all**, so a terminal teardown can never produce a SIGHUP for it:
+
+```bash
+setsid ./deploy-daemon.sh > deploy.log 2>&1 < /dev/null &
+```
+
+Trade-offs:
+
+- **Most robust** of the three for long-lived background work — nothing to detach from, so it is also immune to SIGHUP chains triggered by terminal multiplexers like tmux.
+- **Outside job control**: a `setsid` process can no longer be managed with `jobs`/`fg`/`bg` — it belongs to no interactive session.
+- **Terminal interactions fail upfront**: a process with no controlling terminal cannot prompt on stdin (e.g. a password prompt), whereas a `nohup`-protected process still can while its terminal lives.
+- **Double-fork caveat**: a `setsid` process is a session leader and *could* reacquire a controlling terminal; classic daemons avoid this with a second `fork()` after `setsid` so the final process is not a session leader — `setsid` alone does not cover that.
+- **Under systemd it's redundant**: systemd already starts every service in its own session; explicit `setsid` matters mainly in minimal containers without an init, legacy deploy scripts, or detachment from interactive cron/CI contexts.
+
+All three also share one pitfall: **redirect all three standard streams**, above all stdin (`< /dev/null`) — a background process reading from a dead terminal can block forever or error.
+
+| Tool | When applied | Survives SIGHUP | Fully detaches terminal |
+| --- | --- | --- | --- |
+| `nohup` | At process start | Yes — ignores it | No, session stays intact |
+| `disown (-h)` | After start, retroactively | Yes — out of bash's job table | No, session stays intact |
+| `setsid` | At start, new session | Yes — no terminal to send it | Yes, from the outset |
+
+For a true long-lived service, a **systemd unit** (restarts, logging, resource limits) beats all three; `setsid` is the transitional tool when daemonizing outside systemd.
+
 ## Verification
 
 ```bash
@@ -80,3 +106,5 @@ After `disown`, the job no longer appears in `jobs` for that shell, and its pare
 - [How does bash's disown work? — Unix.SE](https://unix.stackexchange.com/questions/542617/how-does-bashs-disown-work) (disown only affects bash's job table, not the kernel session; SIGHUP resend semantics)
 - [Do `disown -h` and `nohup` work effectively the same? — Unix.SE](https://unix.stackexchange.com/questions/484276/do-disown-h-and-nohup-work-effectively-the-same) (HUP-ignore vs HUP-not-sent distinction; huponexit caveat)
 - [POSIX nohup specification](https://pubs.opengroup.org/onlinepubs/9699919799.2016edition/utilities/nohup.html) (SIGHUP set to ignore at exec; stdin redirection behavior)
+- [nohup vs. disown vs. setsid in Bash — Mironsoft (2025-11-29)](https://www.mironsoft.de/en/blog/bash-nohup-vs-disown-vs-setsid-explained-for-background-services) (new-session semantics, double-fork caveat, systemd redundancy)
+- [Difference between nohup, disown and & — Unix.SE](https://unix.stackexchange.com/questions/3886/difference-between-nohup-disown-and)

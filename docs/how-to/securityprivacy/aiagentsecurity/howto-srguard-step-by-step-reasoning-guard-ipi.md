@@ -1,5 +1,6 @@
 ---
-title: 'SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in'
+title: 'SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in
+  LLM Agents'
 diataxis: How-to Guide
 domain: security-privacy
 topic: ai-agent-security

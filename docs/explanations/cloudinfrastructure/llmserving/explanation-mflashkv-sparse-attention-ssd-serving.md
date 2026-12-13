@@ -1,5 +1,6 @@
 ---
-title: 'MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance'
+title: 'MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance
+  Sparse Attention Serving'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

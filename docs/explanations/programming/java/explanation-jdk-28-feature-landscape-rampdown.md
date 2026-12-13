@@ -1,5 +1,6 @@
 ---
-title: 'JDK 28 Feature Landscape at Ramp-Down (December 2026): What Is Final, Preview,'
+title: 'JDK 28 Feature Landscape at Ramp-Down (December 2026): What Is Final, Preview,
+  and Incubating'
 diataxis: Explanation
 domain: programming
 topic: java

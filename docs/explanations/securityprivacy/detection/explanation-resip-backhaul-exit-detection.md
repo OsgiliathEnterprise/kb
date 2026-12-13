@@ -1,5 +1,6 @@
 ---
-title: 'Exit Signs: Detecting Residential-Proxy Exits by Enumerating Their Backhaul'
+title: 'Exit Signs: Detecting Residential-Proxy Exits by Enumerating Their Backhaul
+  Infrastructure'
 diataxis: Explanation
 domain: security-privacy
 topic: detection

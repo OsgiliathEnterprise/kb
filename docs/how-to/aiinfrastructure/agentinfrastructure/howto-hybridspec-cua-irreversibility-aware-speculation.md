@@ -1,5 +1,6 @@
 ---
-title: 'HybridSpec-CUA: Accelerating Long-Horizon Computer-Use Agents with Hybrid'
+title: 'HybridSpec-CUA: Accelerating Long-Horizon Computer-Use Agents with Hybrid
+  Interfaces via Irreversibility-Aware Speculation'
 diataxis: How-to Guide
 domain: ai-infrastructure
 topic: agent-infrastructure

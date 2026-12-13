@@ -1,5 +1,6 @@
 ---
-title: 'The Limit Is in the Input, Not the Model: State-Dependent Command Safety in'
+title: 'The Limit Is in the Input, Not the Model: State-Dependent Command Safety in
+  Natural-Language Interfaces to Industrial Controllers'
 diataxis: How-to Guide
 domain: security-privacy
 topic: ai-agent-security

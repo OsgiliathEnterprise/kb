@@ -1,5 +1,6 @@
 ---
-title: 'PrivacyPR: A Dataset of Real Privacy-Fix Pull Requests for Privacy-Aware Code'
+title: 'PrivacyPR: A Dataset of Real Privacy-Fix Pull Requests for Privacy-Aware Code
+  Review with AI'
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development

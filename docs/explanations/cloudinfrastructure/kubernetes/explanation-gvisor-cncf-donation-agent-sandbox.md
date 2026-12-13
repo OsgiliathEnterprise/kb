@@ -1,5 +1,6 @@
 ---
-title: 'gVisor Joins the CNCF: Why Google Is Donating Its AI-Agent Sandbox (Plus Agent'
+title: 'gVisor Joins the CNCF: Why Google Is Donating Its AI-Agent Sandbox (Plus Agent
+  Substrate and OpenRL)'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: kubernetes

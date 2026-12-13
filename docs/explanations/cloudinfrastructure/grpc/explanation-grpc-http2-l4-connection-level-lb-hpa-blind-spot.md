@@ -1,5 +1,6 @@
 ---
 title: Why Scaling Kubernetes Pods Doesn't Fix gRPC Timeouts — Connection-Level vs
+  Request-Level Load Balancing
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: grpc

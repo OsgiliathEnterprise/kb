@@ -1,5 +1,6 @@
 ---
 title: Building a Reliable Self-Hosted Voice Assistant Pipeline with microWakeWord
+  and Silero VAD
 diataxis: How-to Guide
 domain: AI-LLM
 topic: Voice-Assistants

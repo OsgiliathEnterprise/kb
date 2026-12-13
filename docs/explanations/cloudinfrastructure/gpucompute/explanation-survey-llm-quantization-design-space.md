@@ -1,5 +1,6 @@
 ---
-title: 'A Survey of Large Language Model Quantization: Representation, Optimization,'
+title: 'A Survey of Large Language Model Quantization: Representation, Optimization,
+  System, Evaluation, Application and Frontier'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: gpu-compute

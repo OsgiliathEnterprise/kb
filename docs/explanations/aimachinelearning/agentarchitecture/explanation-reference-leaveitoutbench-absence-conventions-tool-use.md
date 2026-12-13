@@ -1,5 +1,6 @@
 ---
-title: 'Nothing Is Harder Than Nothing, Until You Write It Down: Absence Conventions'
+title: 'Nothing Is Harder Than Nothing, Until You Write It Down: Absence Conventions
+  in Stateful Tool Use'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture

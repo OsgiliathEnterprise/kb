@@ -5,7 +5,7 @@ domain: ai-machine-learning
 topic: agent-architecture
 source: arXiv
 source_url: https://arxiv.org/abs/2610.02150
-date: 2026-10-04
+date: 2026-12-06
 keywords:
 - knowledge-base
 - agent-architecture
@@ -44,6 +44,6 @@ This is a design pattern for any agent that works against a stable, authoritativ
 
 ## References
 
-- Paper: https://arxiv.org/abs/2610.02150
+- Paper: https://arxiv.org/abs/2610.02150 — verified 2026-12-06: exact title *"From Knowledge Access to Source Learning: Developing Source-Specific Competence"*, Lucheng Fu and 12 co-authors, submitted 2026-10-01, cs.CL (+cs.AI, cs.LG), CC BY-SA 4.0
 - Code: https://github.com/luchengfu6/SourceLearn · Website: https://sourcelearn.github.io/
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2610.02150

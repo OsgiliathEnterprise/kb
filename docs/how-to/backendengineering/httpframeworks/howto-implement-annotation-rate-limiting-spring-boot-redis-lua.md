@@ -1,5 +1,6 @@
 ---
 title: Implement Annotation-Driven Rate Limiting in Spring Boot with Redis, Lua and
+  Testcontainers
 diataxis: How-to Guide
 domain: backend-engineering
 topic: http-frameworks

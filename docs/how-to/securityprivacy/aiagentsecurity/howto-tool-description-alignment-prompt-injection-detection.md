@@ -1,5 +1,6 @@
 ---
 title: Aligning Tool Descriptions and Implementations to Detect Prompt Injections
+  in LLM Agents
 diataxis: How-to Guide
 domain: security-privacy
 topic: ai-agent-security

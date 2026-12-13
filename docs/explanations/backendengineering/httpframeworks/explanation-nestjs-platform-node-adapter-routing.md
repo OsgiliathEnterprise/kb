@@ -1,5 +1,6 @@
 ---
-title: 'Why @nestjs/platform-node Silently Changes Your Routing: the Adapter Layer,'
+title: 'Why @nestjs/platform-node Silently Changes Your Routing: the Adapter Layer,
+  find-my-way Specificity, and the Case-Sensitivity Trap'
 diataxis: Explanation
 domain: backend-engineering
 topic: http-frameworks

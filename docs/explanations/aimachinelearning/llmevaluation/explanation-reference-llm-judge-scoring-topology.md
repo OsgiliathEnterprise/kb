@@ -1,5 +1,6 @@
 ---
-title: 'Same Judgement, Different Scores: Numerical Scoring Topology in LLM-as-a-Judge'
+title: 'Same Judgement, Different Scores: Numerical Scoring Topology in LLM-as-a-Judge
+  Evaluation'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: llm-evaluation

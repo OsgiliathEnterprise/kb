@@ -1,5 +1,6 @@
 ---
-title: 'Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the'
+title: 'Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the
+  Evolution Loop'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture

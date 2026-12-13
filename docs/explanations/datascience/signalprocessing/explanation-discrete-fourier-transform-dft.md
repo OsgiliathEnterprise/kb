@@ -1,5 +1,6 @@
 ---
-title: 'The Discrete Fourier Transform: From DTFS Insight to Fourier Matrix and Spectral'
+title: 'The Discrete Fourier Transform: From DTFS Insight to Fourier Matrix and Spectral
+  Leakage'
 diataxis: Explanation
 domain: data-science
 topic: signal-processing

@@ -1,5 +1,6 @@
 ---
 title: GitLab 19.2+ Ships a Hidden ai-context Block That Instructs Every AI Agent
+  Reading Any Work Item
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security

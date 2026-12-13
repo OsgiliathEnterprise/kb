@@ -1,5 +1,6 @@
 ---
-title: 'USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure'
+title: 'USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure
+  for Higher Education'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

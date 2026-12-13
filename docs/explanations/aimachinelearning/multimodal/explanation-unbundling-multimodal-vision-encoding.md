@@ -1,5 +1,6 @@
 ---
 title: Unbundling Multimodal Vision Encoding — What Actually Matters in VLM Visual
+  Front-ends
 diataxis: Explanation
 domain: ai-machine-learning
 topic: multimodal

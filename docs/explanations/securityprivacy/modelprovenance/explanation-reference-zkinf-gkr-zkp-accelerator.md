@@ -1,5 +1,6 @@
 ---
 title: End-to-End Hardware Acceleration of GKR-Based Zero-Knowledge Proofs for Verifiable
+  Inference
 diataxis: Explanation
 domain: security-privacy
 topic: model-provenance

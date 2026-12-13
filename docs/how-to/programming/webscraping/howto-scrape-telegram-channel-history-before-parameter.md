@@ -6,7 +6,7 @@ domain: programming
 topic: web-scraping
 source: DEV.to Tech News
 source_url: https://dev.to/yuhehe/how-to-see-full-channel-history-without-login-the-before-parameter-trick-50fp
-date: 2026-10-10
+date: 2026-12-10
 keywords:
 - knowledge-base
 - web-scraping
@@ -46,6 +46,21 @@ for id in $(seq 10420 -20 9980):
 - **Edited-post history** is not exposed; comments (threaded ones) live on a separate preview surface.
 - View counts and reactions *are* present in the HTML; media previews are thumbnails (full-res needs a second hop).
 - **Private groups have no preview at all** — this method is channel-scope only.
+
+## The forgotten sibling: `?q=<text>` search
+
+`?q=<text>` searches the **whole channel history server-side** and combines with `before`. If you only need posts matching a keyword, this is far cheaper than walking the full history and filtering locally (e.g. `t.me/s/durov?q=privacy`).
+
+## Field-level parsing gotchas (verified 2026-12)
+
+The technique still works as described; these are the details that bite:
+
+- **View counts are strings** like `2.77M` / `566K` — parse to int (`985K` → `985000`) or you can't sort/chart them.
+- **Line breaks are `<br>` tags** inside `div.tgme_widget_message_text` — `get_text()` without replacing them glues sentences together.
+- **Pages are oldest-first** on the page (newest at the bottom); reverse if you want newest-first output.
+- **Pagination link**: the page carries `a.tme_messages_more[data-before="N"]` — request `?before=N` for the next older page; stop when a page comes back empty.
+- **Channel stats** live in `.tgme_channel_info` (title, description, subscriber count, media counts) — one extra fetch gives you subscriber trends for free.
+- **Private channels/groups/bots/users have no preview** — the request silently redirects to `t.me/<name>` instead of returning posts; check for that redirect, not just empty results.
 
 ## Scraping etiquette that keeps you welcome
 
@@ -98,4 +113,6 @@ while True:
 ## References
 
 - [How to See Full Telegram Channel History Without Login (the before-parameter Trick) (DEV.to)](https://dev.to/yuhehe/how-to-see-full-channel-history-without-login-the-before-parameter-trick-50fp)
+- [How to Scrape a Public Telegram Channel in Python (2026): No API Key, No Login (DEV.to, Nov 2026 — live-verified selectors)](https://dev.to/datalume/how-to-scrape-a-public-telegram-channel-in-python-2026-no-api-key-no-login-jlf)
+- [How to scrape a public Telegram channel without the Telegram API (DEV.to, Nov 2026 — `?q=` search + selector table)](https://dev.to/picdev/how-to-scrape-a-public-telegram-channel-without-the-telegram-api-4317)
 - [Telegram public channel preview](https://t.me/s/)

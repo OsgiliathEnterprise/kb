@@ -1,5 +1,6 @@
 ---
-title: 'Running Claude Code Pay-As-You-Go: Three Gateway Setups and What Actually'
+title: 'Running Claude Code Pay-As-You-Go: Three Gateway Setups and What Actually
+  Drives the Bill'
 diataxis: How-to Guide
 domain: developer-tools-practices
 topic: ai-coding-agents

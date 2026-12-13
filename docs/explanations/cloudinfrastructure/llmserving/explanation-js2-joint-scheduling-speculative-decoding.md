@@ -1,5 +1,6 @@
 ---
-title: 'JS$^2$: Joint Scheduling and Speculative Decoding for Efficient Agentic LLM'
+title: 'JS$^2$: Joint Scheduling and Speculative Decoding for Efficient Agentic LLM
+  Inference'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

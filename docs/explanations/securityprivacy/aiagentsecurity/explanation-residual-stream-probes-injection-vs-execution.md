@@ -1,5 +1,6 @@
 ---
 title: Separating Injection Presence from Executor Compromise in Residual-Stream Probes
+  of Multi-Agent LLM Pipelines
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security

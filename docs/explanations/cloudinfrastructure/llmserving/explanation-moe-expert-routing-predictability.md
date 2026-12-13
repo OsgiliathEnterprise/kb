@@ -1,5 +1,6 @@
 ---
 title: How Predictable Is Expert Routing in MoE Models? — A Measurement Study for
+  LLM Serving
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

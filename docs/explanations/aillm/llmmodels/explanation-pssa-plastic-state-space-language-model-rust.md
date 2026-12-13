@@ -5,7 +5,7 @@ domain: AI-LLM
 topic: LLM-Models
 source: HackerNews
 source_url: https://github.com/Sparticle62ops/pssa
-date: 2026-09-30
+date: 2026-12-04
 keywords:
 - knowledge-base
 - LLM-Models
@@ -130,6 +130,34 @@ entry-level GPU in 200k-token links.
 - `.pssa` checkpoints are project-specific binary artifacts (no migration
   tooling); model shape cannot change across a resume chain.
 
+## Project status (verified 2026-12-04)
+
+The repo is active (313 commits, ~121 stars) and has grown well past the
+1.5M-parameter prototype described above — the small model remains the
+reproducible benchmark baseline, while larger runs and community ports have
+landed:
+
+- **Scale-up in progress**: a 105M-parameter run with raw `.pssa` resume
+  checkpoints published at `sparticle62/pssa-checkpoints-105m` on Hugging Face.
+- **Community PyTorch port**: `NSC64/pssa-100m` — a 109M-parameter port trained
+  from scratch on 4B tokens of TinyStories + FineWeb-Edu; ships bf16
+  safetensors, a 16k byte-level BPE tokenizer, and a self-contained loader
+  (plain CPU scan or fused Triton kernel on CUDA).
+- **Distillation**: `NSC64/pssa-distill-105m` — a 107M student distilled from
+  Qwen3-8B (continues the ck256 base for ~5k updates on ~2 GB of FineWeb-Edu,
+  OpenWebMath and CodeParrot; 0.5 CE + 0.5 KL at temperature 2.0, one RTX PRO
+  6000). The distillation math is in `docs/qwen-distill.md`.
+- **Matched training throughput** (same CPU, fixed work) is now published
+  alongside the generation numbers: PSSA 1,716 tok/s vs transformer 415 tok/s
+  (4.13x).
+- **Tooling**: full terminal dashboard/TUI with a training wizard
+  (`docs/tui.md`), a universal Hugging Face checkpoint → PSSA converter
+  (`docs/convert.md`), and `MODELMATH.md` for the complete math.
+  `docs/experiments.md` covers newer experiments: dreaming, a loss guard,
+  memory capacity, and a world model.
+- Official site with blog and technical deep dive:
+  https://sparticle62ops.github.io/pssa/
+
 ## Key takeaways
 
 - The interesting claims are the **hyperbolic bounded read conditioned on the
@@ -145,3 +173,5 @@ entry-level GPU in 200k-token links.
 
 - [PSSA repository (README with full math)](https://github.com/Sparticle62ops/pssa)
 - [Architecture diagrams in docs/img](https://github.com/Sparticle62ops/pssa/tree/main/docs)
+- [Project site, blog and technical deep dive](https://sparticle62ops.github.io/pssa/)
+- [MODELMATH.md — the math, in full](https://github.com/Sparticle62ops/pssa/blob/main/MODELMATH.md)

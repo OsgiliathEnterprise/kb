@@ -1,5 +1,6 @@
 ---
-title: 'VeilPRBench: Can Code Review Agents Catch Vulnerabilities in Pull Requests'
+title: 'VeilPRBench: Can Code Review Agents Catch Vulnerabilities in Pull Requests
+  That Resolve Real Issues?'
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development

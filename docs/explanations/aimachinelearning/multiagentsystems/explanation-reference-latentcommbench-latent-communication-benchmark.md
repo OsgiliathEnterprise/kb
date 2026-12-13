@@ -1,5 +1,6 @@
 ---
-title: 'LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent'
+title: 'LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent
+  LLM Systems'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: multi-agent-systems

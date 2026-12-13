@@ -1,5 +1,6 @@
 ---
-title: 'When Answering Is Administering: Permission Replies That Rewrite Coding-Agent'
+title: 'When Answering Is Administering: Permission Replies That Rewrite Coding-Agent
+  Policy'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security

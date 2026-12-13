@@ -1,5 +1,6 @@
 ---
-title: 'Certunda: Certified Rounding for Bit-Identical LLM Inference Across Independent'
+title: 'Certunda: Certified Rounding for Bit-Identical LLM Inference Across Independent
+  Implementations'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: ml-reproducibility

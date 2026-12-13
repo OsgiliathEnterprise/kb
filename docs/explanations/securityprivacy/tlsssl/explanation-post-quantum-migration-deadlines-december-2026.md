@@ -1,5 +1,6 @@
 ---
 title: The Post-Quantum Migration Deadlines of December 2026 — What Actually Broke,
+  What Moved, and Why Key Exchange Is Urgent
 diataxis: Explanation
 domain: security-privacy
 topic: tls-ssl

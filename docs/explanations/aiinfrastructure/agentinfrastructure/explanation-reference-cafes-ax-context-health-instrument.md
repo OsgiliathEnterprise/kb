@@ -1,5 +1,6 @@
 ---
-title: 'DevEx is for Humans, AX is for Agents: Measuring Context Health in Agentic'
+title: 'DevEx is for Humans, AX is for Agents: Measuring Context Health in Agentic
+  Software Work'
 diataxis: Explanation
 domain: ai-infrastructure
 topic: agent-infrastructure

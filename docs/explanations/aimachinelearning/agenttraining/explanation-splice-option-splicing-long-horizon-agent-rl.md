@@ -1,5 +1,6 @@
 ---
-title: 'When Every Rollout Fails: Splicing Learner-Conditioned Options into Long-Horizon'
+title: 'When Every Rollout Fails: Splicing Learner-Conditioned Options into Long-Horizon
+  Agent RL'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-training

@@ -1,5 +1,6 @@
 ---
-title: 'ServeCast: Predicting LLM Serving Throughput and Latency Across Models from'
+title: 'ServeCast: Predicting LLM Serving Throughput and Latency Across Models from
+  Microbenchmarks'
 diataxis: How-to Guide
 domain: cloud-infrastructure
 topic: llm-serving

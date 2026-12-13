@@ -1,5 +1,6 @@
 ---
-title: 'Auditing the Judge: Human-Derived Bias Discovery, Quantification, and Mitigation'
+title: 'Auditing the Judge: Human-Derived Bias Discovery, Quantification, and Mitigation
+  in LLM Judges'
 diataxis: How-to Guide
 domain: ai-machine-learning
 topic: llm-evaluation

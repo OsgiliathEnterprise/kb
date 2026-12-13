@@ -1,5 +1,6 @@
 ---
-title: 'Claude Code Autocompact Default Drops to 400K (v2.1.334): What Changed and'
+title: 'Claude Code Autocompact Default Drops to 400K (v2.1.334): What Changed and
+  How to Control It'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents

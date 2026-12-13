@@ -1,5 +1,6 @@
 ---
-title: 'Vapi vs Retell AI vs LiveKit Agents: Managed Orchestration vs Code-First Voice'
+title: 'Vapi vs Retell AI vs LiveKit Agents: Managed Orchestration vs Code-First Voice
+  Agent Platforms'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: multimodal

@@ -1,5 +1,6 @@
 ---
-title: 'The 600-Second Bug: Why Housekeeping Must Prove a Resource Is Unused Before'
+title: 'The 600-Second Bug: Why Housekeeping Must Prove a Resource Is Unused Before
+  Deleting It'
 diataxis: Explanation
 domain: backend-engineering
 topic: app-server-architecture

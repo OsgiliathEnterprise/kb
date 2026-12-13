@@ -1,5 +1,6 @@
 ---
 title: A 9x9 Times Table and FizzBuzz From an Empty File — Vim Macros, Visual Blocks,
+  and gCtrl-A
 diataxis: Example
 domain: programming
 topic: vim

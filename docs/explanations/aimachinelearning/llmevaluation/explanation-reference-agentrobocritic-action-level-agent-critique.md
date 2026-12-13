@@ -1,5 +1,6 @@
 ---
-title: 'AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct'
+title: 'AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct
+  Robot Control'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: llm-evaluation

@@ -1,5 +1,6 @@
 ---
-title: 'Serving Any Database to Coding Agents with tobira: One CLI, One Read-Only'
+title: 'Serving Any Database to Coding Agents with tobira: One CLI, One Read-Only
+  Guard, One MCP Server'
 diataxis: How-to Guide
 domain: developer-tools-practices
 topic: mcp

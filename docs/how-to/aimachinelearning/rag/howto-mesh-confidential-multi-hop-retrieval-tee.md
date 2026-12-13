@@ -1,5 +1,6 @@
 ---
-title: 'MESH: Towards Efficient and Accurate Multi-Hop Retrieval of Enterprise Information'
+title: 'MESH: Towards Efficient and Accurate Multi-Hop Retrieval of Enterprise Information
+  for Confidential AI Systems'
 diataxis: How-to Guide
 domain: ai-machine-learning
 topic: rag

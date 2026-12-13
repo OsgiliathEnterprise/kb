@@ -1,5 +1,6 @@
 ---
-title: 'SheetAlign: Grounded Interaction and Stage-Isolated Learning for Spreadsheet'
+title: 'SheetAlign: Grounded Interaction and Stage-Isolated Learning for Spreadsheet
+  Agents'
 diataxis: How-to Guide
 domain: ai-machine-learning
 topic: agent-architecture

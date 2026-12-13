@@ -1,5 +1,6 @@
 ---
 title: Metal Sandbox — Isolated GPU Execution and Command Scheduling for Coding Agents
+  on Apple Silicon
 diataxis: How-to Guide
 domain: developer-tools-practices
 topic: ai-coding-agents

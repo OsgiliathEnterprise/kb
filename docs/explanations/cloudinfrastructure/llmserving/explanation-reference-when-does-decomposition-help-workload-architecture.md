@@ -1,5 +1,6 @@
 ---
 title: When Does Decomposition Help? Empirical Study on Workload-Architecture Affinity
+  in LLM Inference Serving
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

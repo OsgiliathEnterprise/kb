@@ -1,5 +1,6 @@
 ---
-title: 'Barter: Trading KV Retention for Workflow Progress in Tool-Interleaved LLM'
+title: 'Barter: Trading KV Retention for Workflow Progress in Tool-Interleaved LLM
+  Serving'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

@@ -1,5 +1,6 @@
 ---
-title: 'Where the Tokens Go: Decision Models and Harness Optimizations in a Production'
+title: 'Where the Tokens Go: Decision Models and Harness Optimizations in a Production
+  Coding Agent'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents

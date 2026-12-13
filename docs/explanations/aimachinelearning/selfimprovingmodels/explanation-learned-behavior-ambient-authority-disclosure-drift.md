@@ -1,5 +1,6 @@
 ---
-title: 'Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure'
+title: 'Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure
+  Drift in Self-Evolving LLM Agents'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: self-improving-models

@@ -1,5 +1,6 @@
 ---
-title: 'ReviewBench-M: Evaluating Repository-Level Maintainability Agents from Real'
+title: 'ReviewBench-M: Evaluating Repository-Level Maintainability Agents from Real
+  Code Reviews'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents

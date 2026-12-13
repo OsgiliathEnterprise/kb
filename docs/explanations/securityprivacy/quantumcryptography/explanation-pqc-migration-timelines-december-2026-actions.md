@@ -1,5 +1,6 @@
 ---
-title: 'PQC Migration Timelines, December 2026: Who Moved Which Date, and the Checks'
+title: 'PQC Migration Timelines, December 2026: Who Moved Which Date, and the Checks
+  to Run This Week'
 diataxis: Explanation
 domain: security-privacy
 topic: quantum-cryptography

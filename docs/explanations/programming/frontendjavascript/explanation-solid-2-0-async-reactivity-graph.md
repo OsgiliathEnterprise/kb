@@ -1,5 +1,6 @@
 ---
-title: 'Solid 2.0: Async Reactivity Graph, Core Server Functions, and Agent-Readable'
+title: 'Solid 2.0: Async Reactivity Graph, Core Server Functions, and Agent-Readable
+  Diagnostics'
 diataxis: Explanation
 domain: programming
 topic: frontend-javascript

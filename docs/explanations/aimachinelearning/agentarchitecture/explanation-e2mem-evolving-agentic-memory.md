@@ -1,5 +1,6 @@
 ---
-title: 'E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within'
+title: 'E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within
+  Semantic Boundaries'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture

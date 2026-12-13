@@ -1,5 +1,6 @@
 ---
-title: 'PostgreSQL 19: REPACK CONCURRENTLY, TLS SNI via pg_hosts.conf, and Planner'
+title: 'PostgreSQL 19: REPACK CONCURRENTLY, TLS SNI via pg_hosts.conf, and Planner
+  Controls'
 diataxis: Explanation
 domain: programming
 topic: databases

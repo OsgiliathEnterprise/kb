@@ -1,5 +1,6 @@
 ---
-title: 'Measuring Hallucination in Large Language Models for Cyber Threat Intelligence:'
+title: 'Measuring Hallucination in Large Language Models for Cyber Threat Intelligence:
+  An Exploratory Study'
 diataxis: Explanation
 domain: security-privacy
 topic: detection

@@ -1,5 +1,6 @@
 ---
-title: 'Erasing the Wrong Thing: Conditional Attribute Leakage and Concept Erasure'
+title: 'Erasing the Wrong Thing: Conditional Attribute Leakage and Concept Erasure
+  in Shared Foundation-Model Embeddings'
 diataxis: Explanation
 domain: security-privacy
 topic: llm-privacy

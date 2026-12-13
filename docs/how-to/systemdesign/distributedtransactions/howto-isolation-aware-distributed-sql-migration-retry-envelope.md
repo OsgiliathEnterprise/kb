@@ -1,5 +1,6 @@
 ---
-title: Isolation-Aware Migration from Legacy Relational Databases to Distributed
+title: 'Isolation-Aware Migration from Legacy Relational Databases to Distributed
+  SQL: Measuring and Containing Transaction Retry Risk in AI-Assisted Modernization'
 diataxis: How-to Guide
 domain: system-design
 topic: Distributed-Transactions

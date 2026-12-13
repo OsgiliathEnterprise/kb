@@ -1,5 +1,6 @@
 ---
-title: 'Synthesis Smuggling: Maliciously Hiding Inferred Personal Attributes in LLM'
+title: 'Synthesis Smuggling: Maliciously Hiding Inferred Personal Attributes in LLM
+  Outputs'
 diataxis: Explanation
 domain: security-privacy
 topic: llm-privacy

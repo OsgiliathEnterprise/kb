@@ -1,5 +1,6 @@
 ---
 title: ArchSpace — A Public Platform for Recording, Reviewing and Referencing LLM
+  Architecture Research
 diataxis: Explanation
 domain: AI-LLM
 topic: LLM-Models

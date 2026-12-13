@@ -1,5 +1,6 @@
 ---
-title: 'Parameter Recovery of Parallel-Residual Transformers under Finite Precision:'
+title: 'Parameter Recovery of Parallel-Residual Transformers under Finite Precision:
+  Attack on Pythia-14M'
 diataxis: Explanation
 domain: security-privacy
 topic: model-provenance

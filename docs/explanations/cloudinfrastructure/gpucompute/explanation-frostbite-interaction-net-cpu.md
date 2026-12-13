@@ -1,5 +1,6 @@
 ---
-title: 'Frostbite: An AI-Designed CPU on Interaction Nets Claiming 4.59x Performance'
+title: 'Frostbite: An AI-Designed CPU on Interaction Nets Claiming 4.59x Performance
+  per Watt — Anatomy and Caveats'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: gpu-compute

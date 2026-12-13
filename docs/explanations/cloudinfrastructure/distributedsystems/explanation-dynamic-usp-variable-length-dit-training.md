@@ -1,5 +1,6 @@
 ---
-title: 'Dynamic-USP: Breaking the EP-Aware Compute-Memory-Communication Impossibility'
+title: 'Dynamic-USP: Breaking the EP-Aware Compute-Memory-Communication Impossibility
+  in Variable-Length Multimodal DiT Training'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: distributed-systems

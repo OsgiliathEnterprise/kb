@@ -1,5 +1,6 @@
 ---
-title: 'Strassen-Winograd Matrix Multiplies and Apple Silicon: Two Fast Things That'
+title: 'Strassen-Winograd Matrix Multiplies and Apple Silicon: Two Fast Things That
+  Go Fast Together'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

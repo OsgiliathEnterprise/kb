@@ -5,7 +5,7 @@ domain: programming
 topic: rust
 source: HackerNews
 source_url: https://lucumr.pocoo.org/2026/9/29/deser/
-date: 2026-09-30
+date: 2026-12-03
 keywords:
 - knowledge-base
 - rust
@@ -104,12 +104,15 @@ return their nested values instead of recursing.
 ## Coverage and ecosystem
 
 Formats: JSON, JSONC, JSON5, HJSON (all generated from one shared parser
-template), CBOR, MessagePack, YAML 1.1/1.2, TOML, XML (which Serde declined to
-support), all three Apple plist flavors, CSV/TSV, urlencoded, environment
-variables. Add-ons: `deser-path` (path tracking), `deser-location`,
-`deser-validate` (validate-as-you-parse), `deser-serde` (bridge),
-`deser-value` (dynamic values), `deser-transcode` (format-to-format),
-`deser-tokio`.
+template), CBOR, MessagePack, YAML 1.1/1.2, TOML, INI (and git config files),
+XML (which Serde declined to support), all three Apple plist flavors, PHP's
+`serialize`, Python pickle, CSV/TSV, urlencoded, environment variables, and a
+debug formatter. Add-ons: `deser-path` (path tracking), `deser-location`,
+`deser-validate` (validate-as-you-parse), `deser-encoding` (hex/base32),
+`deser-serde` (bridge), `deser-value` (dynamic values),
+`deser-transcode` (format-to-format), `deser-tokio`.
+
+> Coverage re-verified against the [current crate list](https://github.com/mitsuhiko/deser) on 2026-12-03: INI, PHP `serialize`, Python pickle, and the debug/encoding crates have landed since the original Sept 29 post.
 
 ## Key takeaways
 

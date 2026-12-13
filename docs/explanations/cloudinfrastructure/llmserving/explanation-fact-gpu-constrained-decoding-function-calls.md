@@ -1,5 +1,6 @@
 ---
-title: 'FACT: High-throughput Constrained Decoding for Agent Function Call Serving'
+title: 'FACT: High-throughput Constrained Decoding for Agent Function Call Serving
+  via GPU Acceleration'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

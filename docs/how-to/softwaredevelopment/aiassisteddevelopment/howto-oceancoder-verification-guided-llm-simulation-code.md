@@ -1,5 +1,6 @@
 ---
-title: 'OceanCoder: A Verification-Guided Large Language Model for Automated Simulation'
+title: 'OceanCoder: A Verification-Guided Large Language Model for Automated Simulation
+  Modelling in Ocean Engineering'
 diataxis: How-to Guide
 domain: software-development
 topic: ai-assisted-development

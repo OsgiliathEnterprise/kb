@@ -1,5 +1,6 @@
 ---
-title: 'TRACE-5G: Trust-Aware Runtime Attestation and Continuous Enforcement for 5G'
+title: 'TRACE-5G: Trust-Aware Runtime Attestation and Continuous Enforcement for 5G
+  User Equipment'
 diataxis: How-to Guide
 domain: security-privacy
 topic: network-security

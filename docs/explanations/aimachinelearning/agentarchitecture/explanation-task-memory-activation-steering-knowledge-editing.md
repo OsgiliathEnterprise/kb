@@ -1,5 +1,6 @@
 ---
-title: 'TASK Memory: Beyond Text-Only Memory with Activation Steering and Knowledge'
+title: 'TASK Memory: Beyond Text-Only Memory with Activation Steering and Knowledge
+  Editing against Memory Hallucination'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture

@@ -1,5 +1,6 @@
 ---
 title: Poisoning Attacks and Collaborative Defense Framework for LightRAG-Based Construction
+  Regulation Knowledge
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security

@@ -6,7 +6,7 @@ domain: programming
 topic: databases
 source: DEV.to Tech News
 source_url: https://dev.to/sharefun2023/the-not-in-trap-why-your-sql-query-returns-zero-rows-2b56
-date: 2026-09-29
+date: 2026-12-02
 keywords:
 - knowledge-base
 - databases
@@ -98,11 +98,20 @@ SELECT * FROM orders WHERE customer_id IS NULL;-- this is the one that works
 
 If you are porting queries between engines, `COALESCE` is standard while `IFNULL` (MySQL/SQLite), `NVL` (Oracle), and `ISNULL` (SQL Server) are dialect-specific — `COALESCE` works everywhere.
 
+## The same trap through an ORM
+
+The bug is not limited to hand-written SQL: ORMs generate `IN` / `NOT IN` for you, so a `NULL` can sneak in from application data. A well-known instance is **Django**: `.exclude(pk__in=[...])` with even one `None` in the list renders as `WHERE NOT (pk IN (NULL, ...))`. In three-valued logic both `x IN (NULL)` and its negation evaluate to `UNKNOWN`, so *every* row fails the predicate and the queryset silently becomes empty — no error, just a missing result set. The fix mirrors Fix 1: strip the nulls before building the filter:
+
+```python
+foo = Foo.objects.filter(common=True).exclude(pk__in=[x for x in ids if x is not None])
+```
+
 ## What to take away
 
 - `NOT IN` against a subquery that can produce `NULL` returns zero rows. Always.
 - Prefer `NOT EXISTS` for anti-joins; it removes an entire category of bug.
 - Aggregates ignore `NULL`, which changes denominators and silently biases averages.
+- ORMs hide the generated SQL — Django's `.exclude(pk__in=...)` hits this exact trap when the list contains `None`.
 
 ## Related notes
 
@@ -113,3 +122,5 @@ If you are porting queries between engines, `COALESCE` is standard while `IFNULL
 
 - [The NOT IN trap: why your SQL query returns zero rows (DEV.to)](https://dev.to/sharefun2023/the-not-in-trap-why-your-sql-query-returns-zero-rows-2b56)
 - [SQL NULL handling: common pitfalls and fixes](https://sqlformat.io/blog/sql-null-handling-guide)
+- [NOT IN vs. NOT EXISTS vs. LEFT JOIN / IS NULL (explainextended, Quassnoi)](http://explainextended.com/2009/09/18/not-in-vs-not-exists-vs-left-join-is-null-mysql/) — how each engine's planner rewrites the three anti-join forms
+- [Django QuerySet.exclude(): Why are all excluded? (Stack Overflow)](https://stackoverflow.com/questions/47058497/django-queryset-exclude-why-are-all-excluded) — the ORM manifestation of this trap

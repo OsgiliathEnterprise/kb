@@ -1,5 +1,6 @@
 ---
-title: 'Realized versus Population Reliability: Anytime-Valid Self-Consistency Certification'
+title: 'Realized versus Population Reliability: Anytime-Valid Self-Consistency Certification
+  under Correlated Reasoning'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: llm-evaluation

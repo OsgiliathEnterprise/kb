@@ -1,5 +1,6 @@
 ---
-title: 'ClarifySDK: A Benchmark and Development Kit for Coding Assistants that Ask'
+title: 'ClarifySDK: A Benchmark and Development Kit for Coding Assistants that Ask
+  Questions'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents

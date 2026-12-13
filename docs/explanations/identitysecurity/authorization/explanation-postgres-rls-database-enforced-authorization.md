@@ -1,5 +1,6 @@
 ---
-title: 'Row-Level Security: Making Authorization a Property of the Data, Not a Habit'
+title: 'Row-Level Security: Making Authorization a Property of the Data, Not a Habit
+  of the Code'
 diataxis: Explanation
 domain: identity-security
 topic: authorization

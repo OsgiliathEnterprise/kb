@@ -1,5 +1,6 @@
 ---
 title: Big Data Architecture for Large Organizations:Incorporating Generative AI and
+  Agentic AI
 diataxis: Explanation
 domain: system-design
 topic: Data-Architecture
