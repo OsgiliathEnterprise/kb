@@ -1,5 +1,6 @@
 ---
-title: 'Worked Debugging Case: USB Ethernet Behind a Monitor Hub, Burst Scheduling,'
+title: 'Worked Debugging Case: USB Ethernet Behind a Monitor Hub, Burst Scheduling,
+  and the Missing 75% of Bandwidth'
 diataxis: Example
 domain: cloud-infrastructure
 topic: networking

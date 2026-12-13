@@ -1,5 +1,6 @@
 ---
-title: 'From Correctness to Consistency: Redefining Reliability for the Agentware'
+title: 'From Correctness to Consistency: Redefining Reliability for the Agentware
+  Era'
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development

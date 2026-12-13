@@ -1,5 +1,6 @@
 ---
-title: 'Refit: Model- and Workload-Driven Reconfiguration of Cross-Vendor Clusters'
+title: 'Refit: Model- and Workload-Driven Reconfiguration of Cross-Vendor Clusters
+  for Cost-Efficient LLM Serving'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

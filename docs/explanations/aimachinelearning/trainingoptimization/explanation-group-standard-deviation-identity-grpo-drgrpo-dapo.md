@@ -1,5 +1,6 @@
 ---
 title: The Group-Standard-Deviation Identity — GRPO, Dr. GRPO and DAPO Are Three Settings
+  of One Dial
 diataxis: Explanation
 domain: ai-machine-learning
 topic: training-optimization

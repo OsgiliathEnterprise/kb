@@ -1,5 +1,6 @@
 ---
-title: 'Evaluating KV-Cache Eviction Policies for LLM Agents: The Effect on the Shared'
+title: 'Evaluating KV-Cache Eviction Policies for LLM Agents: The Effect on the Shared
+  System Prompt'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

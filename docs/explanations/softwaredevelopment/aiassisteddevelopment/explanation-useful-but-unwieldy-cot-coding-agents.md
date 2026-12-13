@@ -1,5 +1,6 @@
 ---
-title: 'Useful but Unwieldy: How Software Engineers Perceive the Design of Chain-of-Thought'
+title: 'Useful but Unwieldy: How Software Engineers Perceive the Design of Chain-of-Thought
+  Explanations in Coding Agents'
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development

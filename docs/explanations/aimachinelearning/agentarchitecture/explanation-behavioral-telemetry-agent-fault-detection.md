@@ -1,5 +1,6 @@
 ---
 title: Behavioral Telemetry Beats Task Success Rate for Detecting Production Agent
+  Failures
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture

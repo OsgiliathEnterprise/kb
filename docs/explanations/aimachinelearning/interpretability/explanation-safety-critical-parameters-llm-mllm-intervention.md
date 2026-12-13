@@ -1,5 +1,6 @@
 ---
-title: 'Safety-Critical Parameters in LLMs and MLLMs: Identification, Characterization,'
+title: 'Safety-Critical Parameters in LLMs and MLLMs: Identification, Characterization,
+  and Intervention'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: interpretability

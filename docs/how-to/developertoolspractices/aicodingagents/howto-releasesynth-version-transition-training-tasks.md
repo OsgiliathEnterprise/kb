@@ -1,5 +1,6 @@
 ---
-title: 'ReleaseSynth: Scaling Data from Software Evolution for Long-Horizon Coding'
+title: 'ReleaseSynth: Scaling Data from Software Evolution for Long-Horizon Coding
+  Agents — Building Training Tasks from Version Transitions'
 diataxis: How-to Guide
 domain: developer-tools-practices
 topic: ai-coding-agents

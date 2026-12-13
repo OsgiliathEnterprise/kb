@@ -1,5 +1,6 @@
 ---
 title: Estimating GPU Roofline Arithmetic Intensity with Off-the-Shelf LLMs and Compiler
+  Artifacts
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: gpu-compute

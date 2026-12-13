@@ -1,5 +1,6 @@
 ---
-title: 'Memory Matters, but Retrieval Is Not Enough: An Empirical Study of Memory'
+title: 'Memory Matters, but Retrieval Is Not Enough: An Empirical Study of Memory
+  Systems'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture

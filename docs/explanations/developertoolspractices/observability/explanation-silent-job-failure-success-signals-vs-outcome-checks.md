@@ -1,5 +1,6 @@
 ---
-title: 'The Cron Job That Succeeded Every Night and Did Nothing: Why Success Signals'
+title: 'The Cron Job That Succeeded Every Night and Did Nothing: Why Success Signals
+  Must Describe the Work'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: observability

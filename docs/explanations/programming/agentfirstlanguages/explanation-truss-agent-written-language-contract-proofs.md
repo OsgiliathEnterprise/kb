@@ -1,5 +1,6 @@
 ---
-title: 'Truss: A Programming Language Optimized for Agent-Written Software (Contracts,'
+title: 'Truss: A Programming Language Optimized for Agent-Written Software (Contracts,
+  Providers, Proofs)'
 diataxis: Explanation
 domain: programming
 topic: agent-first-languages

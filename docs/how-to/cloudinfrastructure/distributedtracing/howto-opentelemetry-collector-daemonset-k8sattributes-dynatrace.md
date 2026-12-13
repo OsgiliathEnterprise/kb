@@ -1,5 +1,6 @@
 ---
 title: Deploying the OpenTelemetry Collector as a Kubernetes DaemonSet with k8sattributes
+  for Dynatrace (Helm or Operator)
 diataxis: How-to Guide
 domain: cloud-infrastructure
 topic: distributed-tracing

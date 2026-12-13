@@ -1,5 +1,6 @@
 ---
-title: 'SmartLens: Turning AI Agent Changes into Learning, Review, and Risk Signals'
+title: 'SmartLens: Turning AI Agent Changes into Learning, Review, and Risk Signals
+  in the IDE'
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development

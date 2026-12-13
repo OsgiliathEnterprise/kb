@@ -1,5 +1,6 @@
 ---
-title: 'Different Parallelism, Same Bits: Bitwise-Consistent LLM Reinforcement Learning'
+title: 'Different Parallelism, Same Bits: Bitwise-Consistent LLM Reinforcement Learning
+  with Unimatch'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: ml-reproducibility

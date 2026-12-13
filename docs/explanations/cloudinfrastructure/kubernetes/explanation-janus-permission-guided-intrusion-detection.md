@@ -1,5 +1,6 @@
 ---
-title: 'JANUS: Permission-Guided Intrusion Detection in Kubernetes via Cross-Modal'
+title: 'JANUS: Permission-Guided Intrusion Detection in Kubernetes via Cross-Modal
+  Association'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: kubernetes

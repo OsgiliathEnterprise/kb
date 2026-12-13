@@ -1,5 +1,6 @@
 ---
-title: 'Exercised, Rarely Recovered: What Public Reports Say About Recovery in 50'
+title: 'Exercised, Rarely Recovered: What Public Reports Say About Recovery in 50
+  AI Agent Harnesses and Runtimes'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture

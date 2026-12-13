@@ -1,5 +1,6 @@
 ---
-title: 'HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement'
+title: 'HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement
+  of Agent Harnesses'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-training

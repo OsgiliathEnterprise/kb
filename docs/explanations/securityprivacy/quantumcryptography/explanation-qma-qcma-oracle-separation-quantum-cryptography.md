@@ -1,5 +1,6 @@
 ---
 title: Classical Oracle Separation of QMA from the QCMA Hierarchy and Quantum Cryptography
+  Even When P = QCMA
 diataxis: Explanation
 domain: security-privacy
 topic: quantum-cryptography

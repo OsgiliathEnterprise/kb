@@ -5,7 +5,7 @@ domain: programming
 topic: linux
 source: DEV.to Tech News
 source_url: https://dev.to/jantolentino/using-fstab-instead-of-autofs-for-a-samba-share-18a0
-date: 2026-10-05
+date: 2026-12-06
 keywords:
 - knowledge-base
 - linux
@@ -89,8 +89,13 @@ This still mounts on first access, so a service that probes paths at startup can
 
 The general lesson: when a service needs a path to exist *reliably* (not just eventually), prefer eager boot-time mounting over lazy on-demand mounting — and use `nofail` so an absent optional device degrades gracefully instead of wedging the boot.
 
+## Current versions (verified 2026-12-06)
+
+The mechanics above are stable across current releases: Samba 4.24 is the latest stable series (4.24.6, 2026-08) with the 4.23 series still receiving security fixes (4.23.13, 2026-10, among others — including SMB3 SESSION SETUP signing hardening and CVE-2026-1933 reparse-point access checks). Nothing in recent releases changes the autofs-vs-fstab race: Samba still resolves `path =` per connection, so eager boot-time mounting with `nofail` remains the deterministic fix.
+
 ## References
 
 - [Using fstab instead of autofs for a samba share (DEV.to)](https://dev.to/jantolentino/using-fstab-instead-of-autofs-for-a-samba-share-18a0)
 - [man 5 fstab](https://www.kernel.org/doc/html/latest/admin-guide/files/fstab.html)
 - [RHEL: Mounting file systems on demand (systemd.automount)](https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/10/html/managing_file_systems/mounting-file-systems-on-demand)
+- [Samba release history (4.24 stable series)](https://www.samba.org/samba/history/)

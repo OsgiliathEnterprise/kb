@@ -1,5 +1,6 @@
 ---
-title: 'Pacemaker: Keeping Training Fed in Long-Horizon Agentic RL via Progress-Driven'
+title: 'Pacemaker: Keeping Training Fed in Long-Horizon Agentic RL via Progress-Driven
+  Training-Rollout Co-Orchestration'
 diataxis: How-to Guide
 domain: ai-machine-learning
 topic: agent-training

@@ -1,5 +1,6 @@
 ---
 title: Formally Verified Semidefinite Programming — Claude-Generated Verus Proofs
+  for a Hand-Written Rust SDP Solver
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development

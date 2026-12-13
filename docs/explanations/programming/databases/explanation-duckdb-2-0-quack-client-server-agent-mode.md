@@ -1,5 +1,6 @@
 ---
-title: 'DuckDB 2.0: Quack Client-Server Protocol, Agent Mode, and Storage Format Migration'
+title: 'DuckDB 2.0: Quack Client-Server Protocol, Agent Mode, and Storage Format Migration
+  Rules'
 diataxis: Explanation
 domain: programming
 topic: databases

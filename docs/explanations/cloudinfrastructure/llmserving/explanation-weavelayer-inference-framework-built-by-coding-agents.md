@@ -1,5 +1,6 @@
 ---
-title: 'WeaveLayer: A General-Purpose Inference Framework Designed to Be Built by'
+title: 'WeaveLayer: A General-Purpose Inference Framework Designed to Be Built by
+  Coding Agents'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

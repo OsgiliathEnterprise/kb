@@ -1,5 +1,6 @@
 ---
-title: 'The Price of Hiding the Route: Lower Bounds and Mechanisms for Routing Privacy'
+title: 'The Price of Hiding the Route: Lower Bounds and Mechanisms for Routing Privacy
+  in Mixture-of-Experts Inference'
 diataxis: Explanation
 domain: security-privacy
 topic: llm-privacy

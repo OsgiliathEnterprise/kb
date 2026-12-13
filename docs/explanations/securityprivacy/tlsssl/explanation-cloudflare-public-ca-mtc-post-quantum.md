@@ -6,7 +6,7 @@ domain: security-privacy
 topic: tls-ssl
 source: HackerNews
 source_url: https://blog.cloudflare.com/cloudflare-certificate-authority/
-date: 2026-09-30
+date: 2026-11-30
 keywords:
 - knowledge-base
 - tls-ssl
@@ -116,6 +116,42 @@ key agreement reached 52% of TLS 1.3 traffic by Nov 2025; full post-quantum
 security across their systems targeted for 2029, framed around a quantum
 computer able to break deployed RSA/ECDSA sizes possibly existing by 2030.
 
+## Status check — November 2026 (added 2026-11-30)
+
+Two months after the announcement, the open question "does transfer need
+root-program consent?" has a concrete answer from the programs' own policies:
+
+- **Chrome Root Program Policy v1.8 (Feb 5, 2026), §1.6.2**: participants
+  "MUST NOT assume trust is transferable." A sale or change of ownership needs
+  at least 30 calendar days' notice, and Chrome keeps the right to make the
+  new owner re-apply for inclusion.
+- **Mozilla Root Store Policy v3.1 (effective July 1, 2026), §8.1**: Mozilla
+  will weigh "whether the acquiring entity has experience operating publicly
+  trusted CAs" — Cloudflare has never run a public CA. If the transaction
+  introduces new or increased risk, a **public discussion is mandatory**.
+  §8.2: the seller stays responsible for the private key until an auditor
+  confirms the transfer; the buyer cannot issue before its own audits and
+  CP/CPS are in place.
+- **The acquired root has an expiry clock.** Chrome and Mozilla both cap
+  server-authentication root age at 15 years from key generation, with a
+  phase-in schedule for older roots: key material generated 2010–2011 loses
+  trust ~April 15, 2028; **key material from 2012 (the GlobalSign root's era)
+  drops ~April 15, 2029** in both programs. Both programs also only accept
+  inclusion applications for root keys generated within the last five years —
+  which is exactly why Cloudflare runs two tracks: the bought root for legacy
+  device reach until 2029, the new root for future policy compliance.
+- **Precedent: Google Trust Services (Jan 2017)** bought GlobalSign R2 and R4
+  roots; Google's chains still end at a cross-certificate issued by
+  "GlobalSign Root CA" whose subject says GlobalSign even though Google has
+  operated the key for years. Expect Cloudflare-issued certificates to chain
+  to a root whose *name* is GlobalSign while being operated by Cloudflare —
+  any tooling that infers the operating CA from the issuer name will be
+  wrong. The durable identifier is the **Authority Key Identifier (AKI)**,
+  which points at the signing key regardless of ownership transfers.
+- As of 2026-11-30, no public confirmation has appeared that the GlobalSign
+  acquisition has closed; all reporting still cites the original "within two
+  months" window from the Sept 29 announcement.
+
 ## Key takeaways
 
 - The WebPKI's single-point-of-failure problem (one dominant free CA) is being
@@ -136,3 +172,6 @@ computer able to break deployed RSA/ECDSA sizes possibly existing by 2030.
 - [Building a post-quantum certificate authority with Merkle Tree Certificates (companion post)](https://blog.cloudflare.com/pq-ca-with-mtcs/)
 - [Cloudflare press release: Public CA for the Post-Quantum Web](https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-public-certificate-authority-for-the-post-quantum-web/)
 - [ACME Renewal Information — RFC 9773](https://www.rfc-editor.org/info/rfc9773)
+- [CertGuard: Cloudflare Is Buying a GlobalSign Root. Stop Trusting CA Names in Your Chain (root-program transfer rules, 2029 deadline, GTS precedent)](https://www.certguard.app/blog/cloudflare-public-ca-globalsign-root-acquisition)
+- [Chrome Root Program Policy](https://googlechrome.github.io/chromerootprogram/crp/policy)
+- [Mozilla Root Store Policy](https://www.mozilla.org/en-US/about/governance/policies/security-group/certs/policy/)

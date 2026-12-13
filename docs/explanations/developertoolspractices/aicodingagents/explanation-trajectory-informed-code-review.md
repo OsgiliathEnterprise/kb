@@ -1,5 +1,6 @@
 ---
-title: 'Diffs Are Cheap, Show Me the Trajectory: An Empirical Study of Trajectory-Informed'
+title: 'Diffs Are Cheap, Show Me the Trajectory: An Empirical Study of Trajectory-Informed
+  Code Review'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents

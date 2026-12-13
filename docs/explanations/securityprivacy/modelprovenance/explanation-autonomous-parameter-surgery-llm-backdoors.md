@@ -1,5 +1,6 @@
 ---
-title: 'Autonomous Parameter Surgery: How LLMs Implant Selective Backdoors into Language'
+title: 'Autonomous Parameter Surgery: How LLMs Implant Selective Backdoors into Language
+  Models'
 diataxis: Explanation
 domain: security-privacy
 topic: model-provenance

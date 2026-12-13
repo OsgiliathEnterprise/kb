@@ -1,5 +1,6 @@
 ---
 title: Coordinated KV Cache Residency and Adaptive Prefix Eviction for Agentic LLM
+  Serving
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

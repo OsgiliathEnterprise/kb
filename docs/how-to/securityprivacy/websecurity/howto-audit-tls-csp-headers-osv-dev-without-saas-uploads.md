@@ -1,5 +1,6 @@
 ---
 title: How to Audit TLS/CSP Security Headers and Dependency CVEs Without Uploading
+  Anything to SaaS
 diataxis: How-to Guide
 domain: security-privacy
 topic: web-security

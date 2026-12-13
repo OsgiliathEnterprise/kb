@@ -1,5 +1,6 @@
 ---
-title: 'dLLMSlice: Elastic SM Partitioning and Layer-Preemptible Refresh for Diffusion'
+title: 'dLLMSlice: Elastic SM Partitioning and Layer-Preemptible Refresh for Diffusion
+  LLM Serving'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

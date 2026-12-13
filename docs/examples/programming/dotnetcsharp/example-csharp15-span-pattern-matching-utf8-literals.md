@@ -1,5 +1,6 @@
 ---
-title: 'Example: Allocation-Free Wire Parsing with UTF-8 Literals and Span Patterns'
+title: 'Example: Allocation-Free Wire Parsing with UTF-8 Literals and Span Patterns
+  in C# 11+'
 diataxis: Example
 domain: programming
 topic: dotnet-csharp

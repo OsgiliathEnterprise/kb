@@ -1,5 +1,6 @@
 ---
-title: 'AdaptShift: Reducing GPU Energy in LLM Serving under Changing Loads and Variable'
+title: 'AdaptShift: Reducing GPU Energy in LLM Serving under Changing Loads and Variable
+  Clock Transition Delays'
 diataxis: How-to Guide
 domain: cloud-infrastructure
 topic: gpu-compute

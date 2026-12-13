@@ -1,5 +1,6 @@
 ---
-title: 'When the Price Matches but the Order Changes: How Purchase Agents Use Buyer'
+title: 'When the Price Matches but the Order Changes: How Purchase Agents Use Buyer
+  Approval'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security

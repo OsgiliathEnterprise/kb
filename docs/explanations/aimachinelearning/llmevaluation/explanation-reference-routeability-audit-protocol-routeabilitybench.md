@@ -1,5 +1,6 @@
 ---
-title: 'Routeability Before Routing: Routeability Audit Protocol (RAP) and RouteabilityBench'
+title: 'Routeability Before Routing: Routeability Audit Protocol (RAP) and RouteabilityBench
+  for Audited LLM Model Selection'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: llm-evaluation

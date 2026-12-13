@@ -1,5 +1,6 @@
 ---
-title: 'SnapClaw: Enforcing Stepwise Least Privilege via Permission-Flow Control for'
+title: 'SnapClaw: Enforcing Stepwise Least Privilege via Permission-Flow Control for
+  Tool-Using LLM Agents'
 diataxis: How-to Guide
 domain: security-privacy
 topic: ai-agent-security

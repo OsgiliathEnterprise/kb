@@ -1,5 +1,6 @@
 ---
-title: 'SpecEngineeringBench: Evaluating Coding Agents as Autonomous Specification'
+title: 'SpecEngineeringBench: Evaluating Coding Agents as Autonomous Specification
+  Engineers'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents

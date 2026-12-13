@@ -1,5 +1,6 @@
 ---
 title: Attacks and Defenses in Decentralized Multi-Agent Systems with Hop-by-Hop Task
+  Decomposition and Delegation
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security

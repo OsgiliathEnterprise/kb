@@ -1,5 +1,6 @@
 ---
-title: 'Represented but misread: Post-training changes how language models read out'
+title: 'Represented but misread: Post-training changes how language models read out
+  what they represent'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: interpretability

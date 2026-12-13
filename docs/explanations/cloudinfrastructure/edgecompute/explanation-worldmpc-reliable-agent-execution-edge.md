@@ -1,5 +1,6 @@
 ---
-title: 'Reliability-aware AI Agent Execution in Collaborative Edge Computing: A World'
+title: 'Reliability-aware AI Agent Execution in Collaborative Edge Computing: A World
+  Model Approach'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: edge-compute

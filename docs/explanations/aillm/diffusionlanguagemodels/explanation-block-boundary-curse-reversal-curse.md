@@ -1,5 +1,6 @@
 ---
-title: 'The Block Boundary Curse: How Block Diffusion Language Models Bring Back the'
+title: 'The Block Boundary Curse: How Block Diffusion Language Models Bring Back the
+  Reversal Curse'
 diataxis: Explanation
 domain: AI-LLM
 topic: diffusion-language-models

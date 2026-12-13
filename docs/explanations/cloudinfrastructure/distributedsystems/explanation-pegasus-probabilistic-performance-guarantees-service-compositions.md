@@ -1,5 +1,6 @@
 ---
-title: 'Pegasus: Probabilistic Performance Guarantees for On-Demand Provisioning of'
+title: 'Pegasus: Probabilistic Performance Guarantees for On-Demand Provisioning of
+  Service Compositions'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: distributed-systems

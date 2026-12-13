@@ -1,5 +1,6 @@
 ---
 title: Reducing Batch Makespan for LLM Agent Workloads through Inference-Environment
+  Coordination
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

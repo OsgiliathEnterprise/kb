@@ -1,5 +1,6 @@
 ---
-title: 'How to Build Hybrid RAG Retrieval: BM25 + Vector Search Merged with Reciprocal'
+title: 'How to Build Hybrid RAG Retrieval: BM25 + Vector Search Merged with Reciprocal
+  Rank Fusion'
 diataxis: How-to Guide
 domain: ai-machine-learning
 topic: rag

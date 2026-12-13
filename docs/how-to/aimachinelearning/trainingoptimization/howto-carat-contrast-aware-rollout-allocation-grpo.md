@@ -1,5 +1,6 @@
 ---
-title: 'CARAT: Contrast-Aware Token-Normalized Rollout Allocation for Efficient Group-Relative'
+title: 'CARAT: Contrast-Aware Token-Normalized Rollout Allocation for Efficient Group-Relative
+  Policy Optimization'
 diataxis: How-to Guide
 domain: ai-machine-learning
 topic: training-optimization

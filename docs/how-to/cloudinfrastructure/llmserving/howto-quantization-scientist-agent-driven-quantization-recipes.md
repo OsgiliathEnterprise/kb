@@ -1,5 +1,6 @@
 ---
-title: 'Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes'
+title: 'Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes
+  for LLM Serving'
 diataxis: How-to Guide
 domain: cloud-infrastructure
 topic: llm-serving

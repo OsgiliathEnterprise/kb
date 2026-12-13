@@ -1,5 +1,6 @@
 ---
 title: What Does Skill Lift Actually Measure? A Source-Code-Level Audit and Noise-Aware
+  Reanalysis of SkillsBench
 diataxis: Explanation
 domain: ai-machine-learning
 topic: llm-evaluation

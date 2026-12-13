@@ -1,5 +1,6 @@
 ---
-title: 'How to Make Webhook Handlers Idempotent: Atomic Claim, Release on Failure,'
+title: 'How to Make Webhook Handlers Idempotent: Atomic Claim, Release on Failure,
+  Take Over Stale Claims'
 diataxis: How-to Guide
 domain: backend-engineering
 topic: event-driven-architecture

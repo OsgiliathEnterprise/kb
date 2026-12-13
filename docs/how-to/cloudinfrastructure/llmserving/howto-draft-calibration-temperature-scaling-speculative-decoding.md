@@ -1,5 +1,6 @@
 ---
-title: 'Draft Calibration for Speculative Decoding: Accelerating LLM Serving by Matching'
+title: 'Draft Calibration for Speculative Decoding: Accelerating LLM Serving by Matching
+  Draft and Target Distributions'
 diataxis: How-to Guide
 domain: cloud-infrastructure
 topic: llm-serving

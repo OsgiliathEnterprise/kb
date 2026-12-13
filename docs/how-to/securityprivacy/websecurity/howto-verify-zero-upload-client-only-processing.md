@@ -1,5 +1,6 @@
 ---
 title: How to Verify a Web App's 'Zero-Upload / 100% Client-Side' Claims (CSP3 Probes,
+  WebCrypto Hashing, WASM Checks)
 diataxis: How-to Guide
 domain: security-privacy
 topic: web-security

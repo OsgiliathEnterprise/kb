@@ -1,5 +1,6 @@
 ---
-title: 'Private in Isolation, Revealing in Sequence: Privacy Games for Multi-Turn'
+title: 'Private in Isolation, Revealing in Sequence: Privacy Games for Multi-Turn
+  LLM Prompts'
 diataxis: Explanation
 domain: security-privacy
 topic: llm-privacy

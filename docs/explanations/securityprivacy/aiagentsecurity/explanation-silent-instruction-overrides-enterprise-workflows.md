@@ -1,5 +1,6 @@
 ---
-title: '"I Know Better Than You" : Evaluating Silent Instruction Overrides Across'
+title: '"I Know Better Than You" : Evaluating Silent Instruction Overrides Across
+  15 Frontier and Open-Source Language Models in Enterprise Workflows'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security

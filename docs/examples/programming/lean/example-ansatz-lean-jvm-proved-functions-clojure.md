@@ -1,5 +1,6 @@
 ---
 title: Formally Verified Lean 4 Functions Running Inside Clojure Services via the
+  Ansatz Lean/JVM SDK
 diataxis: Example
 domain: programming
 topic: lean

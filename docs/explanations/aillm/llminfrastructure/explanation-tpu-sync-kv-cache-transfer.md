@@ -1,5 +1,6 @@
 ---
-title: 'Google TPU Sync: Zero-Copy KV-Cache Movement Between Memory Tiers for LLM'
+title: 'Google TPU Sync: Zero-Copy KV-Cache Movement Between Memory Tiers for LLM
+  Serving'
 diataxis: Explanation
 domain: AI-LLM
 topic: LLM-Infrastructure

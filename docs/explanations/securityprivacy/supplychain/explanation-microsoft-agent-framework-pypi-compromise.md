@@ -1,5 +1,6 @@
 ---
-title: 'Microsoft agent-framework PyPI Compromise: Auto-Executing Malware in Releases'
+title: 'Microsoft agent-framework PyPI Compromise: Auto-Executing Malware in Releases
+  1.26.1/1.26.2'
 diataxis: Explanation
 domain: security-privacy
 topic: supply-chain

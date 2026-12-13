@@ -1,5 +1,6 @@
 ---
-title: 'Characterizing Malicious MCP Server Packages: Observable Signals and Security'
+title: 'Characterizing Malicious MCP Server Packages: Observable Signals and Security
+  Scanner'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security

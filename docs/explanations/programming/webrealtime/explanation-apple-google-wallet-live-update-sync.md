@@ -1,5 +1,6 @@
 ---
-title: 'Live Pass Updates: Apple Wallet Push-and-Fetch vs Google Wallet Server-Side'
+title: 'Live Pass Updates: Apple Wallet Push-and-Fetch vs Google Wallet Server-Side
+  Sync'
 diataxis: Explanation
 domain: programming
 topic: web-realtime

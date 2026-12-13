@@ -1,5 +1,6 @@
 ---
-title: 'Harness, Not Model: The MiniMax 8-Harness Token Benchmark (Same Checkpoint,'
+title: 'Harness, Not Model: The MiniMax 8-Harness Token Benchmark (Same Checkpoint,
+  ~3x Cost Spread)'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: resource-optimization

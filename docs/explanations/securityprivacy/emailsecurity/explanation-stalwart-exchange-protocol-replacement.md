@@ -1,5 +1,6 @@
 ---
-title: 'Stalwart 1.2.0 as a Drop-in Microsoft Exchange Replacement: MAPI, EWS, ActiveSync'
+title: 'Stalwart 1.2.0 as a Drop-in Microsoft Exchange Replacement: MAPI, EWS, ActiveSync
+  and the Sovereignty Case'
 diataxis: Explanation
 domain: security-privacy
 topic: email-security

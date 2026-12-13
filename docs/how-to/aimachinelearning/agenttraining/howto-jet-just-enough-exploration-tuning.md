@@ -1,5 +1,6 @@
 ---
-title: 'JET: Just-Enough Exploration Tuning for Efficient Tool-Calling Agents in Repository-Level'
+title: 'JET: Just-Enough Exploration Tuning for Efficient Tool-Calling Agents in Repository-Level
+  Question Answering'
 diataxis: How-to Guide
 domain: ai-machine-learning
 topic: agent-training

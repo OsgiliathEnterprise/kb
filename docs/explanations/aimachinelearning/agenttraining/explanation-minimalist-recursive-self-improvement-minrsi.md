@@ -1,5 +1,6 @@
 ---
-title: 'Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its'
+title: 'Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its
+  Stability Limits'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-training

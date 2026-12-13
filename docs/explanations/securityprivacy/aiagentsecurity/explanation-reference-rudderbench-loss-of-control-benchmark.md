@@ -1,5 +1,6 @@
 ---
-title: 'RudderBench: Benchmarking Loss of Control in Autonomous Task Execution by'
+title: 'RudderBench: Benchmarking Loss of Control in Autonomous Task Execution by
+  LLM Agents'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security

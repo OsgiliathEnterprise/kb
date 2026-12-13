@@ -1,5 +1,6 @@
 ---
-title: 'AgentBouncer: Defending Software Engineering Agents via Dynamic System-Call'
+title: 'AgentBouncer: Defending Software Engineering Agents via Dynamic System-Call
+  Mediation'
 diataxis: How-to Guide
 domain: developer-tools-practices
 topic: ai-coding-agents

@@ -1,5 +1,6 @@
 ---
-title: 'The Compliance Checkbox Paradox: What a 112-Vendor DNS Security Audit Reveals'
+title: 'The Compliance Checkbox Paradox: What a 112-Vendor DNS Security Audit Reveals
+  About DMARC, SPF, and CAA Gaps'
 diataxis: Explanation
 domain: security-privacy
 topic: dns-security

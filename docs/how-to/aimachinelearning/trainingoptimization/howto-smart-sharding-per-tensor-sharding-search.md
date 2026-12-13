@@ -1,5 +1,6 @@
 ---
-title: 'SMART-Sharding: Scaling Per-tensor Sharding Search in LLM Training with Symbolic'
+title: 'SMART-Sharding: Scaling Per-tensor Sharding Search in LLM Training with Symbolic
+  Dynamic Programming'
 diataxis: How-to Guide
 domain: ai-machine-learning
 topic: training-optimization

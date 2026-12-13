@@ -1,5 +1,6 @@
 ---
 title: Omakase — Execution Congestion Control via Conflict-Graph Integration in Multi-Proposer
+  Blockchains
 diataxis: Explanation
 domain: system-design
 topic: distributed-systems-foundations

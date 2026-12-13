@@ -1,5 +1,6 @@
 ---
 title: Detecting Word-Substitution Poisoning of a RAG Knowledge Base with Relative
+  Entropy and Runtime Verification
 diataxis: How-to Guide
 domain: ai-machine-learning
 topic: rag

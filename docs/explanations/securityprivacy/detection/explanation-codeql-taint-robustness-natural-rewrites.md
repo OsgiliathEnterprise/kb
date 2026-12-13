@@ -1,5 +1,6 @@
 ---
 title: Preserve the Vulnerability, Break the Alert — CodeQL Taint-Tracking Robustness
+  Under Natural Rewrites
 diataxis: Explanation
 domain: security-privacy
 topic: detection

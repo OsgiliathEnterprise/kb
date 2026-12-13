@@ -1,5 +1,6 @@
 ---
 title: Triage and Mitigate the Exploited FortiManager/FortiAnalyzer Auth Bypass (CVE-2026-147577,
+  FG-IR-26-290, CVSS 9.6)
 diataxis: How-to Guide
 domain: security-privacy
 topic: network-security

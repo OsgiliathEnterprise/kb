@@ -1,5 +1,6 @@
 ---
-title: 'DefenseComposer: Knowledge-Guided Defense Stacking Against Indirect Prompt'
+title: 'DefenseComposer: Knowledge-Guided Defense Stacking Against Indirect Prompt
+  Injection'
 diataxis: How-to Guide
 domain: security-privacy
 topic: ai-agent-security

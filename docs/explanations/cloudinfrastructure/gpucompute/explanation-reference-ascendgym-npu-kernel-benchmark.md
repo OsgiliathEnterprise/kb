@@ -1,5 +1,6 @@
 ---
 title: AscendGYM — A Cost-Aware Kernel Optimization Benchmark for Real-World Workloads
+  on Ascend NPUs
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: gpu-compute

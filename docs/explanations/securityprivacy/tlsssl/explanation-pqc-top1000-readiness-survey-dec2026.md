@@ -1,5 +1,6 @@
 ---
-title: 'Post-Quantum TLS in Practice: What the December 2026 Tranco Top-1000 Survey'
+title: 'Post-Quantum TLS in Practice: What the December 2026 Tranco Top-1000 Survey
+  Actually Measured'
 diataxis: Explanation
 domain: security-privacy
 topic: tls-ssl

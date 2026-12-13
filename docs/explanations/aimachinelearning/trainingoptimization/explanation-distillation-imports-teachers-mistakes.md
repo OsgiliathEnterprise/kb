@@ -1,5 +1,6 @@
 ---
 title: Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's
+  Own
 diataxis: Explanation
 domain: ai-machine-learning
 topic: training-optimization

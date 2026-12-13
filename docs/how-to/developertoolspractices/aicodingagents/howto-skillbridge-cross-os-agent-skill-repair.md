@@ -1,5 +1,6 @@
 ---
-title: 'SkillBridge: Cost-Aware Diagnosis and Repair of Cross-OS Compatibility Defects'
+title: 'SkillBridge: Cost-Aware Diagnosis and Repair of Cross-OS Compatibility Defects
+  in Agent Skills'
 diataxis: How-to Guide
 domain: developer-tools-practices
 topic: ai-coding-agents

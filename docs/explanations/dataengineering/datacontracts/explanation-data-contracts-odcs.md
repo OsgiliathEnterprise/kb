@@ -1,5 +1,6 @@
 ---
-title: 'Data Contracts as Versioned Interfaces: ODCS Structure, CI/CD Enforcement,'
+title: 'Data Contracts as Versioned Interfaces: ODCS Structure, CI/CD Enforcement,
+  and Why AI Agents Change the Incentive'
 diataxis: Explanation
 domain: data-engineering
 topic: data-contracts

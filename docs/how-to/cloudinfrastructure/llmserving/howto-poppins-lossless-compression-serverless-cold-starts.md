@@ -1,5 +1,6 @@
 ---
-title: 'Poppins: Why Move So Many Bytes? Accelerating Serverless LLM Cold Starts with'
+title: 'Poppins: Why Move So Many Bytes? Accelerating Serverless LLM Cold Starts with
+  Lossless Compressio'
 diataxis: How-to Guide
 domain: cloud-infrastructure
 topic: llm-serving

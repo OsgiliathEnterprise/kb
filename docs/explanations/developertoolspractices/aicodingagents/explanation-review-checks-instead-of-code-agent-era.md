@@ -1,5 +1,6 @@
 ---
 title: Software Engineering After Human Comprehension? Review the Checks Instead of
+  Code
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents

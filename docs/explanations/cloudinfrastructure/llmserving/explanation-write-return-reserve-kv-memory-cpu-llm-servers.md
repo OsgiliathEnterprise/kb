@@ -1,5 +1,6 @@
 ---
-title: 'Write, Return, Reserve: KV Memory for Multi-User CPU LLM Servers under a Memory'
+title: 'Write, Return, Reserve: KV Memory for Multi-User CPU LLM Servers under a Memory
+  Budget'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

@@ -6,7 +6,7 @@ domain: programming
 topic: go
 source: HackerNews
 source_url: https://frn.sh/go-gc/
-date: 2026-10-05
+date: 2026-12-05
 keywords:
 - knowledge-base
 - go
@@ -57,6 +57,8 @@ Go 1.26 made the **Green Tea** collector the default (it was an experiment in 1.
 
 But the author measured whether Green Tea changed *how metadata is read during STW* — **the impact of swap was negligible**. The failure mode is about metadata pages being evicted, not about the marking algorithm, so upgrading to Go 1.26 does not fix it.
 
+**Current state (verified 2026-12-05):** Go 1.27 shipped in August 2026, but the `GOEXPERIMENT=nogreenteagc` opt-out was *not* removed with it — the flag is still accepted in Go 1.27 (the experiment remains in the 1.27 branch source; the 1.27 release notes do not list its removal). So a rollback path to the pre-Green-Tea collector still exists as of 1.27, and any "expected to be removed in 1.27" planning assumption should be re-checked against the actual release before relying on it.
+
 ![Diagram 1 — explanation-go-gc-swap-stw-pause](explanation-go-gc-swap-stw-pause-excalidraw-1.svg)
 
 ## Key takeaways
@@ -71,5 +73,6 @@ But the author measured whether Green Tea changed *how metadata is read during S
 - [A 40ms Go garbage collector pause caused by swap — Fernando Simões](https://frn.sh/go-gc/)
 - [Experiment artifacts: plots, mock allocator, BPF scripts (go-gc-swap-cost)](https://github.com/frnsimoes/go-gc-swap-cost)
 - [Go 1.26 Release Notes — Green Tea GC default](https://go.dev/doc/go1.26)
+- [Go 1.27 Release Notes (no greenteagc removal listed)](https://go.dev/doc/go1.27)
 - [The Green Tea Garbage Collector — Go blog](https://go.dev/blog/greenteagc)
 - [In Defence of Swap — Chris Down](https://chrisdown.name/2018/01/02/in-defence-of-swap.html)

@@ -1,5 +1,6 @@
 ---
-title: 'HiPerfCC-KVCache: Accelerating Confidential LLM Serving with Hierarchical'
+title: 'HiPerfCC-KVCache: Accelerating Confidential LLM Serving with Hierarchical
+  KV Caching'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

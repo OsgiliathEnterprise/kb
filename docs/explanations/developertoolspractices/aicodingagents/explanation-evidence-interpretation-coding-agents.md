@@ -1,5 +1,6 @@
 ---
-title: 'When Passing Checks Do Not Establish Completion: Evidence Interpretation in'
+title: 'When Passing Checks Do Not Establish Completion: Evidence Interpretation in
+  Coding Agents'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents

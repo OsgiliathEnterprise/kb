@@ -1,5 +1,6 @@
 ---
-title: 'Hetzner Inference API: EU-Hosted OpenAI-Compatible LLM Serving with Zero Data'
+title: 'Hetzner Inference API: EU-Hosted OpenAI-Compatible LLM Serving with Zero Data
+  Retention'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

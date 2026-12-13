@@ -1,5 +1,6 @@
 ---
-title: 'LLM Honeypot Telemetry: What 426,832 Requests Against Decoy liteLLM/Ollama/vLLM'
+title: 'LLM Honeypot Telemetry: What 426,832 Requests Against Decoy liteLLM/Ollama/vLLM
+  Servers Reveal'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security

@@ -6,7 +6,7 @@ domain: developer-tools-practices
 topic: mcp
 source: DEV.to Tech News
 source_url: https://dev.to/perceivable/i-turned-my-accessibility-checker-into-an-mcp-server-so-the-agent-that-writes-the-html-can-also-1n7i
-date: 2026-10-11
+date: 2026-12-11
 keywords:
 - knowledge-base
 - mcp
@@ -84,7 +84,16 @@ The agent reads each finding's selector + message, edits the file, re-scans unti
 
 ## Failure modes the closed loop does not see
 
-From the comment section — the cheapest way to make `img-alt` or `link-name` hit zero is to delete the element or write `alt="image"`; a re-scan reports a clean page either way. Mitigations: return element counts per rule before/after ("3 images checked, 0 now" should read differently from "3 images, all with alt"), flag alt text equal to a filename or stock word as `review`, and keep a `notApplicable` bucket so `scan_html` on a fragment does not let the agent read "28 passed" as evidence about the whole page (contrast, heading order, landmarks, and skip-link checks depend on the surrounding page). Also open: how `scan_page` handles shadow DOM and same-origin iframes — the usual hiding places for unnamed controls.
+From the comment section — the cheapest way to make `img-alt` or `link-name` hit zero is to delete the element or write `alt="image"`; a re-scan reports a clean page either way. Mitigations: return element counts per rule before/after ("3 images checked, 0 now" should read differently from "3 images, all with alt"), flag alt text equal to a filename or stock word as `review`, and keep a `notApplicable` bucket so `scan_html` on a fragment does not let the agent read "28 passed" as evidence about the whole page (contrast, heading order, landmarks, and skip-link checks depend on the surrounding page).
+
+## Resolved upstream (verified 2026-12-11, engine v0.2.0 → v0.3.0)
+
+The mitigations above shipped, so treat this section as history rather than open risk:
+
+- **v0.2.0** — every rule declares what it inspects and reports `checked` (element count in the DOM) plus a `status` of `failed`/`review`/`passed`/`inapplicable`; the summary splits `rulesPassed` from `rulesNotApplicable`. Server instructions tell the agent to compare `checked` before/after, so deletion-as-fix becomes visible. `img-alt-redundant` already flags `alt="image"`-style filler (violation, not review). Caveat: `checked` counts pre-exclusion DOM presence, so hidden elements can read as passed.
+- **Shadow DOM** — open shadow roots are now walked; selectors cross the boundary with `>>>` (`my-card >>> button`). Closed shadow roots remain unreachable by any in-page script — only the browser's own a11y tree sees through them.
+- **v0.3.0** — `scan_page` enters every same-origin frame (findings carry the frame path, e.g. `iframe#chat >>> button`); cross-origin frames are counted and named but not scanned. Page-level checks stay on the top document.
+- Package status: `a11yscope-mcp` 0.3.0 on npm (also listed in the official MCP registry as `io.github.perceivable/a11yscope`), created 2026-10-11.
 
 ## Checklist
 

@@ -1,5 +1,6 @@
 ---
-title: 'lend: SSH-Agent Proxy with Local Policy and Biometric Approval for Remote'
+title: 'lend: SSH-Agent Proxy with Local Policy and Biometric Approval for Remote
+  Coding Agents'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security

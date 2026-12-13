@@ -1,5 +1,6 @@
 ---
-title: 'SysAudit: From LLM Reasoning to Verified Behavior: Execution-Grounded Specification'
+title: 'SysAudit: From LLM Reasoning to Verified Behavior: Execution-Grounded Specification
+  Induction for Compatibility Auditing'
 diataxis: How-to Guide
 domain: software-development
 topic: ai-assisted-development

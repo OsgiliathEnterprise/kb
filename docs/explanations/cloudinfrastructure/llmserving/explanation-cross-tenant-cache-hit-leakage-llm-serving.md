@@ -1,5 +1,6 @@
 ---
-title: 'Where the Savings Go: The Limits of Hiding Cross-Tenant Cache Hits in LLM'
+title: 'Where the Savings Go: The Limits of Hiding Cross-Tenant Cache Hits in LLM
+  Serving'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

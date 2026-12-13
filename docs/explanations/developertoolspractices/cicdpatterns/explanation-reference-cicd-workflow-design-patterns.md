@@ -1,5 +1,6 @@
 ---
 title: Patterns for Designing CI/CD Workflows — A Pattern Catalog from Empirical Studies
+  and Smell Catalogues
 diataxis: Explanation
 domain: developer-tools-practices
 topic: cicd-patterns

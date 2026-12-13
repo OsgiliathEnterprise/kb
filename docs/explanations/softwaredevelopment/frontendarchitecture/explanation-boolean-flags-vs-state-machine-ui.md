@@ -1,5 +1,6 @@
 ---
-title: 'Three Booleans Is Not a State Machine: Modelling UI Logic with Discriminated'
+title: 'Three Booleans Is Not a State Machine: Modelling UI Logic with Discriminated
+  Unions'
 diataxis: Explanation
 domain: software-development
 topic: frontend-architecture

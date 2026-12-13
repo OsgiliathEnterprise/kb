@@ -1,5 +1,6 @@
 ---
 title: Mnemosyne — Agentic Transaction Processing for Validating and Repairing AI-generated
+  Workflows
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture

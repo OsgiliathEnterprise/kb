@@ -1,5 +1,6 @@
 ---
 title: How to Fix ERR_PNPM_OUTDATED_LOCKFILE in GitHub Actions Without Disabling the
+  Check
 diataxis: How-to Guide
 domain: developer-tools-practices
 topic: cicd-patterns

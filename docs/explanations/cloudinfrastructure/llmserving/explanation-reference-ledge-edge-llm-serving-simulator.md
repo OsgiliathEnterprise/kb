@@ -1,5 +1,6 @@
 ---
-title: 'LEDGE: An Efficient Simulator for Distributed LLM Serving on Heterogeneous'
+title: 'LEDGE: An Efficient Simulator for Distributed LLM Serving on Heterogeneous
+  Edge Devices'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

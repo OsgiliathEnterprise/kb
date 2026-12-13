@@ -1,5 +1,6 @@
 ---
-title: 'Why 45°C Liquid Inlets Kill the Chiller: High-Temperature Dry Cooling for'
+title: 'Why 45°C Liquid Inlets Kill the Chiller: High-Temperature Dry Cooling for
+  AI Datacenters'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: gpu-compute

@@ -1,5 +1,6 @@
 ---
-title: 'Knowledge-Base Gradient Descent: Self-Structuring Learning through Question'
+title: 'Knowledge-Base Gradient Descent: Self-Structuring Learning through Question
+  Answering'
 diataxis: How-to Guide
 domain: ai-machine-learning
 topic: rag

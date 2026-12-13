@@ -1,5 +1,6 @@
 ---
-title: 'MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation'
+title: 'MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation
+  under Harnesses'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: llm-evaluation

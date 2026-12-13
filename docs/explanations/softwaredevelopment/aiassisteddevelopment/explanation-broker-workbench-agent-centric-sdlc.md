@@ -1,5 +1,6 @@
 ---
-title: 'Rebuilding an Enterprise Software Development Lifecycle Around Coding Agents:'
+title: 'Rebuilding an Enterprise Software Development Lifecycle Around Coding Agents:
+  An Industrial Experience Report from the London Specialty Insurance Market'
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development

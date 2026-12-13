@@ -1,5 +1,6 @@
 ---
-title: 'CrossEnv: Synthesizing Verifiable Cross-Environment Tasks for Long-Horizon'
+title: 'CrossEnv: Synthesizing Verifiable Cross-Environment Tasks for Long-Horizon
+  Agent Training'
 diataxis: How-to Guide
 domain: ai-machine-learning
 topic: agent-training

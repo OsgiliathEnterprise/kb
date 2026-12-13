@@ -1,5 +1,6 @@
 ---
-title: 'Controlled Autonomy for Agentic AI: A Layer-by-Layer Evaluation of Policy'
+title: 'Controlled Autonomy for Agentic AI: A Layer-by-Layer Evaluation of Policy
+  Enforcement, Cryptographic Identity and Isolation'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security

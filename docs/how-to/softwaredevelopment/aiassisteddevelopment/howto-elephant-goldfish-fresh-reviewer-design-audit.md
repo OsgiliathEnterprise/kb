@@ -1,5 +1,6 @@
 ---
-title: 'The Elephant-Goldfish Model for software design review: what a fresh reviewer'
+title: 'The Elephant-Goldfish Model for software design review: what a fresh reviewer
+  can see'
 diataxis: How-to Guide
 domain: software-development
 topic: ai-assisted-development

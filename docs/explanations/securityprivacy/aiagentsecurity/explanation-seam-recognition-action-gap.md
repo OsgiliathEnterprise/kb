@@ -1,5 +1,6 @@
 ---
-title: 'SEAM: Computer-Use Agents Know the Harm Between Screens, and Commit It Anyway'
+title: 'SEAM: Computer-Use Agents Know the Harm Between Screens, and Commit It Anyway
+  — Explaining the Recognition–Action Gap'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security

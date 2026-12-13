@@ -1,5 +1,6 @@
 ---
-title: 'Fast 4-bit KV-Cache Decoding on Hopper GPUs: Why Existing Kernels Are Slow'
+title: 'Fast 4-bit KV-Cache Decoding on Hopper GPUs: Why Existing Kernels Are Slow
+  and How to Fix Them'
 diataxis: How-to Guide
 domain: cloud-infrastructure
 topic: gpu-compute

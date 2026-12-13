@@ -1,5 +1,6 @@
 ---
-title: 'Twice-Told Critiques: Claim-Level Homogenization of Peer Review in the LLM'
+title: 'Twice-Told Critiques: Claim-Level Homogenization of Peer Review in the LLM
+  Era'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: llm-evaluation

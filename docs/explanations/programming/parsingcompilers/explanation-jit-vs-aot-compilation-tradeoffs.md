@@ -1,5 +1,6 @@
 ---
-title: 'JIT vs AOT Compilation: When You Pay for Workload Knowledge, Not Which Is'
+title: 'JIT vs AOT Compilation: When You Pay for Workload Knowledge, Not Which Is
+  Faster'
 diataxis: Explanation
 domain: programming
 topic: parsing-compilers

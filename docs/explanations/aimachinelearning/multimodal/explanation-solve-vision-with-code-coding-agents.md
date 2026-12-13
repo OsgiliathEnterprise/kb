@@ -1,5 +1,6 @@
 ---
-title: 'Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video'
+title: 'Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video
+  Models'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: multimodal

@@ -1,5 +1,6 @@
 ---
 title: Natural-Language Specs for LLM C-to-Rust Translation — What Works and What
+  Doesn't
 diataxis: How-to Guide
 domain: software-development
 topic: ai-assisted-development

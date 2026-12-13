@@ -1,5 +1,6 @@
 ---
-title: 'Actions Without Reasons: Filling the Reasoning Gap in a Large-Scale Public'
+title: 'Actions Without Reasons: Filling the Reasoning Gap in a Large-Scale Public
+  Dataset of Real Coding-Agent Trajectories'
 diataxis: How-to Guide
 domain: developer-tools-practices
 topic: ai-coding-agents

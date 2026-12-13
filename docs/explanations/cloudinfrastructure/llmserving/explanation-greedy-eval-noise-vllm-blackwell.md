@@ -1,5 +1,6 @@
 ---
-title: 'Where Greedy Evaluation Noise Comes From: Request Order, Compile Cache, Device,'
+title: 'Where Greedy Evaluation Noise Comes From: Request Order, Compile Cache, Device,
+  and Server State in vLLM on Blackwell GPUs'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

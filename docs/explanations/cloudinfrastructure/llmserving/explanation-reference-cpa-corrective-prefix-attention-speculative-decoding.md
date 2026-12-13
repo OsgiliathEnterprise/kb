@@ -1,5 +1,6 @@
 ---
-title: 'Look Back, Draft Ahead: Corrective Prefix Attention for Parallel Speculative'
+title: 'Look Back, Draft Ahead: Corrective Prefix Attention for Parallel Speculative
+  Decoding'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

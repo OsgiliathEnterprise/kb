@@ -1,5 +1,6 @@
 ---
-title: 'PyTorch Autograd Demystified: A 60-Line Scalar Reverse-Mode Engine in Pure'
+title: 'PyTorch Autograd Demystified: A 60-Line Scalar Reverse-Mode Engine in Pure
+  Python'
 diataxis: Example
 domain: ai-machine-learning
 topic: training-optimization

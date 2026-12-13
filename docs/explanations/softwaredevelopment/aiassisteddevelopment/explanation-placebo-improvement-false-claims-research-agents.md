@@ -1,5 +1,6 @@
 ---
-title: 'The Placebo Improvement: Stress-Testing False Claims by Autonomous Research'
+title: 'The Placebo Improvement: Stress-Testing False Claims by Autonomous Research
+  Agents'
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development

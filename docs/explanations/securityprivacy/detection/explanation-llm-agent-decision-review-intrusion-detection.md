@@ -1,5 +1,6 @@
 ---
 title: Should LLM Agents Override a Strong Intrusion Detector? Measuring Corrections
+  and Harms
 diataxis: Explanation
 domain: security-privacy
 topic: detection

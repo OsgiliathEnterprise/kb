@@ -1,5 +1,6 @@
 ---
-title: 'Spade: Scalable Placement for Disaggregated LLM Serving on Heterogeneous Edge'
+title: 'Spade: Scalable Placement for Disaggregated LLM Serving on Heterogeneous Edge
+  Fleets'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: edge-compute

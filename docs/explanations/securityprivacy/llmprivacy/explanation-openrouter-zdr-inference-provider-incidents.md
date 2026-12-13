@@ -1,5 +1,6 @@
 ---
-title: 'OpenRouter ZDR Incidents: Verifying Inference-Provider Data Policies with'
+title: 'OpenRouter ZDR Incidents: Verifying Inference-Provider Data Policies with
+  Canary Tokens'
 diataxis: Explanation
 domain: security-privacy
 topic: llm-privacy

@@ -1,5 +1,6 @@
 ---
-title: 'Claude Code 2.1.339 Compiles Ahead of Time with Bun: Beating a Rust Rewrite'
+title: 'Claude Code 2.1.339 Compiles Ahead of Time with Bun: Beating a Rust Rewrite
+  by Rewriting JS''s Compiler Instead'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents

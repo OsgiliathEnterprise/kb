@@ -1,5 +1,6 @@
 ---
-title: 'AI-Generated Code Issues: A Taxonomy from Repository Histories, AI Conversations,'
+title: 'AI-Generated Code Issues: A Taxonomy from Repository Histories, AI Conversations,
+  and Developer Interviews'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents

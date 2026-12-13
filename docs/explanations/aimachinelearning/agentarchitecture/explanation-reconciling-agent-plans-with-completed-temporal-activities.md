@@ -6,7 +6,7 @@ domain: ai-machine-learning
 topic: agent-architecture
 source: DZone AI/ML
 source_url: https://dzone.com/articles/agent-plan-temporal-activities
-date: 2026-09-29
+date: 2026-12-05
 keywords:
 - knowledge-base
 - agent-architecture
@@ -101,6 +101,15 @@ External corrections fit the same forward-only model: Signals and Updates can ch
 
 Completed Activities should be represented as committed effects with stable identities and useful receipts; in-flight work may be canceled cooperatively; reversible effects may be compensated; irreversible effects must constrain the next decision. Temporal's history then becomes more than a recovery mechanism — it becomes the authoritative boundary between what the agent merely planned and what the surrounding world has already observed. That boundary allows adaptive AI behavior without sacrificing replay safety, idempotency, auditability, or operational correctness.
 
+## Current state (verified 2026-12-05)
+
+The reconciliation model above is now partially productized by Temporal itself:
+
+- **Temporal Agent Harness** (open-sourced Aug 20, 2026; `temporal-community/temporal-agent-harness` on GitHub): an "outer harness" that wraps the agent SDK you already use (Gemini, OpenAI Agents SDK, and Pydantic AI integrations at launch) rather than replacing it. Every agent is a Temporal Workflow, so outer loops, tool calls, waits for human approval, and even model-generated code in sandboxes are durable. Its policy layer sits exactly at the seam this note describes — between the model deciding to use a capability and that capability executing: layered approval policies that can pause execution and resume durably hours or days later. It also introduces a **turn** abstraction (one turn = one inner-harness invocation; the harness stitches turns together carrying context forward), strongly typed agent operations instead of string→string chat, and composition where one agent exposes its typed operations as another agent's toolset.
+- **Temporal AI partner ecosystem** (Nov 19, 2026): Durable Execution embedded in the platforms agents already run on — NVIDIA (NeMo Relay governance at tool/model boundaries, OpenShell sandboxes), Google Cloud (ADK and Gen AI SDK integrations, Serverless Workers on Cloud Run), AWS (Strands Agents integration; Serverless Workers on Lambda and Bedrock AgentCore Runtime), plus a Cursor plugin and the OpenAI Agents SDK / Pydantic AI integrations that run model and tool calls as Activities. Temporal's 2026 State of Development survey found daily agent usage rose from 47.3% to 80.8% in a year while 41% of respondents hit agent problems at least daily, with **tracking state** named the biggest blocker — empirical support for this note's premise that durable history must be the authoritative ledger of committed effects.
+
+None of this changes the design rule: completed Activities remain facts, replans remain forward actions, and compensation still creates new history rather than rewriting old. The harnesses simply enforce it by construction instead of by convention.
+
 ## Related notes
 
 - [Building Effectively-Once Agent Workflows](../../../how-to/aimachinelearning/agentarchitecture/howto-build-effectively-once-agent-workflows.md) — idempotency keys and resume semantics for agent workflows
@@ -110,3 +119,5 @@ Completed Activities should be represented as committed effects with stable iden
 
 - [The Agent Changed Its Plan Mid-Run: Reconciling AI Decisions With Completed Temporal Activities (DZone)](https://dzone.com/articles/agent-plan-temporal-activities)
 - [Temporal — durable execution and the Saga pattern](https://temporal.io/)
+- [Temporal Agent Harness: An early look at durable agent infrastructure (Temporal blog, Aug 20 2026)](https://temporal.io/blog/temporal-agent-harness-durable-agent-infrastructure)
+- [Building Durable Execution into the production AI ecosystem (Temporal blog, Nov 19 2026)](https://temporal.io/blog/temporal-ai-partner-ecosystem)

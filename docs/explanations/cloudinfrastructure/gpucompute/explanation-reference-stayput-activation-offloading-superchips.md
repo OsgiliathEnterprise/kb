@@ -1,5 +1,6 @@
 ---
-title: 'StayPut: Activation Offloading on CPU--GPU Superchips Under Write-Out, CPU'
+title: 'StayPut: Activation Offloading on CPU--GPU Superchips Under Write-Out, CPU
+  and Read-Back Limits'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: gpu-compute

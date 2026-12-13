@@ -1,5 +1,6 @@
 ---
-title: 'Why Vision Models Need OCR Tools: Word Bounding Boxes as Ground Truth for'
+title: 'Why Vision Models Need OCR Tools: Word Bounding Boxes as Ground Truth for
+  Agent Tasks'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: mcp

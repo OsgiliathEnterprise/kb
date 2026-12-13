@@ -1,5 +1,6 @@
 ---
-title: 'Recovering Text and Images from the Wayback Machine: id_ Snapshots and the'
+title: 'Recovering Text and Images from the Wayback Machine: id_ Snapshots and the
+  CDX API'
 diataxis: How-to Guide
 domain: programming
 topic: web-scraping

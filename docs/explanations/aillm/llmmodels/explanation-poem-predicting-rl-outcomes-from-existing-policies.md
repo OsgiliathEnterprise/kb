@@ -5,7 +5,7 @@ domain: AI-LLM
 topic: LLM-Models
 source: arXiv
 source_url: https://arxiv.org/abs/2609.30226
-date: 2026-09-29
+date: 2026-12-07
 keywords:
 - knowledge-base
 - LLM-Models
@@ -56,5 +56,6 @@ For ML-Ops teams running LLM post-training pipelines, this is a cost-reduction p
 
 ## References
 
-- Paper: https://arxiv.org/abs/2609.30226 (Hamidieh, Daras, Torralba — 2026)
+- Paper: https://arxiv.org/abs/2609.30226 (Hamidieh, Daras, Torralba — 2026; v1 submitted 2026-09-24, **v2 revised 2026-11-08** — check v2 for updated experiments)
+- Project page: https://poem-rl.github.io/ (figures for the low-rank log-policy-space result and basis-weight recovery)
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2609.30226

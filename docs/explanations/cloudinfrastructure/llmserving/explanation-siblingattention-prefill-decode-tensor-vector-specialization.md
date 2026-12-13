@@ -1,5 +1,6 @@
 ---
-title: 'SiblingAttention: Efficient Prefill-Decode Attention Parallelism via Tensor-Vector'
+title: 'SiblingAttention: Efficient Prefill-Decode Attention Parallelism via Tensor-Vector
+  Specialization'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

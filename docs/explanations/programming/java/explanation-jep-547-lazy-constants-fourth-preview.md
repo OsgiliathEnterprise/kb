@@ -1,5 +1,6 @@
 ---
-title: 'JEP 547: Lazy Constants (Fourth Preview) Targeted to JDK 28 — Deferred Immutability'
+title: 'JEP 547: Lazy Constants (Fourth Preview) Targeted to JDK 28 — Deferred Immutability
+  via java.lang.LazyConstant'
 diataxis: Explanation
 domain: programming
 topic: java

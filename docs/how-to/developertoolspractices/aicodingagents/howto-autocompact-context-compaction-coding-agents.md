@@ -5,7 +5,7 @@ domain: developer-tools-practices
 topic: ai-coding-agents
 source: arXiv
 source_url: https://arxiv.org/abs/2610.02163
-date: 2026-10-10
+date: 2026-12-10
 keywords:
 - knowledge-base
 - ai-coding-agents
@@ -46,6 +46,15 @@ The base agent runs real coding tasks; a judge audits three things per trajector
 - **Behavioral shift**: `compact()` is invoked in 44.3% of tasks after SFT and 58.5% after RL; key-state omissions fall from 3.1% → 0.2% and next-action omissions from 8.2% → 2.2%.
 - **Ablation**: running the same trained checkpoint with its `compact()` calls skipped lowers pass rates — the gains come from executing compaction, not just training.
 
+## Follow-up Research (added 2026-12-10)
+
+"Benchmarks Are Surprisingly Compaction-Friendly" (arXiv:2610.31778, v2 2026-11-20; Salle et al., Tübingen/ELLIS) is the systematic frontier-model counterpart to AutoCompact's learned-policy claim. Fixing the OpenCode scaffold and implementing five compaction strategies across Claude Opus 4.6, GPT-5.3-Codex, GPT-5.4, and Gemini 3.1 Pro on PaperBench/ProgramBench/PostTrainBench, they find:
+
+- For 1M-context models the compaction **threshold** barely moves task performance; only the smallest-context model (GPT-5.3-Codex, 400K) degrades at lower thresholds — consistent with AutoCompact's finding that a learned policy helps even when overflow never occurs, but showing the *baseline* sensitivity is model-dependent.
+- **No compaction method beats default self-summarization**; aggressive-discard variants (dropping reasoning, summarizing with a smaller model) cost some models up to 20 points.
+- The real casualty is **constraints, not task state**: the first compaction summary already drops ~1/3 of ProgramBench anti-cheating rules (rising monotonically with compaction count), and on real SWE-chat sessions "how to work / what not to do" instructions are dropped ~6x more than feature specs.
+- Why benchmarks hide this: objectives are fixed and progress persists on disk, so almost everything compaction discards is recoverable — except constraints that exist nowhere else. Directly supports AutoCompact's framing that *what* the compaction policy preserves matters more than *when* it fires, and suggests benchmarking compaction on constraint-retention, not just pass rate.
+
 ## Relevance to Our Domain
 
 A directly reusable recipe for teams building long-horizon coding agents: (1) instrument your agent's compaction events, (2) use an LLM judge to audit decision/summary/resume quality and splice in corrections, (3) SFT on the corrected trajectories, then RL with task-success rewards. The key design choice — making "when/what/how to compact" part of the learned policy rather than a fixed threshold — is what unlocks gains even at large context budgets where overflow never occurs.
@@ -53,4 +62,5 @@ A directly reusable recipe for teams building long-horizon coding agents: (1) in
 ## References
 
 - Paper: https://arxiv.org/abs/2610.02163
+- Follow-up: https://arxiv.org/abs/2610.31778 (Benchmarks Are Surprisingly Compaction-Friendly, v2 2026-11-20)
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2610.02163 (citationCount: 2)

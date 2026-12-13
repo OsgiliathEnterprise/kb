@@ -1,5 +1,6 @@
 ---
-title: 'Shadows Bypassing the Perimeter: An Empirical Study of an Unauthorized LLM'
+title: 'Shadows Bypassing the Perimeter: An Empirical Study of an Unauthorized LLM
+  Agent Deployment and Privilege Abuse in AI4Science HPC'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security

@@ -1,5 +1,6 @@
 ---
 title: AgentSSL & ProgramSelectBench — MLE Agents as Semi-Supervised Learning Program
+  Searchers
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture

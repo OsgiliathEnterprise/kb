@@ -1,5 +1,6 @@
 ---
-title: 'ShadowSched: Optimizing LLM Scheduling Continually with In-Production Shadow'
+title: 'ShadowSched: Optimizing LLM Scheduling Continually with In-Production Shadow
+  Simulation'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

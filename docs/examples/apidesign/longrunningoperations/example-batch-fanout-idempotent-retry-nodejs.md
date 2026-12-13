@@ -1,5 +1,6 @@
 ---
-title: 'Batch Fan-Out: Idempotent Submission, partial_success Status, and Per-Job'
+title: 'Batch Fan-Out: Idempotent Submission, partial_success Status, and Per-Job
+  Retry in Node.js'
 diataxis: Example
 domain: api-design
 topic: long-running-operations

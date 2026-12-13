@@ -1,5 +1,6 @@
 ---
 title: Adaptation or Poisoning? Security Risks of Conversational Test-Time Learning
+  in Large Language Models
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security

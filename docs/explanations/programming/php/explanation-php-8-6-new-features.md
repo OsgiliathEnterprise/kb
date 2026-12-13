@@ -1,5 +1,6 @@
 ---
-title: 'PHP 8.6: Partial Function Application, Duration, Polling API and the Big Deprecation'
+title: 'PHP 8.6: Partial Function Application, Duration, Polling API and the Big Deprecation
+  List'
 diataxis: Explanation
 domain: programming
 topic: php

@@ -1,5 +1,6 @@
 ---
-title: 'Evolution Under Fire: Evolving Agent Safety Harnesses with Adaptive Injection'
+title: 'Evolution Under Fire: Evolving Agent Safety Harnesses with Adaptive Injection
+  Stressors'
 diataxis: How-to Guide
 domain: security-privacy
 topic: ai-agent-security

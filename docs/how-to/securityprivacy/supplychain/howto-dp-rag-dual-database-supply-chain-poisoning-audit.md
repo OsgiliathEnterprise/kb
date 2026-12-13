@@ -1,5 +1,6 @@
 ---
-title: 'DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented'
+title: 'DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented
+  Generation'
 diataxis: How-to Guide
 domain: security-privacy
 topic: supply-chain

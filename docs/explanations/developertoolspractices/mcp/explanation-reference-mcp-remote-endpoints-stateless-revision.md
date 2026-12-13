@@ -1,5 +1,6 @@
 ---
-title: 'Remote MCP Endpoints After the Stateless Revision: Compatibility and Protocol-Era'
+title: 'Remote MCP Endpoints After the Stateless Revision: Compatibility and Protocol-Era
+  Transitions'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: mcp

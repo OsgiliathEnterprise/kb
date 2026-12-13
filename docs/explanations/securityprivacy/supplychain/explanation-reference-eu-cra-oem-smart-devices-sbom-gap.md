@@ -1,5 +1,6 @@
 ---
 title: The EU Cyber Resilience Act and OEM-Based Smart Devices - Why Top-Level SBOMs
+  Are Not Enough
 diataxis: Explanation
 domain: security-privacy
 topic: supply-chain

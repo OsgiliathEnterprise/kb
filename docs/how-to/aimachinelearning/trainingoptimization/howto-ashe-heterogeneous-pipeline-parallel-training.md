@@ -1,5 +1,6 @@
 ---
-title: 'ASHE: Asynchronous Stage-owned Heterogeneous Elastic-averaging for Pipeline-Parallel'
+title: 'ASHE: Asynchronous Stage-owned Heterogeneous Elastic-averaging for Pipeline-Parallel
+  Training'
 diataxis: How-to Guide
 domain: ai-machine-learning
 topic: training-optimization

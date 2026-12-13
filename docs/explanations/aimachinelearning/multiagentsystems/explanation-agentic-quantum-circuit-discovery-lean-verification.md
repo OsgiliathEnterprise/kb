@@ -1,5 +1,6 @@
 ---
-title: 'Agentic Quantum Circuit Discovery: Agent Teams + Lean Formal Verification'
+title: 'Agentic Quantum Circuit Discovery: Agent Teams + Lean Formal Verification
+  (DeepMind)'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: multi-agent-systems

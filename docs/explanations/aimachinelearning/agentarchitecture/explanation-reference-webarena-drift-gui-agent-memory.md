@@ -1,5 +1,6 @@
 ---
-title: 'When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge'
+title: 'When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge
+  in GUI Agents under Environment Drift'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture

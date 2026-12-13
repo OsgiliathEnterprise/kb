@@ -1,5 +1,6 @@
 ---
-title: 'Safe Resemblance, Silent Propagation: Limits of Text-Similarity Guardrails'
+title: 'Safe Resemblance, Silent Propagation: Limits of Text-Similarity Guardrails
+  for AI Agent Safety'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security

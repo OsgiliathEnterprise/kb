@@ -1,5 +1,6 @@
 ---
 title: How to Read a Hour of Edge Logs for Secret-Hunting Bots (and Fix the Soft-200
+  SPA Trap)
 diataxis: How-to Guide
 domain: security-privacy
 topic: web-security

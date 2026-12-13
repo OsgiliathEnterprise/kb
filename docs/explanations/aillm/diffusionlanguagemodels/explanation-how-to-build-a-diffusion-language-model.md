@@ -5,7 +5,7 @@ domain: AI-LLM
 topic: diffusion-language-models
 source: HackerNews
 source_url: https://kuleshov-group.github.io/blog/blog/2026/how-to-build-a-diffusion-language-model/
-date: 2026-09-28
+date: 2026-12-06
 keywords:
 - knowledge-base
 - diffusion-language-models
@@ -50,6 +50,20 @@ For discrete tokens, "noise" is defined by **masking**. A masked diffusion model
   - **Nucleotide Transformer v3 (NT-v3)** — MDLM scaled to billions of params / >1T DNA tokens, multi-track input, discrete CFG + remasking for target gene-expression design (validated in wet-lab).
 - **General LLMs:** **LLaDA** scales MDLM to 8B with block diffusion at sampling time and remasking/post-training compatibility; competitive with similarly-sized AR models and shows AR-like scaling of accuracy vs. training FLOPs on GSM8K/MMLU.
 
+## RL post-training for reasoning (d1 / d2)
+
+Diffusion LLMs are compatible with the AR post-training stack, and reasoning quality now comes largely from RL fine-tuning rather than pretraining scale:
+
+- **d1** (Zhao et al., 2025, arXiv:2504.12216) — first systematic RL (GRPO-style) recipe for scaling *reasoning* in diffusion LLMs; showed dLLMs can learn long chain-of-thought-like denoising trajectories on GSM8K.
+- **d2** (Wang et al., ICML 2026, arXiv:2509.21474) — the hard part of RL for masked DLMs is that trajectory likelihoods are expensive: every candidate resampling path needs a likelihood estimate. d2 introduces a policy-gradient algorithm built on trajectory-likelihood estimators: **d2-AnyOrder** gives *exact* likelihood in a single model pass for models supporting any-order decoding (which the authors show is *not* universally supported in practice), and **d2-StepMerge** trades compute for approximation accuracy analytically for standard masked diffusion. It beats common RL baselines and sets DLM SOTA on Countdown, Sudoku, GSM8K and MATH500.
+- Domain-specific reward optimization (Wang et al., ICLR 2025, arXiv:2410.13643) extends the same idea to DNA/protein design — the same post-training lever behind NT-v3's gene-expression targets.
+
+Practical takeaway: when building a diffusion LM, the ELBO pretraining recipe above gets you a competent base model; reasoning/controllability gains come from RL post-training, and the *likelihood-estimation scheme* (any-order vs step-merge) is now a first-class architecture decision because it constrains which RL algorithms you can run.
+
+## Case study: Mercury 2 (Inception Labs, verified 2026-12-06)
+
+**Mercury 2** (announced Feb 2026) is the flagship commercial product of this recipe — positioned as the "first reasoning diffusion LLM," claiming ~5x faster inference than speed-optimized AR LLMs, with a 128K context window. Its positioning is instructive about *when* diffusion LLMs win: not single chat prompts, but production workloads where latency accumulates across multi-step agent loops, retrieval pipelines, and large-scale extraction jobs — exactly the parallel-decoding, many-tokens-per-step regime the building blocks above optimize for.
+
 ## Case study: DiffusionGemma (verified 2026-09-28)
 
 Google's **DiffusionGemma** (released 2026-06-10, Apache 2.0) is the most complete
@@ -80,4 +94,9 @@ Diffusion for language = "generative BERT" + a principled ELBO, then bolt on blo
 
 ## References
 
-- [How to Build a Diffusion Language Model — Kuleshov group](https://kuleshov-group.github.io/blog/blog/2026/how-to-build-a-diffusion-language-model/)
+- [How to Build a Diffusion Language Model — Kuleshov group](https://kuleshov-group.github.io/blog/blog/2026/how-to-build-a-diffusion-language-model/) (published 2026-07-05; adapted from ICLR 2026 REALM-GEN workshop + MLSS 2026)
+- [d1: Scaling Reasoning in Diffusion LLMs via RL](https://arxiv.org/abs/2504.12216)
+- [d2: Improving Reasoning in Diffusion Language Models via Trajectory Likelihood Estimation (ICML 2026)](https://arxiv.org/abs/2509.21474) — [project page](https://guanghanwang.com/d2)
+- [Fine-Tuning Discrete Diffusion Models via Reward Optimization (ICLR 2025)](https://arxiv.org/abs/2410.13643)
+- [Inception Labs unveils Mercury 2 diffusion and reasoning LLM](https://www.testingcatalog.com/inception-labs-unveils-mercury-2-diffusion-llm-with-reasoning/)
+- [Nemotron-Labs-Diffusion: Tri-Mode LM Unifying Autoregressive, Diffusion, and Self-Speculation Decoding (NVIDIA, 2026)](https://research.nvidia.com/publication/2026-05_nemotron-labs-diffusion-tri-mode-language-model-unifying-autoregressive)

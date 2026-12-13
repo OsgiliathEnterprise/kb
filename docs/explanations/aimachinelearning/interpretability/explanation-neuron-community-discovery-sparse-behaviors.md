@@ -1,5 +1,6 @@
 ---
 title: Large-scale Neuron Community Discovery Reveals Neuron-Sparse Behaviors in Language
+  Models
 diataxis: Explanation
 domain: ai-machine-learning
 topic: interpretability

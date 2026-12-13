@@ -1,5 +1,6 @@
 ---
-title: 'Third-Party JavaScript Supply Chain: The Optimizely A/B-Test Malware Campaign'
+title: 'Third-Party JavaScript Supply Chain: The Optimizely A/B-Test Malware Campaign
+  and Why CSP Is the Missing Control'
 diataxis: Explanation
 domain: security-privacy
 topic: web-security

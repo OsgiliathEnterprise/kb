@@ -1,5 +1,6 @@
 ---
-title: 'Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not'
+title: 'Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not
+  Check It'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture

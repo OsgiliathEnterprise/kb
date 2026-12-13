@@ -1,5 +1,6 @@
 ---
-title: 'A Link Budget for Learning: What Multi Datacenter Training Needs from Long'
+title: 'A Link Budget for Learning: What Multi Datacenter Training Needs from Long
+  Haul Fiber'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: training-optimization

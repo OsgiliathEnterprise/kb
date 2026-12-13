@@ -1,5 +1,6 @@
 ---
-title: 'XM-Sparse: High-Throughput Sparse-Attention LLM Serving over Scale-up Memory'
+title: 'XM-Sparse: High-Throughput Sparse-Attention LLM Serving over Scale-up Memory
+  Pools'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

@@ -1,5 +1,6 @@
 ---
-title: 'MINE: A Training-Free Defense against Indirect Prompt Injection via Mutual'
+title: 'MINE: A Training-Free Defense against Indirect Prompt Injection via Mutual
+  Information and Embedding Variance'
 diataxis: How-to Guide
 domain: security-privacy
 topic: ai-agent-security

@@ -6,7 +6,7 @@ domain: security-privacy
 topic: tls-ssl
 source: HackerNews
 source_url: https://arstechnica.com/security/2026/10/hackers-obtain-counterfeit-tls-certificates-for-google-and-other-large-services/
-date: 2026-10-07
+date: 2026-12-07
 keywords:
 - knowledge-base
 - tls-ssl
@@ -33,6 +33,13 @@ Key properties of the incident:
 2. **Publish restrictive CAA records (RFC 8659) with ACME account bindings.** CAA cannot stop issuance *during* an active DNS hijack (the attacker controls the zone), but it is a critical safeguard *after* control is restored: because CAs are permitted to cache and reuse completed DCV checks, restoring a restrictive CAA policy — especially one restricting issuance to specific authorized ACME accounts and validation methods — prevents attackers from minting new certificates using cached validation state.
 3. **Do not treat browser blocks as protection.** Revocation is slow; undiscovered certificates remain a threat until revoked or blocked everywhere.
 
+## Incident status (as of December 2026)
+
+- **All identified rogue certificates have been revoked** by the issuing CAs; Google also proactively blocked *additional* certificates in Chrome after CT-log analysis revealed more affected organizations ("several leading global brands and widely used online services") beyond the initial Google-domain set.
+- Google confirmed the attacks "did not involve a compromise of Google's systems" and found no evidence the issuing CAs acted improperly — the CAs passed DCV against attacker-controlled DNS.
+- **Unresolved**: Google never disclosed the attackers' identity, the total number of confirmed fraudulent certificates, or *how* the three ccTLD registries were compromised (the registry operators were the breach point).
+- Third-party analyses: the Cloud Security Alliance published a research note (2026-10-10) framing registry-level compromise as a systemic WebPKI risk; Privacy Guides' follow-up (2026-10-08) highlighted that **Firefox relies on CRLite** for revocation — a different (and slower-to-update) mechanism than Chrome's CRLSets, reinforcing Google's warning that browser-side blocks do not uniformly protect non-Chrome users.
+
 ## Why this matters architecturally
 
 - The incident confirms the long-standing asymmetry: **TLS proves you control DNS, and whoever controls DNS can mint certs** — so registry compromise converts directly into WebPKI impersonation capability.
@@ -48,5 +55,7 @@ Key properties of the incident:
 ## References
 
 - [Hackers obtain counterfeit TLS certificates for Google and other large services (Ars Technica)](https://arstechnica.com/security/2026/10/hackers-obtain-counterfeit-tls-certificates-for-google-and-other-large-services/)
+- [Hackers hijack Google domains after breaching ccTLD registries (BleepingComputer, 2026-10-07)](https://www.bleepingcomputer.com/news/security/hackers-hijack-google-domains-after-breaching-cctld-registries/)
+- [CSA Research Note: ccTLD Registry Hijacks and Rogue Google Certificates (2026-10-10)](https://labs.cloudsecurityalliance.org/research/csa-research-note-cctld-hijack-rogue-certificates-20261010-c/)
 - [Chrome's Response to Recent ccTLD Registry Hijacks (Google Security Blog)](https://blog.google/security/chromes-response-to-recent-cctld-registry-hijacks/)
 - [RFC 8659: DNS Certification Authority Authorization (CAA) Resource Record](https://www.rfc-editor.org/rfc/rfc8659.html)

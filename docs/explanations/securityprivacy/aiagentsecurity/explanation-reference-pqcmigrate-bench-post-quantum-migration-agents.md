@@ -1,5 +1,6 @@
 ---
-title: 'PQCMigrate-Bench: Can LLM Agents perform Real-World Post-Quantum Cryptographic'
+title: 'PQCMigrate-Bench: Can LLM Agents perform Real-World Post-Quantum Cryptographic
+  Migrations?'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security

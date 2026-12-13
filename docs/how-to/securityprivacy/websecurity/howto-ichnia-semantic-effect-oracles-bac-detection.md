@@ -1,5 +1,6 @@
 ---
-title: 'Ichnia: Semantic Effect Oracles for Black-Box Broken Access Control Detection'
+title: 'Ichnia: Semantic Effect Oracles for Black-Box Broken Access Control Detection
+  in Web Applications'
 diataxis: How-to Guide
 domain: security-privacy
 topic: web-security

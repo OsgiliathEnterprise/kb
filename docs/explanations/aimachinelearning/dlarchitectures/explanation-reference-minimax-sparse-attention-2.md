@@ -1,5 +1,6 @@
 ---
-title: 'MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier'
+title: 'MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier
+  Scale'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: dl-architectures

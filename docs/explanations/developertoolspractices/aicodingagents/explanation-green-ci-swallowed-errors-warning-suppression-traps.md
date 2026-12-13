@@ -1,5 +1,6 @@
 ---
-title: 'Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug — Why'
+title: 'Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug — Why
+  Green Builds Hide Exception-Suppression Traps'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents

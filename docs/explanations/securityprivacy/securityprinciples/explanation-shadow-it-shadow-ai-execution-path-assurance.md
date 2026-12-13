@@ -1,5 +1,6 @@
 ---
-title: 'SoK: Shadow IT, Shadow AI, and the Shift from Artefact-Centred to Execution-Path'
+title: 'SoK: Shadow IT, Shadow AI, and the Shift from Artefact-Centred to Execution-Path
+  Assurance'
 diataxis: Explanation
 domain: security-privacy
 topic: security-principles

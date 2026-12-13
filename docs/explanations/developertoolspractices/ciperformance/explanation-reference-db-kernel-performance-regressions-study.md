@@ -1,5 +1,6 @@
 ---
-title: 'From Code Changes to Slowdowns: An Empirical Study of Performance Regressions'
+title: 'From Code Changes to Slowdowns: An Empirical Study of Performance Regressions
+  in Open-Source Database Kernels'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ci-performance

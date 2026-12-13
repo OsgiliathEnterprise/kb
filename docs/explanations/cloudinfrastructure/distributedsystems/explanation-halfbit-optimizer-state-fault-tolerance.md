@@ -1,5 +1,6 @@
 ---
-title: 'Half a Bit per Parameter: How Much Optimizer State Does Training Need to Survive'
+title: 'Half a Bit per Parameter: How Much Optimizer State Does Training Need to Survive
+  a Failed GPU? — Fault Tolerance via Minimal Redundant Statistics'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: distributed-systems

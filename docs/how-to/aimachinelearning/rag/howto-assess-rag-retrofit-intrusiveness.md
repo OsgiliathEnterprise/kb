@@ -1,5 +1,6 @@
 ---
 title: Quantifying the Intrusiveness of Retrofitting Retrieval-Augmented Generation
+  onto Legacy Software Systems
 diataxis: How-to Guide
 domain: ai-machine-learning
 topic: rag

@@ -1,5 +1,6 @@
 ---
-title: 'Expert Tiering on Unified Memory: Running a 188 GB Mixture-of-Experts Model'
+title: 'Expert Tiering on Unified Memory: Running a 188 GB Mixture-of-Experts Model
+  on a 128 GB GPU Workstation'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

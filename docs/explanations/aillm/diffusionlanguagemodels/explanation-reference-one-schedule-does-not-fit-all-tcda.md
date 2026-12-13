@@ -1,5 +1,6 @@
 ---
-title: 'One Schedule Does Not Fit All: Adaptive Inference Schedules for Diffusion'
+title: 'One Schedule Does Not Fit All: Adaptive Inference Schedules for Diffusion
+  Language Models'
 diataxis: Explanation
 domain: AI-LLM
 topic: diffusion-language-models

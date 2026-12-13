@@ -1,5 +1,6 @@
 ---
-title: 'Cleave: Severing Guardrails and Auditing Spectral Coupling in Open-Weight'
+title: 'Cleave: Severing Guardrails and Auditing Spectral Coupling in Open-Weight
+  LLMs'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security

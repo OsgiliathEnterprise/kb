@@ -1,5 +1,6 @@
 ---
 title: Shipping a 24-Crate Rust Numerics Engine to Bare wasm32-unknown-unknown Without
+  wasm-bindgen
 diataxis: Explanation
 domain: programming
 topic: rust

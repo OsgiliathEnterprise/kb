@@ -1,5 +1,6 @@
 ---
-title: 'PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction'
+title: 'PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction
+  Following with Uniform Evaluation Verifiers'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: llm-evaluation

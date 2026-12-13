@@ -1,5 +1,6 @@
 ---
-title: 'LightningMoBA: Accelerating Mixture of Block Attention via Dynamic Routing,'
+title: 'LightningMoBA: Accelerating Mixture of Block Attention via Dynamic Routing,
+  KV-Centric Execution and Runtime Pipelining'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

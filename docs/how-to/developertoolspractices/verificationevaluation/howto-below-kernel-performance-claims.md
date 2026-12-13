@@ -1,5 +1,6 @@
 ---
-title: 'Below the Stopwatch: Checking the Performance Claims of Coding Agents in the'
+title: 'Below the Stopwatch: Checking the Performance Claims of Coding Agents in the
+  Kernel'
 diataxis: How-to Guide
 domain: developer-tools-practices
 topic: verification-evaluation

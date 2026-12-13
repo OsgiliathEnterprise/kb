@@ -1,5 +1,6 @@
 ---
-title: 'Oryon 3 Microarchitecture: How Qualcomm Reached 5 GHz and 9-Wide Issue in'
+title: 'Oryon 3 Microarchitecture: How Qualcomm Reached 5 GHz and 9-Wide Issue in
+  Snapdragon X2 Elite'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: computer-architecture

@@ -1,5 +1,6 @@
 ---
-title: 'Towards Post-Quantum Blockchain Migration: Benchmarking ML-DSA, FN-DSA, and'
+title: 'Towards Post-Quantum Blockchain Migration: Benchmarking ML-DSA, FN-DSA, and
+  SLH-DSA in Polkadot Substrate'
 diataxis: Explanation
 domain: security-privacy
 topic: quantum-cryptography

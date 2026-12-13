@@ -1,5 +1,6 @@
 ---
-title: 'Predict the Product, Not the Observation: Product-Level World Models for Coding'
+title: 'Predict the Product, Not the Observation: Product-Level World Models for Coding
+  Agents'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents

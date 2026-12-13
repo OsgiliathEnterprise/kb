@@ -1,5 +1,6 @@
 ---
 title: How Much Effort Does an AI Code Reviewer Need? Evidence from Claude 5.5 Models
+  on Plausible-but-Wrong Patches
 diataxis: How-to Guide
 domain: developer-tools-practices
 topic: verification-evaluation

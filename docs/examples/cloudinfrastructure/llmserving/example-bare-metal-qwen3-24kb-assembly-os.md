@@ -1,5 +1,6 @@
 ---
-title: 'Bare Metal Qwen3: A 24 KB Pure-Assembly OS that Runs LLM Inference with No'
+title: 'Bare Metal Qwen3: A 24 KB Pure-Assembly OS that Runs LLM Inference with No
+  Kernel, No libc'
 diataxis: Example
 domain: cloud-infrastructure
 topic: llm-serving

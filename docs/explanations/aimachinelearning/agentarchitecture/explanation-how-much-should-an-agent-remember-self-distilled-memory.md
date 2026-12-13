@@ -1,5 +1,6 @@
 ---
 title: How Much Should an Agent Remember? Deployment Lessons from Self-Distilled Memory
+  for LLM Agents
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture

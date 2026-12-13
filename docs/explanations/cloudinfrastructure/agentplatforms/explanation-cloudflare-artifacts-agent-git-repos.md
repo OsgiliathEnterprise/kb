@@ -1,5 +1,6 @@
 ---
-title: 'Cloudflare Artifacts: Repo-Per-Task Git Storage for AI Agents (40M Repos,'
+title: 'Cloudflare Artifacts: Repo-Per-Task Git Storage for AI Agents (40M Repos,
+  500k Created Daily)'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: agent-platforms

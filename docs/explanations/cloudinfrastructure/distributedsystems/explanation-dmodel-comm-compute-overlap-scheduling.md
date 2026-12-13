@@ -1,5 +1,6 @@
 ---
-title: 'DModel: Scheduling Communication-Computation Overlap for Hybrid-Parallel Foundation'
+title: 'DModel: Scheduling Communication-Computation Overlap for Hybrid-Parallel Foundation
+  Model Training'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: distributed-systems

@@ -1,5 +1,6 @@
 ---
-title: 'Per-Agent Toolsets with Docker MCP Gateway: Profiles, Container Hardening,'
+title: 'Per-Agent Toolsets with Docker MCP Gateway: Profiles, Container Hardening,
+  and Call Interceptors'
 diataxis: How-to Guide
 domain: ai-infrastructure
 topic: agent-infrastructure

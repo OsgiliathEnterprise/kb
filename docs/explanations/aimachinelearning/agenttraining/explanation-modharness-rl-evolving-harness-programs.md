@@ -1,5 +1,6 @@
 ---
-title: 'ModHarness-RL: Recasting Harnesses as Learnable and Evolving Programs for'
+title: 'ModHarness-RL: Recasting Harnesses as Learnable and Evolving Programs for
+  Agentic RL'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-training

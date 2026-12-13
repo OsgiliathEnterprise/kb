@@ -1,5 +1,6 @@
 ---
-title: 'Agentic AI over Edge-Cloud Networks: Task-Centric Microservice Orchestration'
+title: 'Agentic AI over Edge-Cloud Networks: Task-Centric Microservice Orchestration
+  under Communication Constraints'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: edge-compute

@@ -1,5 +1,6 @@
 ---
-title: 'Rex: A Terminal Multiplexer That Keeps AI Coding Agents Running After You'
+title: 'Rex: A Terminal Multiplexer That Keeps AI Coding Agents Running After You
+  Disconnect'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents

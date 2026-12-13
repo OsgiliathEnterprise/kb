@@ -1,5 +1,6 @@
 ---
-title: 'Browser-as-Oracle: Exhaustive Differential Sweep of an HTML Entity Decoder'
+title: 'Browser-as-Oracle: Exhaustive Differential Sweep of an HTML Entity Decoder
+  (1,114,118 Inputs)'
 diataxis: Example
 domain: programming
 topic: parsing-compilers

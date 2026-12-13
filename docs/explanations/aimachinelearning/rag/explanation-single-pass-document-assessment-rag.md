@@ -1,5 +1,6 @@
 ---
 title: A Single Pass Captures the Gain of Document Assessment in Retrieval-Augmented
+  Generation
 diataxis: Explanation
 domain: ai-machine-learning
 topic: rag

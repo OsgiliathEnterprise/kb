@@ -1,5 +1,6 @@
 ---
-title: 'Secure-Miner: Improving Secure Code Generation for LLMs by Mining Secure Coding'
+title: 'Secure-Miner: Improving Secure Code Generation for LLMs by Mining Secure Coding
+  Practices'
 diataxis: How-to Guide
 domain: software-development
 topic: ai-assisted-development

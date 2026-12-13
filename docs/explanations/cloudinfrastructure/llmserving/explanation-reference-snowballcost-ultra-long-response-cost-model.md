@@ -1,5 +1,6 @@
 ---
-title: 'SnowballCost: A Systematic Measurement of the Impact of Ultra-Long Responses'
+title: 'SnowballCost: A Systematic Measurement of the Impact of Ultra-Long Responses
+  on Large Language Model Inference Services'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

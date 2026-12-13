@@ -1,5 +1,6 @@
 ---
 title: Where LLM Agents Get Stuck Debugging Databases — Access, Not Reasoning, Is
+  the Bottleneck
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development

@@ -1,5 +1,6 @@
 ---
-title: 'CheckCo: Checkpoint-Coordinated Load Balancingfor Skewed Event Streams at'
+title: 'CheckCo: Checkpoint-Coordinated Load Balancingfor Skewed Event Streams at
+  Scale'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: distributed-systems

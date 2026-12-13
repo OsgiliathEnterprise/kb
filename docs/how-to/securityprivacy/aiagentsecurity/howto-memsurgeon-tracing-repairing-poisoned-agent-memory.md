@@ -1,5 +1,6 @@
 ---
-title: 'One Bad Apple Spoils the Bunch: Tracing and Repairing Stealthily Poisoned'
+title: 'One Bad Apple Spoils the Bunch: Tracing and Repairing Stealthily Poisoned
+  Memory in LLM Agents'
 diataxis: How-to Guide
 domain: security-privacy
 topic: ai-agent-security

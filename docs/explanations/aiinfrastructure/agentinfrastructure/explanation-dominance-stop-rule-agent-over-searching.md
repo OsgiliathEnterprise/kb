@@ -1,5 +1,6 @@
 ---
-title: 'The Dominance Stop Rule: Killing Agent Over-Searching at Inference Time (ParetoPush,'
+title: 'The Dominance Stop Rule: Killing Agent Over-Searching at Inference Time (ParetoPush,
+  Aldebaran)'
 diataxis: Explanation
 domain: ai-infrastructure
 topic: agent-infrastructure

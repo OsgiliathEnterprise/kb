@@ -84,6 +84,12 @@ When an account fits: `RECOMMEND: dispatch on 'acct-b' — it has headroom for t
 
 **Positioning:** still a read-only billing-attribution ledger — no enforcement, no budget lines, no blocking. Use a statusline to watch the burn; use blackbox-bill to audit it, now also *before* you light the fuse.
 
+## Version status (verified against PyPI, 2026-12-10)
+
+- **Latest release: 0.3.0** (only 0.2.0 → 0.3.0 published so far) — the headroom/dispatch-simulate features in this note are current; no newer CLI to learn yet.
+- `requires-python: >=3.9`, zero third-party dependencies confirmed on the package metadata.
+- Upstream summary: *"Explain where your AI-coding-tool money went: billing black-box explainer with tokenizer-aware per-project and subagent cost attribution"* — the attribution layer (per-project / per-subagent splits from tokenizer counts) is the post-mortem half; `headroom` is the pre-flight half added in 0.3.0.
+
 ## Diagram
 
 ![Diagram 1 — howto-check-ai-quota-headroom-before-dispatch](howto-check-ai-quota-headroom-before-dispatch-excalidraw-1.svg)
@@ -92,3 +98,4 @@ When an account fits: `RECOMMEND: dispatch on 'acct-b' — it has headroom for t
 
 - [Stop finding out you're rate-limited mid-task — DEV.to](https://dev.to/haoli/stop-finding-out-youre-rate-limited-mid-task-check-the-headroom-first-10ak) (primary source)
 - [blackbox-bill on GitHub](https://github.com/hahahahahahahahah6/blackbox-bill) (MIT)
+- [blackbox-bill on PyPI](https://pypi.org/project/blackbox-bill/) (version metadata verified 2026-12-10)

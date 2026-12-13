@@ -1,5 +1,6 @@
 ---
 title: Goal Encoding in LLMs — How Transformers Represent and Pursue Goals Without
+  Recurrence
 diataxis: Explanation
 domain: AI-LLM
 topic: mechanistic-interpretability

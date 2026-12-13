@@ -1,5 +1,6 @@
 ---
-title: 'Dependable Long-Horizon LLM Agents: A Trajectory-Centered Empirical Study'
+title: 'Dependable Long-Horizon LLM Agents: A Trajectory-Centered Empirical Study
+  of Where Errors Enter and Which Controls Reach Them'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture

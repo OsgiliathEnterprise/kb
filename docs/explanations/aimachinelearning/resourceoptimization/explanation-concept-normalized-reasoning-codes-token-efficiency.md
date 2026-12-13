@@ -1,5 +1,6 @@
 ---
-title: 'Reasoning in Fewer Tokens: Concept-Normalized Multilingual Scratchpads and'
+title: 'Reasoning in Fewer Tokens: Concept-Normalized Multilingual Scratchpads and
+  Reversible Model-Adaptive Reasoning Codes'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: resource-optimization

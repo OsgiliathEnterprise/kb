@@ -1,5 +1,6 @@
 ---
-title: 'SamePath: Full-Stack Deterministic LLM Inference Across GPU Generations and'
+title: 'SamePath: Full-Stack Deterministic LLM Inference Across GPU Generations and
+  Vendors'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

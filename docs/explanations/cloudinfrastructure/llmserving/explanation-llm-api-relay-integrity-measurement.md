@@ -1,5 +1,6 @@
 ---
 title: LLM API Relays — Measuring Answer Integrity, Tool Permissions and Billed Usage
+  in Reseller Markets
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

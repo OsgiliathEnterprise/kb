@@ -1,5 +1,6 @@
 ---
-title: 'Outcome-Gated Reread Credit: Zero-Hyperparameter Token-Level Credit Assignment'
+title: 'Outcome-Gated Reread Credit: Zero-Hyperparameter Token-Level Credit Assignment
+  for Grounded RLVR'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-training

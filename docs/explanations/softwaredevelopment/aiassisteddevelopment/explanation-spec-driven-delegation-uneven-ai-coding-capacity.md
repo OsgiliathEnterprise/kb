@@ -1,5 +1,6 @@
 ---
-title: 'Spec-Driven Delegation: Governing Uneven AI Coding Capacity with a Markdown'
+title: 'Spec-Driven Delegation: Governing Uneven AI Coding Capacity with a Markdown
+  Contract'
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development

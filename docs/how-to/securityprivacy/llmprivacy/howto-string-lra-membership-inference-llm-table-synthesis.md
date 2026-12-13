@@ -1,5 +1,6 @@
 ---
-title: 'Copied and Perturbed: A String-Based Likelihood-Ratio Membership Inference'
+title: 'Copied and Perturbed: A String-Based Likelihood-Ratio Membership Inference
+  Attack on LLM In-Context Table Synthesis'
 diataxis: How-to Guide
 domain: security-privacy
 topic: llm-privacy

@@ -1,5 +1,6 @@
 ---
 title: Spamhaus Sender Guidelines (November 2026) — The Minimum DNS, Authentication
+  and Hygiene Bar for Any Sending IP
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: networking

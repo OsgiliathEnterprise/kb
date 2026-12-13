@@ -1,5 +1,6 @@
 ---
-title: 'One Character at a Time: Frustratingly Simple and Cost-Efficient Black-Box'
+title: 'One Character at a Time: Frustratingly Simple and Cost-Efficient Black-Box
+  Model Equality Testing'
 diataxis: How-to Guide
 domain: security-privacy
 topic: model-provenance

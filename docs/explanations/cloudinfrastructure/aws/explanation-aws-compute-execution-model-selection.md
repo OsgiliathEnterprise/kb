@@ -1,5 +1,6 @@
 ---
-title: 'Choosing AWS Compute: EC2 vs ECS vs EKS vs Fargate vs Lambda by Execution'
+title: 'Choosing AWS Compute: EC2 vs ECS vs EKS vs Fargate vs Lambda by Execution
+  Model'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: aws

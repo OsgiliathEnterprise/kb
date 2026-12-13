@@ -1,5 +1,6 @@
 ---
 title: Can Programs Replace LLM Judges? Executable Program Judges for Scalable and
+  Efficient Relevance Labeling
 diataxis: How-to Guide
 domain: AI-LLM
 topic: LLM-Evaluation

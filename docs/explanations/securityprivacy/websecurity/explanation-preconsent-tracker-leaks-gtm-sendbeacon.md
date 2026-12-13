@@ -1,5 +1,6 @@
 ---
-title: 'Pre-Consent Tracker Leaks: Why Cookie Banners Miss GTM-Injected Scripts and'
+title: 'Pre-Consent Tracker Leaks: Why Cookie Banners Miss GTM-Injected Scripts and
+  sendBeacon'
 diataxis: Explanation
 domain: security-privacy
 topic: web-security

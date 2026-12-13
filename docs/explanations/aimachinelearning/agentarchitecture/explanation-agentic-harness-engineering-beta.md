@@ -1,5 +1,6 @@
 ---
-title: 'Agentic Harness Engineering Beta: Requirement-Centered Evolution of Agent'
+title: 'Agentic Harness Engineering Beta: Requirement-Centered Evolution of Agent
+  Harnesses'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture

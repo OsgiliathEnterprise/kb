@@ -1,5 +1,6 @@
 ---
-title: 'The Timeout That Never Fired: Event-Loop Starvation, Exponential Name Walks,'
+title: 'The Timeout That Never Fired: Event-Loop Starvation, Exponential Name Walks,
+  and Watchdog Timers'
 diataxis: Explanation
 domain: programming
 topic: python

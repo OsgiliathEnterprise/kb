@@ -1,5 +1,6 @@
 ---
 title: How to Fix a Washed-Out MP4 Without Re-encoding (Rewrite the Range Tag in Both
+  Places)
 diataxis: How-to Guide
 domain: programming
 topic: video-encoding

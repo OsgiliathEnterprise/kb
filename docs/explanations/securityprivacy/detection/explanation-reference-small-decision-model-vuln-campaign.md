@@ -1,5 +1,6 @@
 ---
-title: 'Look Here, Then Decide: Small Decision Models in a Harness Find Memory-Safety'
+title: 'Look Here, Then Decide: Small Decision Models in a Harness Find Memory-Safety
+  Vulnerabilities at Scale on Commodity GPUs'
 diataxis: Explanation
 domain: security-privacy
 topic: detection

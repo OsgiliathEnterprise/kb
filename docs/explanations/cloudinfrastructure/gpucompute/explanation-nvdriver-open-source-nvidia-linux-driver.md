@@ -1,5 +1,6 @@
 ---
-title: 'nvdriver v0.1.0: An AI-Assisted Reverse-Engineered Open-Source NVIDIA Linux'
+title: 'nvdriver v0.1.0: An AI-Assisted Reverse-Engineered Open-Source NVIDIA Linux
+  Kernel Driver (Project Claims)'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: gpu-compute

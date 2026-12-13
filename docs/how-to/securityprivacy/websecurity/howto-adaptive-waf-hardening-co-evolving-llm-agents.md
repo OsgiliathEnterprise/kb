@@ -1,5 +1,6 @@
 ---
-title: 'GenWebSec: Adaptive Web Application Firewall Hardening with Co-Evolving LLM'
+title: 'GenWebSec: Adaptive Web Application Firewall Hardening with Co-Evolving LLM
+  Attack and Defense Agents'
 diataxis: How-to Guide
 domain: security-privacy
 topic: web-security

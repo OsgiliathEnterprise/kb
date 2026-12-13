@@ -1,5 +1,6 @@
 ---
-title: 'When Firmware Analysis Gets Taint Wrong: LLM-Guided Taint Analysis of IoT'
+title: 'When Firmware Analysis Gets Taint Wrong: LLM-Guided Taint Analysis of IoT
+  Source Code'
 diataxis: How-to Guide
 domain: security-privacy
 topic: detection

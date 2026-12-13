@@ -1,5 +1,6 @@
 ---
 title: What Makes an Agent Skill Effective? — Controlled Leave-One-Out Ablation of
+  Skill Sections
 diataxis: How-to Guide
 domain: developer-tools-practices
 topic: agent-documentation

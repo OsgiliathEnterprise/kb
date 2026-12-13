@@ -1,5 +1,6 @@
 ---
-title: 'From FIPS to FPGA with LLM Agents: Measuring What Tests and Reviews Miss in'
+title: 'From FIPS to FPGA with LLM Agents: Measuring What Tests and Reviews Miss in
+  Post-Quantum Cryptographic Hardware'
 diataxis: How-to Guide
 domain: software-development
 topic: ai-assisted-development

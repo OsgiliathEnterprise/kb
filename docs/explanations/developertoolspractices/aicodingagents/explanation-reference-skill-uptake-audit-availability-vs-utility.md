@@ -1,5 +1,6 @@
 ---
-title: 'From Availability to Utility: Auditing Skill Uptake and Conversion in LLM'
+title: 'From Availability to Utility: Auditing Skill Uptake and Conversion in LLM
+  Agents'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents

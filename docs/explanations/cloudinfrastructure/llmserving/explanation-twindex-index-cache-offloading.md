@@ -1,5 +1,6 @@
 ---
-title: 'Twindex: Index Cache Offloading with Coarse-to-Fine Selection for Long-Context'
+title: 'Twindex: Index Cache Offloading with Coarse-to-Fine Selection for Long-Context
+  Sparse-Attention Serving'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

@@ -1,5 +1,6 @@
 ---
-title: 'Fixing Broken Styles After Deploy: Next.js on Cloud Run with a BUILD_ID-Scoped'
+title: 'Fixing Broken Styles After Deploy: Next.js on Cloud Run with a BUILD_ID-Scoped
+  GCS Cache Handler'
 diataxis: How-to Guide
 domain: cloud-infrastructure
 topic: Cloud-Services

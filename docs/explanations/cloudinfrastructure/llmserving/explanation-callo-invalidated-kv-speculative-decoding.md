@@ -1,5 +1,6 @@
 ---
-title: 'Callo: Serving Cache-Miss Requests with Speculative Decoding on Invalidated'
+title: 'Callo: Serving Cache-Miss Requests with Speculative Decoding on Invalidated
+  KV under Prefill-Decode Disaggregation'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

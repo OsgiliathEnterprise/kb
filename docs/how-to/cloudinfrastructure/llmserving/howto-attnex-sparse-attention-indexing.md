@@ -1,5 +1,6 @@
 ---
-title: 'AttnEx: Sparse-Attention Indexing with Per-Layer Head Allocation and Streaming'
+title: 'AttnEx: Sparse-Attention Indexing with Per-Layer Head Allocation and Streaming
+  Top-k'
 diataxis: How-to Guide
 domain: cloud-infrastructure
 topic: llm-serving

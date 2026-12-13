@@ -1,5 +1,6 @@
 ---
-title: 'TideCache: Efficient Hybrid LLM Serving with Transparent Cache Management'
+title: 'TideCache: Efficient Hybrid LLM Serving with Transparent Cache Management
+  and Layer-Wise Streaming'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

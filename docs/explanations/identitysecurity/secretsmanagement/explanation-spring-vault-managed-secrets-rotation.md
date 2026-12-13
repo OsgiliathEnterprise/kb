@@ -1,5 +1,6 @@
 ---
 title: Spring Vault Managed Secrets — Credentials in Motion and the ManagedSecret
+  Pattern (4.1)
 diataxis: Explanation
 domain: identity-security
 topic: secrets-management

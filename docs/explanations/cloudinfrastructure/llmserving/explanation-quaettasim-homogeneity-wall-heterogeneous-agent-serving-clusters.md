@@ -1,5 +1,6 @@
 ---
-title: 'Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators'
+title: 'Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators
+  for Heterogeneous Agent Serving Clusters'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

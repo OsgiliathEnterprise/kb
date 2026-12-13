@@ -1,5 +1,6 @@
 ---
-title: 'Same Seed, Different Top Prediction: Cross-Platform Reproducibility of AlphaFold'
+title: 'Same Seed, Different Top Prediction: Cross-Platform Reproducibility of AlphaFold
+  3 Inference on TPUs, GPUs, and CPUs'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: ml-reproducibility

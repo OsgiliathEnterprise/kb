@@ -1,5 +1,6 @@
 ---
-title: 'CATCH: Counterfactual Assessment of Trajectory Context Handling for Long-Horizon'
+title: 'CATCH: Counterfactual Assessment of Trajectory Context Handling for Long-Horizon
+  Agents'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: llm-evaluation

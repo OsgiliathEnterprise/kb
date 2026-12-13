@@ -1,5 +1,6 @@
 ---
-title: 'What AI Math Is Like: The Sub-n-log-n Multiplication Algorithm and the Anatomy'
+title: 'What AI Math Is Like: The Sub-n-log-n Multiplication Algorithm and the Anatomy
+  of Galactic Algorithms'
 diataxis: Explanation
 domain: programming
 topic: algorithms

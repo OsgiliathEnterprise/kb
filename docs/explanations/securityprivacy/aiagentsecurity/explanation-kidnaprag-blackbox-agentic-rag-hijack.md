@@ -1,5 +1,6 @@
 ---
 title: KidnapRAG — Black-Box Reasoning Hijack of Agentic RAG via a Three-Document
+  Poison Chain
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security

@@ -1,5 +1,6 @@
 ---
-title: 'Spring Cloud 2026.0.0 (Paddington): Twelve CVEs Fixed and Architectural Consolidation'
+title: 'Spring Cloud 2026.0.0 (Paddington): Twelve CVEs Fixed and Architectural Consolidation
+  on Spring Boot 4.2'
 diataxis: Explanation
 domain: programming
 topic: java

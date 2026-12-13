@@ -5,7 +5,7 @@ domain: AI-LLM
 topic: LLM-Limits
 source: DEV.to Tech News
 source_url: https://dev.to/dibyaprakash_pradhan/can-chatgpt-design-a-pcb-what-its-netlist-gets-wrong-once-you-try-to-build-it-4666
-date: 2026-10-04
+date: 2026-12-08
 keywords:
 - knowledge-base
 - LLM-Limits
@@ -47,6 +47,12 @@ The design principle behind PCBEditor's pipeline: **AI decides intent, algorithm
 
 A board passed routing and DRC with zero errors and was still electrically wrong: an amplifier's inputs were tied together. Routing and DRC check *geometry*, not whether the circuit works — so add checks for exactly that class: two outputs driving one net, a chip's own inputs shorted, a regulator bypassed. The general lesson: **anything that must be true needs a check that measures it.**
 
+## ERC-clean is not bootable: the "intent file" pattern
+
+A striking 2026 case (vaultless.dev, Aug 2026): an AI-authored RP2040 devboard passed ERC with **zero violations** — and would never have booted. A single-character net-label typo (`/XIN` vs `XIN`) made KiCad treat them as two different nets, silently disconnecting the crystal load capacitors. ERC/DRC verify that a design is *self-consistent*; they say nothing about whether it matches your *intent* — and LLM-authored designs are unusually rich in exactly this class (label typos, pins mapped from memory instead of datasheet, quietly omitted debug headers). Agents don't hallucinate rule violations — rules are mechanical and get checked; they hallucinate **wiring**.
+
+The countermeasure inverts the usual order: declare intent *before* the schematic exists. Write a small CSV from the datasheet — `ref,pin,expected_net` for every critical pin — then mechanically verify the agent-authored schematic against it (`expected vs actual` per pin, e.g. flagging `U1.20` expected on `/XIN` but landed on auto-generated `Net-(U1-XIN)`). ~28 characters of intent spec caught what a fully-passing ERC could not. Honest scope limit: this checks artifact-against-intent, never intent-against-reality — if you misread the datasheet, the checker verifies your mistake; the datasheet remains your problem.
+
 ## Cross-reference with research on LLM-generated circuits
 
 Independent work converges on the same split between generation and verification:
@@ -67,3 +73,4 @@ Independent work converges on the same split between generation and verification
 - [Validation and Simulation Catch Different Errors: Four Levels of Evaluation for LLM-Generated Circuits (arXiv)](https://arxiv.org/abs/2609.26830)
 - [SchGen: PCB Schematic Generation with Semantic-Grounded Code Representations (arXiv)](https://arxiv.org/html/2605.30345)
 - [HWE-Bench: Can Language Models Perform Board-level Schematic Designs? (arXiv)](https://ar5iv.labs.arxiv.org/html/2603.18102)
+- [AI agents hallucinate pinouts (vaultless.dev, 2026-08-30)](https://vaultless.dev/blog/ai-agents-hallucinate-pinouts/) — ERC-clean-but-dead RP2040 board; intent-file verification pattern

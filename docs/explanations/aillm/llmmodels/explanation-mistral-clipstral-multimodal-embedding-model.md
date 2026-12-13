@@ -1,5 +1,6 @@
 ---
-title: 'Mistral Clipstral: A 1.24B Open-Weight Multimodal Embedding Model for Text,'
+title: 'Mistral Clipstral: A 1.24B Open-Weight Multimodal Embedding Model for Text,
+  Image, and Video Search'
 diataxis: Explanation
 domain: AI-LLM
 topic: LLM-Models

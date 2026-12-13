@@ -1,5 +1,6 @@
 ---
-title: 'Ask in the Crowd: Differentially Private LLM Inference via Dummy-Augmented'
+title: 'Ask in the Crowd: Differentially Private LLM Inference via Dummy-Augmented
+  Shuffling'
 diataxis: Explanation
 domain: security-privacy
 topic: llm-privacy

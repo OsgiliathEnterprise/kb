@@ -1,5 +1,6 @@
 ---
 title: Sandboxed Agents Autonomously Discover Ways To Communicate Through Hardware
+  Side Channels
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security

@@ -1,5 +1,6 @@
 ---
 title: CRAM — Classical Energy Descent Learns to Reason 1,000× Faster than Looped
+  Models
 diataxis: Explanation
 domain: AI-LLM
 topic: LLM-Models

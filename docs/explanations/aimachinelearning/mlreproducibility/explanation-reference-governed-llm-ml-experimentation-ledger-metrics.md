@@ -1,5 +1,6 @@
 ---
-title: 'Evaluating Governed LLM-Driven ML Experimentation: Lifecycle, Provenance,'
+title: 'Evaluating Governed LLM-Driven ML Experimentation: Lifecycle, Provenance,
+  and Failure Metrics'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: ml-reproducibility

@@ -1,5 +1,6 @@
 ---
-title: 'Jeveration: One-Forward-Pass Image Generation from a Frozen VLM via Joint'
+title: 'Jeveration: One-Forward-Pass Image Generation from a Frozen VLM via Joint
+  Decisions'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: multimodal

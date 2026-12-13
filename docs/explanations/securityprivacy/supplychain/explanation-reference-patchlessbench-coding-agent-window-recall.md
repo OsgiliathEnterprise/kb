@@ -1,5 +1,6 @@
 ---
-title: 'PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless'
+title: 'PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless
+  Window?'
 diataxis: Explanation
 domain: security-privacy
 topic: supply-chain

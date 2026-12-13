@@ -1,5 +1,6 @@
 ---
-title: 'Rolling Out an AI SRE in Four Steps: Context Foundation, Maturity Curve, Production'
+title: 'Rolling Out an AI SRE in Four Steps: Context Foundation, Maturity Curve, Production
+  Hardening, Continuous Improvement'
 diataxis: How-to Guide
 domain: developer-tools-practices
 topic: observability

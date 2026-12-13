@@ -1,5 +1,6 @@
 ---
-title: 'Dynamic Reasoning in Next-Gen Detection and Response: An Empirical Study of'
+title: 'Dynamic Reasoning in Next-Gen Detection and Response: An Empirical Study of
+  LLM Triage, Reinforcement Tuning, and Adversarial Evasion'
 diataxis: Explanation
 domain: security-privacy
 topic: detection

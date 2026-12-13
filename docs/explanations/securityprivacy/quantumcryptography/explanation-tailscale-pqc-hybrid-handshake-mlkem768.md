@@ -1,5 +1,6 @@
 ---
 title: Post-Quantum Key Exchange in Tailscale v1.106 — Hybrid WireGuard + ML-KEM-768
+  Handshake
 diataxis: Explanation
 domain: security-privacy
 topic: quantum-cryptography

@@ -1,5 +1,6 @@
 ---
 title: Why Server-Set Cookies Escape Safari's ITP 7-Day Cap — and What It Means for
+  Analytics
 diataxis: Explanation
 domain: security-privacy
 topic: web-security

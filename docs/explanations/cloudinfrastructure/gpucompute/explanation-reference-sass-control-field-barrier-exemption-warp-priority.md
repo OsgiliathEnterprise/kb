@@ -1,5 +1,6 @@
 ---
-title: 'Dissecting an Unexplored SASS Control-Code Field: Barrier Exemption and Programmable'
+title: 'Dissecting an Unexplored SASS Control-Code Field: Barrier Exemption and Programmable
+  Warp Priority'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: gpu-compute

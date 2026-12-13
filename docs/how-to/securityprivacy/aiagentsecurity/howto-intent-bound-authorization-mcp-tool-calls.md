@@ -1,5 +1,6 @@
 ---
-title: 'Right Intent, Malicious Action: Intent-Bound Authorization for Model Context'
+title: 'Right Intent, Malicious Action: Intent-Bound Authorization for Model Context
+  Protocol Tool Calls'
 diataxis: How-to Guide
 domain: security-privacy
 topic: ai-agent-security

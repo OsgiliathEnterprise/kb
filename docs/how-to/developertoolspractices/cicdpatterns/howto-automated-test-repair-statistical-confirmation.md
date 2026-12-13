@@ -1,5 +1,6 @@
 ---
-title: 'Automated Diagnosis and Repair of Failing Tests in Continuous Integration:'
+title: 'Automated Diagnosis and Repair of Failing Tests in Continuous Integration:
+  A Production System'
 diataxis: How-to Guide
 domain: developer-tools-practices
 topic: cicd-patterns

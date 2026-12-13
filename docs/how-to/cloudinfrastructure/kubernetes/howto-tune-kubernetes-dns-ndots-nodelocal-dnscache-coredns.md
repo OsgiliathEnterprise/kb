@@ -1,5 +1,6 @@
 ---
-title: 'How to Fix Slow or Flaky Kubernetes DNS: ndots, CoreDNS Timeouts and NodeLocal'
+title: 'How to Fix Slow or Flaky Kubernetes DNS: ndots, CoreDNS Timeouts and NodeLocal
+  DNSCache'
 diataxis: How-to Guide
 domain: cloud-infrastructure
 topic: kubernetes

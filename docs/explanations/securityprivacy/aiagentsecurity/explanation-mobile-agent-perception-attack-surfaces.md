@@ -1,5 +1,6 @@
 ---
 title: AI Sees What You Don't — Two New Attack Surfaces in Third-Party VLM Mobile
+  Agents
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security

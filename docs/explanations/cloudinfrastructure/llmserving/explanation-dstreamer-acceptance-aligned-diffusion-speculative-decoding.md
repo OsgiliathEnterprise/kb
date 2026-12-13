@@ -1,5 +1,6 @@
 ---
-title: 'DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving'
+title: 'DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving
+  and Online RLVR'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
