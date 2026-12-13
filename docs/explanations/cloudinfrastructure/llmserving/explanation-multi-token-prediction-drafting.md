@@ -3,7 +3,7 @@ title: Efficient and Robust Drafting with Multi-Token Prediction
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: Efficient and Robust Drafting with Multi-Token Prediction (arXiv:2611.25813)'
 source_url: https://arxiv.org/abs/2611.25813
 date: 2026-11-23
 keywords:

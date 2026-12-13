@@ -1,12 +1,11 @@
 ---
-title: 'What AI Math Is Like: The Sub-n-log-n Multiplication Algorithm and the Anatomy
-  of Galactic Algorithms'
+title: 'What AI Math Is Like: The Sub-n-log-n Multiplication Algorithm and the Anatomy'
 diataxis: Explanation
 domain: programming
 topic: algorithms
 source: HackerNews
 source_url: https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html
-date: '2026-12-07'
+date: 2026-12-07
 keywords:
 - knowledge-base
 - algorithms

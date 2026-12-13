@@ -1,10 +1,10 @@
 ---
-title: 'Knowledge Access Control for Large Language Models: Foundations, Frameworks,
-  and Techniques'
+title: 'Knowledge Access Control for Large Language Models: Foundations, Frameworks,'
 diataxis: Explanation
 domain: security-privacy
 topic: llm-privacy
-source: arXiv
+source: 'arXiv: Knowledge Access Control for Large Language Models: Foundations, Frameworks,
+  (arXiv:2612.15133)'
 source_url: https://arxiv.org/abs/2612.15133
 date: 2026-12-10
 keywords:

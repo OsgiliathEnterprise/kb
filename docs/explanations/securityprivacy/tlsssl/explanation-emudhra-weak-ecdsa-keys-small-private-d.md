@@ -1,6 +1,5 @@
 ---
-title: 'The eMudhra d=4 Incident: How Weak ECDSA Private Exponents Were Almost Found
-  (and Finally Were)'
+title: 'The eMudhra d=4 Incident: How Weak ECDSA Private Exponents Were Almost Found'
 diataxis: Explanation
 domain: security-privacy
 topic: tls-ssl

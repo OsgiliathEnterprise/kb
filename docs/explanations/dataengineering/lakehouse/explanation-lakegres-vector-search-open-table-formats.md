@@ -1,6 +1,5 @@
 ---
-title: 'Lakegres: IVF Vector Search Inside Hudi/Iceberg Table Metadata, Queried over
-  the Postgres Wire Protocol'
+title: 'Lakegres: IVF Vector Search Inside Hudi/Iceberg Table Metadata, Queried over'
 diataxis: Explanation
 domain: data-engineering
 topic: lakehouse

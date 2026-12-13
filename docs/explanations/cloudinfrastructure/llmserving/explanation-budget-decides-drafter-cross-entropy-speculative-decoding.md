@@ -3,7 +3,8 @@ title: 'The Budget Decides the Drafter: Cross-Entropy Rates for Speculative Deco
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: The Budget Decides the Drafter: Cross-Entropy Rates for Speculative
+  Decoding (arXiv:2612.04869)'
 source_url: https://arxiv.org/abs/2612.04869
 date: 2026-12-04
 keywords:

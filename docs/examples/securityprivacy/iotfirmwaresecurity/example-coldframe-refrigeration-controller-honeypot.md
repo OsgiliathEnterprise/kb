@@ -1,6 +1,5 @@
 ---
-title: 'Coldframe: A One-File Honeypot Impersonating Danfoss AK-SM 800A and Dixell
-  XWEB Refrigeration Controllers'
+title: 'Coldframe: A One-File Honeypot Impersonating Danfoss AK-SM 800A and Dixell'
 diataxis: Example
 domain: security-privacy
 topic: iot-firmware-security

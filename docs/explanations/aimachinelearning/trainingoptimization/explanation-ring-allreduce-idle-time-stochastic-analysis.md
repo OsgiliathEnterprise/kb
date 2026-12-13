@@ -3,7 +3,7 @@ title: Performance Analysis of Distributed Training with Ring AllReduce
 diataxis: Explanation
 domain: ai-machine-learning
 topic: training-optimization
-source: arXiv
+source: 'arXiv: Performance Analysis of Distributed Training with Ring AllReduce (arXiv:2611.39177)'
 source_url: https://arxiv.org/abs/2611.39177
 date: 2026-11-29
 keywords:

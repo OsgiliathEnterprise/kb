@@ -3,7 +3,8 @@ title: 'Unwrite: Deleting Records from Linear Attention Memory without Replay'
 diataxis: How-to Guide
 domain: security-privacy
 topic: llm-privacy
-source: arXiv
+source: 'arXiv: Unwrite: Deleting Records from Linear Attention Memory without Replay
+  (arXiv:2612.04321)'
 source_url: https://arxiv.org/abs/2612.04321
 date: 2026-12-03
 keywords:

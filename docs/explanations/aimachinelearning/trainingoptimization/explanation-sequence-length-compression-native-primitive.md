@@ -1,10 +1,10 @@
 ---
-title: 'Shorter Sequences, Faster Models: Sequence Length Compression as a Stackable
-  Primitive for LLM Training and Inference — Compressing the Token Stream Natively'
+title: 'Shorter Sequences, Faster Models: Sequence Length Compression as a Stackable'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: training-optimization
-source: arXiv
+source: 'arXiv: Shorter Sequences, Faster Models: Sequence Length Compression as a
+  Stackable (arXiv:2612.02368)'
 source_url: https://arxiv.org/abs/2612.02368
 date: 2026-12-02
 keywords:

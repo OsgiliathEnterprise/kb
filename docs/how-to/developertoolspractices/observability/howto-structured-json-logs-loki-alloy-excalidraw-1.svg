@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 56.0 828.0 118.0" width="828" height="118">
+<rect x="16.0" y="56.0" width="828.0" height="118.0" fill="#ffffff"/>
+<rect x="40.0" y="80.0" width="200.0" height="70.0" rx="8" fill="#eef2ff" stroke="#1e1b4b" stroke-width="1.5"/>
+<rect x="320.0" y="80.0" width="220.0" height="70.0" rx="8" fill="#fff7ed" stroke="#b45309" stroke-width="1.5"/>
+<rect x="620.0" y="80.0" width="200.0" height="70.0" rx="8" fill="#ecfdf3" stroke="#047857" stroke-width="1.5"/>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1b4b" text-anchor="start"><tspan x="55.0" y="110.4">FastAPI: single-line JSON logs</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#b45309" text-anchor="start"><tspan x="335.0" y="110.4">Alloy: tail -&gt; stage.json -&gt; stage.labels</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#047857" text-anchor="start"><tspan x="635.0" y="110.4">Loki :3100 — labels index + chunks</tspan></text>
+</svg>

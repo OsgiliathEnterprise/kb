@@ -3,7 +3,8 @@ title: 'Markdown Is Not a Firewall: four coding agents, one rules file, four bou
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents
-source: arXiv
+source: 'arXiv: Markdown Is Not a Firewall: four coding agents, one rules file, four
+  boundaries (arXiv:2611.27112)'
 source_url: https://arxiv.org/abs/2611.27112
 date: 2026-11-23
 keywords:

@@ -3,9 +3,10 @@ title: 'When Skills Fail to Compose: Compatibility and Retention in Language Mod
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture
-source: arXiv
+source: 'arXiv: When Skills Fail to Compose: Compatibility and Retention in Language
+  Models (arXiv:2611.34398)'
 source_url: https://arxiv.org/abs/2611.34398
-date: '2026-11-27'
+date: 2026-11-27
 keywords:
 - knowledge-base
 - agent-architecture

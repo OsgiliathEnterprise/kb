@@ -1,6 +1,5 @@
 ---
 title: Measuring Mouse Polling Rate in the Browser (pointerrawupdate, getCoalescedEvents,
-  Counting Window)
 diataxis: Example
 domain: programming
 topic: web-realtime

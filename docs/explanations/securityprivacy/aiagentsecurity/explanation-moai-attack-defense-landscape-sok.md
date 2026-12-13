@@ -3,7 +3,8 @@ title: SoK — The Attack and Defense Landscape of Mobile On-device AI (MoAI) Sy
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security
-source: arXiv
+source: 'arXiv: SoK — The Attack and Defense Landscape of Mobile On-device AI (MoAI)
+  Systems (arXiv:2607.00362)'
 source_url: https://arxiv.org/abs/2607.00362
 date: 2026-11-26
 keywords:

@@ -3,9 +3,9 @@ title: Linear? Representation? Hypothesis?
 diataxis: Explanation
 domain: ai-machine-learning
 topic: interpretability
-source: arXiv
+source: 'arXiv: Linear? Representation? Hypothesis? (arXiv:2612.06321)'
 source_url: https://arxiv.org/abs/2612.06321
-date: '2026-12-05'
+date: 2026-12-05
 keywords:
 - knowledge-base
 - interpretability

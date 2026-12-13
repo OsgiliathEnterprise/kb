@@ -1,10 +1,10 @@
 ---
-title: 'CheckCo: Checkpoint-Coordinated Load Balancingfor Skewed Event Streams at
-  Scale'
+title: 'CheckCo: Checkpoint-Coordinated Load Balancingfor Skewed Event Streams at'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: distributed-systems
-source: arXiv
+source: 'arXiv: CheckCo: Checkpoint-Coordinated Load Balancingfor Skewed Event Streams
+  at (arXiv:2611.22476)'
 source_url: https://arxiv.org/abs/2611.22476
 date: 2026-11-18
 keywords:

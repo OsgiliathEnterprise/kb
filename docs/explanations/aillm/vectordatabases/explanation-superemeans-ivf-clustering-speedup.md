@@ -1,6 +1,5 @@
 ---
-title: 'SuperEMeans: Why IVF Index Building Is Slow and How Dimension Pruning + Mini-Batch
-  Epochs Fix It'
+title: 'SuperEMeans: Why IVF Index Building Is Slow and How Dimension Pruning + Mini-Batch'
 diataxis: Explanation
 domain: AI-LLM
 topic: vector-databases

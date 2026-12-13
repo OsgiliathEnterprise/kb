@@ -3,9 +3,9 @@ title: Streaming Speech Generation over CXL Shared Memory
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: distributed-systems
-source: arXiv
+source: 'arXiv: Streaming Speech Generation over CXL Shared Memory (arXiv:2612.13683)'
 source_url: https://arxiv.org/abs/2612.13683
-date: '2026-12-09'
+date: 2026-12-09
 keywords:
 - knowledge-base
 - distributed-systems

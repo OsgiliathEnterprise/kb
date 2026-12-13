@@ -1,6 +1,5 @@
 ---
-title: 'How to Retry LLM API Calls: Exponential Backoff with Full Jitter, Retry-After,
-  Budgets and Model Fallbacks'
+title: 'How to Retry LLM API Calls: Exponential Backoff with Full Jitter, Retry-After,'
 diataxis: How-to Guide
 domain: cloud-infrastructure
 topic: llm-serving

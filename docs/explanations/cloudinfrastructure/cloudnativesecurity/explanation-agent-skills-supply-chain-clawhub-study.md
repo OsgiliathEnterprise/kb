@@ -3,7 +3,8 @@ title: Carried-Over and Agent-Native Threats in the Supply Chain of LLM Agent Sk
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: cloud-native-security
-source: arXiv
+source: 'arXiv: Carried-Over and Agent-Native Threats in the Supply Chain of LLM Agent
+  Skills (arXiv:2611.30932)'
 source_url: https://arxiv.org/abs/2611.30932
 date: 2026-11-24
 keywords:

@@ -5,7 +5,7 @@ domain: programming
 topic: frontend-javascript
 source: DEV.to Tech News
 source_url: https://dev.to/publora/our-wrapped-renders-the-mp4-in-the-browser-no-database-pao
-date: '2026-12-10'
+date: 2026-12-10
 keywords:
 - knowledge-base
 - frontend-javascript

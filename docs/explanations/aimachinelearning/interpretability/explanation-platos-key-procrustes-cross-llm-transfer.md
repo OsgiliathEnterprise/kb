@@ -1,6 +1,5 @@
 ---
-title: 'Plato''s Key: Closed-Form Procrustes Rotations Make One LLM Use Another''s
-  Representations'
+title: 'Plato''''s Key: Closed-Form Procrustes Rotations Make One LLM Use Another''''s'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: interpretability

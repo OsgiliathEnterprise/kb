@@ -1,6 +1,5 @@
 ---
-title: 'Cardmark: A 39-Line WebAssembly Phone Benchmark and What 2,000+ Real Runs
-  Showed'
+title: 'Cardmark: A 39-Line WebAssembly Phone Benchmark and What 2,000+ Real Runs'
 diataxis: Example
 domain: developer-tools-practices
 topic: browser-internals

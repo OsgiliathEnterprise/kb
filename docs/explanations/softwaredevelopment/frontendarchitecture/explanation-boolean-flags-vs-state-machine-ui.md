@@ -1,12 +1,11 @@
 ---
-title: 'Three Booleans Is Not a State Machine: Modelling UI Logic with Discriminated
-  Unions'
+title: 'Three Booleans Is Not a State Machine: Modelling UI Logic with Discriminated'
 diataxis: Explanation
 domain: software-development
 topic: frontend-architecture
 source: DEV.to Tech News
 source_url: https://dev.to/shinoj_cm_6b559b3ab51bf47/three-booleans-is-not-a-state-machine-modelling-ui-logic-that-cant-be-in-two-states-at-once-a9l
-date: '2026-11-18'
+date: 2026-11-18
 keywords:
 - knowledge-base
 - frontend-architecture

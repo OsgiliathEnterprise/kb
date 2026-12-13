@@ -1,6 +1,5 @@
 ---
-title: 'Decoding Tether''s TRON Multisig: Reading USDT Freeze Proposals Before They
-  Execute'
+title: 'Decoding Tether''''s TRON Multisig: Reading USDT Freeze Proposals Before They'
 diataxis: Example
 domain: security-privacy
 topic: blockchain-forensics

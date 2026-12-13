@@ -1,6 +1,5 @@
 ---
 title: AWS Strands Stash — A Filesystem for Agent Context (Memory, MCP, Knowledge
-  Bases as Files)
 diataxis: Explanation
 domain: developer-tools-practices
 topic: local-ai-agents

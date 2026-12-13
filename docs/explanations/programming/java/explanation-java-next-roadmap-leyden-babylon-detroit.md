@@ -1,6 +1,5 @@
 ---
-title: 'Java''s Project Roadmap in 2026: Valhalla, Leyden, Babylon, Panama, Amber,
-  Loom, Detroit'
+title: 'Java''''s Project Roadmap in 2026: Valhalla, Leyden, Babylon, Panama, Amber,'
 diataxis: Explanation
 domain: programming
 topic: java

@@ -1,10 +1,10 @@
 ---
-title: 'End-Edge-Cloud Split Computing for LLMs, VLMs, VLAs, and Agentic AI: Systems,
-  Orchestration, Challenges, and Emerging Directions'
+title: 'End-Edge-Cloud Split Computing for LLMs, VLMs, VLAs, and Agentic AI: Systems,'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: edge-compute
-source: arXiv
+source: 'arXiv: End-Edge-Cloud Split Computing for LLMs, VLMs, VLAs, and Agentic AI:
+  Systems, (arXiv:2612.10434)'
 source_url: https://arxiv.org/abs/2612.10434
 date: 2026-12-09
 keywords:

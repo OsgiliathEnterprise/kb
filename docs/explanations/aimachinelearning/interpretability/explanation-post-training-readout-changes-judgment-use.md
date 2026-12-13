@@ -1,10 +1,10 @@
 ---
-title: 'Represented but misread: Post-training changes how language models read out
-  what they represent'
+title: 'Represented but misread: Post-training changes how language models read out'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: interpretability
-source: arXiv
+source: 'arXiv: Represented but misread: Post-training changes how language models
+  read out (arXiv:2611.26584)'
 source_url: https://arxiv.org/abs/2611.26584
 date: 2026-11-20
 keywords:

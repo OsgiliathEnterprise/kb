@@ -1,10 +1,10 @@
 ---
-title: 'Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure
-  Drift in Self-Evolving LLM Agents'
+title: 'Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: self-improving-models
-source: arXiv
+source: 'arXiv: Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure
+  (arXiv:2612.07857)'
 source_url: https://arxiv.org/abs/2612.07857
 date: 2026-12-07
 keywords:

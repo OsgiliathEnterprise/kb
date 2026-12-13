@@ -1,6 +1,5 @@
 ---
-title: 'AGENTS.md at Scale: 70-Fold Growth and the Risk of Agents Rewriting Their
-  Own Rules'
+title: 'AGENTS.md at Scale: 70-Fold Growth and the Risk of Agents Rewriting Their'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: agent-documentation

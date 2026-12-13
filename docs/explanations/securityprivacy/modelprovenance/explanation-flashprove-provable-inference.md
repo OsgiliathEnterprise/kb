@@ -1,6 +1,5 @@
 ---
-title: 'FlashProve: Cryptographic Model Attribution via Provable Inference (and Its
-  Cost)'
+title: 'FlashProve: Cryptographic Model Attribution via Provable Inference (and Its'
 diataxis: Explanation
 domain: security-privacy
 topic: model-provenance

@@ -1,10 +1,10 @@
 ---
 title: How Much of a Weight-Space Edit's Gain Does an Inference Configuration Recover?
-  A Preregistered Check on Qwen3.5-0.8B
 diataxis: Explanation
 domain: ai-machine-learning
 topic: llm-evaluation
-source: arXiv
+source: 'arXiv: How Much of a Weight-Space Edit''s Gain Does an Inference Configuration
+  Recover? (arXiv:2612.05890)'
 source_url: https://arxiv.org/abs/2612.05890
 date: 2026-12-03
 keywords:

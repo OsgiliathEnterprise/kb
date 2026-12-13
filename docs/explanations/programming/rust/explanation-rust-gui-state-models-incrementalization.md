@@ -1,6 +1,5 @@
 ---
-title: 'Rust GUI State Models and the Incrementalization Question: Why GPUI''s notify
-  and Elm''s Update Don''t Scale'
+title: 'Rust GUI State Models and the Incrementalization Question: Why GPUI''''s notify'
 diataxis: Explanation
 domain: programming
 topic: rust

@@ -1,10 +1,10 @@
 ---
-title: 'Synthesis Smuggling: Maliciously Hiding Inferred Personal Attributes in LLM
-  Outputs'
+title: 'Synthesis Smuggling: Maliciously Hiding Inferred Personal Attributes in LLM'
 diataxis: Explanation
 domain: security-privacy
 topic: llm-privacy
-source: arXiv
+source: 'arXiv: Synthesis Smuggling: Maliciously Hiding Inferred Personal Attributes
+  in LLM (arXiv:2611.17280)'
 source_url: https://arxiv.org/abs/2611.17280
 date: 2026-11-15
 keywords:

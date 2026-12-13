@@ -1,6 +1,6 @@
 ---
-title: 'Bypassing iOS Safari''s 60 Hz Cap: Compositor-Scroll Sampling for 120 Hz Web
-  Interactions'
+title: 'Bypassing iOS Safari''''s 60 Hz Cap: Compositor-Scroll Sampling for 120 Hz
+  Web'
 diataxis: Explanation
 domain: programming
 topic: frontend-javascript

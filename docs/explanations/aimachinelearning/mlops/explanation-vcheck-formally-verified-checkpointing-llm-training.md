@@ -3,9 +3,9 @@ title: 'vCheck: Formally Verified Checkpointing for LLM Training'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: ml-ops
-source: arXiv
+source: 'arXiv: vCheck: Formally Verified Checkpointing for LLM Training (arXiv:2612.15803)'
 source_url: https://arxiv.org/abs/2612.15803
-date: '2026-12-11'
+date: 2026-12-11
 keywords:
 - knowledge-base
 - ml-ops

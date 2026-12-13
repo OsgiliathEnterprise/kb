@@ -3,7 +3,7 @@ title: Lightning Context Parallel
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: Lightning Context Parallel (arXiv:2612.04363)'
 source_url: https://arxiv.org/abs/2612.04363
 date: 2026-12-03
 keywords:

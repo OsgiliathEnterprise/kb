@@ -3,7 +3,7 @@ title: AgenticRei:A Holistic Security Framework for Agentic AI Systems
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security
-source: arXiv
+source: 'arXiv: AgenticRei:A Holistic Security Framework for Agentic AI Systems (arXiv:2612.04095)'
 source_url: https://arxiv.org/abs/2612.04095
 date: 2026-12-03
 keywords:

@@ -3,7 +3,8 @@ title: Shall I Uncensor Thee Now or Later? A Tale of Abliteration and Quantizati
 diataxis: Explanation
 domain: AI-LLM
 topic: LLM-Ethics
-source: arXiv
+source: 'arXiv: Shall I Uncensor Thee Now or Later? A Tale of Abliteration and Quantization
+  (arXiv:2612.06673)'
 source_url: https://arxiv.org/abs/2612.06673
 date: 2026-12-07
 keywords:

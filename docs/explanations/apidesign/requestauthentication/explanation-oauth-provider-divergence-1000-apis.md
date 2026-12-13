@@ -1,6 +1,5 @@
 ---
-title: 'OAuth Provider Divergence: Operational Lessons from Running Auth for 1,000+
-  APIs'
+title: 'OAuth Provider Divergence: Operational Lessons from Running Auth for 1,000+'
 diataxis: Explanation
 domain: api-design
 topic: request-authentication

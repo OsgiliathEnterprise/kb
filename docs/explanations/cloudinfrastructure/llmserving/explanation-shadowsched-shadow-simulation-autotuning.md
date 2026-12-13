@@ -1,10 +1,10 @@
 ---
-title: 'ShadowSched: Optimizing LLM Scheduling Continually with In-Production Shadow
-  Simulation'
+title: 'ShadowSched: Optimizing LLM Scheduling Continually with In-Production Shadow'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: ShadowSched: Optimizing LLM Scheduling Continually with In-Production
+  Shadow (arXiv:2612.14428)'
 source_url: https://arxiv.org/abs/2612.14428
 date: 2026-12-10
 keywords:

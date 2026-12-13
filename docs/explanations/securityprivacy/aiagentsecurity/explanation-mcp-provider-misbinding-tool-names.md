@@ -1,10 +1,10 @@
 ---
-title: 'When Tool Names Are Not Identities: Measuring Provider Misbinding in MCP-Based
-  AI Agents'
+title: 'When Tool Names Are Not Identities: Measuring Provider Misbinding in MCP-Based'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security
-source: arXiv
+source: 'arXiv: When Tool Names Are Not Identities: Measuring Provider Misbinding
+  in MCP-Based (arXiv:2611.21577)'
 source_url: https://arxiv.org/abs/2611.21577
 date: 2026-11-17
 keywords:

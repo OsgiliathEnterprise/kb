@@ -3,7 +3,8 @@ title: CoReMem — Cost-Internalizing Repository Memory for Successive Coding Ta
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture
-source: arXiv
+source: 'arXiv: CoReMem — Cost-Internalizing Repository Memory for Successive Coding
+  Tasks (arXiv:2611.17316)'
 source_url: https://arxiv.org/abs/2611.17316
 date: 2026-11-13
 keywords:

@@ -1,10 +1,10 @@
 ---
-title: 'JANUS: Permission-Guided Intrusion Detection in Kubernetes via Cross-Modal
-  Association'
+title: 'JANUS: Permission-Guided Intrusion Detection in Kubernetes via Cross-Modal'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: kubernetes
-source: arXiv
+source: 'arXiv: JANUS: Permission-Guided Intrusion Detection in Kubernetes via Cross-Modal
+  (arXiv:2611.36899)'
 source_url: https://arxiv.org/abs/2611.36899
 date: 2026-11-30
 keywords:

@@ -1,10 +1,10 @@
 ---
 title: Soteria — Formally Verified Planning with Runtime Enforcement for Safe LLM
-  Agents
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture
-source: arXiv
+source: 'arXiv: Soteria — Formally Verified Planning with Runtime Enforcement for
+  Safe LLM (arXiv:2611.17880)'
 source_url: https://arxiv.org/abs/2611.17880
 date: 2026-11-16
 keywords:

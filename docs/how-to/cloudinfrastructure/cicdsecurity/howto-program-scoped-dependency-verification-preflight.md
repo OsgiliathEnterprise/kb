@@ -3,7 +3,8 @@ title: 'Preflight: Agentic Last-Mile Verification for AI Software Supply Chains'
 diataxis: How-to Guide
 domain: cloud-infrastructure
 topic: ci-cd-security
-source: arXiv
+source: 'arXiv: Preflight: Agentic Last-Mile Verification for AI Software Supply Chains
+  (arXiv:2611.31110)'
 source_url: https://arxiv.org/abs/2611.31110
 date: 2026-11-24
 keywords:

@@ -3,7 +3,8 @@ title: 'Agent-Native by Design: A Programming Language for Agentic Applications'
 diataxis: Explanation
 domain: AI-LLM
 topic: GenAI-App-Frameworks
-source: arXiv
+source: 'arXiv: Agent-Native by Design: A Programming Language for Agentic Applications
+  (arXiv:2611.21298)'
 source_url: https://arxiv.org/abs/2611.21298
 date: 2026-11-17
 keywords:

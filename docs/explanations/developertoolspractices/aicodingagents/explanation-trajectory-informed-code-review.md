@@ -1,10 +1,10 @@
 ---
-title: 'Diffs Are Cheap, Show Me the Trajectory: An Empirical Study of Trajectory-Informed
-  Code Review'
+title: 'Diffs Are Cheap, Show Me the Trajectory: An Empirical Study of Trajectory-Informed'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents
-source: arXiv
+source: 'arXiv: Diffs Are Cheap, Show Me the Trajectory: An Empirical Study of Trajectory-Informed
+  (arXiv:2611.31316)'
 source_url: https://arxiv.org/abs/2611.31316
 date: 2026-11-26
 keywords:

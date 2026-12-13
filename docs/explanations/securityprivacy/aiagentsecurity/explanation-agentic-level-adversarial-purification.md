@@ -1,10 +1,10 @@
 ---
-title: 'Agentic-Level Adversarial Purification: Revisiting Diffusion Purifiers on
-  Native-Resolution Agentic Inputs'
+title: 'Agentic-Level Adversarial Purification: Revisiting Diffusion Purifiers on'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security
-source: arXiv
+source: 'arXiv: Agentic-Level Adversarial Purification: Revisiting Diffusion Purifiers
+  on (arXiv:2611.34181)'
 source_url: https://arxiv.org/abs/2611.34181
 date: 2026-11-28
 keywords:

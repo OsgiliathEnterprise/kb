@@ -1,10 +1,10 @@
 ---
-title: 'Preserving Developer Intent in AI-Assisted Software Engineering: A Vision
-  and a Research Roadmap'
+title: 'Preserving Developer Intent in AI-Assisted Software Engineering: A Vision'
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development
-source: arXiv
+source: 'arXiv: Preserving Developer Intent in AI-Assisted Software Engineering: A
+  Vision (arXiv:2612.14807)'
 source_url: https://arxiv.org/abs/2612.14807
 date: 2026-12-10
 keywords:

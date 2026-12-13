@@ -1,12 +1,11 @@
 ---
-title: 'Batch Fan-Out: Idempotent Submission, partial_success Status, and Per-Job
-  Retry in Node.js'
+title: 'Batch Fan-Out: Idempotent Submission, partial_success Status, and Per-Job'
 diataxis: Example
 domain: api-design
 topic: long-running-operations
 source: DEV.to Tech News
 source_url: https://dev.to/taimur_khan_441354c7efc16/transcribing-a-whole-list-of-youtube-videos-in-one-request-with-nodejs-2a91
-date: '2026-11-27'
+date: 2026-11-27
 keywords:
 - knowledge-base
 - long-running-operations

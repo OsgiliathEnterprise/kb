@@ -1,10 +1,10 @@
 ---
-title: 'Reliability-aware AI Agent Execution in Collaborative Edge Computing: A World
-  Model Approach'
+title: 'Reliability-aware AI Agent Execution in Collaborative Edge Computing: A World'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: edge-compute
-source: arXiv
+source: 'arXiv: Reliability-aware AI Agent Execution in Collaborative Edge Computing:
+  A World (arXiv:2611.32520)'
 source_url: https://arxiv.org/abs/2611.32520
 date: 2026-11-24
 keywords:

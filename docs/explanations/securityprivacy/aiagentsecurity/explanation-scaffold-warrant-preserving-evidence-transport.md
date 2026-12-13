@@ -1,10 +1,10 @@
 ---
-title: 'SCAFFOLD: Toward Warrant-Preserving Evidence Transport for Reusable LLM-Agent
-  Skills'
+title: 'SCAFFOLD: Toward Warrant-Preserving Evidence Transport for Reusable LLM-Agent'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security
-source: arXiv
+source: 'arXiv: SCAFFOLD: Toward Warrant-Preserving Evidence Transport for Reusable
+  LLM-Agent (arXiv:2611.23990)'
 source_url: https://arxiv.org/abs/2611.23990
 date: 2026-11-22
 keywords:

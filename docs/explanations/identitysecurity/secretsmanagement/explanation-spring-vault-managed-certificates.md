@@ -5,7 +5,7 @@ domain: identity-security
 topic: secrets-management
 source: Spring Blog
 source_url: https://spring.io/blog/2026-12-10/vault-managed-certificates
-date: '2026-12-11'
+date: 2026-12-11
 keywords:
 - knowledge-base
 - secrets-management

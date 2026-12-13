@@ -1,10 +1,10 @@
 ---
-title: 'dLLMSlice: Elastic SM Partitioning and Layer-Preemptible Refresh for Diffusion
-  LLM Serving'
+title: 'dLLMSlice: Elastic SM Partitioning and Layer-Preemptible Refresh for Diffusion'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: dLLMSlice: Elastic SM Partitioning and Layer-Preemptible Refresh for
+  Diffusion (arXiv:2612.13541)'
 source_url: https://arxiv.org/abs/2612.13541
 date: 2026-12-09
 keywords:

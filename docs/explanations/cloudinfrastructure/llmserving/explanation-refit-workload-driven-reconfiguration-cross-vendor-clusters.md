@@ -1,12 +1,12 @@
 ---
-title: 'Refit: Model- and Workload-Driven Reconfiguration of Cross-Vendor Clusters
-  for Cost-Efficient LLM Serving'
+title: 'Refit: Model- and Workload-Driven Reconfiguration of Cross-Vendor Clusters'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: Refit: Model- and Workload-Driven Reconfiguration of Cross-Vendor
+  Clusters (arXiv:2612.15982)'
 source_url: https://arxiv.org/abs/2612.15982
-date: '2026-12-11'
+date: 2026-12-11
 keywords:
 - knowledge-base
 - llm-serving

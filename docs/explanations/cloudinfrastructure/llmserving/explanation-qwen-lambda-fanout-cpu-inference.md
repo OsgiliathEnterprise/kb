@@ -1,6 +1,5 @@
 ---
-title: 'Splitting a 9.3 GB Transformer Across 5,600 AWS Lambdas: Why CPU Fan-Out Inference
-  Loses 80x'
+title: 'Splitting a 9.3 GB Transformer Across 5,600 AWS Lambdas: Why CPU Fan-Out Inference'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving

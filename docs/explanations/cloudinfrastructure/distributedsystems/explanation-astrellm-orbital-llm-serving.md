@@ -3,7 +3,8 @@ title: 'AstraLLM: Serving Multi-Turn LLM Sessions Across Orbital Data-Center Sat
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: distributed-systems
-source: arXiv
+source: 'arXiv: AstraLLM: Serving Multi-Turn LLM Sessions Across Orbital Data-Center
+  Satellites (arXiv:2611.40049)'
 source_url: https://arxiv.org/abs/2611.40049
 date: 2026-12-06
 keywords:

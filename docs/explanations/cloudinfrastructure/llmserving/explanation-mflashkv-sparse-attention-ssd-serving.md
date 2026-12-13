@@ -1,10 +1,10 @@
 ---
-title: 'MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance
-  Sparse Attention Serving'
+title: 'MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance
+  (arXiv:2612.09588)'
 source_url: https://arxiv.org/abs/2612.09588
 date: 2026-12-06
 keywords:

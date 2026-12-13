@@ -1,10 +1,10 @@
 ---
-title: 'When Suspicion Adds Up: Stochastic Sizing of Honeypot-Based Insider-Threat
-  Detection'
+title: 'When Suspicion Adds Up: Stochastic Sizing of Honeypot-Based Insider-Threat'
 diataxis: How-to Guide
 domain: security-privacy
 topic: detection
-source: arxiv
+source: 'arXiv: When Suspicion Adds Up: Stochastic Sizing of Honeypot-Based Insider-Threat
+  (arXiv:2611.26353)'
 source_url: https://arxiv.org/abs/2611.26353
 date: 2026-11-23
 keywords:

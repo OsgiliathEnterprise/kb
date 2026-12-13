@@ -1,10 +1,10 @@
 ---
-title: 'CTRL: Concurrent Training and Rollout for LLM Reinforcement Learning via GPU
-  Co-Residency'
+title: 'CTRL: Concurrent Training and Rollout for LLM Reinforcement Learning via GPU'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: gpu-compute
-source: arXiv
+source: 'arXiv: CTRL: Concurrent Training and Rollout for LLM Reinforcement Learning
+  via GPU (arXiv:2611.27119)'
 source_url: https://arxiv.org/abs/2611.27119
 date: 2026-11-23
 keywords:

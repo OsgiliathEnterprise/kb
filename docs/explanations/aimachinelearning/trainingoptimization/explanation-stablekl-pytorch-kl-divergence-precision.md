@@ -3,7 +3,8 @@ title: Why PyTorch KL Divergence Goes Negative (and Why Clamping Is the Wrong Fi
 diataxis: Explanation
 domain: ai-machine-learning
 topic: training-optimization
-source: HackerNews
+source: 'arXiv: Why PyTorch KL Divergence Goes Negative (and Why Clamping Is the Wrong
+  Fix) (arXiv:2611.30835)'
 source_url: https://arxiv.org/abs/2611.30835
 date: 2026-11-24
 keywords:

@@ -3,9 +3,10 @@ title: 'Beyond Prompt Injection: The Tool Update Gap in LLM Agent Security'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security
-source: arXiv
+source: 'arXiv: Beyond Prompt Injection: The Tool Update Gap in LLM Agent Security
+  (arXiv:2611.01976)'
 source_url: https://arxiv.org/abs/2611.01976
-date: '2026-11-17'
+date: 2026-11-17
 keywords:
 - knowledge-base
 - ai-agent-security

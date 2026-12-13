@@ -1,10 +1,10 @@
 ---
-title: 'AgentBouncer: Defending Software Engineering Agents via Dynamic System-Call
-  Mediation'
+title: 'AgentBouncer: Defending Software Engineering Agents via Dynamic System-Call'
 diataxis: How-to Guide
 domain: developer-tools-practices
 topic: ai-coding-agents
-source: arXiv
+source: 'arXiv: AgentBouncer: Defending Software Engineering Agents via Dynamic System-Call
+  (arXiv:2611.30621)'
 source_url: https://arxiv.org/abs/2611.30621
 date: 2026-11-24
 keywords:

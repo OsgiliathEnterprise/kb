@@ -1,12 +1,11 @@
 ---
-title: 'Cerebras Disaggregated Inference: GPU Prefill + Wafer-Scale Decode for 5x
-  Tokens per Megawatt'
+title: 'Cerebras Disaggregated Inference: GPU Prefill + Wafer-Scale Decode for 5x'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
 source: HackerNews (Cerebras blog)
 source_url: https://www.cerebras.ai/blog/cerebras-launches-disaggregated-inference
-date: '2026-11-18'
+date: 2026-11-18
 keywords:
 - knowledge-base
 - llm-serving

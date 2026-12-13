@@ -5,7 +5,7 @@ domain: cloud-infrastructure
 topic: paas-operations
 source: DEV.to
 source_url: https://dev.to/hpoyrazk/sqlite-data-or-uploads-lost-after-a-redeploy-on-railway-render-or-heroku-3mne
-date: '2026-12-11'
+date: 2026-12-11
 keywords:
 - knowledge-base
 - paas-operations

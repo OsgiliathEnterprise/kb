@@ -1,12 +1,11 @@
 ---
 title: How to Read a Hour of Edge Logs for Secret-Hunting Bots (and Fix the Soft-200
-  SPA Trap)
 diataxis: How-to Guide
 domain: security-privacy
 topic: web-security
 source: DEV.to Tech News
 source_url: https://dev.to/girish_r/one-hour-of-cloudflare-logs-60-of-requests-were-bots-hunting-for-secrets-39oa
-date: '2026-12-07'
+date: 2026-12-07
 keywords:
 - knowledge-base
 - web-security

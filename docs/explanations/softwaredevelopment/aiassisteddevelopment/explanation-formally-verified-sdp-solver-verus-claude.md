@@ -1,10 +1,10 @@
 ---
 title: Formally Verified Semidefinite Programming — Claude-Generated Verus Proofs
-  for a Hand-Written Rust SDP Solver
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development
-source: arXiv
+source: 'arXiv: Formally Verified Semidefinite Programming — Claude-Generated Verus
+  Proofs (arXiv:2611.25174)'
 source_url: https://arxiv.org/abs/2611.25174
 date: 2026-11-21
 keywords:

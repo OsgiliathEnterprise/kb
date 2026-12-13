@@ -1,6 +1,5 @@
 ---
-title: 'Antigravity CLI Session Control: /fork vs /rewind vs /compact, Health Check,
-  and Swarm Fork'
+title: 'Antigravity CLI Session Control: /fork vs /rewind vs /compact, Health Check,'
 diataxis: How-to Guide
 domain: developer-tools-practices
 topic: ai-coding-agents

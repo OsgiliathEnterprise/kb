@@ -3,7 +3,7 @@ title: Monitoring Activations for Real-Time Detection of Cyber Misuse
 diataxis: How-to Guide
 domain: security-privacy
 topic: ai-agent-security
-source: arXiv
+source: 'arXiv: Monitoring Activations for Real-Time Detection of Cyber Misuse (arXiv:2611.37857)'
 source_url: https://arxiv.org/abs/2611.37857
 date: 2026-12-01
 keywords:

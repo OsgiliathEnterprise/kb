@@ -3,7 +3,8 @@ title: 'ForkTide: Lineage-Aware Placement for Branching Code-Agent Sandboxes'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: distributed-systems
-source: arXiv
+source: 'arXiv: ForkTide: Lineage-Aware Placement for Branching Code-Agent Sandboxes
+  (arXiv:2612.01191)'
 source_url: https://arxiv.org/abs/2612.01191
 date: 2026-12-02
 keywords:

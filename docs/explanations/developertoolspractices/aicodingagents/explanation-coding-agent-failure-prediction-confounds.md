@@ -3,9 +3,10 @@ title: Coding Agent Failure Prediction — Separating Hard Issues from Bad Runs
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents
-source: arXiv
+source: 'arXiv: Coding Agent Failure Prediction — Separating Hard Issues from Bad
+  Runs (arXiv:2611.08285)'
 source_url: https://arxiv.org/abs/2611.08285
-date: '2026-11-08'
+date: 2026-11-08
 keywords:
 - knowledge-base
 - ai-coding-agents

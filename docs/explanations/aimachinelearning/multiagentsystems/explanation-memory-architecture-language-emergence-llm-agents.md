@@ -1,10 +1,10 @@
 ---
 title: From Signals to Structure — Memory Architecture Beats Channel Capacity in LLM
-  Language Emergence
 diataxis: Explanation
 domain: ai-machine-learning
 topic: multi-agent-systems
-source: arXiv
+source: 'arXiv: From Signals to Structure — Memory Architecture Beats Channel Capacity
+  in LLM (arXiv:2607.00233)'
 source_url: https://arxiv.org/abs/2607.00233
 date: 2026-11-15
 keywords:

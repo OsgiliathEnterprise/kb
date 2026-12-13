@@ -1,6 +1,5 @@
 ---
-title: 'Defending a Mail Server Against Password Spraying Through Residential Proxies:
-  Geo-Aware fail2ban'
+title: 'Defending a Mail Server Against Password Spraying Through Residential Proxies:'
 diataxis: How-to Guide
 domain: security-privacy
 topic: email-security

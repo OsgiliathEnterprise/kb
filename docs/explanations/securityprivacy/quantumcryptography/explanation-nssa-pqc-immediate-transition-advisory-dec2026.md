@@ -1,6 +1,5 @@
 ---
 title: NSA Advises Immediate Transition to Post-Quantum Cryptography — CNSA 2.0, Firmware
-  Roots of Trust, and the New Classical Threat
 diataxis: Explanation
 domain: security-privacy
 topic: quantum-cryptography
@@ -57,7 +56,7 @@ On 2 December 2026, **Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, O
 - This is an *advisory escalation*: PQC migration has been recommended for years (CNSA 2.0 finalization, NIST PQC standards), but the combination of "immediately accelerate" language with a named actionable PDF and the classical-cryptanalysis disclosure marks a shift from planning horizon to active triage.
 - For the algorithm-level decoding — which primitives are implicated by exclusion, the RFC 10024 hybrid endorsement, and the stopgap hierarchy — see [Decoding the NSA PQC Advisory](explanation-nsa-advisory-pqc-algorithm-level-reading.md).
 - The cryptographic-agility point is the operational bridge to TLS: hybrid key exchange (e.g., ML-KEM alongside X25519) keeps paths open while implementations mature — see [Cloudflare's Merkle Tree Certificates and post-quantum TLS work](../tlsssl/explanation-cloudflare-public-ca-mtc-post-quantum.md) for what PQC-in-TLS deployment looks like at CDN scale.
-- For protocol-level adoption patterns, compare with [post-quantum Wi-Fi key establishment using ML-KEM](../../../how-to/securityprivacy/networksecurity/how-to-post-quantum-wifi-key-establishment-ml-kem.md).
+- For protocol-level adoption patterns, compare with post-quantum Wi-Fi key establishment using ML-KEM.
 
 ## Practical checklist distilled from the advisory
 

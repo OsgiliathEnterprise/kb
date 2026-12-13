@@ -1,6 +1,5 @@
 ---
 title: How Far Behind Are Open-Weight Models? Measuring the Lag with the Progress
-  Index (Dec 2026)
 diataxis: Explanation
 domain: AI-LLM
 topic: LLM-Models

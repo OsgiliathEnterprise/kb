@@ -3,7 +3,8 @@ title: 'Toward a Science of RL Dynamics: Introducing Trait Selection Decompositi
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-training
-source: arXiv
+source: 'arXiv: Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition
+  (arXiv:2612.04323)'
 source_url: https://arxiv.org/abs/2612.04323
 date: 2026-12-03
 keywords:

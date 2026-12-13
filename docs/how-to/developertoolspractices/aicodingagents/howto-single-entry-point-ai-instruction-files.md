@@ -1,6 +1,5 @@
 ---
-title: 'One Entry Point for AI Instructions: Keeping the Same Premises Across Multiple
-  AI Tools and Accounts'
+title: 'One Entry Point for AI Instructions: Keeping the Same Premises Across Multiple'
 diataxis: How-to Guide
 domain: developer-tools-practices
 topic: ai-coding-agents

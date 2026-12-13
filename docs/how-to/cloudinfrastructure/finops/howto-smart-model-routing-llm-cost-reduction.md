@@ -3,7 +3,8 @@ title: 'Smart Model Routing: Cutting LLM Serving Cost with Query-Aware Model Sel
 diataxis: How-to Guide
 domain: cloud-infrastructure
 topic: finops
-source: arXiv
+source: 'arXiv: Smart Model Routing: Cutting LLM Serving Cost with Query-Aware Model
+  Selection (arXiv:2611.15911)'
 source_url: https://arxiv.org/abs/2611.15911
 date: 2026-11-14
 keywords:

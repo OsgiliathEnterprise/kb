@@ -1,12 +1,11 @@
 ---
-title: 'The Dominance Stop Rule: Killing Agent Over-Searching at Inference Time (ParetoPush,
-  Aldebaran)'
+title: 'The Dominance Stop Rule: Killing Agent Over-Searching at Inference Time (ParetoPush,'
 diataxis: Explanation
 domain: ai-infrastructure
 topic: agent-infrastructure
 source: DEV.to Tech News
 source_url: https://dev.to/phantom-byte/stop-ai-agents-from-over-searching-inference-time-stopping-cost-control-1287
-date: '2026-12-11'
+date: 2026-12-11
 keywords:
 - knowledge-base
 - agent-infrastructure
@@ -112,7 +111,7 @@ answer**, not cost per million tokens — report it that way.
 ## Related
 
 - [[Typed Plans and Lightweight Judges for Reliable Tool-Calling Agents]](explanation-typed-plans-lightweight-judges-tool-calling.md)
-- [OAK-Forge: Measuring and Mitigating Verdict Errors in AI-Infrastructure Agents](../../../how-to/aiinfrastructure/agentinfrastructure/how-to-oak-forge-verdict-error-mitigation.md)
+- OAK-Forge: Measuring and Mitigating Verdict Errors in AI-Infrastructure Agents
 
 ## References
 

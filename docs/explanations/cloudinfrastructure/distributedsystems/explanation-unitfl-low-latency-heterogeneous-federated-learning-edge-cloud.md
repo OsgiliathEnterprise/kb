@@ -1,12 +1,12 @@
 ---
-title: 'UnitFL: Low-Latency Heterogeneous Federated Learning across the Edge-Cloud
-  Continuum'
+title: 'UnitFL: Low-Latency Heterogeneous Federated Learning across the Edge-Cloud'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: distributed-systems
-source: arXiv
+source: 'arXiv: UnitFL: Low-Latency Heterogeneous Federated Learning across the Edge-Cloud
+  (arXiv:2612.05426)'
 source_url: https://arxiv.org/abs/2612.05426
-date: '2026-12-06'
+date: 2026-12-06
 keywords:
 - knowledge-base
 - distributed-systems

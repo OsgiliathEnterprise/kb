@@ -1,6 +1,5 @@
 ---
-title: 'The 1Password November 2026 Backend Incident: GitHub Account Compromise, CI/CD
-  Exposure, and Why the Vault Survived'
+title: 'The 1Password November 2026 Backend Incident: GitHub Account Compromise, CI/CD'
 diataxis: Explanation
 domain: security-privacy
 topic: supply-chain

@@ -1,6 +1,5 @@
 ---
-title: 'Fully Homomorphic Encrypted LLM Inference: Belfort''s Bel-0 and the E2E-AI
-  Trade-off Space'
+title: 'Fully Homomorphic Encrypted LLM Inference: Belfort''''s Bel-0 and the E2E-AI'
 diataxis: Explanation
 domain: security-privacy
 topic: llm-privacy

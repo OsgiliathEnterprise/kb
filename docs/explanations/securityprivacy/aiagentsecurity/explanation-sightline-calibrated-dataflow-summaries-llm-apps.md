@@ -3,7 +3,8 @@ title: 'Sightline: Calibrated Data-Flow Summaries for LLM-Integrated Application
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security
-source: arXiv
+source: 'arXiv: Sightline: Calibrated Data-Flow Summaries for LLM-Integrated Applications
+  (arXiv:2611.26221)'
 source_url: https://arxiv.org/abs/2611.26221
 date: 2026-11-22
 keywords:

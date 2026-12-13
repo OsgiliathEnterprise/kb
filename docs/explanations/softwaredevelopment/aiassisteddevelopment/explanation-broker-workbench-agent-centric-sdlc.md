@@ -1,12 +1,12 @@
 ---
-title: 'Rebuilding an Enterprise Software Development Lifecycle Around Coding Agents:
-  An Industrial Experience Report from the London Specialty Insurance Market'
+title: 'Rebuilding an Enterprise Software Development Lifecycle Around Coding Agents:'
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development
-source: arXiv
+source: 'arXiv: Rebuilding an Enterprise Software Development Lifecycle Around Coding
+  Agents: (arXiv:2612.15607)'
 source_url: https://arxiv.org/abs/2612.15607
-date: '2026-12-11'
+date: 2026-12-11
 keywords:
 - knowledge-base
 - ai-assisted-development

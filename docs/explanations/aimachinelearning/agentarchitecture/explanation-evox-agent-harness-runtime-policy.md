@@ -3,7 +3,7 @@ title: 'EvoX: Rethinking the Agent Harness as a Runtime Policy'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture
-source: arXiv
+source: 'arXiv: EvoX: Rethinking the Agent Harness as a Runtime Policy (arXiv:2611.15006)'
 source_url: https://arxiv.org/abs/2611.15006
 date: 2026-11-14
 keywords:

@@ -1,6 +1,5 @@
 ---
-title: 'Configuring Git Hooks That Actually Protect You: pre-commit, Husky, Secret
-  Scanning, and the Client/Server Boundary'
+title: 'Configuring Git Hooks That Actually Protect You: pre-commit, Husky, Secret'
 diataxis: How-to Guide
 domain: developer-tools-practices
 topic: git-workflow

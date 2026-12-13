@@ -1,10 +1,10 @@
 ---
-title: 'SEAM: Computer-Use Agents Know the Harm Between Screens, and Commit It Anyway
-  — Explaining the Recognition–Action Gap'
+title: 'SEAM: Computer-Use Agents Know the Harm Between Screens, and Commit It Anyway'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security
-source: arXiv
+source: 'arXiv: SEAM: Computer-Use Agents Know the Harm Between Screens, and Commit
+  It Anyway (arXiv:2611.22971)'
 source_url: https://arxiv.org/abs/2611.22971
 date: 2026-11-18
 keywords:
@@ -40,4 +40,4 @@ Generalizes to any multi-tool agent whose actions combine state from different s
 
 ## References
 - Benchmark paper: https://arxiv.org/abs/2611.22971
-- Companion note: [Reference — SEAM benchmark specification](reference-seam-cross-screen-harm-cua-benchmark.md)
+- Companion note: Reference — SEAM benchmark specification

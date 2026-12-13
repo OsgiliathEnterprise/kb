@@ -1,6 +1,5 @@
 ---
-title: 'How Ultra-Wideband Works: 2 ns Pulses, the Fourier Tradeoff, and Why Short
-  Waves Beat Multipath'
+title: 'How Ultra-Wideband Works: 2 ns Pulses, the Fourier Tradeoff, and Why Short'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: networking

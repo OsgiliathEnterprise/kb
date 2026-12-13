@@ -1,6 +1,5 @@
 ---
-title: 'Faceted Navigation and Infinite Scroll in Next.js: Crawlable URLs Without
-  Combinatorial Explosion'
+title: 'Faceted Navigation and Infinite Scroll in Next.js: Crawlable URLs Without'
 diataxis: How-to Guide
 domain: programming
 topic: frontend-javascript

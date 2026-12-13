@@ -3,7 +3,8 @@ title: 'Model Carving: Training Transformers That Optimize Their Own Topology'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: training-optimization
-source: arXiv
+source: 'arXiv: Model Carving: Training Transformers That Optimize Their Own Topology
+  (arXiv:2611.27962)'
 source_url: https://arxiv.org/abs/2611.27962
 date: 2026-11-23
 keywords:

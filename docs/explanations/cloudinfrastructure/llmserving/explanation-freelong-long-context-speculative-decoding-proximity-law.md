@@ -3,7 +3,8 @@ title: 'Far, Not Just Long: What Limits Long-Context Speculative Decoding'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: Far, Not Just Long: What Limits Long-Context Speculative Decoding
+  (arXiv:2612.03576)'
 source_url: https://arxiv.org/abs/2612.03576
 date: 2026-12-04
 keywords:

@@ -3,7 +3,8 @@ title: 'Communicate the Change: Efficient Expert Parallelism via Activation Comp
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: Communicate the Change: Efficient Expert Parallelism via Activation
+  Compression (arXiv:2611.22215)'
 source_url: https://arxiv.org/abs/2611.22215
 date: 2026-11-18
 keywords:

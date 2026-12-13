@@ -3,7 +3,8 @@ title: Copilot or Culprit? How AI Is Changing Open-Source Bug Reporting and Main
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development
-source: arXiv
+source: 'arXiv: Copilot or Culprit? How AI Is Changing Open-Source Bug Reporting and
+  Maintenance (arXiv:2611.25605)'
 source_url: https://arxiv.org/abs/2611.25605
 date: 2026-11-21
 keywords:

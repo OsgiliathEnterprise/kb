@@ -3,7 +3,8 @@ title: Exploiting Learned Routing Patterns for Efficient Mixture-of-Experts Infe
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: Exploiting Learned Routing Patterns for Efficient Mixture-of-Experts
+  Inference (arXiv:2612.06435)'
 source_url: https://arxiv.org/abs/2612.06435
 date: 2026-12-03
 keywords:

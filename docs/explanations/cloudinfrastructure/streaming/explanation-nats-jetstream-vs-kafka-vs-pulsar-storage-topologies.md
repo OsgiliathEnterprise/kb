@@ -1,6 +1,5 @@
 ---
-title: 'NATS JetStream vs Kafka vs Pulsar: Storage Topologies, fsync Physics, and
-  Tenancy Trade-offs'
+title: 'NATS JetStream vs Kafka vs Pulsar: Storage Topologies, fsync Physics, and'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: streaming

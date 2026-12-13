@@ -1,10 +1,10 @@
 ---
-title: 'DFly2: Turbocharging Long-Context Speculative Decoding by Sharing the Target''s
-  Sparsity'
+title: 'DFly2: Turbocharging Long-Context Speculative Decoding by Sharing the Target''''s'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: DFly2: Turbocharging Long-Context Speculative Decoding by Sharing
+  the Target''''s (arXiv:2611.34776)'
 source_url: https://arxiv.org/abs/2611.34776
 date: 2026-11-26
 keywords:

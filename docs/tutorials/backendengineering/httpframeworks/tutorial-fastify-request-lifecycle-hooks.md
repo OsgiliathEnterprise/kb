@@ -1,6 +1,5 @@
 ---
-title: 'Learning Fastify''s Request Lifecycle by Making It Print Itself: Hooks from
-  onRequest to onResponse'
+title: 'Learning Fastify''''s Request Lifecycle by Making It Print Itself: Hooks from'
 diataxis: Tutorial
 domain: backend-engineering
 topic: http-frameworks

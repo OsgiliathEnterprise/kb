@@ -3,7 +3,7 @@ title: 'vSFT: Learning to Verbally Tune Agents at Test Time'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-training
-source: arXiv
+source: 'arXiv: vSFT: Learning to Verbally Tune Agents at Test Time (arXiv:2611.34440)'
 source_url: https://arxiv.org/abs/2611.34440
 date: 2026-11-28
 keywords:

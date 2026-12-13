@@ -3,7 +3,7 @@ title: 'Intent Contracts: Taking Tools Away from Agents'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security
-source: arXiv
+source: 'arXiv: Intent Contracts: Taking Tools Away from Agents (arXiv:2611.24025)'
 source_url: https://arxiv.org/abs/2611.24025
 date: 2026-11-19
 keywords:

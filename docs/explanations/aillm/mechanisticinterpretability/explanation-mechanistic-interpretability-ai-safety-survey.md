@@ -3,9 +3,10 @@ title: Mechanistic Interpretability for AI Safety — State of the Field Survey
 diataxis: Explanation
 domain: AI-LLM
 topic: mechanistic-interpretability
-source: arXiv
+source: 'arXiv: Mechanistic Interpretability for AI Safety — State of the Field Survey
+  (arXiv:2611.08438)'
 source_url: https://arxiv.org/abs/2611.08438
-date: '2026-11-08'
+date: 2026-11-08
 keywords:
 - knowledge-base
 - mechanistic-interpretability

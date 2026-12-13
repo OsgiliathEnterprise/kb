@@ -1,12 +1,11 @@
 ---
-title: 'Attributing a 429: Provider Rate Limit vs Your Own Limiter, Read the Headers
-  First'
+title: 'Attributing a 429: Provider Rate Limit vs Your Own Limiter, Read the Headers'
 diataxis: Explanation
 domain: backend-engineering
 topic: app-server-architecture
 source: DEV.to Tech News
 source_url: https://dev.to/mobeenahmedgondal/a-provider-429-vs-my-own-rate-limit-reading-the-headers-before-blaming-the-code-mk8
-date: '2026-12-07'
+date: 2026-12-07
 keywords:
 - knowledge-base
 - app-server-architecture

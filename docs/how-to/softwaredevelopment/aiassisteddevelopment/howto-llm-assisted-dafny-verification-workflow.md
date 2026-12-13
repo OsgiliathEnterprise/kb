@@ -1,10 +1,10 @@
 ---
 title: LLM-Assisted Formal Verification in Dafny — A Ten-Step Workflow for Scientific
-  Algorithms
 diataxis: How-to Guide
 domain: software-development
 topic: ai-assisted-development
-source: arXiv
+source: 'arXiv: LLM-Assisted Formal Verification in Dafny — A Ten-Step Workflow for
+  Scientific (arXiv:2611.16886)'
 source_url: https://arxiv.org/abs/2611.16886
 date: 2026-11-15
 keywords:

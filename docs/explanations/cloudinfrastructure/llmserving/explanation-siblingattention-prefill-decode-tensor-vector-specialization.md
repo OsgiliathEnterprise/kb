@@ -1,10 +1,10 @@
 ---
-title: 'SiblingAttention: Efficient Prefill-Decode Attention Parallelism via Tensor-Vector
-  Specialization'
+title: 'SiblingAttention: Efficient Prefill-Decode Attention Parallelism via Tensor-Vector'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: SiblingAttention: Efficient Prefill-Decode Attention Parallelism via
+  Tensor-Vector (arXiv:2612.05716)'
 source_url: https://arxiv.org/abs/2612.05716
 date: 2026-12-05
 keywords:

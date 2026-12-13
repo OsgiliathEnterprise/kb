@@ -3,9 +3,10 @@ title: 'From Token Changes to Task Failures: Bit Flips in a Shared KV-Cache Bloc
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: From Token Changes to Task Failures: Bit Flips in a Shared KV-Cache
+  Block (arXiv:2611.22243)'
 source_url: https://arxiv.org/abs/2611.22243
-date: '2026-11-18'
+date: 2026-11-18
 keywords:
 - knowledge-base
 - llm-serving

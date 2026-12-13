@@ -1,6 +1,5 @@
 ---
-title: 'Mason: A Columnar Postgres Read Replica on DuckDB — Architecture, Benchmarks,
-  When It Wins'
+title: 'Mason: A Columnar Postgres Read Replica on DuckDB — Architecture, Benchmarks,'
 diataxis: Explanation
 domain: programming
 topic: databases

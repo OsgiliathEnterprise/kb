@@ -1,6 +1,5 @@
 ---
-title: 'The Intel 8087 Logarithm: Briggs'' Radix Method to CORDIC Pseudo-Division
-  in Microcode'
+title: 'The Intel 8087 Logarithm: Briggs'''' Radix Method to CORDIC Pseudo-Division'
 diataxis: Explanation
 domain: programming
 topic: x86-architecture

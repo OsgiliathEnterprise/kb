@@ -1,6 +1,5 @@
 ---
-title: 'Ten MCP Clients, One Server: Measured Interoperability Quirks (clientInfo
-  Lies, Hidden Flags, Per-Folder OAuth)'
+title: 'Ten MCP Clients, One Server: Measured Interoperability Quirks (clientInfo'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: mcp

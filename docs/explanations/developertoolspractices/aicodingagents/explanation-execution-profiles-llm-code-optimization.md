@@ -1,12 +1,12 @@
 ---
 title: Do Execution Profiles Help LLMs Optimize Code? A Controlled Study with Open-Weight
-  Models
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents
-source: arXiv
+source: 'arXiv: Do Execution Profiles Help LLMs Optimize Code? A Controlled Study
+  with Open-Weight (arXiv:2612.06881)'
 source_url: https://arxiv.org/abs/2612.06881
-date: '2026-12-08'
+date: 2026-12-08
 keywords:
 - knowledge-base
 - ai-coding-agents

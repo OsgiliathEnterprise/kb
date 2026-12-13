@@ -5,7 +5,7 @@ domain: developer-tools-practices
 topic: mcp
 source: DEV.to Tech News
 source_url: https://dev.to/datafluxor/how-i-gave-claude-live-google-results-with-an-mcp-server-2eoj
-date: '2026-11-26'
+date: 2026-11-26
 keywords:
 - knowledge-base
 - mcp

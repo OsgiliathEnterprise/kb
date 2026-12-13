@@ -1,10 +1,10 @@
 ---
-title: 'Topology Hub Optimal Transport: Eliminating Long Context Dilution at Flash
-  Speed'
+title: 'Topology Hub Optimal Transport: Eliminating Long Context Dilution at Flash'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: dl-architectures
-source: arXiv
+source: 'arXiv: Topology Hub Optimal Transport: Eliminating Long Context Dilution
+  at Flash (arXiv:2611.27951)'
 source_url: https://arxiv.org/abs/2611.27951
 date: 2026-11-23
 keywords:

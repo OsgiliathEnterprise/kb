@@ -3,7 +3,8 @@ title: Sequential Anytime Valid Tests for Efficient Inference-Time Alignment
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: Sequential Anytime Valid Tests for Efficient Inference-Time Alignment
+  (arXiv:2611.26413)'
 source_url: https://arxiv.org/abs/2611.26413
 date: 2026-11-21
 keywords:

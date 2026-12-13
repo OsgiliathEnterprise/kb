@@ -1,10 +1,10 @@
 ---
-title: 'Half a Bit per Parameter: How Much Optimizer State Does Training Need to Survive
-  a Failed GPU? — Fault Tolerance via Minimal Redundant Statistics'
+title: 'Half a Bit per Parameter: How Much Optimizer State Does Training Need to Survive'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: distributed-systems
-source: arXiv
+source: 'arXiv: Half a Bit per Parameter: How Much Optimizer State Does Training Need
+  to Survive (arXiv:2612.00416)'
 source_url: https://arxiv.org/abs/2612.00416
 date: 2026-12-02
 keywords:

@@ -1,12 +1,11 @@
 ---
-title: 'Harness, Not Model: The MiniMax 8-Harness Token Benchmark (Same Checkpoint,
-  ~3x Cost Spread)'
+title: 'Harness, Not Model: The MiniMax 8-Harness Token Benchmark (Same Checkpoint,'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: resource-optimization
 source: TheNewStack
 source_url: https://thenewstack.io/minimax-harness-token-benchmark/
-date: '2026-12-10'
+date: 2026-12-10
 keywords:
 - knowledge-base
 - resource-optimization

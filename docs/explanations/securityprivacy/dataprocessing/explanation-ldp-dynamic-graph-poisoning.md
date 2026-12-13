@@ -3,7 +3,8 @@ title: Poisoning Attacks to Local Differential Privacy Protocols for Dynamic Gra
 diataxis: Explanation
 domain: security-privacy
 topic: data-processing
-source: arXiv
+source: 'arXiv: Poisoning Attacks to Local Differential Privacy Protocols for Dynamic
+  Graphs (arXiv:2611.34340)'
 source_url: https://arxiv.org/abs/2611.34340
 date: 2026-11-25
 keywords:

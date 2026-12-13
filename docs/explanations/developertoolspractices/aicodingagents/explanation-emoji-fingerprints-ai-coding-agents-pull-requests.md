@@ -3,7 +3,8 @@ title: Style or Signature? Emoji Fingerprints of AI Coding Agents in Pull Reques
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents
-source: arXiv
+source: 'arXiv: Style or Signature? Emoji Fingerprints of AI Coding Agents in Pull
+  Requests (arXiv:2612.06172)'
 source_url: https://arxiv.org/abs/2612.06172
 date: 2026-12-04
 keywords:

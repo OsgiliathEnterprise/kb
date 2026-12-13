@@ -1,6 +1,5 @@
 ---
 title: Kotlin 2.4.0 — Context Parameters Go Stable, Java 26 Support, Swift Package
-  Dependencies, Gradle 9.5.0
 diataxis: Explanation
 domain: programming
 topic: kotlin

@@ -1,12 +1,12 @@
 ---
-title: 'Right Intent, Malicious Action: Intent-Bound Authorization for Model Context
-  Protocol Tool Calls'
+title: 'Right Intent, Malicious Action: Intent-Bound Authorization for Model Context'
 diataxis: How-to Guide
 domain: security-privacy
 topic: ai-agent-security
-source: arXiv
+source: 'arXiv: Right Intent, Malicious Action: Intent-Bound Authorization for Model
+  Context (arXiv:2612.03586)'
 source_url: https://arxiv.org/abs/2612.03586
-date: '2026-12-03'
+date: 2026-12-03
 keywords:
 - knowledge-base
 - ai-agent-security

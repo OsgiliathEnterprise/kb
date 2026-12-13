@@ -1,10 +1,10 @@
 ---
-title: 'Fast to Start, Slow to Finish: Revisiting Position-Independent Caching for
-  Reasoning Models'
+title: 'Fast to Start, Slow to Finish: Revisiting Position-Independent Caching for'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: Fast to Start, Slow to Finish: Revisiting Position-Independent Caching
+  for (arXiv:2611.41720)'
 source_url: https://arxiv.org/abs/2611.41720
 date: 2026-12-01
 keywords:

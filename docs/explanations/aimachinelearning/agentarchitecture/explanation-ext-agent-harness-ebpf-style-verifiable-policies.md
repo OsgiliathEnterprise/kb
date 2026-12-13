@@ -33,7 +33,7 @@ ext's key insight: give agents enough flexibility to improve their execution thr
 - Before any policy or revision is loaded, an **SMT verifier (Z3) proves it satisfies the built-in and operator-specified rules for every valid hook input**.
 - ext works with existing harnesses such as Claude Code **without modifying their source code**.
 
-This is deliberately different from prompt-level "agent control": verification happens on formal policy artifacts, not on natural-language intent. It complements work like [Agent Control as Code](reference-agent-control-as-code-declarative-governance-spec.md) (declarative governance contracts corroborated with Z3/TLA+) and sits at the opposite end of the harness-design spectrum from [Freehand's Bitter-Lesson argument](explanation-freehand-bitter-lesson-agent-harnesses.md): ext keeps fixed mechanisms but lets the model choose *verified* policies over them.
+This is deliberately different from prompt-level "agent control": verification happens on formal policy artifacts, not on natural-language intent. It complements work like Agent Control as Code (declarative governance contracts corroborated with Z3/TLA+) and sits at the opposite end of the harness-design spectrum from [Freehand's Bitter-Lesson argument](explanation-freehand-bitter-lesson-agent-harnesses.md): ext keeps fixed mechanisms but lets the model choose *verified* policies over them.
 
 ## Evaluation results (early, code not yet released)
 

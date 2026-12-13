@@ -3,7 +3,8 @@ title: Re-Testing LLM-Based C-to-Rust Translations Against Their Original C
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development
-source: arXiv
+source: 'arXiv: Re-Testing LLM-Based C-to-Rust Translations Against Their Original
+  C (arXiv:2611.23839)'
 source_url: https://arxiv.org/abs/2611.23839
 date: 2026-11-19
 keywords:

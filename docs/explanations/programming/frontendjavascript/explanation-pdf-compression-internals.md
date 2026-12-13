@@ -1,6 +1,5 @@
 ---
-title: 'PDF Compression Under the Hood: Flate Streams, CCITT Group 4, Object Streams,
-  and Why Some Files Won''t Shrink'
+title: 'PDF Compression Under the Hood: Flate Streams, CCITT Group 4, Object Streams,'
 diataxis: Explanation
 domain: programming
 topic: frontend-javascript

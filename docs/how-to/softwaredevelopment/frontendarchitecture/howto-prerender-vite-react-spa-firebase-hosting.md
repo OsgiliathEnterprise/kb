@@ -1,6 +1,5 @@
 ---
 title: Prerender a Vite + React SPA on Firebase Hosting for SEO Without Migrating
-  to Next.js
 diataxis: How-to Guide
 domain: software-development
 topic: frontend-architecture

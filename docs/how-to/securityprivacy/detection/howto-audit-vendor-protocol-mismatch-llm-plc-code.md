@@ -1,10 +1,10 @@
 ---
-title: 'Real Package, Wrong Controller: Static Auditing of Vendor--Protocol Mismatches
-  in LLM-Generated PLC Code'
+title: 'Real Package, Wrong Controller: Static Auditing of Vendor--Protocol Mismatches'
 diataxis: How-to Guide
 domain: security-privacy
 topic: detection
-source: arXiv
+source: 'arXiv: Real Package, Wrong Controller: Static Auditing of Vendor--Protocol
+  Mismatches (arXiv:2611.33227)'
 source_url: https://arxiv.org/abs/2611.33227
 date: 2026-11-28
 keywords:

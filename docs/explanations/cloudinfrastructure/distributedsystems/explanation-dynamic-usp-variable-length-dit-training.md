@@ -1,10 +1,10 @@
 ---
-title: 'Dynamic-USP: Breaking the EP-Aware Compute-Memory-Communication Impossibility
-  in Variable-Length Multimodal DiT Training'
+title: 'Dynamic-USP: Breaking the EP-Aware Compute-Memory-Communication Impossibility'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: distributed-systems
-source: arXiv
+source: 'arXiv: Dynamic-USP: Breaking the EP-Aware Compute-Memory-Communication Impossibility
+  (arXiv:2612.15211)'
 source_url: https://arxiv.org/abs/2612.15211
 date: 2026-12-10
 keywords:

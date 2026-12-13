@@ -1,10 +1,10 @@
 ---
-title: 'The Elephant-Goldfish Model for software design review: what a fresh reviewer
-  can see'
+title: 'The Elephant-Goldfish Model for software design review: what a fresh reviewer'
 diataxis: How-to Guide
 domain: software-development
 topic: ai-assisted-development
-source: arXiv
+source: 'arXiv: The Elephant-Goldfish Model for software design review: what a fresh
+  reviewer (arXiv:2611.32668)'
 source_url: https://arxiv.org/abs/2611.32668
 date: 2026-11-28
 keywords:

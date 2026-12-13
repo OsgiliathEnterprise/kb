@@ -3,9 +3,9 @@ title: Poisoning Self-Evolving Security Policies in LLM Agents
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security
-source: arXiv
+source: 'arXiv: Poisoning Self-Evolving Security Policies in LLM Agents (arXiv:2611.33385)'
 source_url: https://arxiv.org/abs/2611.33385
-date: '2026-11-27'
+date: 2026-11-27
 keywords:
 - knowledge-base
 - ai-agent-security

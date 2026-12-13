@@ -3,7 +3,7 @@ title: Full-parameter Extraction of GPT-2
 diataxis: Explanation
 domain: security-privacy
 topic: model-provenance
-source: arXiv
+source: 'arXiv: Full-parameter Extraction of GPT-2 (arXiv:2612.10948)'
 source_url: https://arxiv.org/abs/2612.10948
 date: 2026-12-07
 keywords:

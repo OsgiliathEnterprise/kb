@@ -5,7 +5,7 @@ domain: programming
 topic: databases
 source: DEV.to Tech News
 source_url: https://dev.to/daniel_pertu/javascripts-trim-and-postgress-trim-disagree-on-24-characters-and-our-has-a-proposal-rule-is-32dh
-date: '2026-12-08'
+date: 2026-12-08
 keywords:
 - knowledge-base
 - databases

@@ -1,6 +1,5 @@
 ---
-title: 'The Tiny-Data Trap: Red Canary''s Path from S3 PUT Costs and Postgres Write
-  Spikes to ScyllaDB'
+title: 'The Tiny-Data Trap: Red Canary''''s Path from S3 PUT Costs and Postgres Write'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: finops

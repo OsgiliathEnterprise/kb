@@ -1,6 +1,6 @@
 ---
-title: 'CSS Gradient Color Interpolation: The ''in oklab'' / ''in oklch'' Fix for
-  Muddy Midpoints'
+title: 'CSS Gradient Color Interpolation: The ''''in oklab'''' / ''''in oklch''''
+  Fix for'
 diataxis: Example
 domain: programming
 topic: frontend-javascript

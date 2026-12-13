@@ -1,10 +1,10 @@
 ---
-title: 'DexAttention: Distributed Sparse Attention through Rapid Online Planning and
-  Persistent GPU Execution'
+title: 'DexAttention: Distributed Sparse Attention through Rapid Online Planning and'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: distributed-systems
-source: arXiv
+source: 'arXiv: DexAttention: Distributed Sparse Attention through Rapid Online Planning
+  and (arXiv:2611.23512)'
 source_url: https://arxiv.org/abs/2611.23512
 date: 2026-11-19
 keywords:

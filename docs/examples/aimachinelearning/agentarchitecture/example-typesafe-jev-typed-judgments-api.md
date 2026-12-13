@@ -5,7 +5,7 @@ domain: ai-machine-learning
 topic: agent-architecture
 source: DZone AI/ML
 source_url: https://feeds.dzone.com/link/23558/17526495/typesafe-jev-typed-ai-model
-date: '2026-11-18'
+date: 2026-11-18
 keywords:
 - knowledge-base
 - agent-architecture

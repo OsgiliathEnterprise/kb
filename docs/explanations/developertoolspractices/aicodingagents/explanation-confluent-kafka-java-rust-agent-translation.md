@@ -1,6 +1,6 @@
 ---
-title: 'Confluent''s Agentic Java-to-Rust Kafka Client Translation: Actor-Critic Agents,
-  Discarded Rewrites, and Tests That Pass Anyway'
+title: 'Confluent''''s Agentic Java-to-Rust Kafka Client Translation: Actor-Critic
+  Agents,'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents

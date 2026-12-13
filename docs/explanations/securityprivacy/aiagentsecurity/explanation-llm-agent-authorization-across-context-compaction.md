@@ -3,9 +3,9 @@ title: LLM Agent Authorization Across Context Compaction
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security
-source: arXiv
+source: 'arXiv: LLM Agent Authorization Across Context Compaction (arXiv:2611.32194)'
 source_url: https://arxiv.org/abs/2611.32194
-date: '2026-11-25'
+date: 2026-11-25
 keywords:
 - knowledge-base
 - ai-agent-security

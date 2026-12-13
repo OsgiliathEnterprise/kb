@@ -3,9 +3,10 @@ title: Evaluating safeguarding in multi-turn conversations with AI assistants
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security
-source: arXiv
+source: 'arXiv: Evaluating safeguarding in multi-turn conversations with AI assistants
+  (arXiv:2611.26009)'
 source_url: https://arxiv.org/abs/2611.26009
-date: '2026-11-21'
+date: 2026-11-21
 keywords:
 - knowledge-base
 - ai-agent-security

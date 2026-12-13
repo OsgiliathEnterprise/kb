@@ -3,7 +3,8 @@ title: 'SandWeaver: A Workload-aware Sandbox Service for Post-training Coding Ag
 diataxis: Explanation
 domain: ai-infrastructure
 topic: agent-infrastructure
-source: arXiv
+source: 'arXiv: SandWeaver: A Workload-aware Sandbox Service for Post-training Coding
+  Agents (arXiv:2612.11230)'
 source_url: https://arxiv.org/abs/2612.11230
 date: 2026-12-08
 keywords:

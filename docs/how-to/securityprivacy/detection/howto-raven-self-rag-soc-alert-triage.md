@@ -3,9 +3,10 @@ title: 'RAVEN: A Self-RAG Based Agent for Threat Classification and Response'
 diataxis: How-to Guide
 domain: security-privacy
 topic: detection
-source: arXiv
+source: 'arXiv: RAVEN: A Self-RAG Based Agent for Threat Classification and Response
+  (arXiv:2611.25832)'
 source_url: https://arxiv.org/abs/2611.25832
-date: '2026-11-21'
+date: 2026-11-21
 keywords:
 - knowledge-base
 - detection

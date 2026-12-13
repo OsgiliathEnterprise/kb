@@ -1,6 +1,5 @@
 ---
 title: How to Build a Fully Automated CI/CD Pipeline on AWS (CodePipeline + CodeBuild
-  + ECR + ECS Fargate)
 diataxis: How-to Guide
 domain: cloud-infrastructure
 topic: aws

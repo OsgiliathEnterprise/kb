@@ -1,6 +1,5 @@
 ---
-title: 'JEP 548 — Vector API (Thirteenth Incubator) Targeted to JDK 28: Float16 Lanes
-  and SVE Shapes'
+title: 'JEP 548 — Vector API (Thirteenth Incubator) Targeted to JDK 28: Float16 Lanes'
 diataxis: Explanation
 domain: programming
 topic: java

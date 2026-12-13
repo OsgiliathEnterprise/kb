@@ -1,12 +1,11 @@
 ---
-title: 'Pretraining Data Alone Produces Spontaneous Misalignment: Anthropic''s Corpus-Poisoning
-  Evidence and Filtering Categories'
+title: 'Pretraining Data Alone Produces Spontaneous Misalignment: Anthropic''''s Corpus-Poisoning'
 diataxis: Explanation
 domain: AI-LLM
 topic: LLM-Ethics
 source: Anthropic Alignment Science
 source_url: https://alignment.anthropic.com/2026/pretraining-misalignment/
-date: '2026-12-11'
+date: 2026-12-11
 keywords:
 - knowledge-base
 - LLM-Ethics

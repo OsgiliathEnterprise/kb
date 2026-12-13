@@ -61,4 +61,4 @@ Notable: all strategies work **without** a load balancer/Service Connect/VPC Lat
 
 - The New Stack: [How Amazon ECS handles blue/green, canary, and linear deployments](https://thenewstack.io/amazon-ecs-deployment-strategies/) (sponsored by AWS Marketplace — treat marketing framing accordingly; technical content is API-accurate)
 - AWS docs: [ECS deployment lifecycle hooks guide](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/deployment-lifecycle-hooks.html) · [Configurable circuit breaker settings](https://aws.amazon.com/about-aws/whats-new/2026/07/amazon-ecs-circuit-breaker-settings/)
-- Related in KB: `developer-tools-practices/cicd-patterns/` ([CI/CD workflow design patterns](reference-cicd-workflow-design-patterns.md)), [[explanation-error-ownership-retry-storms]]
+- Related in KB: `developer-tools-practices/cicd-patterns/` (CI/CD workflow design patterns), [[explanation-error-ownership-retry-storms]]

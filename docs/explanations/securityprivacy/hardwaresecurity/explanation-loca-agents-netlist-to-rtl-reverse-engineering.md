@@ -3,7 +3,7 @@ title: Verified Netlist-to-RTL Recovery with LLM Agents (LOCA)
 diataxis: Explanation
 domain: security-privacy
 topic: hardware-security
-source: arXiv
+source: 'arXiv: Verified Netlist-to-RTL Recovery with LLM Agents (LOCA) (arXiv:2611.25324)'
 source_url: https://arxiv.org/abs/2611.25324
 date: 2026-11-19
 keywords:

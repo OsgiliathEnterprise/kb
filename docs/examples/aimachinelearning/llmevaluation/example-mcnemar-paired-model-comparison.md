@@ -1,12 +1,11 @@
 ---
 title: McNemar's Test for Model Comparison on a Fixed Eval Set (Exact p-value in 15
-  Lines)
 diataxis: Example
 domain: ai-machine-learning
 topic: llm-evaluation
 source: DEV.to Tech News
 source_url: https://dev.to/academicquant/is-the-new-model-really-better-mcnemars-test-on-a-200-example-eval-set-3cg
-date: '2026-11-28'
+date: 2026-11-28
 keywords:
 - knowledge-base
 - llm-evaluation

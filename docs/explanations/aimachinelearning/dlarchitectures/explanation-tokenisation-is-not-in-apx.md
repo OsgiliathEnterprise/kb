@@ -3,7 +3,7 @@ title: Tokenisation is not in APX
 diataxis: Explanation
 domain: ai-machine-learning
 topic: dl-architectures
-source: arXiv
+source: 'arXiv: Tokenisation is not in APX (arXiv:2611.34938)'
 source_url: https://arxiv.org/abs/2611.34938
 date: 2026-11-28
 keywords:

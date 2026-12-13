@@ -3,9 +3,9 @@ title: Scaling Neural Network Verification with Distributed $αβ$-CROWN
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: distributed-systems
-source: arXiv
+source: 'arXiv: Scaling Neural Network Verification with Distributed $αβ$-CROWN (arXiv:2612.06067)'
 source_url: https://arxiv.org/abs/2612.06067
-date: '2026-12-06'
+date: 2026-12-06
 keywords:
 - knowledge-base
 - distributed-systems

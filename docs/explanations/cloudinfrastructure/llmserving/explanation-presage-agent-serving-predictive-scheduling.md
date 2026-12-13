@@ -1,10 +1,10 @@
 ---
-title: 'Presage: Server-Aware Configuration and Predictive Scheduling for LLM Agent
-  Serving'
+title: 'Presage: Server-Aware Configuration and Predictive Scheduling for LLM Agent'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: Presage: Server-Aware Configuration and Predictive Scheduling for
+  LLM Agent (arXiv:2611.36851)'
 source_url: https://arxiv.org/abs/2611.36851
 date: 2026-11-30
 keywords:

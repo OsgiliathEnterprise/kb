@@ -3,7 +3,8 @@ title: 'RecordRoute: Auditing Agent Failures with Localization-Guided Diagnosis'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture
-source: arXiv
+source: 'arXiv: RecordRoute: Auditing Agent Failures with Localization-Guided Diagnosis
+  (arXiv:2611.33022)'
 source_url: https://arxiv.org/abs/2611.33022
 date: 2026-11-24
 keywords:

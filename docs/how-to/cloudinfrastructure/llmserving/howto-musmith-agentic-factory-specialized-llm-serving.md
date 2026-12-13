@@ -3,9 +3,10 @@ title: '$μ$Smith: An Agentic Factory for the Fastest Specialized LLM Serving En
 diataxis: How-to Guide
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: $μ$Smith: An Agentic Factory for the Fastest Specialized LLM Serving
+  Engines (arXiv:2612.02898)'
 source_url: https://arxiv.org/abs/2612.02898
-date: '2026-12-03'
+date: 2026-12-03
 keywords:
 - knowledge-base
 - llm-serving

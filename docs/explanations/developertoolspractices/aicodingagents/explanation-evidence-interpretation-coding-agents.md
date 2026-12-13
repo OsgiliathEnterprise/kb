@@ -1,12 +1,12 @@
 ---
-title: 'When Passing Checks Do Not Establish Completion: Evidence Interpretation in
-  Coding Agents'
+title: 'When Passing Checks Do Not Establish Completion: Evidence Interpretation in'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents
-source: arXiv
+source: 'arXiv: When Passing Checks Do Not Establish Completion: Evidence Interpretation
+  in (arXiv:2611.22835)'
 source_url: https://arxiv.org/abs/2611.22835
-date: '2026-11-22'
+date: 2026-11-22
 keywords:
 - knowledge-base
 - ai-coding-agents

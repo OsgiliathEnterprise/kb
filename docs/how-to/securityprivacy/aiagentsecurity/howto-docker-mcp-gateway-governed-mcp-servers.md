@@ -1,6 +1,5 @@
 ---
-title: 'Govern MCP Servers with Docker MCP Gateway: Profiles, Secret Scoping, Default
-  Guardrails'
+title: 'Govern MCP Servers with Docker MCP Gateway: Profiles, Secret Scoping, Default'
 diataxis: How-to Guide
 domain: security-privacy
 topic: ai-agent-security

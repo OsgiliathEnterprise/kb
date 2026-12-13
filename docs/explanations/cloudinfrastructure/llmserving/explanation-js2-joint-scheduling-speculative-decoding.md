@@ -1,10 +1,10 @@
 ---
-title: 'JS$^2$: Joint Scheduling and Speculative Decoding for Efficient Agentic LLM
-  Inference'
+title: 'JS$^2$: Joint Scheduling and Speculative Decoding for Efficient Agentic LLM'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: JS$^2$: Joint Scheduling and Speculative Decoding for Efficient Agentic
+  LLM (arXiv:2611.38629)'
 source_url: https://arxiv.org/abs/2611.38629
 date: 2026-12-02
 keywords:

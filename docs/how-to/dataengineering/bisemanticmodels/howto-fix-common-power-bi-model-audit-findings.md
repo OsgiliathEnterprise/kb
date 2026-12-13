@@ -5,7 +5,7 @@ domain: data-engineering
 topic: BI-Semantic-Models
 source: DEV.to Tech News
 source_url: https://dev.to/auditabi/316-power-bi-models-audited-what-breaks-most-279b
-date: '2026-12-08'
+date: 2026-12-08
 keywords:
 - knowledge-base
 - BI-Semantic-Models

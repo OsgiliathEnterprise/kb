@@ -3,9 +3,10 @@ title: 'BraidKV: Bandwidth-Demand-Aware KV Cache Placement for Agentic LLM Servi
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: BraidKV: Bandwidth-Demand-Aware KV Cache Placement for Agentic LLM
+  Serving (arXiv:2612.16196)'
 source_url: https://arxiv.org/abs/2612.16196
-date: '2026-12-11'
+date: 2026-12-11
 keywords:
 - knowledge-base
 - llm-serving

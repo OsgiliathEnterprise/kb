@@ -1,6 +1,5 @@
 ---
-title: 'Long-Horizon Agents and Durable Execution: Event-Logged Recovery for Week-Long
-  Workflows'
+title: 'Long-Horizon Agents and Durable Execution: Event-Logged Recovery for Week-Long'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture

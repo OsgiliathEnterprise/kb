@@ -1,10 +1,10 @@
 ---
-title: 'Compose: Orchestrating Coding Agents for Large-Scale Multi-Repository Code
-  Migrations'
+title: 'Compose: Orchestrating Coding Agents for Large-Scale Multi-Repository Code'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents
-source: arXiv
+source: 'arXiv: Compose: Orchestrating Coding Agents for Large-Scale Multi-Repository
+  Code (arXiv:2612.06202)'
 source_url: https://arxiv.org/abs/2612.06202
 date: 2026-12-04
 keywords:

@@ -1,6 +1,5 @@
 ---
 title: Distinguishing Next.js 16 Cache Layers with Response Headers and Origin Request
-  Counts
 diataxis: Explanation
 domain: programming
 topic: frontend-javascript

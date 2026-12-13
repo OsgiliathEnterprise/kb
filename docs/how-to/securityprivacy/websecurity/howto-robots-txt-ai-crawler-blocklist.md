@@ -5,7 +5,7 @@ domain: security-privacy
 topic: web-security
 source: HackerNews
 source_url: https://dev.to/mywebrank/robotstxt-ai-block-how-to-block-or-allow-gptbot-claudebot-and-other-ai-crawlers-2h2a
-date: '2026-11-28'
+date: 2026-11-28
 keywords:
 - knowledge-base
 - web-security

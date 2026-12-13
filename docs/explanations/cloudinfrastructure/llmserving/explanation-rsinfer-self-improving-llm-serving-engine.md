@@ -1,10 +1,10 @@
 ---
-title: 'RSInfer: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable
-  Self-Improvement'
+title: 'RSInfer: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: RSInfer: Re-architecting LLM Serving Engines for Fast, Safe, and Accountable
+  (arXiv:2612.05815)'
 source_url: https://arxiv.org/abs/2612.05815
 date: 2026-12-04
 keywords:

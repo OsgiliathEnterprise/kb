@@ -1,6 +1,5 @@
 ---
-title: 'Practical Quantum Safe Bitcoin (PQSB): PoW-Locked Spends, Security Levels,
-  and Mainnet Proof Points'
+title: 'Practical Quantum Safe Bitcoin (PQSB): PoW-Locked Spends, Security Levels,'
 diataxis: Example
 domain: security-privacy
 topic: quantum-cryptography

@@ -1,10 +1,10 @@
 ---
-title: 'The Block Boundary Curse: How Block Diffusion Language Models Bring Back the
-  Reversal Curse'
+title: 'The Block Boundary Curse: How Block Diffusion Language Models Bring Back the'
 diataxis: Explanation
 domain: AI-LLM
 topic: diffusion-language-models
-source: arXiv
+source: 'arXiv: The Block Boundary Curse: How Block Diffusion Language Models Bring
+  Back the (arXiv:2612.13531)'
 source_url: https://arxiv.org/abs/2612.13531
 date: 2026-12-10
 keywords:

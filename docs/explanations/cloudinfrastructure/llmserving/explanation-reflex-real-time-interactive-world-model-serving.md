@@ -3,9 +3,9 @@ title: 'Reflex: Serving Interactive World Models in Real Time'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: Reflex: Serving Interactive World Models in Real Time (arXiv:2612.05223)'
 source_url: https://arxiv.org/abs/2612.05223
-date: '2026-12-06'
+date: 2026-12-06
 keywords:
 - knowledge-base
 - llm-serving

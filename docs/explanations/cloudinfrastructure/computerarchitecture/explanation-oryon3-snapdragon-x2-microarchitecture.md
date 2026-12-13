@@ -1,12 +1,11 @@
 ---
-title: 'Oryon 3 Microarchitecture: How Qualcomm Reached 5 GHz and 9-Wide Issue in
-  Snapdragon X2 Elite'
+title: 'Oryon 3 Microarchitecture: How Qualcomm Reached 5 GHz and 9-Wide Issue in'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: computer-architecture
 source: HackerNews (Chips and Cheese)
 source_url: https://chipsandcheese.com/p/qualcomms-oryon-3-reaches-the-top
-date: '2026-11-26'
+date: 2026-11-26
 keywords:
 - knowledge-base
 - computer-architecture

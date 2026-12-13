@@ -3,7 +3,8 @@ title: Toward Information-Aware and Verifiable Agentic Systems for Software Engi
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development
-source: arXiv
+source: 'arXiv: Toward Information-Aware and Verifiable Agentic Systems for Software
+  Engineering (arXiv:2612.03971)'
 source_url: https://arxiv.org/abs/2612.03971
 date: 2026-12-03
 keywords:

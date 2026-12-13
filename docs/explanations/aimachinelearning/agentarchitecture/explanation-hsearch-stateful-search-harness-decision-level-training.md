@@ -1,10 +1,10 @@
 ---
-title: 'How Harnesses Reshape Agentic Search: Training Stateless Large Reasoning Models
-  for Stateful Search'
+title: 'How Harnesses Reshape Agentic Search: Training Stateless Large Reasoning Models'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture
-source: arXiv
+source: 'arXiv: How Harnesses Reshape Agentic Search: Training Stateless Large Reasoning
+  Models (arXiv:2611.39796)'
 source_url: https://arxiv.org/abs/2611.39796
 date: 2026-12-01
 keywords:

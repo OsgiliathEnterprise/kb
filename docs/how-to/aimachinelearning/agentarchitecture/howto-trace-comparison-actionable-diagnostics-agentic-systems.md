@@ -3,9 +3,10 @@ title: Trace Comparison for Actionable Diagnostics and Improvement of Agentic Sy
 diataxis: How-to Guide
 domain: ai-machine-learning
 topic: agent-architecture
-source: arXiv
+source: 'arXiv: Trace Comparison for Actionable Diagnostics and Improvement of Agentic
+  Systems (arXiv:2612.04118)'
 source_url: https://arxiv.org/abs/2612.04118
-date: '2026-12-03'
+date: 2026-12-03
 keywords:
 - knowledge-base
 - agent-architecture

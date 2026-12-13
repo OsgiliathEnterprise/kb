@@ -1,12 +1,12 @@
 ---
 title: Goal Encoding in LLMs — How Transformers Represent and Pursue Goals Without
-  Recurrence
 diataxis: Explanation
 domain: AI-LLM
 topic: mechanistic-interpretability
-source: arXiv
+source: 'arXiv: Goal Encoding in LLMs — How Transformers Represent and Pursue Goals
+  Without (arXiv:2611.17297)'
 source_url: https://arxiv.org/abs/2611.17297
-date: '2026-11-13'
+date: 2026-11-13
 keywords:
 - knowledge-base
 - mechanistic-interpretability

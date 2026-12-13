@@ -1,6 +1,5 @@
 ---
 title: Kuberoot Router — A Full Kubernetes API Server That Runs a Network Router Without
-  a Single Container
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: kubernetes

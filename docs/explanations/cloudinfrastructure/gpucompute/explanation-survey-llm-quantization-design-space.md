@@ -1,12 +1,12 @@
 ---
-title: 'A Survey of Large Language Model Quantization: Representation, Optimization,
-  System, Evaluation, Application and Frontier'
+title: 'A Survey of Large Language Model Quantization: Representation, Optimization,'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: gpu-compute
-source: arXiv
+source: 'arXiv: A Survey of Large Language Model Quantization: Representation, Optimization,
+  (arXiv:2612.04985)'
 source_url: https://arxiv.org/abs/2612.04985
-date: '2026-12-05'
+date: 2026-12-05
 keywords:
 - knowledge-base
 - gpu-compute

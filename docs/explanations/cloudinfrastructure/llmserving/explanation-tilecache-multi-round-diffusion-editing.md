@@ -1,12 +1,12 @@
 ---
-title: 'TileCache: Serving Multi-Round Diffusion Image Editing with Compressed Activation
-  Caches'
+title: 'TileCache: Serving Multi-Round Diffusion Image Editing with Compressed Activation'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: TileCache: Serving Multi-Round Diffusion Image Editing with Compressed
+  Activation (arXiv:2611.20246)'
 source_url: https://arxiv.org/abs/2611.20246
-date: '2026-11-19'
+date: 2026-11-19
 keywords:
 - knowledge-base
 - llm-serving

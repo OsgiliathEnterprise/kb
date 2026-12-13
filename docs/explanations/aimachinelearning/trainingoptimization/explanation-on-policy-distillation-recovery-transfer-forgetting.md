@@ -3,7 +3,7 @@ title: Recovery, Transfer and Forgetting with On-Policy Distillation
 diataxis: Explanation
 domain: ai-machine-learning
 topic: training-optimization
-source: arXiv
+source: 'arXiv: Recovery, Transfer and Forgetting with On-Policy Distillation (arXiv:2612.13544)'
 source_url: https://arxiv.org/abs/2612.13544
 date: 2026-12-10
 keywords:

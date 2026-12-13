@@ -1,12 +1,12 @@
 ---
-title: 'Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification
-  for LLMs'
+title: 'Take It with a Grain of Salt: When Watermarking Undermines Uncertainty Quantification'
 diataxis: Explanation
 domain: AI-LLM
 topic: LLM-Ethics
-source: arXiv
+source: 'arXiv: Take It with a Grain of Salt: When Watermarking Undermines Uncertainty
+  Quantification (arXiv:2612.06243)'
 source_url: https://arxiv.org/abs/2612.06243
-date: '2026-12-05'
+date: 2026-12-05
 keywords:
 - knowledge-base
 - LLM-Ethics

@@ -1,10 +1,10 @@
 ---
-title: 'One Prior, Two Dynamics: Repurposing Video Diffusion Transformers for Self-Supervised
-  Latent Action Learning'
+title: 'One Prior, Two Dynamics: Repurposing Video Diffusion Transformers for Self-Supervised'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: multimodal
-source: arXiv
+source: 'arXiv: One Prior, Two Dynamics: Repurposing Video Diffusion Transformers
+  for Self-Supervised (arXiv:2611.26617)'
 source_url: https://arxiv.org/abs/2611.26617
 date: 2026-11-20
 keywords:

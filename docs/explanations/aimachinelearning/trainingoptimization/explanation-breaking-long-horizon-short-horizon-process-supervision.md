@@ -1,10 +1,10 @@
 ---
-title: 'Breaking the Long Horizon: Short-Horizon Process Supervision for Long-Form
-  Generation in LLMs'
+title: 'Breaking the Long Horizon: Short-Horizon Process Supervision for Long-Form'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: training-optimization
-source: arXiv
+source: 'arXiv: Breaking the Long Horizon: Short-Horizon Process Supervision for Long-Form
+  (arXiv:2611.27348)'
 source_url: https://arxiv.org/abs/2611.27348
 date: 2026-11-24
 keywords:

@@ -3,7 +3,8 @@ title: 'SALT: Fail-Fast Session Admission for Prefix-Cached LLM Serving under Ov
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: SALT: Fail-Fast Session Admission for Prefix-Cached LLM Serving under
+  Overload (arXiv:2612.11196)'
 source_url: https://arxiv.org/abs/2612.11196
 date: 2026-12-08
 keywords:

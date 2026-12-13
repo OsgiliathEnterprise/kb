@@ -3,7 +3,7 @@ title: 'Freehand: The Bitter Lesson Comes to Agent Harnesses'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture
-source: arXiv
+source: 'arXiv: Freehand: The Bitter Lesson Comes to Agent Harnesses (arXiv:2612.02442)'
 source_url: https://arxiv.org/abs/2612.02442
 date: 2026-12-02
 keywords:

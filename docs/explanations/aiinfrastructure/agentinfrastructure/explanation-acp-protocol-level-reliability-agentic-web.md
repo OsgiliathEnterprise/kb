@@ -3,7 +3,8 @@ title: Reliability Must Be A Protocol-Level Requirement of the Agentic Web
 diataxis: Explanation
 domain: ai-infrastructure
 topic: agent-infrastructure
-source: arXiv
+source: 'arXiv: Reliability Must Be A Protocol-Level Requirement of the Agentic Web
+  (arXiv:2612.16953)'
 source_url: https://arxiv.org/abs/2612.16953
 date: 2026-12-11
 keywords:

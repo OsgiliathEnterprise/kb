@@ -3,7 +3,7 @@ title: How AI Agents Refactor, and How We Perceive It
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development
-source: arXiv
+source: 'arXiv: How AI Agents Refactor, and How We Perceive It (arXiv:2612.17282)'
 source_url: https://arxiv.org/abs/2612.17282
 date: 2026-12-11
 keywords:

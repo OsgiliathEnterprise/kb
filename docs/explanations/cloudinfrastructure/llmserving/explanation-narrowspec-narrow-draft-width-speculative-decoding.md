@@ -3,7 +3,8 @@ title: 'NarrowSpec: Draft Hidden Width Need Not Match the Target in Speculative 
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: NarrowSpec: Draft Hidden Width Need Not Match the Target in Speculative
+  Decoding (arXiv:2611.23835)'
 source_url: https://arxiv.org/abs/2611.23835
 date: 2026-11-19
 keywords:

@@ -1,10 +1,10 @@
 ---
-title: 'Aggron: Aggressive Compression of Agentic KV Caches during Head-of-Line Stalls
-  in the Request Queue'
+title: 'Aggron: Aggressive Compression of Agentic KV Caches during Head-of-Line Stalls'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: Aggron: Aggressive Compression of Agentic KV Caches during Head-of-Line
+  Stalls (arXiv:2611.26435)'
 source_url: https://arxiv.org/abs/2611.26435
 date: 2026-11-19
 keywords:

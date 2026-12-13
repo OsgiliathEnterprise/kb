@@ -1,10 +1,10 @@
 ---
-title: 'Barter: Trading KV Retention for Workflow Progress in Tool-Interleaved LLM
-  Serving'
+title: 'Barter: Trading KV Retention for Workflow Progress in Tool-Interleaved LLM'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: Barter: Trading KV Retention for Workflow Progress in Tool-Interleaved
+  LLM (arXiv:2611.36233)'
 source_url: https://arxiv.org/abs/2611.36233
 date: 2026-11-30
 keywords:

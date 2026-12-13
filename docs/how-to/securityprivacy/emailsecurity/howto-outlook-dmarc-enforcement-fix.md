@@ -1,6 +1,5 @@
 ---
-title: 'Fixing Outlook.com''s Silent DMARC Enforcement: Diagnose and Publish a DMARC
-  Record'
+title: 'Fixing Outlook.com''''s Silent DMARC Enforcement: Diagnose and Publish a DMARC'
 diataxis: How-to Guide
 domain: security-privacy
 topic: email-security

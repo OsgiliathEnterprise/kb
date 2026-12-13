@@ -1,10 +1,10 @@
 ---
 title: Offloading Scientific Workflow Jobs Across Multi-Cluster Environments via Prediction-Based
-  Makespan Simulation
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: distributed-systems
-source: arXiv
+source: 'arXiv: Offloading Scientific Workflow Jobs Across Multi-Cluster Environments
+  via Prediction-Based (arXiv:2612.05917)'
 source_url: https://arxiv.org/abs/2612.05917
 date: 2026-12-05
 keywords:

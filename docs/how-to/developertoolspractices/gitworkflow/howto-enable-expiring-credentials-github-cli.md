@@ -1,6 +1,5 @@
 ---
 title: How to Enable Expiring, Auto-Refreshing Credentials in GitHub CLI (and What
-  Will Break)
 diataxis: How-to Guide
 domain: developer-tools-practices
 topic: git-workflow

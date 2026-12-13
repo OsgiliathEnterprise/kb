@@ -3,7 +3,7 @@ title: Speculative Decoding Is Less Speculative Than You Think
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: Speculative Decoding Is Less Speculative Than You Think (arXiv:2611.27891)'
 source_url: https://arxiv.org/abs/2611.27891
 date: 2026-11-23
 keywords:

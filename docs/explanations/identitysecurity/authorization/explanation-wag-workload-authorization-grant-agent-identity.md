@@ -1,6 +1,5 @@
 ---
-title: 'Workload Authorization Grant (WAG): Per-Agent Identity Instead of Shared API
-  Keys'
+title: 'Workload Authorization Grant (WAG): Per-Agent Identity Instead of Shared API'
 diataxis: Explanation
 domain: identity-security
 topic: authorization

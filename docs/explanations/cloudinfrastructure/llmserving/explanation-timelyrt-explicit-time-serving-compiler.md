@@ -3,7 +3,7 @@ title: 'TimelyRT: Compiling LLM Serving Engines with Explicit Time'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: TimelyRT: Compiling LLM Serving Engines with Explicit Time (arXiv:2612.14413)'
 source_url: https://arxiv.org/abs/2612.14413
 date: 2026-12-10
 keywords:

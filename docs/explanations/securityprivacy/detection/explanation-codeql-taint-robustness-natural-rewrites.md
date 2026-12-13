@@ -1,10 +1,10 @@
 ---
 title: Preserve the Vulnerability, Break the Alert — CodeQL Taint-Tracking Robustness
-  Under Natural Rewrites
 diataxis: Explanation
 domain: security-privacy
 topic: detection
-source: arXiv
+source: 'arXiv: Preserve the Vulnerability, Break the Alert — CodeQL Taint-Tracking
+  Robustness (arXiv:2611.17123)'
 source_url: https://arxiv.org/abs/2611.17123
 date: 2026-11-13
 keywords:

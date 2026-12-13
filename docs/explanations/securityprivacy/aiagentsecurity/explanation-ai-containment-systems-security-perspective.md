@@ -3,7 +3,7 @@ title: 'AI Containment: A Systems Security Perspective'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security
-source: arXiv
+source: 'arXiv: AI Containment: A Systems Security Perspective (arXiv:2612.10171)'
 source_url: https://arxiv.org/abs/2612.10171
 date: 2026-12-08
 keywords:

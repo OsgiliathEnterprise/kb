@@ -3,9 +3,10 @@ title: 'LLM GerryMandering: Separating Interactions from Additive Effects in LLM
 diataxis: Explanation
 domain: ai-machine-learning
 topic: llm-evaluation
-source: arXiv
+source: 'arXiv: LLM GerryMandering: Separating Interactions from Additive Effects
+  in LLM Audits (arXiv:2611.26538)'
 source_url: https://arxiv.org/abs/2611.26538
-date: '2026-11-22'
+date: 2026-11-22
 keywords:
 - knowledge-base
 - llm-evaluation

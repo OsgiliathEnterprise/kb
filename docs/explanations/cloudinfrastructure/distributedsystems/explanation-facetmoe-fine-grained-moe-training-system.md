@@ -3,7 +3,7 @@ title: 'FacetMoE: Rethinking MoE Training for Fine-Grained Experts'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: distributed-systems
-source: arXiv
+source: 'arXiv: FacetMoE: Rethinking MoE Training for Fine-Grained Experts (arXiv:2612.12992)'
 source_url: https://arxiv.org/abs/2612.12992
 date: 2026-12-09
 keywords:

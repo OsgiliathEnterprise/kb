@@ -1,6 +1,5 @@
 ---
-title: 'Animating display:none in Pure CSS: @starting-style + transition-behavior
-  allow-discrete Production Patterns'
+title: 'Animating display:none in Pure CSS: @starting-style + transition-behavior'
 diataxis: Example
 domain: programming
 topic: frontend-javascript

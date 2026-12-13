@@ -3,7 +3,7 @@ title: Verifiable Software Development & Operations
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development
-source: arXiv
+source: 'arXiv: Verifiable Software Development & Operations (arXiv:2612.02734)'
 source_url: https://arxiv.org/abs/2612.02734
 date: 2026-12-03
 keywords:

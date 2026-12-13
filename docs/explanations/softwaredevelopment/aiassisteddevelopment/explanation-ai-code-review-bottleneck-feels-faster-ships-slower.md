@@ -5,7 +5,7 @@ domain: software-development
 topic: ai-assisted-development
 source: DZone AI/ML
 source_url: https://dzone.com/articles/ai-code-review-bottlenecks
-date: '2026-12-03'
+date: 2026-12-03
 keywords:
 - knowledge-base
 - ai-assisted-development

@@ -5,7 +5,7 @@ domain: ai-machine-learning
 topic: agent-architecture
 source: TheNewStack / AI Engineer CODE 2026
 source_url: https://thenewstack.io/bash-only-agent-harness/
-date: '2026-12-09'
+date: 2026-12-09
 keywords:
 - knowledge-base
 - agent-architecture

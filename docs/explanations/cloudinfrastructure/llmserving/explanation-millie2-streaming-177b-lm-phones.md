@@ -1,10 +1,10 @@
 ---
-title: 'Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token
-  Context'
+title: 'Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones
+  at Million-Token (arXiv:2611.41874)'
 source_url: https://arxiv.org/abs/2611.41874
 date: 2026-12-01
 keywords:

@@ -3,9 +3,9 @@ title: Garbage In, Verified Out When the Verifier Is Wrong
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development
-source: arXiv
+source: 'arXiv: Garbage In, Verified Out When the Verifier Is Wrong (arXiv:2612.05155)'
 source_url: https://arxiv.org/abs/2612.05155
-date: '2026-12-06'
+date: 2026-12-06
 keywords:
 - knowledge-base
 - ai-assisted-development

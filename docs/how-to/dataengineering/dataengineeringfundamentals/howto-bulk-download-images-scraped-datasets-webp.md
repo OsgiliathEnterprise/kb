@@ -1,6 +1,5 @@
 ---
 title: Bulk-Download Every Image From a List of Web Pages or a Scraper Dataset (and
-  Convert to WebP)
 diataxis: How-to Guide
 domain: data-engineering
 topic: Data-Engineering-Fundamentals

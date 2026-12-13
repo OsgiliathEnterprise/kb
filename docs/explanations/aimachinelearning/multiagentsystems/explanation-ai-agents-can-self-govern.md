@@ -3,7 +3,7 @@ title: AI Agents Can Self-Govern
 diataxis: Explanation
 domain: ai-machine-learning
 topic: multi-agent-systems
-source: arXiv
+source: 'arXiv: AI Agents Can Self-Govern (arXiv:2612.07908)'
 source_url: https://arxiv.org/abs/2612.07908
 date: 2026-12-04
 keywords:

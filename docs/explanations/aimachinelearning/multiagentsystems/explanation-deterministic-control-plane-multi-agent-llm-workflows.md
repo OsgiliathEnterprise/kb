@@ -1,6 +1,5 @@
 ---
 title: Keeping AI Code Generation Honest — A Deterministic Control Plane for Multi-Agent
-  LLM Workflows
 diataxis: Explanation
 domain: ai-machine-learning
 topic: multi-agent-systems

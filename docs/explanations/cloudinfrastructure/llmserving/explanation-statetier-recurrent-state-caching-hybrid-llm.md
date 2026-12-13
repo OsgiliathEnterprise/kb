@@ -1,10 +1,10 @@
 ---
-title: 'Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid
-  LLM Serving'
+title: 'Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching
+  for Hybrid (arXiv:2612.07603)'
 source_url: https://arxiv.org/abs/2612.07603
 date: 2026-12-07
 keywords:

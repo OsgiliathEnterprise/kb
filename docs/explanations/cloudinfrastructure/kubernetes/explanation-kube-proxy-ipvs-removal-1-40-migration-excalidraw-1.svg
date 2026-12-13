@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36.0 56.0 868.0 128.0" width="868" height="128">
+<rect x="36.0" y="56.0" width="868.0" height="128.0" fill="#ffffff"/>
+<rect x="60.0" y="80.0" width="220.0" height="80.0" rx="8" fill="#eef2ff" stroke="#1e1b4b" stroke-width="1.5"/>
+<rect x="360.0" y="80.0" width="220.0" height="80.0" rx="8" fill="#fee4e2" stroke="#b42318" stroke-width="1.5"/>
+<rect x="660.0" y="80.0" width="220.0" height="80.0" rx="8" fill="#ecfdf3" stroke="#047857" stroke-width="1.5"/>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1b4b" text-anchor="start"><tspan x="78.0" y="111.2">iptables (2017) — O(n) data plane, full rewrite per change</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#b42318" text-anchor="start"><tspan x="378.0" y="111.2">ipvs — hash lookups, no batch API; DEPRECATED 1.35 -&gt; REMOVED 1.40</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#047857" text-anchor="start"><tspan x="678.0" y="111.2">nftables (GA 1.33) — batch updates, recommended target</tspan></text>
+</svg>

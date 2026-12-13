@@ -1,6 +1,5 @@
 ---
-title: 'Subminute CI at Monorepo Scale: Moab''s Four Themes (Parallelism, Caching,
-  Hardware, Elimination)'
+title: 'Subminute CI at Monorepo Scale: Moab''''s Four Themes (Parallelism, Caching,'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ci-performance

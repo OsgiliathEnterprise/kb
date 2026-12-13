@@ -1,6 +1,5 @@
 ---
-title: 'HCSEC-2026-64: HashiCorp CI Bot Compromise and Why a Valid Signature Stops
-  Being Proof'
+title: 'HCSEC-2026-64: HashiCorp CI Bot Compromise and Why a Valid Signature Stops'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: ci-cd-security

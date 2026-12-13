@@ -1,10 +1,10 @@
 ---
-title: 'OceanCoder: A Verification-Guided Large Language Model for Automated Simulation
-  Modelling in Ocean Engineering'
+title: 'OceanCoder: A Verification-Guided Large Language Model for Automated Simulation'
 diataxis: How-to Guide
 domain: software-development
 topic: ai-assisted-development
-source: arxiv
+source: 'arXiv: OceanCoder: A Verification-Guided Large Language Model for Automated
+  Simulation (arXiv:2611.26333)'
 source_url: https://arxiv.org/abs/2611.26333
 date: 2026-11-22
 keywords:

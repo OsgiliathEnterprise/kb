@@ -3,7 +3,8 @@ title: 'MLIR-MRacle: Memory-Model-Aware Metamorphic Fuzzing of Concurrent MLIR'
 diataxis: Explanation
 domain: security-privacy
 topic: fuzzing
-source: arXiv
+source: 'arXiv: MLIR-MRacle: Memory-Model-Aware Metamorphic Fuzzing of Concurrent
+  MLIR (arXiv:2611.24804)'
 source_url: https://arxiv.org/abs/2611.24804
 date: 2026-11-19
 keywords:

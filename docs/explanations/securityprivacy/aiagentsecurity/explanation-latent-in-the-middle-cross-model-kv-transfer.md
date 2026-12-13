@@ -1,12 +1,12 @@
 ---
-title: 'Latent-in-the-Middle: On the Security of Cross-Model Latent Communication
-  in Multi-Agent Systems'
+title: 'Latent-in-the-Middle: On the Security of Cross-Model Latent Communication'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security
-source: arXiv
+source: 'arXiv: Latent-in-the-Middle: On the Security of Cross-Model Latent Communication
+  (arXiv:2611.34278)'
 source_url: https://arxiv.org/abs/2611.34278
-date: '2026-11-25'
+date: 2026-11-25
 keywords:
 - knowledge-base
 - ai-agent-security

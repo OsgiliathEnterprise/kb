@@ -3,7 +3,8 @@ title: Ballad — Bandit-Based LLM Routing for Automated Heuristic Discovery
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture
-source: arXiv
+source: 'arXiv: Ballad — Bandit-Based LLM Routing for Automated Heuristic Discovery
+  (arXiv:2611.17241)'
 source_url: https://arxiv.org/abs/2611.17241
 date: 2026-11-15
 keywords:

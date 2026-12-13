@@ -1,10 +1,10 @@
 ---
-title: 'The Rank-Provenance Gap: Silent Remapping and Its Cost in Distributed LLM
-  Training'
+title: 'The Rank-Provenance Gap: Silent Remapping and Its Cost in Distributed LLM'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: distributed-systems
-source: arXiv
+source: 'arXiv: The Rank-Provenance Gap: Silent Remapping and Its Cost in Distributed
+  LLM (arXiv:2612.06664)'
 source_url: https://arxiv.org/abs/2612.06664
 date: 2026-12-04
 keywords:

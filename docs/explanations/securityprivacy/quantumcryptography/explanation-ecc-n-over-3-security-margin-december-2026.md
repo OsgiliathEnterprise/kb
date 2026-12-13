@@ -1,6 +1,5 @@
 ---
-title: 'Bits-of-Security Arithmetic of the December 2026 ECC Rumor: N/2 to N/3, Why
-  P-384 Restores 128 Bits'
+title: 'Bits-of-Security Arithmetic of the December 2026 ECC Rumor: N/2 to N/3, Why'
 diataxis: Explanation
 domain: security-privacy
 topic: quantum-cryptography

@@ -1,10 +1,10 @@
 ---
-title: 'Beyond the Drafting Boundary: Bi-Grained Self-Speculative Decoding via Verifier-Aligned
-  Draft Subnets'
+title: 'Beyond the Drafting Boundary: Bi-Grained Self-Speculative Decoding via Verifier-Aligned'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: Beyond the Drafting Boundary: Bi-Grained Self-Speculative Decoding
+  via Verifier-Aligned (arXiv:2612.05672)'
 source_url: https://arxiv.org/abs/2612.05672
 date: 2026-12-03
 keywords:

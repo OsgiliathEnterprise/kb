@@ -1,6 +1,5 @@
 ---
-title: 'GreyNoise GT13: Check Point Security Management Server Intrusion Campaign
-  (24 Servers, 22 Orgs)'
+title: 'GreyNoise GT13: Check Point Security Management Server Intrusion Campaign'
 diataxis: Explanation
 domain: security-privacy
 topic: attack-lifecycle

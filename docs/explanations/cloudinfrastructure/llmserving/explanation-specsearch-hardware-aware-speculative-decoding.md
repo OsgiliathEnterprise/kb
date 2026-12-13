@@ -3,7 +3,8 @@ title: 'SpecSearch: Towards Hardware-Aware Efficient Speculative Decoding'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: SpecSearch: Towards Hardware-Aware Efficient Speculative Decoding
+  (arXiv:2611.22296)'
 source_url: https://arxiv.org/abs/2611.22296
 date: 2026-11-18
 keywords:

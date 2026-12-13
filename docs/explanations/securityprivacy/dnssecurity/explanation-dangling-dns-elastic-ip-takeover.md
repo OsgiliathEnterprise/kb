@@ -1,6 +1,5 @@
 ---
-title: 'Dangling DNS and Elastic IPs: How $3 Subdomain Takeovers of US Treasury Domains
-  Work'
+title: 'Dangling DNS and Elastic IPs: How $3 Subdomain Takeovers of US Treasury Domains'
 diataxis: Explanation
 domain: security-privacy
 topic: dns-security

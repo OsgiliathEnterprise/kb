@@ -1,12 +1,11 @@
 ---
-title: 'Unbricking Walled Google WiFi Pucks (AC-1304 ''Gale'') for OpenWrt: SuzyQ
-  Debug Console and the Write-Protect Screw'
+title: 'Unbricking Walled Google WiFi Pucks (AC-1304 ''''Gale'''') for OpenWrt: SuzyQ'
 diataxis: How-to Guide
 domain: security-privacy
 topic: iot-firmware-security
 source: HackerNews / ollyconn.com
 source_url: https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/
-date: '2026-12-10'
+date: 2026-12-10
 keywords:
 - knowledge-base
 - iot-firmware-security

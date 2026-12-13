@@ -1,6 +1,5 @@
 ---
-title: 'Decoding the NSA PQC Advisory: What Breaks, What Survives, and the Migration
-  Order'
+title: 'Decoding the NSA PQC Advisory: What Breaks, What Survives, and the Migration'
 diataxis: Explanation
 domain: security-privacy
 topic: quantum-cryptography

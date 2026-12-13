@@ -3,9 +3,9 @@ title: 'Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving (arXiv:2612.16457)'
 source_url: https://arxiv.org/abs/2612.16457
-date: '2026-12-11'
+date: 2026-12-11
 keywords:
 - knowledge-base
 - llm-serving

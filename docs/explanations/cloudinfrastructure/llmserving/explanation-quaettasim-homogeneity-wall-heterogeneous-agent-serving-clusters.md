@@ -1,12 +1,12 @@
 ---
-title: 'Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators
-  for Heterogeneous Agent Serving Clusters'
+title: 'Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: Beyond the Homogeneity Wall: A System-Level Perspective on Emerging
+  Accelerators (arXiv:2612.15798)'
 source_url: https://arxiv.org/abs/2612.15798
-date: '2026-12-11'
+date: 2026-12-11
 keywords:
 - knowledge-base
 - llm-serving

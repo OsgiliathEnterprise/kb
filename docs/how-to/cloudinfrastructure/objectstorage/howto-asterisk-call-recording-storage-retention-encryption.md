@@ -1,6 +1,5 @@
 ---
-title: 'Asterisk Call Recording Storage: Compression, Encryption, Retention and Object
-  Storage'
+title: 'Asterisk Call Recording Storage: Compression, Encryption, Retention and Object'
 diataxis: How-to Guide
 domain: cloud-infrastructure
 topic: object-storage

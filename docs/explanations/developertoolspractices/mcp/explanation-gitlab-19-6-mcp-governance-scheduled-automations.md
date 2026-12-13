@@ -1,12 +1,11 @@
 ---
-title: 'GitLab 19.6: Per-Tool MCP Governance, Scheduled Agent Automations, and the
-  Upgrade Traps'
+title: 'GitLab 19.6: Per-Tool MCP Governance, Scheduled Agent Automations, and the'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: mcp
 source: DEV.to Tech News
 source_url: https://dev.to/mango7777/gitlab-196-cuts-ai-credit-costs-in-half-and-adds-scheduled-agent-automations-k2d
-date: '2026-11-27'
+date: 2026-11-27
 keywords:
 - knowledge-base
 - mcp

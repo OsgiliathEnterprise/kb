@@ -1,10 +1,10 @@
 ---
-title: 'Twindex: Index Cache Offloading with Coarse-to-Fine Selection for Long-Context
-  Sparse-Attention Serving'
+title: 'Twindex: Index Cache Offloading with Coarse-to-Fine Selection for Long-Context'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: Twindex: Index Cache Offloading with Coarse-to-Fine Selection for
+  Long-Context (arXiv:2611.25078)'
 source_url: https://arxiv.org/abs/2611.25078
 date: 2026-11-21
 keywords:

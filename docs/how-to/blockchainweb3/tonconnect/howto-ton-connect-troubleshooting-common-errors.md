@@ -5,7 +5,7 @@ domain: blockchain-web3
 topic: ton-connect
 source: DEV.to Tech News
 source_url: https://dev.to/ton-adoption/ton-connect-not-working-10-errors-and-fixes-1mf0
-date: '2026-12-03'
+date: 2026-12-03
 keywords:
 - knowledge-base
 - ton-connect

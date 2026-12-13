@@ -1,10 +1,10 @@
 ---
-title: 'Storing the Gemma 4 K=V Cache Once: Exact Global-KV Memory Savings in a Paged
-  Serving Engine with Unchanged Attention Kernels'
+title: 'Storing the Gemma 4 K=V Cache Once: Exact Global-KV Memory Savings in a Paged'
 diataxis: How-to Guide
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: Storing the Gemma 4 K=V Cache Once: Exact Global-KV Memory Savings
+  in a Paged (arXiv:2611.23035)'
 source_url: https://arxiv.org/abs/2611.23035
 date: 2026-11-18
 keywords:

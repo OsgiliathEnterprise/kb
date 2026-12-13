@@ -3,7 +3,8 @@ title: Probing agent overeagerness in realistic settings with continuation audit
 diataxis: How-to Guide
 domain: security-privacy
 topic: ai-agent-security
-source: arXiv
+source: 'arXiv: Probing agent overeagerness in realistic settings with continuation
+  audits (arXiv:2611.24491)'
 source_url: https://arxiv.org/abs/2611.24491
 date: 2026-11-19
 keywords:

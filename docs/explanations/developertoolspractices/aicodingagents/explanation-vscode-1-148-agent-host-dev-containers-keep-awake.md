@@ -1,6 +1,5 @@
 ---
-title: 'VS Code 1.148: Agent Hosts Get Keep-Awake, Dev Containers, and Per-Host Sandbox
-  Profiles'
+title: 'VS Code 1.148: Agent Hosts Get Keep-Awake, Dev Containers, and Per-Host Sandbox'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents

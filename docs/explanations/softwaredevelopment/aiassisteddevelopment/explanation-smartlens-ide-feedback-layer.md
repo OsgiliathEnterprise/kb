@@ -1,12 +1,12 @@
 ---
-title: 'SmartLens: Turning AI Agent Changes into Learning, Review, and Risk Signals
-  in the IDE'
+title: 'SmartLens: Turning AI Agent Changes into Learning, Review, and Risk Signals'
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development
-source: arXiv
+source: 'arXiv: SmartLens: Turning AI Agent Changes into Learning, Review, and Risk
+  Signals (arXiv:2611.34377)'
 source_url: https://arxiv.org/abs/2611.34377
-date: '2026-11-27'
+date: 2026-11-27
 keywords:
 - knowledge-base
 - ai-assisted-development

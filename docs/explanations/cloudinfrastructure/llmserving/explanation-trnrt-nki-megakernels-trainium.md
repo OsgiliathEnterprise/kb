@@ -5,7 +5,7 @@ domain: cloud-infrastructure
 topic: llm-serving
 source: HackerNews (GitHub - RunanywhereAI/trnrt)
 source_url: https://github.com/RunanywhereAI/trnrt
-date: '2026-11-18'
+date: 2026-11-18
 keywords:
 - knowledge-base
 - llm-serving

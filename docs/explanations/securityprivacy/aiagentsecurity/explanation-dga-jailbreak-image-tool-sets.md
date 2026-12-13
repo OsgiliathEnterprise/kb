@@ -3,7 +3,8 @@ title: 'DGA — Detail Guidance Attack: Jailbreaking LLMs with Indistinguishable
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security
-source: arXiv
+source: 'arXiv: DGA — Detail Guidance Attack: Jailbreaking LLMs with Indistinguishable
+  Intent (arXiv:2611.17818)'
 source_url: https://arxiv.org/abs/2611.17818
 date: 2026-11-16
 keywords:

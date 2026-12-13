@@ -1,12 +1,11 @@
 ---
-title: 'Anneal: Google''s Lean 4 Formal Verifier for Rust (Safe, Unsafe, and Beyond
-  Memory Safety)'
+title: 'Anneal: Google''''s Lean 4 Formal Verifier for Rust (Safe, Unsafe, and Beyond'
 diataxis: Explanation
 domain: programming
 topic: rust
 source: Developpez
 source_url: https://github.com/google/anneal
-date: '2026-12-11'
+date: 2026-12-11
 keywords:
 - knowledge-base
 - rust

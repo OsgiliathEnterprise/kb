@@ -1,12 +1,11 @@
 ---
 title: How to Verify a Web App's 'Zero-Upload / 100% Client-Side' Claims (CSP3 Probes,
-  WebCrypto Hashing, WASM Checks)
 diataxis: How-to Guide
 domain: security-privacy
 topic: web-security
 source: DEV.to Tech News
 source_url: https://dev.to/utilvo/how-to-test-whether-a-web-app-actually-obeys-zero-upload-claims-using-csp3-webcrypto--2pgo
-date: '2026-12-07'
+date: 2026-12-07
 keywords:
 - knowledge-base
 - web-security

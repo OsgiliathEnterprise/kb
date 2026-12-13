@@ -1,10 +1,10 @@
 ---
-title: 'DModel: Scheduling Communication-Computation Overlap for Hybrid-Parallel Foundation
-  Model Training'
+title: 'DModel: Scheduling Communication-Computation Overlap for Hybrid-Parallel Foundation'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: distributed-systems
-source: arXiv
+source: 'arXiv: DModel: Scheduling Communication-Computation Overlap for Hybrid-Parallel
+  Foundation (arXiv:2612.15224)'
 source_url: https://arxiv.org/abs/2612.15224
 date: 2026-12-10
 keywords:

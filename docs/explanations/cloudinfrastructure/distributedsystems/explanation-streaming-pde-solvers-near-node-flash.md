@@ -3,7 +3,8 @@ title: 'Beyond GPU memory at in-core speed: streaming PDE solvers from near-node
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: distributed-systems
-source: arXiv
+source: 'arXiv: Beyond GPU memory at in-core speed: streaming PDE solvers from near-node
+  flash (arXiv:2612.10012)'
 source_url: https://arxiv.org/abs/2612.10012
 date: 2026-12-08
 keywords:

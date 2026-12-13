@@ -3,9 +3,10 @@ title: 'Waiting for Gödel: Do Self-Improving Agents Improve at Improving?'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: self-improving-models
-source: arXiv
+source: 'arXiv: Waiting for Gödel: Do Self-Improving Agents Improve at Improving?
+  (arXiv:2612.06167)'
 source_url: https://arxiv.org/abs/2612.06167
-date: '2026-12-05'
+date: 2026-12-05
 keywords:
 - knowledge-base
 - self-improving-models

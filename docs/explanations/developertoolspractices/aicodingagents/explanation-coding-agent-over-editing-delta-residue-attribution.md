@@ -1,12 +1,12 @@
 ---
 title: How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded
-  Edits in Repository-Level Agent Patches
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents
-source: arXiv
+source: 'arXiv: How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of
+  Unneeded (arXiv:2611.34875)'
 source_url: https://arxiv.org/abs/2611.34875
-date: '2026-11-25'
+date: 2026-11-25
 keywords:
 - knowledge-base
 - ai-coding-agents

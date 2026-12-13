@@ -3,7 +3,8 @@ title: Joint SLA Admission and Risk Allocation for Cloud Resource Provisioning
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: finops
-source: arXiv
+source: 'arXiv: Joint SLA Admission and Risk Allocation for Cloud Resource Provisioning
+  (arXiv:2611.26924)'
 source_url: https://arxiv.org/abs/2611.26924
 date: 2026-11-24
 keywords:

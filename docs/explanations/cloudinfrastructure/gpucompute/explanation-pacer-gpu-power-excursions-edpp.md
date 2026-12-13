@@ -3,7 +3,7 @@ title: PACER — GPU Power-Excursion (EDPp) Management for ML Workloads
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: gpu-compute
-source: arXiv
+source: 'arXiv: PACER — GPU Power-Excursion (EDPp) Management for ML Workloads (arXiv:2611.17206)'
 source_url: https://arxiv.org/abs/2611.17206
 date: 2026-11-13
 keywords:

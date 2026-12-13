@@ -3,7 +3,8 @@ title: 'CoordRoute: Coordinated Multi-Model Routing for Maximum Compute-Budget U
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: CoordRoute: Coordinated Multi-Model Routing for Maximum Compute-Budget
+  Utility (arXiv:2611.34161)'
 source_url: https://arxiv.org/abs/2611.34161
 date: 2026-11-25
 keywords:

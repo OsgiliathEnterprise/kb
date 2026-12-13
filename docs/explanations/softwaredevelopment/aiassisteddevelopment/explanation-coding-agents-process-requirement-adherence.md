@@ -3,7 +3,7 @@ title: Coding Agents (Don't) Adhere to Process Requirements
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development
-source: arXiv
+source: 'arXiv: Coding Agents (Don''t) Adhere to Process Requirements (arXiv:2612.12229)'
 source_url: https://arxiv.org/abs/2612.12229
 date: 2026-12-09
 keywords:

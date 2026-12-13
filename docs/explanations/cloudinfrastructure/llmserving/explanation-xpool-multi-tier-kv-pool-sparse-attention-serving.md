@@ -1,10 +1,10 @@
 ---
-title: 'XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention
-  LLM Serving'
+title: 'XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for
+  Sparse-Attention (arXiv:2612.05921)'
 source_url: https://arxiv.org/abs/2612.05921
 date: 2026-12-04
 keywords:

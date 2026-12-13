@@ -1,10 +1,10 @@
 ---
-title: 'From Code Review Comments to Reuse in Production: An Industrial Study of Extracted
-  Rules'
+title: 'From Code Review Comments to Reuse in Production: An Industrial Study of Extracted'
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development
-source: arXiv
+source: 'arXiv: From Code Review Comments to Reuse in Production: An Industrial Study
+  of Extracted (arXiv:2611.25918)'
 source_url: https://arxiv.org/abs/2611.25918
 date: 2026-11-21
 keywords:

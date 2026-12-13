@@ -3,7 +3,8 @@ title: 'Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attac
 diataxis: How-to Guide
 domain: ai-machine-learning
 topic: agent-training
-source: arXiv
+source: 'arXiv: Training with Honeypots: Reshaping How LLMs Fail Under Adversarial
+  Attacks (arXiv:2611.37917)'
 source_url: https://arxiv.org/abs/2611.37917
 date: 2026-12-01
 keywords:

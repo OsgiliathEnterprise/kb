@@ -1,10 +1,10 @@
 ---
-title: 'Outcome-Gated Reread Credit: Zero-Hyperparameter Token-Level Credit Assignment
-  for Grounded RLVR'
+title: 'Outcome-Gated Reread Credit: Zero-Hyperparameter Token-Level Credit Assignment'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-training
-source: arXiv
+source: 'arXiv: Outcome-Gated Reread Credit: Zero-Hyperparameter Token-Level Credit
+  Assignment (arXiv:2612.11646)'
 source_url: https://arxiv.org/abs/2612.11646
 date: 2026-12-07
 keywords:

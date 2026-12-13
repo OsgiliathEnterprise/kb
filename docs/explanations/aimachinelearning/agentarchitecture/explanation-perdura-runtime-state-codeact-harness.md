@@ -3,9 +3,9 @@ title: 'Perdura: The Model Decides, the Runtime Keeps State'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture
-source: arXiv
+source: 'arXiv: Perdura: The Model Decides, the Runtime Keeps State (arXiv:2612.05288)'
 source_url: https://arxiv.org/abs/2612.05288
-date: '2026-12-05'
+date: 2026-12-05
 keywords:
 - knowledge-base
 - agent-architecture

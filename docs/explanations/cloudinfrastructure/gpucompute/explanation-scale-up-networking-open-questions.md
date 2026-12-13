@@ -3,7 +3,7 @@ title: 'Towards Scale-Up Networking: Challenges and Open Questions'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: gpu-compute
-source: arXiv
+source: 'arXiv: Towards Scale-Up Networking: Challenges and Open Questions (arXiv:2611.26156)'
 source_url: https://arxiv.org/abs/2611.26156
 date: 2026-11-21
 keywords:

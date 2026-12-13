@@ -3,7 +3,8 @@ title: RL Post-Training in Diffusion Transformers Is Activation Steering
 diataxis: Explanation
 domain: ai-machine-learning
 topic: interpretability
-source: arxiv
+source: 'arXiv: RL Post-Training in Diffusion Transformers Is Activation Steering
+  (arXiv:2611.26627)'
 source_url: https://arxiv.org/abs/2611.26627
 date: 2026-11-25
 keywords:

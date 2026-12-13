@@ -1,10 +1,10 @@
 ---
-title: 'Typed Plans, Lightweight Judges: Rethinking Representation and Verification
-  in Tool-Calling Agents'
+title: 'Typed Plans, Lightweight Judges: Rethinking Representation and Verification'
 diataxis: Explanation
 domain: ai-infrastructure
 topic: agent-infrastructure
-source: arXiv
+source: 'arXiv: Typed Plans, Lightweight Judges: Rethinking Representation and Verification
+  (arXiv:2612.17231)'
 source_url: https://arxiv.org/abs/2612.17231
 date: 2026-12-11
 keywords:

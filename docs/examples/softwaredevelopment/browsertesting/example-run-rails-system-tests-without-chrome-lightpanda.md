@@ -1,6 +1,5 @@
 ---
-title: 'Example: Running Rails System Tests Without Chrome via the Lightpanda Capybara
-  Driver'
+title: 'Example: Running Rails System Tests Without Chrome via the Lightpanda Capybara'
 diataxis: Example
 domain: software-development
 topic: browser-testing

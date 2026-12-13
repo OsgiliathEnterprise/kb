@@ -1,10 +1,10 @@
 ---
 title: Estimating GPU Roofline Arithmetic Intensity with Off-the-Shelf LLMs and Compiler
-  Artifacts
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: gpu-compute
-source: arXiv
+source: 'arXiv: Estimating GPU Roofline Arithmetic Intensity with Off-the-Shelf LLMs
+  and Compiler (arXiv:2611.32975)'
 source_url: https://arxiv.org/abs/2611.32975
 date: 2026-11-24
 keywords:

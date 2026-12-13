@@ -3,7 +3,7 @@ title: Do LLM Agents Still Need to Be Told How to Self-Improve?
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-training
-source: arXiv
+source: 'arXiv: Do LLM Agents Still Need to Be Told How to Self-Improve? (arXiv:2611.23219)'
 source_url: https://arxiv.org/abs/2611.23219
 date: 2026-11-18
 keywords:

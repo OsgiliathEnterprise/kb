@@ -3,9 +3,9 @@ title: 'Agent Recovery Gone Wrong: Measuring Harm Beyond Duplicate Calls'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security
-source: arXiv
+source: 'arXiv: Agent Recovery Gone Wrong: Measuring Harm Beyond Duplicate Calls (arXiv:2611.31554)'
 source_url: https://arxiv.org/abs/2611.31554
-date: '2026-11-27'
+date: 2026-11-27
 keywords:
 - knowledge-base
 - ai-agent-security

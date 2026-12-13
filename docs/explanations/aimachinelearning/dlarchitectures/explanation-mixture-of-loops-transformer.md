@@ -3,9 +3,9 @@ title: Mixture-of-Loops Transformer
 diataxis: Explanation
 domain: ai-machine-learning
 topic: dl-architectures
-source: arXiv
+source: 'arXiv: Mixture-of-Loops Transformer (arXiv:2611.34923)'
 source_url: https://arxiv.org/abs/2611.34923
-date: '2026-12-09'
+date: 2026-12-09
 keywords:
 - knowledge-base
 - dl-architectures

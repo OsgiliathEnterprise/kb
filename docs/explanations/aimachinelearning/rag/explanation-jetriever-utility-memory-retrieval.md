@@ -3,7 +3,8 @@ title: 'Jetriever: Shifting Agent Memory Retrieval from Similarity to Utility'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: rag
-source: arXiv
+source: 'arXiv: Jetriever: Shifting Agent Memory Retrieval from Similarity to Utility
+  (arXiv:2611.21478)'
 source_url: https://arxiv.org/abs/2611.21478
 date: 2026-11-17
 keywords:

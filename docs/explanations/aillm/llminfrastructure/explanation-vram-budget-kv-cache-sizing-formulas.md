@@ -1,6 +1,5 @@
 ---
-title: 'VRAM Budget for Local LLMs: Weight and KV-Cache Sizing Formulas (Llama 3.3
-  70B Worked Example)'
+title: 'VRAM Budget for Local LLMs: Weight and KV-Cache Sizing Formulas (Llama 3.3'
 diataxis: Explanation
 domain: AI-LLM
 topic: LLM-Infrastructure

@@ -1,6 +1,5 @@
 ---
 title: Fix 'spawn npx ENOENT' for MCP Servers on Windows — the cmd /c Wrapper, Per
-  Client
 diataxis: How-to Guide
 domain: developer-tools-practices
 topic: mcp

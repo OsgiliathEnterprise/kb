@@ -1,6 +1,5 @@
 ---
 title: How to Run Browser Automation with tinybrowser (CDP + W3C WebDriver in a ~19
-  MB Rust Binary)
 diataxis: How-to Guide
 domain: developer-tools-practices
 topic: browser-internals

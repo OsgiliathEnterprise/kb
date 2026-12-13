@@ -3,7 +3,8 @@ title: 'Vsock-net: Safe and Fast Paravirtualized Network I/O for Confidential VM
 diataxis: Explanation
 domain: security-privacy
 topic: virtualization
-source: arXiv
+source: 'arXiv: Vsock-net: Safe and Fast Paravirtualized Network I/O for Confidential
+  VMs (arXiv:2612.02371)'
 source_url: https://arxiv.org/abs/2612.02371
 date: 2026-12-02
 keywords:

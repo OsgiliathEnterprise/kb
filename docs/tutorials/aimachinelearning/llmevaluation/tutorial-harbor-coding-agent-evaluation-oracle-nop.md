@@ -1,6 +1,5 @@
 ---
-title: 'Evaluating Coding Agents Rigorously with Harbor: Isolated Environments, Hidden
-  Tests, Oracle/NOP Proofs'
+title: 'Evaluating Coding Agents Rigorously with Harbor: Isolated Environments, Hidden'
 diataxis: Tutorial
 domain: ai-machine-learning
 topic: llm-evaluation

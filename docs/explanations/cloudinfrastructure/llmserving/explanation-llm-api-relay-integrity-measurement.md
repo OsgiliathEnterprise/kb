@@ -1,12 +1,12 @@
 ---
 title: LLM API Relays — Measuring Answer Integrity, Tool Permissions and Billed Usage
-  in Reseller Markets
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: LLM API Relays — Measuring Answer Integrity, Tool Permissions and
+  Billed Usage (arXiv:2611.07650)'
 source_url: https://arxiv.org/abs/2611.07650
-date: '2026-11-08'
+date: 2026-11-08
 keywords:
 - knowledge-base
 - llm-serving

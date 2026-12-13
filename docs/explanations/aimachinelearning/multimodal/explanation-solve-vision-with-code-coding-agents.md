@@ -1,10 +1,10 @@
 ---
-title: 'Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video
-  Models'
+title: 'Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: multimodal
-source: arXiv
+source: 'arXiv: Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners
+  Than Video (arXiv:2611.34813)'
 source_url: https://arxiv.org/abs/2611.34813
 date: 2026-11-25
 keywords:

@@ -3,7 +3,8 @@ title: 'KVSeal: Serving Long-Context LLMs with Losslessly Compressed KV Caches'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: KVSeal: Serving Long-Context LLMs with Losslessly Compressed KV Caches
+  (arXiv:2611.40469)'
 source_url: https://arxiv.org/abs/2611.40469
 date: 2026-12-01
 keywords:

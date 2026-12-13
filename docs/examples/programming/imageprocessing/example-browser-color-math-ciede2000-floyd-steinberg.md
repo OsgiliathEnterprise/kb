@@ -1,6 +1,5 @@
 ---
-title: 'Browser Color Math That Survives Edge Cases: CIEDE2000, CMYK TAC Limits, Float32Array
-  Floyd-Steinberg'
+title: 'Browser Color Math That Survives Edge Cases: CIEDE2000, CMYK TAC Limits, Float32Array'
 diataxis: Example
 domain: programming
 topic: image-processing

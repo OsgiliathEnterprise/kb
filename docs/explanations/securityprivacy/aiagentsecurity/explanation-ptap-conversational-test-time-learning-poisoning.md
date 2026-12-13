@@ -1,10 +1,10 @@
 ---
 title: Adaptation or Poisoning? Security Risks of Conversational Test-Time Learning
-  in Large Language Models
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security
-source: arXiv
+source: 'arXiv: Adaptation or Poisoning? Security Risks of Conversational Test-Time
+  Learning (arXiv:2611.29532)'
 source_url: https://arxiv.org/abs/2611.29532
 date: 2026-11-24
 keywords:

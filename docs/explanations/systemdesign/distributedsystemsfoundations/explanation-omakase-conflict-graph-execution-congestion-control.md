@@ -1,12 +1,12 @@
 ---
 title: Omakase — Execution Congestion Control via Conflict-Graph Integration in Multi-Proposer
-  Blockchains
 diataxis: Explanation
 domain: system-design
 topic: distributed-systems-foundations
-source: arXiv
+source: 'arXiv: Omakase — Execution Congestion Control via Conflict-Graph Integration
+  in Multi-Proposer (arXiv:2611.17184)'
 source_url: https://arxiv.org/abs/2611.17184
-date: '2026-11-14'
+date: 2026-11-14
 keywords:
 - knowledge-base
 - distributed-systems-foundations

@@ -3,7 +3,8 @@ title: Privacy-Aware Adaptive Client Selection for Federated Retrieval-Augmented
 diataxis: Explanation
 domain: ai-machine-learning
 topic: rag
-source: arXiv
+source: 'arXiv: Privacy-Aware Adaptive Client Selection for Federated Retrieval-Augmented
+  Generation (arXiv:2611.33890)'
 source_url: https://arxiv.org/abs/2611.33890
 date: 2026-11-28
 keywords:

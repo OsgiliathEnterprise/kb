@@ -1,10 +1,10 @@
 ---
 title: How Predictable Is Expert Routing in MoE Models? — A Measurement Study for
-  LLM Serving
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: How Predictable Is Expert Routing in MoE Models? — A Measurement Study
+  for (arXiv:2612.13265)'
 source_url: https://arxiv.org/abs/2612.13265
 date: 2026-12-09
 keywords:

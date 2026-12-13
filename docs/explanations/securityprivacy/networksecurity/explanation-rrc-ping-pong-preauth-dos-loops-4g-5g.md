@@ -3,7 +3,8 @@ title: 'RRC Ping-Pong: Pre-Authentication Denial-of-Service Loops in 4G and 5G'
 diataxis: Explanation
 domain: security-privacy
 topic: network-security
-source: arXiv
+source: 'arXiv: RRC Ping-Pong: Pre-Authentication Denial-of-Service Loops in 4G and
+  5G (arXiv:2611.37545)'
 source_url: https://arxiv.org/abs/2611.37545
 date: 2026-12-01
 keywords:

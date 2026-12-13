@@ -3,7 +3,8 @@ title: 'When and Why Muon Wins: A Complexity-Theoretic Separation from SGD'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: training-optimization
-source: arXiv
+source: 'arXiv: When and Why Muon Wins: A Complexity-Theoretic Separation from SGD
+  (arXiv:2611.41906)'
 source_url: https://arxiv.org/abs/2611.41906
 date: 2026-12-01
 keywords:

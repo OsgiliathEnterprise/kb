@@ -1,10 +1,10 @@
 ---
 title: MegaOps — Tile-Level Dependency Enforcement for Kernel Overlapping with Megakernel
-  Performance
 diataxis: How-to Guide
 domain: cloud-infrastructure
 topic: gpu-compute
-source: arXiv
+source: 'arXiv: MegaOps — Tile-Level Dependency Enforcement for Kernel Overlapping
+  with Megakernel (arXiv:2611.16248)'
 source_url: https://arxiv.org/abs/2611.16248
 date: 2026-11-13
 keywords:

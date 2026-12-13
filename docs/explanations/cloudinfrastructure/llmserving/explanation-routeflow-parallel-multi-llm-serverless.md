@@ -1,10 +1,10 @@
 ---
 title: Dependency-Aware Task Decomposition and Parallel Multi-LLM Execution on Serverless
-  Workflows
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: Dependency-Aware Task Decomposition and Parallel Multi-LLM Execution
+  on Serverless (arXiv:2612.00386)'
 source_url: https://arxiv.org/abs/2612.00386
 date: 2026-12-03
 keywords:

@@ -3,7 +3,8 @@ title: 'ParseGap: Testing What Coding Agents Authorize and What Shells Execute'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security
-source: arXiv
+source: 'arXiv: ParseGap: Testing What Coding Agents Authorize and What Shells Execute
+  (arXiv:2611.29546)'
 source_url: https://arxiv.org/abs/2611.29546
 date: 2026-11-24
 keywords:
