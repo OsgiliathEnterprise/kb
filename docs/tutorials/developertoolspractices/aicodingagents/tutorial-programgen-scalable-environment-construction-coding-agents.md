@@ -3,9 +3,10 @@ title: 'ProgramGen: Scalable Environment Construction for Long-Horizon Coding Ag
 diataxis: Tutorial
 domain: developer-tools-practices
 topic: ai-coding-agents
-source: arXiv
+source: 'arXiv: ProgramGen: Scalable Environment Construction for Long-Horizon Coding
+  Agents (arXiv:2612.03336)'
 source_url: https://arxiv.org/abs/2612.03336
-date: '2026-12-03'
+date: 2026-12-03
 keywords:
 - knowledge-base
 - ai-coding-agents

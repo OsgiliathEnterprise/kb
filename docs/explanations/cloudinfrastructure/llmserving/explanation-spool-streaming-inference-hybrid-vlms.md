@@ -3,9 +3,10 @@ title: 'Spool: Low-Latency Streaming Inference for Hybrid Vision-Language Models
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: Spool: Low-Latency Streaming Inference for Hybrid Vision-Language
+  Models (arXiv:2611.23228)'
 source_url: https://arxiv.org/abs/2611.23228
-date: '2026-11-18'
+date: 2026-11-18
 keywords:
 - knowledge-base
 - llm-serving

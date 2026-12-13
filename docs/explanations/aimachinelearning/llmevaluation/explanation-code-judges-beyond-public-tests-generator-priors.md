@@ -3,7 +3,8 @@ title: What Do Code Judges Add Beyond Public Tests and Generator Priors?
 diataxis: Explanation
 domain: ai-machine-learning
 topic: llm-evaluation
-source: arXiv
+source: 'arXiv: What Do Code Judges Add Beyond Public Tests and Generator Priors?
+  (arXiv:2612.05399)'
 source_url: https://arxiv.org/abs/2612.05399
 date: 2026-12-04
 keywords:

@@ -3,7 +3,8 @@ title: Where Did My Tokens Go? Verifiable Token Billing for LLM Services (TokenP
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: Where Did My Tokens Go? Verifiable Token Billing for LLM Services
+  (TokenProv) (arXiv:2611.31806)'
 source_url: https://arxiv.org/abs/2611.31806
 date: 2026-11-24
 keywords:

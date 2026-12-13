@@ -3,7 +3,7 @@ title: 'DepthPivot: Moving the Prefill-Decode Boundary in LLM Serving'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: DepthPivot: Moving the Prefill-Decode Boundary in LLM Serving (arXiv:2612.07221)'
 source_url: https://arxiv.org/abs/2612.07221
 date: 2026-12-07
 keywords:

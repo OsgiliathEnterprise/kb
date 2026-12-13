@@ -3,7 +3,7 @@ title: AI agents write the fastest GPU molecular dynamics engine
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development
-source: arXiv
+source: 'arXiv: AI agents write the fastest GPU molecular dynamics engine (arXiv:2612.15283)'
 source_url: https://arxiv.org/abs/2612.15283
 date: 2026-12-10
 keywords:

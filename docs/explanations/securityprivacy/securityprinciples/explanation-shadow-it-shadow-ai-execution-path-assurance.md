@@ -1,12 +1,12 @@
 ---
-title: 'SoK: Shadow IT, Shadow AI, and the Shift from Artefact-Centred to Execution-Path
-  Assurance'
+title: 'SoK: Shadow IT, Shadow AI, and the Shift from Artefact-Centred to Execution-Path'
 diataxis: Explanation
 domain: security-privacy
 topic: security-principles
-source: arXiv
+source: 'arXiv: SoK: Shadow IT, Shadow AI, and the Shift from Artefact-Centred to
+  Execution-Path (arXiv:2612.16546)'
 source_url: https://arxiv.org/abs/2612.16546
-date: '2026-12-11'
+date: 2026-12-11
 keywords:
 - knowledge-base
 - security-principles

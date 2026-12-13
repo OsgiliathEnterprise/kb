@@ -3,9 +3,9 @@ title: 'MiniMax Code: Harness Engineering for Agent Efficiency'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents
-source: arXiv
+source: 'arXiv: MiniMax Code: Harness Engineering for Agent Efficiency (arXiv:2612.13801)'
 source_url: https://arxiv.org/abs/2612.13801
-date: '2026-12-10'
+date: 2026-12-10
 keywords:
 - knowledge-base
 - ai-coding-agents

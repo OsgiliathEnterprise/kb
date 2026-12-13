@@ -1,12 +1,11 @@
 ---
-title: 'Spring AI Agent: Type-Safe Graph Agents for the JVM (ModelGraphAgent, Checkpoints,
-  A2A)'
+title: 'Spring AI Agent: Type-Safe Graph Agents for the JVM (ModelGraphAgent, Checkpoints,'
 diataxis: Explanation
 domain: programming
 topic: java
 source: Developpez
 source_url: https://spring.io/blog/2026/12/03/spring-ai-agent-announcement/
-date: '2026-12-11'
+date: 2026-12-11
 keywords:
 - knowledge-base
 - java

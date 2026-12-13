@@ -1,12 +1,12 @@
 ---
-title: 'Measuring Hallucination in Large Language Models for Cyber Threat Intelligence:
-  An Exploratory Study'
+title: 'Measuring Hallucination in Large Language Models for Cyber Threat Intelligence:'
 diataxis: Explanation
 domain: security-privacy
 topic: detection
-source: arXiv
+source: 'arXiv: Measuring Hallucination in Large Language Models for Cyber Threat
+  Intelligence: (arXiv:2611.25590)'
 source_url: https://arxiv.org/abs/2611.25590
-date: '2026-11-21'
+date: 2026-11-21
 keywords:
 - knowledge-base
 - detection

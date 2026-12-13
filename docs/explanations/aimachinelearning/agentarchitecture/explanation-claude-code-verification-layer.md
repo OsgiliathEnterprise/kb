@@ -5,7 +5,7 @@ domain: ai-machine-learning
 topic: agent-architecture
 source: claude.dev Blog
 source_url: https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/
-date: '2026-11-17'
+date: 2026-11-17
 keywords:
 - knowledge-base
 - agent-architecture

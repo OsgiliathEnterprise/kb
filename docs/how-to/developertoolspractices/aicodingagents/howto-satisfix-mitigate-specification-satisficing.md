@@ -3,7 +3,8 @@ title: Eliciting and Mitigating Specification Satisficing in Coding Agents (Sati
 diataxis: How-to Guide
 domain: developer-tools-practices
 topic: ai-coding-agents
-source: arXiv
+source: 'arXiv: Eliciting and Mitigating Specification Satisficing in Coding Agents
+  (SatisFix) (arXiv:2611.16289)'
 source_url: https://arxiv.org/abs/2611.16289
 date: 2026-11-15
 keywords:

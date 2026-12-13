@@ -3,7 +3,8 @@ title: 'Anatomy of an Agent Harness: Decisions, Invariants and Corner Cases'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture
-source: arXiv
+source: 'arXiv: Anatomy of an Agent Harness: Decisions, Invariants and Corner Cases
+  (arXiv:2611.19960)'
 source_url: https://arxiv.org/abs/2611.19960
 date: 2026-11-17
 keywords:

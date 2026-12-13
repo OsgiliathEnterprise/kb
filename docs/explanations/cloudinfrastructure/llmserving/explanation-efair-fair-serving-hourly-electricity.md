@@ -3,7 +3,7 @@ title: 'eFAIR: Fair LLM Serving under Hourly Electricity Commitments'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: eFAIR: Fair LLM Serving under Hourly Electricity Commitments (arXiv:2611.24119)'
 source_url: https://arxiv.org/abs/2611.24119
 date: 2026-11-19
 keywords:

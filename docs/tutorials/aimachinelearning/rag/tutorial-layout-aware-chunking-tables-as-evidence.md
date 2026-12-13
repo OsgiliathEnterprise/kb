@@ -1,6 +1,5 @@
 ---
-title: 'Layout-Aware Chunking for Enterprise RAG: Tables as Evidence, Summaries as
-  Search'
+title: 'Layout-Aware Chunking for Enterprise RAG: Tables as Evidence, Summaries as'
 diataxis: Tutorial
 domain: ai-machine-learning
 topic: rag

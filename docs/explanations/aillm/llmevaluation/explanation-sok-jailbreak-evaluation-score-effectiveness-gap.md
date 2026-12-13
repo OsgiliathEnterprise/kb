@@ -1,10 +1,10 @@
 ---
-title: 'SoK: Understanding the Gap Between Jailbreak Evaluation Scores and Attack
-  Effectiveness'
+title: 'SoK: Understanding the Gap Between Jailbreak Evaluation Scores and Attack'
 diataxis: Explanation
 domain: AI-LLM
 topic: LLM-Evaluation
-source: arXiv
+source: 'arXiv: SoK: Understanding the Gap Between Jailbreak Evaluation Scores and
+  Attack (arXiv:2612.05583)'
 source_url: https://arxiv.org/abs/2612.05583
 date: 2026-12-03
 keywords:

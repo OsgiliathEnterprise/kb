@@ -1,12 +1,11 @@
 ---
-title: 'Cloudflare Artifacts: Repo-Per-Task Git Storage for AI Agents (40M Repos,
-  500k Created Daily)'
+title: 'Cloudflare Artifacts: Repo-Per-Task Git Storage for AI Agents (40M Repos,'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: agent-platforms
 source: TheNewStack
 source_url: https://thenewstack.io/cloudflare-artifacts-git-repos/
-date: '2026-12-11'
+date: 2026-12-11
 keywords:
 - knowledge-base
 - agent-platforms

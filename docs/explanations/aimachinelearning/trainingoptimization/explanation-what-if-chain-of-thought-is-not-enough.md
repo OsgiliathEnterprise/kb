@@ -3,7 +3,7 @@ title: What If Chain-of-Thought Is Not Enough?
 diataxis: Explanation
 domain: ai-machine-learning
 topic: training-optimization
-source: arxiv
+source: 'arXiv: What If Chain-of-Thought Is Not Enough? (arXiv:2611.26282)'
 source_url: https://arxiv.org/abs/2611.26282
 date: 2026-11-22
 keywords:

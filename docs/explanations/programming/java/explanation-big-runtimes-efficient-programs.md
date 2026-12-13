@@ -1,12 +1,11 @@
 ---
 title: Big Runtimes Make Efficient Programs — Why JIT and Moving GC Beat Compile-Time
-  Decisions at Scale
 diataxis: Explanation
 domain: programming
 topic: java
 source: Inside Java
 source_url: https://inside.java/2026-12-10/devoxxbelgium-big-runtimes-efficient-program/
-date: '2026-12-11'
+date: 2026-12-11
 keywords:
 - knowledge-base
 - java

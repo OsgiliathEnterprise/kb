@@ -1,10 +1,10 @@
 ---
-title: 'Don''t Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short
-  Prompt Reduces It'
+title: 'Don''''t Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents
-source: arXiv
+source: 'arXiv: Don''''t Over-Engineer It: AI Coding Agents Write Too Much Code, and
+  a Short (arXiv:2612.04613)'
 source_url: https://arxiv.org/abs/2612.04613
 date: 2026-12-02
 keywords:

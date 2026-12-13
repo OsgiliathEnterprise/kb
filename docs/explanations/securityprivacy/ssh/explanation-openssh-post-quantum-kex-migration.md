@@ -1,6 +1,5 @@
 ---
-title: 'OpenSSH Post-Quantum Key Exchange: Hybrid KEX Defaults, the 10.1 Warning,
-  and WarnWeakCrypto'
+title: 'OpenSSH Post-Quantum Key Exchange: Hybrid KEX Defaults, the 10.1 Warning,'
 diataxis: Explanation
 domain: security-privacy
 topic: ssh

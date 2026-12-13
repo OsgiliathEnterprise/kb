@@ -1,10 +1,10 @@
 ---
-title: 'Measuring an Autonomous Issue-to-Merge Pipeline in Production: Cost, Autonomy,
-  and What the Instrumentation Missed'
+title: 'Measuring an Autonomous Issue-to-Merge Pipeline in Production: Cost, Autonomy,'
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development
-source: arXiv
+source: 'arXiv: Measuring an Autonomous Issue-to-Merge Pipeline in Production: Cost,
+  Autonomy, (arXiv:2612.01448)'
 source_url: https://arxiv.org/abs/2612.01448
 date: 2026-12-02
 keywords:

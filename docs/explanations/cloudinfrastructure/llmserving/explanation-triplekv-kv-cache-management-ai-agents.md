@@ -3,7 +3,8 @@ title: 'TripleKV: Predict, Prefetch, Protect -- KV Cache Management for AI Agent
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: TripleKV: Predict, Prefetch, Protect -- KV Cache Management for AI
+  Agents (arXiv:2611.25112)'
 source_url: https://arxiv.org/abs/2611.25112
 date: 2026-11-20
 keywords:

@@ -5,7 +5,7 @@ domain: blockchain-web3
 topic: oracle-security
 source: DEV.to Tech News
 source_url: https://dev.to/omarbaruzzo/your-smart-contract-trusts-one-number-it-did-not-compute-5bpo
-date: '2026-12-08'
+date: 2026-12-08
 keywords:
 - knowledge-base
 - oracle-security

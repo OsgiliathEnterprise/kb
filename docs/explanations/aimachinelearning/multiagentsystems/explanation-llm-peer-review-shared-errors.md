@@ -3,7 +3,8 @@ title: Second Opinions or Echoes? Measuring Shared Errors Across LLM Peer Review
 diataxis: Explanation
 domain: ai-machine-learning
 topic: multi-agent-systems
-source: arXiv
+source: 'arXiv: Second Opinions or Echoes? Measuring Shared Errors Across LLM Peer
+  Review Stages (arXiv:2612.05742)'
 source_url: https://arxiv.org/abs/2612.05742
 date: 2026-12-03
 keywords:

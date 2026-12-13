@@ -1,12 +1,11 @@
 ---
-title: 'How to Make a Telegram Bot Safe Across Rolling Deploys (Railway Overlap: Redis
-  Claim, External Routing, SIGTERM Drain, Webhooks)'
+title: 'How to Make a Telegram Bot Safe Across Rolling Deploys (Railway Overlap: Redis'
 diataxis: How-to Guide
 domain: backend-engineering
 topic: event-driven-architecture
 source: DEV.to Tech News
 source_url: https://dev.to/najmulhasan-dev/telegram-bot-on-railway-fixing-duplicate-and-misrouted-updates-during-deploys-1j0f
-date: '2026-12-07'
+date: 2026-12-07
 keywords:
 - knowledge-base
 - event-driven-architecture

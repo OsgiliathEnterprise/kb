@@ -3,7 +3,7 @@ title: Are AI Watermarks Valid?
 diataxis: Explanation
 domain: security-privacy
 topic: model-provenance
-source: arXiv
+source: 'arXiv: Are AI Watermarks Valid? (arXiv:2611.41706)'
 source_url: https://arxiv.org/abs/2611.41706
 date: 2026-11-30
 keywords:
@@ -44,4 +44,4 @@ This directly informs the model-provenance topic: watermarking is one of the mai
 ## References
 - Paper: https://arxiv.org/abs/2611.41706
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2611.41706
-- Related KB notes: [KeyedLex sentence-keyed watermarks](reference-keyedlex-sentence-keyed-llm-watermarks.md), [Distortion-free semantic watermarks](explanation-distortion-free-semantic-watermarks-black-box.md)
+- Related KB notes: KeyedLex sentence-keyed watermarks, [Distortion-free semantic watermarks](explanation-distortion-free-semantic-watermarks-black-box.md)

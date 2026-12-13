@@ -3,7 +3,8 @@ title: 'Contexture: Runtime Context Eviction for High-Throughput Agent Serving'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: Contexture: Runtime Context Eviction for High-Throughput Agent Serving
+  (arXiv:2611.26980)'
 source_url: https://arxiv.org/abs/2611.26980
 date: 2026-11-23
 keywords:

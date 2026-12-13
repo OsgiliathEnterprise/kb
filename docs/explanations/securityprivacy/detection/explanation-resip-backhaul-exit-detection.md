@@ -1,12 +1,12 @@
 ---
-title: 'Exit Signs: Detecting Residential-Proxy Exits by Enumerating Their Backhaul
-  Infrastructure'
+title: 'Exit Signs: Detecting Residential-Proxy Exits by Enumerating Their Backhaul'
 diataxis: Explanation
 domain: security-privacy
 topic: detection
-source: HackerNews
+source: 'arXiv: Exit Signs: Detecting Residential-Proxy Exits by Enumerating Their
+  Backhaul (arXiv:2612.07426)'
 source_url: https://arxiv.org/abs/2612.07426
-date: '2026-12-07'
+date: 2026-12-07
 keywords:
 - knowledge-base
 - detection

@@ -3,9 +3,10 @@ title: 'VelServe: Taming Decode Jitters in LLM Inference with Tail-Calibrated Sc
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: VelServe: Taming Decode Jitters in LLM Inference with Tail-Calibrated
+  Scheduling (arXiv:2611.18392)'
 source_url: https://arxiv.org/abs/2611.18392
-date: '2026-11-27'
+date: 2026-11-27
 keywords:
 - knowledge-base
 - llm-serving

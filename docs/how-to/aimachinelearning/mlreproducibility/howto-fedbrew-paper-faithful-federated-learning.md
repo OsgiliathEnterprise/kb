@@ -3,9 +3,10 @@ title: FedBrew — Paper-Faithful Federated Learning with Scientific Checks
 diataxis: How-to Guide
 domain: ai-machine-learning
 topic: ml-reproducibility
-source: arXiv
+source: 'arXiv: FedBrew — Paper-Faithful Federated Learning with Scientific Checks
+  (arXiv:2611.17129)'
 source_url: https://arxiv.org/abs/2611.17129
-date: '2026-11-13'
+date: 2026-11-13
 keywords:
 - knowledge-base
 - ml-reproducibility

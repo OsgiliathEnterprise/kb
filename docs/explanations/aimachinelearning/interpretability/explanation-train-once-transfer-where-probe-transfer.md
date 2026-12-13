@@ -3,7 +3,8 @@ title: Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe T
 diataxis: Explanation
 domain: ai-machine-learning
 topic: interpretability
-source: arXiv
+source: 'arXiv: Train Once, Transfer Where? Better Alignment Does Not Mean Better
+  Probe Transfer (arXiv:2611.41870)'
 source_url: https://arxiv.org/abs/2611.41870
 date: 2026-11-30
 keywords:

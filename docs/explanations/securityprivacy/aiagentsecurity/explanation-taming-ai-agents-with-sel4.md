@@ -3,7 +3,7 @@ title: Taming AI Agents with seL4
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security
-source: arXiv
+source: 'arXiv: Taming AI Agents with seL4 (arXiv:2611.38113)'
 source_url: https://arxiv.org/abs/2611.38113
 date: 2026-12-02
 keywords:

@@ -1,12 +1,12 @@
 ---
-title: 'When Agent Skills Go Stale: Runtime Behavior and Selective Maintenance in
-  Evolving Environments'
+title: 'When Agent Skills Go Stale: Runtime Behavior and Selective Maintenance in'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture
-source: arXiv
+source: 'arXiv: When Agent Skills Go Stale: Runtime Behavior and Selective Maintenance
+  in (arXiv:2611.22525)'
 source_url: https://arxiv.org/abs/2611.22525
-date: '2026-11-18'
+date: 2026-11-18
 keywords:
 - knowledge-base
 - agent-architecture

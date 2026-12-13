@@ -3,7 +3,8 @@ title: 'When Failures Are Treated as Successes: A Contract-Guided Study of Agent
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture
-source: arXiv
+source: 'arXiv: When Failures Are Treated as Successes: A Contract-Guided Study of
+  Agent Integrations (arXiv:2612.10809)'
 source_url: https://arxiv.org/abs/2612.10809
 date: 2026-12-08
 keywords:

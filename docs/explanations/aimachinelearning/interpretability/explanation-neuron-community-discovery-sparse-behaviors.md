@@ -1,12 +1,12 @@
 ---
 title: Large-scale Neuron Community Discovery Reveals Neuron-Sparse Behaviors in Language
-  Models
 diataxis: Explanation
 domain: ai-machine-learning
 topic: interpretability
-source: arXiv
+source: 'arXiv: Large-scale Neuron Community Discovery Reveals Neuron-Sparse Behaviors
+  in Language (arXiv:2611.23112)'
 source_url: https://arxiv.org/abs/2611.23112
-date: '2026-11-26'
+date: 2026-11-26
 keywords:
 - knowledge-base
 - interpretability

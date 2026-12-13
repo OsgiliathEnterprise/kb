@@ -1,6 +1,5 @@
 ---
 title: Spring AI Agent — Type-Safe Agentic Foundations for Java and Kotlin (Agent<I,O>,
-  Graphs, stream-source)
 diataxis: Explanation
 domain: programming
 topic: java

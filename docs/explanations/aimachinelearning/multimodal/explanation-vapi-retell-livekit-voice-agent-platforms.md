@@ -1,12 +1,11 @@
 ---
-title: 'Vapi vs Retell AI vs LiveKit Agents: Managed Orchestration vs Code-First Voice
-  Agent Platforms'
+title: 'Vapi vs Retell AI vs LiveKit Agents: Managed Orchestration vs Code-First Voice'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: multimodal
 source: DZone AI/ML
 source_url: https://dzone.com/articles/voice-ai-platform-comparison
-date: '2026-11-18'
+date: 2026-11-18
 keywords:
 - knowledge-base
 - multimodal

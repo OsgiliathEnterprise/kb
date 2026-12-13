@@ -1,10 +1,10 @@
 ---
-title: 'E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within
-  Semantic Boundaries'
+title: 'E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture
-source: arXiv
+source: 'arXiv: E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning
+  within (arXiv:2612.05645)'
 source_url: https://arxiv.org/abs/2612.05645
 date: 2026-12-06
 keywords:

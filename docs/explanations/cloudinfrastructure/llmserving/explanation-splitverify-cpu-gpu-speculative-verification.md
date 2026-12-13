@@ -3,7 +3,8 @@ title: 'SplitVerify: CPU-GPU Speculative Verification for Exact Long-Context Dec
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: SplitVerify: CPU-GPU Speculative Verification for Exact Long-Context
+  Decoding (arXiv:2611.39543)'
 source_url: https://arxiv.org/abs/2611.39543
 date: 2026-12-01
 keywords:

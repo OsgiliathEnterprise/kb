@@ -1,10 +1,10 @@
 ---
 title: Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's
-  Own
 diataxis: Explanation
 domain: ai-machine-learning
 topic: training-optimization
-source: arXiv
+source: 'arXiv: Imitation Imports a Teacher''s Mistakes; Selection Entrenches the
+  Student''s (arXiv:2612.11691)'
 source_url: https://arxiv.org/abs/2612.11691
 date: 2026-12-07
 keywords:

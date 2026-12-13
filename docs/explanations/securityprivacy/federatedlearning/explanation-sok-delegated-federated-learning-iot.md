@@ -3,7 +3,8 @@ title: 'SoK: When FL Clients Cannot Train -- Delegated Federated Learning for Io
 diataxis: Explanation
 domain: security-privacy
 topic: federated-learning
-source: arXiv
+source: 'arXiv: SoK: When FL Clients Cannot Train -- Delegated Federated Learning
+  for IoT (arXiv:2611.34876)'
 source_url: https://arxiv.org/abs/2611.34876
 date: 2026-11-28
 keywords:

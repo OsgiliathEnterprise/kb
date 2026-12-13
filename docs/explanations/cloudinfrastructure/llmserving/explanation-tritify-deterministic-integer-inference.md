@@ -3,7 +3,8 @@ title: 'Tritify: Deterministic Integer Inference and Verifiable Distributed Serv
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: Tritify: Deterministic Integer Inference and Verifiable Distributed
+  Serving (arXiv:2611.13730)'
 source_url: https://arxiv.org/abs/2611.13730
 date: 2026-11-14
 keywords:

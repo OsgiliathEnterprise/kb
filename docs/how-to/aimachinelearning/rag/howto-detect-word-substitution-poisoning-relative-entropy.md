@@ -1,10 +1,10 @@
 ---
 title: Detecting Word-Substitution Poisoning of a RAG Knowledge Base with Relative
-  Entropy and Runtime Verification
 diataxis: How-to Guide
 domain: ai-machine-learning
 topic: rag
-source: arXiv
+source: 'arXiv: Detecting Word-Substitution Poisoning of a RAG Knowledge Base with
+  Relative (arXiv:2611.27410)'
 source_url: https://arxiv.org/abs/2611.27410
 date: 2026-11-24
 keywords:

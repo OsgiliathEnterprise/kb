@@ -3,7 +3,7 @@ title: Self-Activating LLM Backdoors
 diataxis: Explanation
 domain: security-privacy
 topic: model-provenance
-source: arXiv
+source: 'arXiv: Self-Activating LLM Backdoors (arXiv:2612.10049)'
 source_url: https://arxiv.org/abs/2612.10049
 date: 2026-12-08
 keywords:

@@ -1,6 +1,5 @@
 ---
 title: Value Classes, Numeric Conversions, and the Withdrawal of Primitive Patterns
-  (JDK 28)
 diataxis: Explanation
 domain: programming
 topic: java

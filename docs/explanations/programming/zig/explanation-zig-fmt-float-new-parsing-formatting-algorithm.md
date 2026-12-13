@@ -1,6 +1,5 @@
 ---
-title: 'Zig''s New Float Parsing/Formatting Engine (std.fmt.float, PR #37793): ~2x
-  Faster Format, ~9000x Faster f128 Parse'
+title: 'Zig''''s New Float Parsing/Formatting Engine (std.fmt.float, PR #37793): ~2x'
 diataxis: Explanation
 domain: programming
 topic: zig

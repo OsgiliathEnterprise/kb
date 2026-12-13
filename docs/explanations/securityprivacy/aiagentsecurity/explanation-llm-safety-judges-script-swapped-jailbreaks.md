@@ -1,10 +1,10 @@
 ---
-title: 'Same Request, Another Script, Opposite Verdicts: LLM Safety Judges on Script-Swapped
-  Jailbreaks'
+title: 'Same Request, Another Script, Opposite Verdicts: LLM Safety Judges on Script-Swapped'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security
-source: arXiv
+source: 'arXiv: Same Request, Another Script, Opposite Verdicts: LLM Safety Judges
+  on Script-Swapped (arXiv:2612.05682)'
 source_url: https://arxiv.org/abs/2612.05682
 date: 2026-12-03
 keywords:

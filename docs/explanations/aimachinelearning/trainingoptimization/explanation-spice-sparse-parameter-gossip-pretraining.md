@@ -3,7 +3,7 @@ title: 'SPICE: Sparse Parameter Gossip for LLM Pretraining'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: training-optimization
-source: arXiv
+source: 'arXiv: SPICE: Sparse Parameter Gossip for LLM Pretraining (arXiv:2611.23053)'
 source_url: https://arxiv.org/abs/2611.23053
 date: 2026-11-18
 keywords:

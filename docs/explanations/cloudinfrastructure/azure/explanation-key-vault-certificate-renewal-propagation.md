@@ -1,6 +1,5 @@
 ---
-title: 'Azure Key Vault Certificate Auto-Renewal: How Long Until Consumers Serve the
-  New Version'
+title: 'Azure Key Vault Certificate Auto-Renewal: How Long Until Consumers Serve the'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: azure

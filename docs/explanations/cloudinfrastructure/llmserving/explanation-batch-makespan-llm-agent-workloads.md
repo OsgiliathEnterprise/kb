@@ -1,10 +1,10 @@
 ---
 title: Reducing Batch Makespan for LLM Agent Workloads through Inference-Environment
-  Coordination
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: Reducing Batch Makespan for LLM Agent Workloads through Inference-Environment
+  (arXiv:2611.16661)'
 source_url: https://arxiv.org/abs/2611.16661
 date: 2026-11-15
 keywords:

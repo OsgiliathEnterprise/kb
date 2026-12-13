@@ -1,12 +1,11 @@
 ---
-title: 'Jeveration: One-Forward-Pass Image Generation from a Frozen VLM via Joint
-  Decisions'
+title: 'Jeveration: One-Forward-Pass Image Generation from a Frozen VLM via Joint'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: multimodal
 source: HackerNews
 source_url: https://carol-lyh.github.io/Jeveration/
-date: '2026-12-08'
+date: 2026-12-08
 keywords:
 - knowledge-base
 - multimodal

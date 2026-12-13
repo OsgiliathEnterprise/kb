@@ -1,6 +1,5 @@
 ---
 title: Why span() = default and span() {} Compile to Different Code — Triviality,
-  Value-Initialization, and a GCC 15/16 Regression
 diataxis: Explanation
 domain: programming
 topic: cpp

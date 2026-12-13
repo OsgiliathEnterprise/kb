@@ -1,6 +1,5 @@
 ---
-title: 'Benchmarking 10GbE NAS-to-NAS Copies: iperf, NFS, dd, cp and rsync Numbers
-  on Synology Atoms'
+title: 'Benchmarking 10GbE NAS-to-NAS Copies: iperf, NFS, dd, cp and rsync Numbers'
 diataxis: Example
 domain: programming
 topic: linux

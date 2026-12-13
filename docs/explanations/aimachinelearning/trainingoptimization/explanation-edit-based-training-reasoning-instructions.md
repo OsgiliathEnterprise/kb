@@ -3,7 +3,8 @@ title: Training LLMs to Follow Reasoning Instructions with Minimal Edits
 diataxis: Explanation
 domain: ai-machine-learning
 topic: training-optimization
-source: arXiv
+source: 'arXiv: Training LLMs to Follow Reasoning Instructions with Minimal Edits
+  (arXiv:2611.26342)'
 source_url: https://arxiv.org/abs/2611.26342
 date: 2026-11-19
 keywords:

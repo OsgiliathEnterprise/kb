@@ -3,9 +3,9 @@ title: Coding Agents Can Hide and Restore Facts in Model Weights
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security
-source: arXiv
+source: 'arXiv: Coding Agents Can Hide and Restore Facts in Model Weights (arXiv:2612.15395)'
 source_url: https://arxiv.org/abs/2612.15395
-date: '2026-12-10'
+date: 2026-12-10
 keywords:
 - knowledge-base
 - ai-agent-security

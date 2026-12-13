@@ -3,7 +3,8 @@ title: 'Rasoi: Visual Diffs for Evaluating Structural Changes Made by Coding Age
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents
-source: arXiv
+source: 'arXiv: Rasoi: Visual Diffs for Evaluating Structural Changes Made by Coding
+  Agents (arXiv:2611.16293)'
 source_url: https://arxiv.org/abs/2611.16293
 date: 2026-11-15
 keywords:

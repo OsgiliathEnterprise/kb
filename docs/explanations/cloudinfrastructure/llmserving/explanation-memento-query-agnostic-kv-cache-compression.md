@@ -1,10 +1,10 @@
 ---
-title: 'A Memory You Can''t Recall Is No Memory at All: MEMENTO for Query-Agnostic
-  KV Cache Compression in Multi-Turn Inference'
+title: 'A Memory You Can''''t Recall Is No Memory at All: MEMENTO for Query-Agnostic'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: A Memory You Can''''t Recall Is No Memory at All: MEMENTO for Query-Agnostic
+  (arXiv:2612.10360)'
 source_url: https://arxiv.org/abs/2612.10360
 date: 2026-12-08
 keywords:

@@ -1,12 +1,11 @@
 ---
-title: 'Clopper-Pearson in Pure Python: Three Silent Failure Modes and the Numbers
-  That Catch Them'
+title: 'Clopper-Pearson in Pure Python: Three Silent Failure Modes and the Numbers'
 diataxis: Example
 domain: data-science
 topic: ab-testing
 source: DEV.to Tech News
 source_url: https://dev.to/howcani_howcani_77e786a89/i-got-clopper-pearson-wrong-three-times-in-one-afternoon-here-are-the-numbers-that-catch-it-1jnj
-date: '2026-11-28'
+date: 2026-11-28
 keywords:
 - knowledge-base
 - ab-testing

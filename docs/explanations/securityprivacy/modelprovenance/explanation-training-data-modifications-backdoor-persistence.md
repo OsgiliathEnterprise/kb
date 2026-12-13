@@ -3,9 +3,10 @@ title: Simple Training Data Modifications Improve AI Backdoor Persistence
 diataxis: Explanation
 domain: security-privacy
 topic: model-provenance
-source: arXiv
+source: 'arXiv: Simple Training Data Modifications Improve AI Backdoor Persistence
+  (arXiv:2612.07614)'
 source_url: https://arxiv.org/abs/2612.07614
-date: '2026-12-08'
+date: 2026-12-08
 keywords:
 - knowledge-base
 - model-provenance

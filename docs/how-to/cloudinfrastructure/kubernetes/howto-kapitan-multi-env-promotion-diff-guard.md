@@ -1,6 +1,5 @@
 ---
-title: 'Kapitan Multi-Environment Promotion: Class Layers, Compile Diffs, and a Stage-vs-Prod
-  Drift Guard'
+title: 'Kapitan Multi-Environment Promotion: Class Layers, Compile Diffs, and a Stage-vs-Prod'
 diataxis: How-to Guide
 domain: cloud-infrastructure
 topic: kubernetes

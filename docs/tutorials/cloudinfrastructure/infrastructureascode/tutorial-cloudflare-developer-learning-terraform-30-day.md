@@ -1,6 +1,6 @@
 ---
-title: 'Cloudflare Developer Learning Terraform: What Carries Over, What''s New, and
-  a 30-Day Plan'
+title: 'Cloudflare Developer Learning Terraform: What Carries Over, What''''s New,
+  and'
 diataxis: Tutorial
 domain: cloud-infrastructure
 topic: infrastructure-as-code

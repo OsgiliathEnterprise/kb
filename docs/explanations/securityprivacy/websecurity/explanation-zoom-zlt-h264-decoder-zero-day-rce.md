@@ -1,6 +1,5 @@
 ---
-title: 'Zoom Zero-Day RCE in the Custom zlt H.264 Decoder: SPS/SEI Buffer Overflow
-  Anatomy'
+title: 'Zoom Zero-Day RCE in the Custom zlt H.264 Decoder: SPS/SEI Buffer Overflow'
 diataxis: Explanation
 domain: security-privacy
 topic: web-security

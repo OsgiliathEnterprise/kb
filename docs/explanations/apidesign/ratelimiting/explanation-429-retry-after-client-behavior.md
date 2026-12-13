@@ -1,6 +1,5 @@
 ---
-title: 'Two Kinds of 429: RFC Semantics, RateLimit Header Drafts, and How HTTP Clients
-  Actually Honor Retry-After'
+title: 'Two Kinds of 429: RFC Semantics, RateLimit Header Drafts, and How HTTP Clients'
 diataxis: Explanation
 domain: api-design
 topic: rate-limiting

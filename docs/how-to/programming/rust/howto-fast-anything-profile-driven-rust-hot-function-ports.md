@@ -1,6 +1,6 @@
 ---
-title: 'fast-anything: Profile-Driven Rust Ports of the 5% That''s Slow (Instead of
-  Full Rewrites)'
+title: 'fast-anything: Profile-Driven Rust Ports of the 5% That''''s Slow (Instead
+  of'
 diataxis: How-to Guide
 domain: programming
 topic: rust

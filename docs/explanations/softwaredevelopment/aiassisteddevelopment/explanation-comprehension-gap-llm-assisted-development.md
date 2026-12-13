@@ -3,7 +3,8 @@ title: 'The Comprehension Gap in LLM-Assisted Software Development: An Experimen
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development
-source: arXiv
+source: 'arXiv: The Comprehension Gap in LLM-Assisted Software Development: An Experiment
+  (arXiv:2611.24216)'
 source_url: https://arxiv.org/abs/2611.24216
 date: 2026-11-19
 keywords:

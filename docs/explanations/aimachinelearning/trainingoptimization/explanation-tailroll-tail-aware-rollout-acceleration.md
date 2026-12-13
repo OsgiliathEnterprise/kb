@@ -3,7 +3,8 @@ title: 'TAILROLL: Tail-Aware Rollout Acceleration for RL-Based LLM Post-Training
 diataxis: Explanation
 domain: ai-machine-learning
 topic: training-optimization
-source: arXiv
+source: 'arXiv: TAILROLL: Tail-Aware Rollout Acceleration for RL-Based LLM Post-Training
+  (arXiv:2611.22206)'
 source_url: https://arxiv.org/abs/2611.22206
 date: 2026-11-18
 keywords:

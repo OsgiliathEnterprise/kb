@@ -1,10 +1,10 @@
 ---
-title: 'Cancellation Is Not Reclamation: Cleanup Ownership and Resource Accounting
-  in Software-Agent Evaluation'
+title: 'Cancellation Is Not Reclamation: Cleanup Ownership and Resource Accounting'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents
-source: arXiv
+source: 'arXiv: Cancellation Is Not Reclamation: Cleanup Ownership and Resource Accounting
+  (arXiv:2612.04803)'
 source_url: https://arxiv.org/abs/2612.04803
 date: 2026-12-04
 keywords:

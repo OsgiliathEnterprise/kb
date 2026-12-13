@@ -1,6 +1,5 @@
 ---
-title: 'Auditing Coding-Agent Credential Reach: Claude Code and Codex Sandbox Reality
-  Check'
+title: 'Auditing Coding-Agent Credential Reach: Claude Code and Codex Sandbox Reality'
 diataxis: How-to Guide
 domain: security-privacy
 topic: ai-agent-security

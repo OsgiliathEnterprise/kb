@@ -1,6 +1,5 @@
 ---
-title: 'PostgreSQL 19 Release Highlights: REPACK, Plan Advice, and the Compatibility
-  Traps'
+title: 'PostgreSQL 19 Release Highlights: REPACK, Plan Advice, and the Compatibility'
 diataxis: Explanation
 domain: programming
 topic: databases

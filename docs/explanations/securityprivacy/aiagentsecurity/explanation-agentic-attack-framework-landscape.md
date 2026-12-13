@@ -5,7 +5,7 @@ domain: security-privacy
 topic: ai-agent-security
 source: DEV.to Tech News
 source_url: https://dev.to/gitguardian/beyond-artex-45-agentic-attack-frameworks-what-they-hunt-for-and-how-to-find-them-4g6h
-date: '2026-11-17'
+date: 2026-11-17
 keywords:
 - knowledge-base
 - ai-agent-security

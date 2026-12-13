@@ -1,6 +1,5 @@
 ---
-title: 'Spring Batch 6.1: @JobParameter, PageableItemReader, JSON Lines Marshalling,
-  and the Breaking Changes'
+title: 'Spring Batch 6.1: @JobParameter, PageableItemReader, JSON Lines Marshalling,'
 diataxis: Explanation
 domain: programming
 topic: java

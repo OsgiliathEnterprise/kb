@@ -1,6 +1,5 @@
 ---
-title: 'An OS With No Threads: How the Actor Model Buys Lock-Free Concurrency and
-  Hot-Swappable Modules'
+title: 'An OS With No Threads: How the Actor Model Buys Lock-Free Concurrency and'
 diataxis: Explanation
 domain: system-design
 topic: Actor-Model-Concurrency

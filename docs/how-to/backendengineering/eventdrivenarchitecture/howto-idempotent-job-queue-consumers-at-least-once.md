@@ -1,6 +1,5 @@
 ---
-title: 'How to Make At-Least-Once Job Queue Consumers Idempotent: Business Keys, Outbox,
-  Ack-After-Commit'
+title: 'How to Make At-Least-Once Job Queue Consumers Idempotent: Business Keys, Outbox,'
 diataxis: How-to Guide
 domain: backend-engineering
 topic: event-driven-architecture

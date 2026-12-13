@@ -1,12 +1,12 @@
 ---
 title: Locality-Aware Scheduling for Stream Processing Applications in Serverless
-  Environments
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: distributed-systems
-source: arXiv
+source: 'arXiv: Locality-Aware Scheduling for Stream Processing Applications in Serverless
+  (arXiv:2611.23879)'
 source_url: https://arxiv.org/abs/2611.23879
-date: '2026-11-22'
+date: 2026-11-22
 keywords:
 - knowledge-base
 - distributed-systems

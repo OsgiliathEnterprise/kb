@@ -1,10 +1,10 @@
 ---
 title: How Much Should an Agent Remember? Deployment Lessons from Self-Distilled Memory
-  for LLM Agents
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture
-source: arXiv
+source: 'arXiv: How Much Should an Agent Remember? Deployment Lessons from Self-Distilled
+  Memory (arXiv:2611.26361)'
 source_url: https://arxiv.org/abs/2611.26361
 date: 2026-11-20
 keywords:

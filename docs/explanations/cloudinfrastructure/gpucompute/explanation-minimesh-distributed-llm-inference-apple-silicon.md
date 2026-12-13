@@ -1,12 +1,12 @@
 ---
-title: 'MiniMesh: Breaking Interconnect, DVFS, and Routing Walls for Distributed LLM
-  Inference on Commodity Apple Silicon Clusters'
+title: 'MiniMesh: Breaking Interconnect, DVFS, and Routing Walls for Distributed LLM'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: gpu-compute
-source: arXiv
+source: 'arXiv: MiniMesh: Breaking Interconnect, DVFS, and Routing Walls for Distributed
+  LLM (arXiv:2612.03838)'
 source_url: https://arxiv.org/abs/2612.03838
-date: '2026-12-03'
+date: 2026-12-03
 keywords:
 - knowledge-base
 - gpu-compute

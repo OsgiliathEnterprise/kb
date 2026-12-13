@@ -5,7 +5,7 @@ domain: developer-tools-practices
 topic: cicd-patterns
 source: DEV.to Tech News
 source_url: https://dev.to/garyparker/playwright-update-snapshots-overwrote-a-good-baseline-and-passed-226-of-226-runs-2h3m
-date: '2026-11-17'
+date: 2026-11-17
 keywords:
 - knowledge-base
 - cicd-patterns

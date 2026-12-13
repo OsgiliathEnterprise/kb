@@ -1,6 +1,5 @@
 ---
 title: The November 2026 Microsoft 365 Email Outage — A Latent Lock-Contention Defect,
-  Under-Tested Hardware, and a Cascading Gateway Failure
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: incident-response

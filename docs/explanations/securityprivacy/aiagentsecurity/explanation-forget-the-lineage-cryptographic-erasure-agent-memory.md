@@ -1,12 +1,12 @@
 ---
-title: 'Forget the Lineage: Forward-Secure, Lineage-Complete Cryptographic Erasure
-  for LLM-Agent Memory'
+title: 'Forget the Lineage: Forward-Secure, Lineage-Complete Cryptographic Erasure'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security
-source: arXiv
+source: 'arXiv: Forget the Lineage: Forward-Secure, Lineage-Complete Cryptographic
+  Erasure (arXiv:2611.18133)'
 source_url: https://arxiv.org/abs/2611.18133
-date: '2026-11-16'
+date: 2026-11-16
 keywords:
 - knowledge-base
 - ai-agent-security

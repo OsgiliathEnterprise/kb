@@ -3,7 +3,8 @@ title: Multi-Signal Internal-State Online Quality Monitoring for LLM Serving
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: Multi-Signal Internal-State Online Quality Monitoring for LLM Serving
+  (arXiv:2612.03021)'
 source_url: https://arxiv.org/abs/2612.03021
 date: 2026-12-03
 keywords:

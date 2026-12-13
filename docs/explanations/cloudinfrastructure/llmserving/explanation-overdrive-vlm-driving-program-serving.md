@@ -1,10 +1,10 @@
 ---
-title: 'OverDrive: Fast and Fresh Serving of Vision-Language Driving Programs on Camera
-  Streams'
+title: 'OverDrive: Fast and Fresh Serving of Vision-Language Driving Programs on Camera'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: OverDrive: Fast and Fresh Serving of Vision-Language Driving Programs
+  on Camera (arXiv:2612.13518)'
 source_url: https://arxiv.org/abs/2612.13518
 date: 2026-12-10
 keywords:

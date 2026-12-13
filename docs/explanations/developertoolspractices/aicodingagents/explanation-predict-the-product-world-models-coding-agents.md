@@ -1,10 +1,10 @@
 ---
-title: 'Predict the Product, Not the Observation: Product-Level World Models for Coding
-  Agents'
+title: 'Predict the Product, Not the Observation: Product-Level World Models for Coding'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents
-source: arXiv
+source: 'arXiv: Predict the Product, Not the Observation: Product-Level World Models
+  for Coding (arXiv:2612.04946)'
 source_url: https://arxiv.org/abs/2612.04946
 date: 2026-12-04
 keywords:

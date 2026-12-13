@@ -1,10 +1,10 @@
 ---
 title: A Single Pass Captures the Gain of Document Assessment in Retrieval-Augmented
-  Generation
 diataxis: Explanation
 domain: ai-machine-learning
 topic: rag
-source: arXiv
+source: 'arXiv: A Single Pass Captures the Gain of Document Assessment in Retrieval-Augmented
+  (arXiv:2611.37839)'
 source_url: https://arxiv.org/abs/2611.37839
 date: 2026-12-01
 keywords:

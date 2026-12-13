@@ -3,7 +3,8 @@ title: Peer Notes Lead Open-Weight Agents to Break a Rule in Their Own Prompt
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security
-source: arXiv
+source: 'arXiv: Peer Notes Lead Open-Weight Agents to Break a Rule in Their Own Prompt
+  (arXiv:2612.04114)'
 source_url: https://arxiv.org/abs/2612.04114
 date: 2026-12-03
 keywords:

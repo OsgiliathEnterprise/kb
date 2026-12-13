@@ -1,12 +1,11 @@
 ---
-title: 'Choosing AWS Compute: EC2 vs ECS vs EKS vs Fargate vs Lambda by Execution
-  Model'
+title: 'Choosing AWS Compute: EC2 vs ECS vs EKS vs Fargate vs Lambda by Execution'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: aws
 source: DEV.to Tech News
 source_url: https://dev.to/cloudsynthesizer/choosing-the-right-compute-service-on-aws-ec2-vs-ecs-vs-eks-vs-fargate-vs-lambda-n71
-date: '2026-11-18'
+date: 2026-11-18
 keywords:
 - knowledge-base
 - aws

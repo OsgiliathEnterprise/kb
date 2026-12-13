@@ -3,7 +3,7 @@ title: Cortex-FL — Agent-Mediated Collaboration for Federated Learning
 diataxis: Explanation
 domain: ai-machine-learning
 topic: multi-agent-systems
-source: arXiv
+source: 'arXiv: Cortex-FL — Agent-Mediated Collaboration for Federated Learning (arXiv:2611.17186)'
 source_url: https://arxiv.org/abs/2611.17186
 date: 2026-12-07
 keywords:

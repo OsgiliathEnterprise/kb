@@ -3,7 +3,8 @@ title: MobileProbe — Red-Teaming Mobile GUI Agents Against Environmental Injec
 diataxis: How-to Guide
 domain: security-privacy
 topic: ai-agent-security
-source: arXiv
+source: 'arXiv: MobileProbe — Red-Teaming Mobile GUI Agents Against Environmental
+  Injection (arXiv:2611.16693)'
 source_url: https://arxiv.org/abs/2611.16693
 date: 2026-11-15
 keywords:

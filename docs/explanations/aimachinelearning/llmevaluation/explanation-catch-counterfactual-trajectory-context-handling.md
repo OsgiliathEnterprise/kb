@@ -1,12 +1,12 @@
 ---
-title: 'CATCH: Counterfactual Assessment of Trajectory Context Handling for Long-Horizon
-  Agents'
+title: 'CATCH: Counterfactual Assessment of Trajectory Context Handling for Long-Horizon'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: llm-evaluation
-source: arXiv
+source: 'arXiv: CATCH: Counterfactual Assessment of Trajectory Context Handling for
+  Long-Horizon (arXiv:2612.15367)'
 source_url: https://arxiv.org/abs/2612.15367
-date: '2026-12-10'
+date: 2026-12-10
 keywords:
 - knowledge-base
 - llm-evaluation

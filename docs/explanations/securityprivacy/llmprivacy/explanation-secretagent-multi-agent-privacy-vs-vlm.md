@@ -1,10 +1,10 @@
 ---
-title: 'SecretAgent: A Multi-Agent Framework for Privacy Protection against Vision
-  Language Models'
+title: 'SecretAgent: A Multi-Agent Framework for Privacy Protection against Vision'
 diataxis: Explanation
 domain: security-privacy
 topic: llm-privacy
-source: arXiv
+source: 'arXiv: SecretAgent: A Multi-Agent Framework for Privacy Protection against
+  Vision (arXiv:2611.26936)'
 source_url: https://arxiv.org/abs/2611.26936
 date: 2026-11-24
 keywords:

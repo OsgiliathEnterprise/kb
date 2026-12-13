@@ -1,6 +1,5 @@
 ---
-title: 'Anthropic''s Siren: 1,700 Sandbox-Escape Traps, and Why Writing the Isolation
-  Rules in the System Prompt Works'
+title: 'Anthropic''''s Siren: 1,700 Sandbox-Escape Traps, and Why Writing the Isolation'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security

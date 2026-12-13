@@ -1,12 +1,11 @@
 ---
-title: 'GB300 Speed on B200 Hardware: Maxwell''s Single-Engine, End-to-End-Latency-Optimized
-  DeepSeek-V4.1-Flash Serving on AgentX'
+title: 'GB300 Speed on B200 Hardware: Maxwell''''s Single-Engine, End-to-End-Latency-Optimized'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
 source: HackerNews
 source_url: https://www.doubleai.com/research/gb300-speed-on-b200-hardware
-date: '2026-12-07'
+date: 2026-12-07
 keywords:
 - knowledge-base
 - llm-serving

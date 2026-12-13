@@ -1,12 +1,12 @@
 ---
 title: Recalibrating a Typed-Decision Model in an Afternoon — A Five-Step Confidence-Calibration
-  Recipe
 diataxis: Tutorial
 domain: AI-LLM
 topic: LLM-Evaluation
-source: arXiv
+source: 'arXiv: Recalibrating a Typed-Decision Model in an Afternoon — A Five-Step
+  Confidence-Calibration (arXiv:2611.16499)'
 source_url: https://arxiv.org/abs/2611.16499
-date: '2026-11-13'
+date: 2026-11-13
 keywords:
 - knowledge-base
 - LLM-Evaluation

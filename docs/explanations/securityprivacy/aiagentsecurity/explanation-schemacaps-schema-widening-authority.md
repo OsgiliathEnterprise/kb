@@ -1,9 +1,10 @@
 ---
-title: 'SchemaCaps: When a Compatible Tool Update Silently Widens an AI Agent''s Authority'
+title: 'SchemaCaps: When a Compatible Tool Update Silently Widens an AI Agent''''s
+  Authority'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security
-source: 'arXiv: SchemaCaps: When a Compatible Tool Update Silently Widens an AI Agent''s
+source: 'arXiv: SchemaCaps: When a Compatible Tool Update Silently Widens an AI Agent''''s
   Authority (arXiv:2611.30750)'
 source_url: https://arxiv.org/abs/2611.30750
 date: 2026-11-24

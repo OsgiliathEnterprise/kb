@@ -1,6 +1,5 @@
 ---
-title: 'JIT-Compiled Bitmap Text Rendering on Microcontrollers: Raph Levien''s RP2350
-  Technique'
+title: 'JIT-Compiled Bitmap Text Rendering on Microcontrollers: Raph Levien''''s RP2350'
 diataxis: Explanation
 domain: programming
 topic: rust

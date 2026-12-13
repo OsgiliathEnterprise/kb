@@ -1,6 +1,5 @@
 ---
 title: How to Hand a Tracker Issue to a Headless Coding Agent on Your Own Machine
-  (Origin)
 diataxis: How-to Guide
 domain: developer-tools-practices
 topic: ai-coding-agents

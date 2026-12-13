@@ -1,6 +1,5 @@
 ---
 title: Post-Quantum Right Answers for December 2026 — X25519MLKEM768, ML-DSA, and
-  the Switch-Readiness Inventory
 diataxis: Explanation
 domain: security-privacy
 topic: quantum-cryptography

@@ -1,10 +1,10 @@
 ---
-title: 'Twinkle: A Composable Training-as-a-Service Infrastructure for Multi-Tenant
-  Post-Training'
+title: 'Twinkle: A Composable Training-as-a-Service Infrastructure for Multi-Tenant'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: ml-ops
-source: arXiv
+source: 'arXiv: Twinkle: A Composable Training-as-a-Service Infrastructure for Multi-Tenant
+  (arXiv:2612.07153)'
 source_url: https://arxiv.org/abs/2612.07153
 date: 2026-12-07
 keywords:

@@ -1,10 +1,10 @@
 ---
-title: 'Where the Tokens Go: Decision Models and Harness Optimizations in a Production
-  Coding Agent'
+title: 'Where the Tokens Go: Decision Models and Harness Optimizations in a Production'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents
-source: arXiv
+source: 'arXiv: Where the Tokens Go: Decision Models and Harness Optimizations in
+  a Production (arXiv:2612.11850)'
 source_url: https://arxiv.org/abs/2612.11850
 date: 2026-12-09
 keywords:

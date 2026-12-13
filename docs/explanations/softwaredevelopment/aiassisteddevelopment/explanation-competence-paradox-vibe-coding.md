@@ -1,9 +1,10 @@
 ---
-title: 'Why Johnny Can''t Vibe: The Competence Paradox of AI-Assisted Software Development'
+title: 'Why Johnny Can''''t Vibe: The Competence Paradox of AI-Assisted Software Development'
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development
-source: arXiv
+source: 'arXiv: Why Johnny Can''''t Vibe: The Competence Paradox of AI-Assisted Software
+  Development (arXiv:2611.36449)'
 source_url: https://arxiv.org/abs/2611.36449
 date: 2026-11-30
 keywords:

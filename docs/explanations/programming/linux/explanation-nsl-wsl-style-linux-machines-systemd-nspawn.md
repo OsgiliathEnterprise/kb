@@ -6,7 +6,7 @@ domain: programming
 topic: linux
 source: HackerNews
 source_url: https://frostyard.github.io/nsl/
-date: 2026-12-02
+date: 2026-09-30
 keywords:
 - knowledge-base
 - linux

@@ -1,12 +1,11 @@
 ---
-title: 'DuckDB 2.0: Quack Client-Server Protocol, Agent Mode, and Storage Format Migration
-  Rules'
+title: 'DuckDB 2.0: Quack Client-Server Protocol, Agent Mode, and Storage Format Migration'
 diataxis: Explanation
 domain: programming
 topic: databases
 source: TheNewStack
 source_url: https://thenewstack.io/duckdb-storage-compatibility-agents/
-date: '2026-11-18'
+date: 2026-11-18
 keywords:
 - knowledge-base
 - databases

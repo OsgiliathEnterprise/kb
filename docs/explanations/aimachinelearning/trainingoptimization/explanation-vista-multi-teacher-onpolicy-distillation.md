@@ -1,12 +1,12 @@
 ---
-title: 'VISTA: Efficient Multi-Teacher On-Policy Distillation for Large Language Models
-  via Routing-Preserving Importance Sampling'
+title: 'VISTA: Efficient Multi-Teacher On-Policy Distillation for Large Language Models'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: training-optimization
-source: arXiv
+source: 'arXiv: VISTA: Efficient Multi-Teacher On-Policy Distillation for Large Language
+  Models (arXiv:2612.07534)'
 source_url: https://arxiv.org/abs/2612.07534
-date: '2026-12-08'
+date: 2026-12-08
 keywords:
 - knowledge-base
 - training-optimization

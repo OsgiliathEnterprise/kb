@@ -3,9 +3,9 @@ title: Understanding MoE Decisions Beyond Gradients
 diataxis: Explanation
 domain: ai-machine-learning
 topic: interpretability
-source: arXiv
+source: 'arXiv: Understanding MoE Decisions Beyond Gradients (arXiv:2611.26075)'
 source_url: https://arxiv.org/abs/2611.26075
-date: '2026-11-21'
+date: 2026-11-21
 keywords:
 - knowledge-base
 - interpretability

@@ -1,10 +1,10 @@
 ---
 title: A Runtime System for Mitigating Crossbar Port Contention on SM-Partitioned
-  GPUs
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: gpu-compute
-source: arXiv
+source: 'arXiv: A Runtime System for Mitigating Crossbar Port Contention on SM-Partitioned
+  (arXiv:2611.24458)'
 source_url: https://arxiv.org/abs/2611.24458
 date: 2026-11-19
 keywords:

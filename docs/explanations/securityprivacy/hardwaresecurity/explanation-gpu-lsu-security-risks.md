@@ -3,9 +3,10 @@ title: Dissecting the GPU Load/Store Unit and Exposing Its Security Risks
 diataxis: Explanation
 domain: security-privacy
 topic: hardware-security
-source: arXiv
+source: 'arXiv: Dissecting the GPU Load/Store Unit and Exposing Its Security Risks
+  (arXiv:2611.23022)'
 source_url: https://arxiv.org/abs/2611.23022
-date: '2026-11-19'
+date: 2026-11-19
 keywords:
 - knowledge-base
 - hardware-security

@@ -1,6 +1,5 @@
 ---
-title: 'JavaScript Expression Evaluation: Precedence, Associativity, and Short-Circuiting,
-  Stage by Stage'
+title: 'JavaScript Expression Evaluation: Precedence, Associativity, and Short-Circuiting,'
 diataxis: Explanation
 domain: programming
 topic: frontend-javascript

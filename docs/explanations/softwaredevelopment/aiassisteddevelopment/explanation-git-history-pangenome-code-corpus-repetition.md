@@ -1,10 +1,10 @@
 ---
-title: 'Git History Is a Pangenome: Repetition in Code Training Corpora and What Deduplication
-  Removes, Keeps and Misses'
+title: 'Git History Is a Pangenome: Repetition in Code Training Corpora and What Deduplication'
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development
-source: arXiv
+source: 'arXiv: Git History Is a Pangenome: Repetition in Code Training Corpora and
+  What Deduplication (arXiv:2611.27154)'
 source_url: https://arxiv.org/abs/2611.27154
 date: 2026-11-23
 keywords:

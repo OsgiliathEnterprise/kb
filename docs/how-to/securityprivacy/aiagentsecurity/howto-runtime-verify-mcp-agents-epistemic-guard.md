@@ -1,10 +1,10 @@
 ---
-title: 'Epistemic Guard: Out-of-Process MCP Receipt Proxying, Post-Turn Prose Supervision,
-  and Provenance-Gated Memory for Tool-Using Autonomous Agents'
+title: 'Epistemic Guard: Out-of-Process MCP Receipt Proxying, Post-Turn Prose Supervision,'
 diataxis: How-to Guide
 domain: security-privacy
 topic: ai-agent-security
-source: arXiv
+source: 'arXiv: Epistemic Guard: Out-of-Process MCP Receipt Proxying, Post-Turn Prose
+  Supervision, (arXiv:2611.27095)'
 source_url: https://arxiv.org/abs/2611.27095
 date: 2026-11-24
 keywords:

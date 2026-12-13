@@ -1,6 +1,5 @@
 ---
-title: 'Process Intelligence in 2026: Mining, Orchestration, and the Decision Gate
-  for Agentic AI'
+title: 'Process Intelligence in 2026: Mining, Orchestration, and the Decision Gate'
 diataxis: Explanation
 domain: data-engineering
 topic: process-intelligence

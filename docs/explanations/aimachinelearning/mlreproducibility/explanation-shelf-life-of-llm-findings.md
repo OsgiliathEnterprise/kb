@@ -3,9 +3,9 @@ title: The Shelf Life of LLM Findings
 diataxis: Explanation
 domain: ai-machine-learning
 topic: ml-reproducibility
-source: arXiv
+source: 'arXiv: The Shelf Life of LLM Findings (arXiv:2612.14811)'
 source_url: https://arxiv.org/abs/2612.14811
-date: '2026-12-11'
+date: 2026-12-11
 keywords:
 - knowledge-base
 - ml-reproducibility

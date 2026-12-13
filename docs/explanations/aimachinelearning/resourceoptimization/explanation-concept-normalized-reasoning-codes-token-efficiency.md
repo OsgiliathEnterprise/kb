@@ -1,10 +1,10 @@
 ---
-title: 'Reasoning in Fewer Tokens: Concept-Normalized Multilingual Scratchpads and
-  Reversible Model-Adaptive Reasoning Codes'
+title: 'Reasoning in Fewer Tokens: Concept-Normalized Multilingual Scratchpads and'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: resource-optimization
-source: arXiv
+source: 'arXiv: Reasoning in Fewer Tokens: Concept-Normalized Multilingual Scratchpads
+  and (arXiv:2611.27326)'
 source_url: https://arxiv.org/abs/2611.27326
 date: 2026-11-24
 keywords:

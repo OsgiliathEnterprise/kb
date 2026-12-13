@@ -1,12 +1,12 @@
 ---
-title: 'Locally Correct, Globally Wrong: The Defects Humans Had to Catch in an Agent-Built
-  System'
+title: 'Locally Correct, Globally Wrong: The Defects Humans Had to Catch in an Agent-Built'
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development
-source: arXiv
+source: 'arXiv: Locally Correct, Globally Wrong: The Defects Humans Had to Catch in
+  an Agent-Built (arXiv:2612.04234)'
 source_url: https://arxiv.org/abs/2612.04234
-date: '2026-12-03'
+date: 2026-12-03
 keywords:
 - knowledge-base
 - ai-assisted-development

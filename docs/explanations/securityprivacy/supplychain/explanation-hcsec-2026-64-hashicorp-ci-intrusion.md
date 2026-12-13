@@ -5,7 +5,7 @@ domain: security-privacy
 topic: supply-chain
 source: HackerNews / HashiCorp Discuss
 source_url: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844
-date: '2026-12-09'
+date: 2026-12-09
 keywords:
 - knowledge-base
 - supply-chain

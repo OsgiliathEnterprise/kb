@@ -1,10 +1,10 @@
 ---
 title: Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding
-  Agents
 diataxis: Explanation
 domain: ai-machine-learning
 topic: self-improving-models
-source: arXiv
+source: 'arXiv: Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving
+  Coding (arXiv:2612.07455)'
 source_url: https://arxiv.org/abs/2612.07455
 date: 2026-12-07
 keywords:

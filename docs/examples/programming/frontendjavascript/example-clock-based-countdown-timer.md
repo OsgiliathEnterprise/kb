@@ -1,6 +1,5 @@
 ---
-title: 'Clock-Based Countdown Timers: Background Tab Throttling, Drift, and Web Audio
-  Alerts'
+title: 'Clock-Based Countdown Timers: Background Tab Throttling, Drift, and Web Audio'
 diataxis: Example
 domain: programming
 topic: frontend-javascript

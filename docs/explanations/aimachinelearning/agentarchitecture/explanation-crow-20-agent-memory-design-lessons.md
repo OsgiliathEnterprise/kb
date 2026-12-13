@@ -1,6 +1,5 @@
 ---
-title: 'CROW 2.0 Design Lessons: Classifier-Routed Filing, Durable Journaling, and
-  Update Arcs for Agent Memory'
+title: 'CROW 2.0 Design Lessons: Classifier-Routed Filing, Durable Journaling, and'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture

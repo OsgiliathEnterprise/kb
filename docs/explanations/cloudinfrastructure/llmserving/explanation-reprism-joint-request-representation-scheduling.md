@@ -3,9 +3,10 @@ title: 'RePrism: Joint Request and Representation Scheduling for LLM Agent Servi
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: RePrism: Joint Request and Representation Scheduling for LLM Agent
+  Serving (arXiv:2611.32545)'
 source_url: https://arxiv.org/abs/2611.32545
-date: '2026-11-25'
+date: 2026-11-25
 keywords:
 - knowledge-base
 - llm-serving

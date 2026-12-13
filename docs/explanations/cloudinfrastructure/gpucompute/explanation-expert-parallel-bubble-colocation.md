@@ -3,7 +3,7 @@ title: 'BubbleTea: Harvesting Expert-Parallel Bubbles for Fine-Tuning'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: gpu-compute
-source: arXiv
+source: 'arXiv: BubbleTea: Harvesting Expert-Parallel Bubbles for Fine-Tuning (arXiv:2611.24496)'
 source_url: https://arxiv.org/abs/2611.24496
 date: 2026-11-19
 keywords:

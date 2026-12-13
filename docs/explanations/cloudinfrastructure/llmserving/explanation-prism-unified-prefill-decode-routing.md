@@ -1,12 +1,12 @@
 ---
-title: 'Two Birds, One Pass: Unified Prefill and Decode Routing for PD-Disaggregated
-  LLM Serving'
+title: 'Two Birds, One Pass: Unified Prefill and Decode Routing for PD-Disaggregated'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: Two Birds, One Pass: Unified Prefill and Decode Routing for PD-Disaggregated
+  (arXiv:2612.14893)'
 source_url: https://arxiv.org/abs/2612.14893
-date: '2026-12-10'
+date: 2026-12-10
 keywords:
 - knowledge-base
 - llm-serving

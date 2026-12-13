@@ -1,10 +1,10 @@
 ---
 title: The Group-Standard-Deviation Identity — GRPO, Dr. GRPO and DAPO Are Three Settings
-  of One Dial
 diataxis: Explanation
 domain: ai-machine-learning
 topic: training-optimization
-source: arXiv
+source: 'arXiv: The Group-Standard-Deviation Identity — GRPO, Dr. GRPO and DAPO Are
+  Three Settings (arXiv:2607.00152)'
 source_url: https://arxiv.org/abs/2607.00152
 date: 2026-11-15
 keywords:

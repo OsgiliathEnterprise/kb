@@ -3,9 +3,10 @@ title: 'The AI Sedition Acts: Sabotage-by-Omission in LLM Briefing Pipelines'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security
-source: arXiv
+source: 'arXiv: The AI Sedition Acts: Sabotage-by-Omission in LLM Briefing Pipelines
+  (arXiv:2612.13127)'
 source_url: https://arxiv.org/abs/2612.13127
-date: '2026-12-09'
+date: 2026-12-09
 keywords:
 - knowledge-base
 - ai-agent-security

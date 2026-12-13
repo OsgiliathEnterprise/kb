@@ -3,7 +3,8 @@ title: 'StateCake: Compiling Versioned Recurrent State for Branched LLM Inferenc
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: StateCake: Compiling Versioned Recurrent State for Branched LLM Inference
+  (arXiv:2612.14411)'
 source_url: https://arxiv.org/abs/2612.14411
 date: 2026-12-10
 keywords:

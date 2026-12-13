@@ -3,7 +3,8 @@ title: Correct Precedents Induce Policy Violations in On-Device LLM Agents
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security
-source: arXiv
+source: 'arXiv: Correct Precedents Induce Policy Violations in On-Device LLM Agents
+  (arXiv:2611.27216)'
 source_url: https://arxiv.org/abs/2611.27216
 date: 2026-11-23
 keywords:

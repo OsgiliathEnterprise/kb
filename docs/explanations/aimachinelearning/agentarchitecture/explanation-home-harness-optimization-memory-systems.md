@@ -3,7 +3,8 @@ title: 'HoMe: Toward Practical Harness Optimization of Memory Systems for AI Ass
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture
-source: arXiv
+source: 'arXiv: HoMe: Toward Practical Harness Optimization of Memory Systems for
+  AI Assistants (arXiv:2611.34624)'
 source_url: https://arxiv.org/abs/2611.34624
 date: 2026-11-26
 keywords:

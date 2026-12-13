@@ -1,10 +1,10 @@
 ---
-title: 'LIBRA: Runtime Co-Tuning of Batch Size and Parallelism for Time-Efficient
-  LLM Training'
+title: 'LIBRA: Runtime Co-Tuning of Batch Size and Parallelism for Time-Efficient'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: distributed-systems
-source: arXiv
+source: 'arXiv: LIBRA: Runtime Co-Tuning of Batch Size and Parallelism for Time-Efficient
+  (arXiv:2611.32008)'
 source_url: https://arxiv.org/abs/2611.32008
 date: 2026-11-26
 keywords:

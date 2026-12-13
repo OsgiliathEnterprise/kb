@@ -3,9 +3,10 @@ title: 'From Bytes to Behavior: Request-Level Attribution from Live GPU Hidden S
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security
-source: arXiv
+source: 'arXiv: From Bytes to Behavior: Request-Level Attribution from Live GPU Hidden
+  States (arXiv:2611.18272)'
 source_url: https://arxiv.org/abs/2611.18272
-date: '2026-11-16'
+date: 2026-11-16
 keywords:
 - knowledge-base
 - ai-agent-security

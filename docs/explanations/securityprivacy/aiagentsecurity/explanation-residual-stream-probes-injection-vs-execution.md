@@ -1,10 +1,10 @@
 ---
 title: Separating Injection Presence from Executor Compromise in Residual-Stream Probes
-  of Multi-Agent LLM Pipelines
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security
-source: arXiv
+source: 'arXiv: Separating Injection Presence from Executor Compromise in Residual-Stream
+  Probes (arXiv:2612.04649)'
 source_url: https://arxiv.org/abs/2612.04649
 date: 2026-12-06
 keywords:

@@ -1,10 +1,10 @@
 ---
-title: 'FutureBench: A Renewable Framework for Evaluating Knowledge-Context Conflict
-  in LLMs'
+title: 'FutureBench: A Renewable Framework for Evaluating Knowledge-Context Conflict'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: rag
-source: arXiv
+source: 'arXiv: FutureBench: A Renewable Framework for Evaluating Knowledge-Context
+  Conflict (arXiv:2611.23601)'
 source_url: https://arxiv.org/abs/2611.23601
 date: 2026-11-19
 keywords:

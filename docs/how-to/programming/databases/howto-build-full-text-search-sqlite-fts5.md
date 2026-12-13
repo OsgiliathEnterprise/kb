@@ -1,12 +1,11 @@
 ---
 title: Build a Full-Text Search Engine with SQLite FTS5 (External-Content Table, Triggers,
-  BM25)
 diataxis: How-to Guide
 domain: programming
 topic: databases
 source: DEV.to Tech News
 source_url: https://dev.to/ali_82f3409ed625e8ba8515b/build-a-full-text-search-engine-with-sqlite-fts5-md8
-date: '2026-11-18'
+date: 2026-11-18
 keywords:
 - knowledge-base
 - databases

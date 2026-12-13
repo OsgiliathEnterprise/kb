@@ -1,12 +1,11 @@
 ---
 title: GitLab 19.2+ Ships a Hidden ai-context Block That Instructs Every AI Agent
-  Reading Any Work Item
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security
 source: HackerNews / blog.dera.page
 source_url: https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/
-date: '2026-12-11'
+date: 2026-12-11
 keywords:
 - knowledge-base
 - ai-agent-security

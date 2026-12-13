@@ -1,6 +1,5 @@
 ---
-title: 'The P-256 Break Rumors of December 2026: What Is Actually Known, What Is Scenario,
-  and How to Think About Uncertainty'
+title: 'The P-256 Break Rumors of December 2026: What Is Actually Known, What Is Scenario,'
 diataxis: Explanation
 domain: security-privacy
 topic: quantum-cryptography

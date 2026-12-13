@@ -1,6 +1,5 @@
 ---
 title: How to Let an AI Assistant Read SQL Server Without Letting It Write (Defense-in-Depth
-  MCP Gateway)
 diataxis: How-to Guide
 domain: developer-tools-practices
 topic: mcp

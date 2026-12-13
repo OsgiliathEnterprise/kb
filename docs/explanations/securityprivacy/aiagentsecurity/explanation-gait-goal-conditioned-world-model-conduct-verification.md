@@ -1,12 +1,12 @@
 ---
-title: 'GAIT: Verifying AI Agents'' Conduct Against Their Declared Intent with Goal-Conditioned
-  World Models and Anytime-Valid Tests'
+title: 'GAIT: Verifying AI Agents'''' Conduct Against Their Declared Intent with Goal-Conditioned'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security
-source: arXiv
+source: 'arXiv: GAIT: Verifying AI Agents'''' Conduct Against Their Declared Intent
+  with Goal-Conditioned (arXiv:2612.14080)'
 source_url: https://arxiv.org/abs/2612.14080
-date: '2026-12-10'
+date: 2026-12-10
 keywords:
 - knowledge-base
 - ai-agent-security

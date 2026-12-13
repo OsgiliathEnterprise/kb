@@ -3,7 +3,8 @@ title: 'Stephen: Verifying Sequencer-Aided Coordination Systems with Cross-View 
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: distributed-systems
-source: arXiv
+source: 'arXiv: Stephen: Verifying Sequencer-Aided Coordination Systems with Cross-View
+  Prophecy (arXiv:2611.23811)'
 source_url: https://arxiv.org/abs/2611.23811
 date: 2026-11-19
 keywords:

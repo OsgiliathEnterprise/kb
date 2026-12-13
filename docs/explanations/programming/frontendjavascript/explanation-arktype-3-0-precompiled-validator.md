@@ -1,6 +1,5 @@
 ---
 title: ArkType 3.0 — Precompiled Set-Theoretic TypeScript Validators, and the Zod
-  Migration Path
 diataxis: Explanation
 domain: programming
 topic: frontend-javascript

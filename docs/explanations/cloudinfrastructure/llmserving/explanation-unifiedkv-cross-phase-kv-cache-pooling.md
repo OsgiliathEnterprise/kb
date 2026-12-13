@@ -3,9 +3,10 @@ title: 'UnifiedKV: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: UnifiedKV: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving
+  (arXiv:2612.15197)'
 source_url: https://arxiv.org/abs/2612.15197
-date: '2026-12-10'
+date: 2026-12-10
 keywords:
 - knowledge-base
 - llm-serving

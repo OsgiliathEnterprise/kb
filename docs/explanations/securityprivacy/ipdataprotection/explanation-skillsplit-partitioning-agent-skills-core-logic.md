@@ -3,7 +3,8 @@ title: '"The Secret Is in the Sauce": Partitioning Agent Skills to Protect Core 
 diataxis: Explanation
 domain: security-privacy
 topic: ip-data-protection
-source: arXiv
+source: 'arXiv: "The Secret Is in the Sauce": Partitioning Agent Skills to Protect
+  Core Logic (arXiv:2612.07652)'
 source_url: https://arxiv.org/abs/2612.07652
 date: 2026-12-07
 keywords:

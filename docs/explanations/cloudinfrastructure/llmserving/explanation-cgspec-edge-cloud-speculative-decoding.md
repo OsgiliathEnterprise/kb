@@ -1,12 +1,12 @@
 ---
-title: 'CGSpec: Consistency-Guided Speculative Decoding with Overlap-Aware Verification
-  Scheduling for Edge-Cloud Inference'
+title: 'CGSpec: Consistency-Guided Speculative Decoding with Overlap-Aware Verification'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: CGSpec: Consistency-Guided Speculative Decoding with Overlap-Aware
+  Verification (arXiv:2611.30455)'
 source_url: https://arxiv.org/abs/2611.30455
-date: '2026-11-25'
+date: 2026-11-25
 keywords:
 - knowledge-base
 - llm-serving

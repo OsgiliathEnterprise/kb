@@ -1,10 +1,10 @@
 ---
-title: 'FACT: High-throughput Constrained Decoding for Agent Function Call Serving
-  via GPU Acceleration'
+title: 'FACT: High-throughput Constrained Decoding for Agent Function Call Serving'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: FACT: High-throughput Constrained Decoding for Agent Function Call
+  Serving (arXiv:2612.09790)'
 source_url: https://arxiv.org/abs/2612.09790
 date: 2026-12-08
 keywords:

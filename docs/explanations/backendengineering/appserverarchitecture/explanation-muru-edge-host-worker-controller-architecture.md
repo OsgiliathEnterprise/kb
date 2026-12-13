@@ -1,6 +1,5 @@
 ---
-title: 'Muru''s Edge/Host/Worker/Controller Design: Separating the Server From the
-  Python Interpreter'
+title: 'Muru''''s Edge/Host/Worker/Controller Design: Separating the Server From the'
 diataxis: Explanation
 domain: backend-engineering
 topic: app-server-architecture

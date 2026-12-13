@@ -1,12 +1,12 @@
 ---
-title: 'Callo: Serving Cache-Miss Requests with Speculative Decoding on Invalidated
-  KV under Prefill-Decode Disaggregation'
+title: 'Callo: Serving Cache-Miss Requests with Speculative Decoding on Invalidated'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: Callo: Serving Cache-Miss Requests with Speculative Decoding on Invalidated
+  (arXiv:2611.18459)'
 source_url: https://arxiv.org/abs/2611.18459
-date: '2026-11-24'
+date: 2026-11-24
 keywords:
 - knowledge-base
 - llm-serving

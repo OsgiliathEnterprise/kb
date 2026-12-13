@@ -1,12 +1,12 @@
 ---
-title: 'WeaveLayer: A General-Purpose Inference Framework Designed to Be Built by
-  Coding Agents'
+title: 'WeaveLayer: A General-Purpose Inference Framework Designed to Be Built by'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: WeaveLayer: A General-Purpose Inference Framework Designed to Be Built
+  by (arXiv:2612.03253)'
 source_url: https://arxiv.org/abs/2612.03253
-date: '2026-12-03'
+date: 2026-12-03
 keywords:
 - knowledge-base
 - llm-serving

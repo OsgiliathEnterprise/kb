@@ -1,10 +1,10 @@
 ---
-title: 'Eight in Ten LLMs Leak System-Prompt Secrets: Nevan, an Agentic Capture-the-Flag
-  Study'
+title: 'Eight in Ten LLMs Leak System-Prompt Secrets: Nevan, an Agentic Capture-the-Flag'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security
-source: arXiv
+source: 'arXiv: Eight in Ten LLMs Leak System-Prompt Secrets: Nevan, an Agentic Capture-the-Flag
+  (arXiv:2611.21956)'
 source_url: https://arxiv.org/abs/2611.21956
 date: 2026-11-18
 keywords:

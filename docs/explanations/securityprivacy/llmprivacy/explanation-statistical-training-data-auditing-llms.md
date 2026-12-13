@@ -3,7 +3,8 @@ title: A Statistical Framework for Training Data Auditing of Large Language Mode
 diataxis: Explanation
 domain: security-privacy
 topic: llm-privacy
-source: arXiv
+source: 'arXiv: A Statistical Framework for Training Data Auditing of Large Language
+  Models (arXiv:2611.26264)'
 source_url: https://arxiv.org/abs/2611.26264
 date: 2026-11-23
 keywords:

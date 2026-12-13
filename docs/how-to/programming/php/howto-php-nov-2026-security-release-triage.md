@@ -1,6 +1,5 @@
 ---
 title: Triage the November 2026 PHP Security Release (8.5.13 / 8.4.28 / 8.3.37 / 8.2.36,
-  12+ CVEs)
 diataxis: How-to Guide
 domain: programming
 topic: php

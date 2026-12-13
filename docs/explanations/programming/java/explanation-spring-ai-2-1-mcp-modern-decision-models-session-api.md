@@ -1,6 +1,5 @@
 ---
-title: 'Spring AI 2.1.0 GA: Stateless MCP 2026-07-28, DecisionModel API, and the Session
-  API Agent Harness'
+title: 'Spring AI 2.1.0 GA: Stateless MCP 2026-07-28, DecisionModel API, and the Session'
 diataxis: Explanation
 domain: programming
 topic: java

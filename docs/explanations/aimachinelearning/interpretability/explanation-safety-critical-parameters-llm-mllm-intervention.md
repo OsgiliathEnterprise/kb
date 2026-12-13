@@ -1,10 +1,10 @@
 ---
-title: 'Safety-Critical Parameters in LLMs and MLLMs: Identification, Characterization,
-  and Intervention'
+title: 'Safety-Critical Parameters in LLMs and MLLMs: Identification, Characterization,'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: interpretability
-source: arXiv
+source: 'arXiv: Safety-Critical Parameters in LLMs and MLLMs: Identification, Characterization,
+  (arXiv:2612.05693)'
 source_url: https://arxiv.org/abs/2612.05693
 date: 2026-12-05
 keywords:

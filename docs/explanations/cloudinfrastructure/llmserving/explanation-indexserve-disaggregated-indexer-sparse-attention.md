@@ -1,10 +1,10 @@
 ---
-title: 'IndexServe: Disaggregating the Indexer as a Service for Efficient Sparse-Attention
-  LLM Serving'
+title: 'IndexServe: Disaggregating the Indexer as a Service for Efficient Sparse-Attention'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: IndexServe: Disaggregating the Indexer as a Service for Efficient
+  Sparse-Attention (arXiv:2611.41127)'
 source_url: https://arxiv.org/abs/2611.41127
 date: 2026-12-01
 keywords:

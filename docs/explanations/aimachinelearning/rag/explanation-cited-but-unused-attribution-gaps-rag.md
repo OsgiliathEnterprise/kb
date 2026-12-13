@@ -3,7 +3,8 @@ title: 'Cited but Unused: Parametric Provenance in Retrieval-Augmented Generatio
 diataxis: Explanation
 domain: ai-machine-learning
 topic: rag
-source: arXiv
+source: 'arXiv: Cited but Unused: Parametric Provenance in Retrieval-Augmented Generation
+  (arXiv:2611.17161)'
 source_url: https://arxiv.org/abs/2611.17161
 date: 2026-11-15
 keywords:

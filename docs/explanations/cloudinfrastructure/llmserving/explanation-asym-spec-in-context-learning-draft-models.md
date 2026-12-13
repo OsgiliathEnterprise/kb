@@ -3,7 +3,8 @@ title: 'Asymmetric Speculative Decoding: Unlocking In-Context Learning in Draft 
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: Asymmetric Speculative Decoding: Unlocking In-Context Learning in
+  Draft Models (arXiv:2611.34010)'
 source_url: https://arxiv.org/abs/2611.34010
 date: 2026-11-25
 keywords:

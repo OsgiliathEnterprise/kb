@@ -1,10 +1,10 @@
 ---
-title: 'HookEvo: A Framework for Coordinated Plugin Evolution on Hook-Enabled Agent
-  Runtimes'
+title: 'HookEvo: A Framework for Coordinated Plugin Evolution on Hook-Enabled Agent'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture
-source: arXiv
+source: 'arXiv: HookEvo: A Framework for Coordinated Plugin Evolution on Hook-Enabled
+  Agent (arXiv:2611.27294)'
 source_url: https://arxiv.org/abs/2611.27294
 date: 2026-11-23
 keywords:

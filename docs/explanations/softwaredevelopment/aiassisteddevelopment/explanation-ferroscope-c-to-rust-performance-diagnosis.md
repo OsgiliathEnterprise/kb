@@ -3,7 +3,8 @@ title: Cross-Layer Characterization and AI-Assisted Diagnosis of C-to-Rust Perfo
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development
-source: arXiv
+source: 'arXiv: Cross-Layer Characterization and AI-Assisted Diagnosis of C-to-Rust
+  Performance (arXiv:2611.33490)'
 source_url: https://arxiv.org/abs/2611.33490
 date: 2026-11-28
 keywords:

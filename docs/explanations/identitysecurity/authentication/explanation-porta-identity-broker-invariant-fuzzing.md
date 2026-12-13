@@ -3,7 +3,8 @@ title: 'PORTA: Systematic Discovery of Vulnerabilities in Identity Brokers'
 diataxis: Explanation
 domain: identity-security
 topic: authentication
-source: arXiv
+source: 'arXiv: PORTA: Systematic Discovery of Vulnerabilities in Identity Brokers
+  (arXiv:2611.33015)'
 source_url: https://arxiv.org/abs/2611.33015
 date: 2026-11-24
 keywords:

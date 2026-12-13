@@ -1,12 +1,12 @@
 ---
 title: Verifiable Task Lifecycles for Autonomous Economic Agents Using Distributed
-  Ledgers
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: distributed-systems
-source: arXiv
+source: 'arXiv: Verifiable Task Lifecycles for Autonomous Economic Agents Using Distributed
+  (arXiv:2612.07806)'
 source_url: https://arxiv.org/abs/2612.07806
-date: '2026-12-08'
+date: 2026-12-08
 keywords:
 - knowledge-base
 - distributed-systems

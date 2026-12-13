@@ -3,7 +3,7 @@ title: Building a Unified Inline Code Editing Model for GitHub Copilot
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development
-source: arXiv
+source: 'arXiv: Building a Unified Inline Code Editing Model for GitHub Copilot (arXiv:2611.33314)'
 source_url: https://arxiv.org/abs/2611.33314
 date: 2026-11-24
 keywords:

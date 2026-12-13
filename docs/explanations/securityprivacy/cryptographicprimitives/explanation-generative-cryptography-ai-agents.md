@@ -3,9 +3,9 @@ title: Generation of Cryptography Algorithms Using AI Agents
 diataxis: Explanation
 domain: security-privacy
 topic: cryptographic-primitives
-source: arXiv
+source: 'arXiv: Generation of Cryptography Algorithms Using AI Agents (arXiv:2612.05468)'
 source_url: https://arxiv.org/abs/2612.05468
-date: '2026-12-05'
+date: 2026-12-05
 keywords:
 - knowledge-base
 - cryptographic-primitives

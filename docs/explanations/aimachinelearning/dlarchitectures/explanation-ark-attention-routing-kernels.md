@@ -3,7 +3,7 @@ title: Not Every Token Deserves Softmax
 diataxis: Explanation
 domain: ai-machine-learning
 topic: dl-architectures
-source: arXiv
+source: 'arXiv: Not Every Token Deserves Softmax (arXiv:2612.06276)'
 source_url: https://arxiv.org/abs/2612.06276
 date: 2026-12-06
 keywords:

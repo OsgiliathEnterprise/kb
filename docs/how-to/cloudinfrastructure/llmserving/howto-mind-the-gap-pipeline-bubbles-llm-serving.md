@@ -3,7 +3,8 @@ title: 'Mind the Gap: Minimizing Bubbles in Pipeline-Parallel LLM Serving'
 diataxis: How-to Guide
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: Mind the Gap: Minimizing Bubbles in Pipeline-Parallel LLM Serving
+  (arXiv:2611.36722)'
 source_url: https://arxiv.org/abs/2611.36722
 date: 2026-12-01
 keywords:

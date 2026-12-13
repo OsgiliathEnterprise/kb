@@ -3,7 +3,7 @@ title: 'Readie: Low-Latency Code Sandboxes for AI Agents'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents
-source: arXiv
+source: 'arXiv: Readie: Low-Latency Code Sandboxes for AI Agents (arXiv:2611.22171)'
 source_url: https://arxiv.org/abs/2611.22171
 date: 2026-11-18
 keywords:

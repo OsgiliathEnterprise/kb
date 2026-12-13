@@ -1,10 +1,10 @@
 ---
-title: 'The Geometry of Lies: Knowledge and Persona Directions for Detecting Deception
-  in Large Language Models'
+title: 'The Geometry of Lies: Knowledge and Persona Directions for Detecting Deception'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: interpretability
-source: arXiv
+source: 'arXiv: The Geometry of Lies: Knowledge and Persona Directions for Detecting
+  Deception (arXiv:2611.26545)'
 source_url: https://arxiv.org/abs/2611.26545
 date: 2026-11-20
 keywords:

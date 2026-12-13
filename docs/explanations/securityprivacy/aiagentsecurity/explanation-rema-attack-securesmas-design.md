@@ -3,7 +3,8 @@ title: ReMA Attacks and SecMAS — Securing LLM Multi-Agent Systems by Design
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security
-source: arXiv
+source: 'arXiv: ReMA Attacks and SecMAS — Securing LLM Multi-Agent Systems by Design
+  (arXiv:2611.17883)'
 source_url: https://arxiv.org/abs/2611.17883
 date: 2026-11-16
 keywords:

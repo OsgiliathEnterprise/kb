@@ -1,6 +1,5 @@
 ---
-title: 'Client-Side CSV Preflight: Validating 10,000 Rows in ~20ms with a Set-Based
-  Validator and IndexedDB Draft Snapshots'
+title: 'Client-Side CSV Preflight: Validating 10,000 Rows in ~20ms with a Set-Based'
 diataxis: How-to Guide
 domain: programming
 topic: frontend-javascript

@@ -1,12 +1,12 @@
 ---
 title: Unbundling Multimodal Vision Encoding — What Actually Matters in VLM Visual
-  Front-ends
 diataxis: Explanation
 domain: ai-machine-learning
 topic: multimodal
-source: arXiv
+source: 'arXiv: Unbundling Multimodal Vision Encoding — What Actually Matters in VLM
+  Visual (arXiv:2611.17334)'
 source_url: https://arxiv.org/abs/2611.17334
-date: '2026-11-13'
+date: 2026-11-13
 keywords:
 - knowledge-base
 - multimodal

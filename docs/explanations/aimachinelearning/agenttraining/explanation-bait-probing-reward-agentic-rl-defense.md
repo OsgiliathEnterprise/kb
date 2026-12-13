@@ -3,7 +3,8 @@ title: Bait — Probing the Reward Function to Stop Harmful Agentic RL Fine-Tuni
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-training
-source: arXiv
+source: 'arXiv: Bait — Probing the Reward Function to Stop Harmful Agentic RL Fine-Tuning
+  (arXiv:2611.16369)'
 source_url: https://arxiv.org/abs/2611.16369
 date: 2026-11-15
 keywords:

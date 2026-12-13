@@ -3,7 +3,8 @@ title: MosaicKV — Dynamic Two-Dimensional KV Cache Compression for Long-Contex
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: MosaicKV — Dynamic Two-Dimensional KV Cache Compression for Long-Context
+  Serving (arXiv:2607.00760)'
 source_url: https://arxiv.org/abs/2607.00760
 date: 2026-11-22
 keywords:

@@ -3,7 +3,8 @@ title: When Both Sides Adapt — User Adaptivity and Prompt Endogeneity in LLM E
 diataxis: Explanation
 domain: ai-machine-learning
 topic: llm-evaluation
-source: arXiv
+source: 'arXiv: When Both Sides Adapt — User Adaptivity and Prompt Endogeneity in
+  LLM Evaluation (arXiv:2611.17239)'
 source_url: https://arxiv.org/abs/2611.17239
 date: 2026-11-16
 keywords:

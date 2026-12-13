@@ -1,10 +1,10 @@
 ---
-title: 'The Placebo Improvement: Stress-Testing False Claims by Autonomous Research
-  Agents'
+title: 'The Placebo Improvement: Stress-Testing False Claims by Autonomous Research'
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development
-source: arXiv
+source: 'arXiv: The Placebo Improvement: Stress-Testing False Claims by Autonomous
+  Research (arXiv:2612.02507)'
 source_url: https://arxiv.org/abs/2612.02507
 date: 2026-12-03
 keywords:

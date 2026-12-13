@@ -1,6 +1,5 @@
 ---
-title: 'Measuring Model Capabilities for Pacing the Frontier: Pretraining Loss vs
-  ECI'
+title: 'Measuring Model Capabilities for Pacing the Frontier: Pretraining Loss vs'
 diataxis: Explanation
 domain: AI-LLM
 topic: LLM-Evaluation

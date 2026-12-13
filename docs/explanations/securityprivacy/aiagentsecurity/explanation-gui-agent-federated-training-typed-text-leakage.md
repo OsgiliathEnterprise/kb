@@ -3,9 +3,10 @@ title: 'What You Type Is What Leaks: Privacy in Federated Training of GUI Agents
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security
-source: arXiv
+source: 'arXiv: What You Type Is What Leaks: Privacy in Federated Training of GUI
+  Agents (arXiv:2612.15112)'
 source_url: https://arxiv.org/abs/2612.15112
-date: '2026-12-10'
+date: 2026-12-10
 keywords:
 - knowledge-base
 - ai-agent-security

@@ -3,9 +3,10 @@ title: Broadcast, Don't Replicate — Streaming Expert Weights over HBM in MoE L
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: Broadcast, Don''t Replicate — Streaming Expert Weights over HBM in
+  MoE LLM Serving (arXiv:2611.17097)'
 source_url: https://arxiv.org/abs/2611.17097
-date: '2026-11-13'
+date: 2026-11-13
 keywords:
 - knowledge-base
 - llm-serving

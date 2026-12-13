@@ -1,6 +1,6 @@
 ---
-title: 'Claude Code''s ''Don''t Ask Again'' Allowlist: How Approved Commands Leak
-  Secrets to Public GitHub'
+title: 'Claude Code''''s ''''Don''''t Ask Again'''' Allowlist: How Approved Commands
+  Leak'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security

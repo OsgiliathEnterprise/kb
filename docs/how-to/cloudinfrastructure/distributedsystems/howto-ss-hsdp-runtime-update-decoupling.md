@@ -1,12 +1,12 @@
 ---
 title: SS-HSDP — Decoupling Optimizer State Updates from the All-Reduce Cycle in Sharded
-  Data Parallelism
 diataxis: How-to Guide
 domain: cloud-infrastructure
 topic: distributed-systems
-source: arXiv
+source: 'arXiv: SS-HSDP — Decoupling Optimizer State Updates from the All-Reduce Cycle
+  in Sharded (arXiv:2611.16467)'
 source_url: https://arxiv.org/abs/2611.16467
-date: '2026-11-13'
+date: 2026-11-13
 keywords:
 - knowledge-base
 - distributed-systems

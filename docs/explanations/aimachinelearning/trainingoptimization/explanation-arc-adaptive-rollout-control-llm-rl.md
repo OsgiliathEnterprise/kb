@@ -1,12 +1,12 @@
 ---
-title: 'ARC: Adaptive Rollout Control for Efficient Synchronous LLM Reinforcement
-  Learning'
+title: 'ARC: Adaptive Rollout Control for Efficient Synchronous LLM Reinforcement'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: training-optimization
-source: arXiv
+source: 'arXiv: ARC: Adaptive Rollout Control for Efficient Synchronous LLM Reinforcement
+  (arXiv:2611.29156)'
 source_url: https://arxiv.org/abs/2611.29156
-date: '2026-11-25'
+date: 2026-11-25
 keywords:
 - knowledge-base
 - training-optimization

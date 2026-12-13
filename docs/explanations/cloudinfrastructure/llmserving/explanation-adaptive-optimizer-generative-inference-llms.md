@@ -3,7 +3,8 @@ title: Toward an Adaptive Optimizer for Generative Inference with Large Language
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: Toward an Adaptive Optimizer for Generative Inference with Large Language
+  Models (arXiv:2612.05420)'
 source_url: https://arxiv.org/abs/2612.05420
 date: 2026-12-03
 keywords:

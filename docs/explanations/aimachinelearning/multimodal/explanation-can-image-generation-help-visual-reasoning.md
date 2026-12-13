@@ -3,7 +3,7 @@ title: Can image generation help visual reasoning? An empirical study
 diataxis: Explanation
 domain: ai-machine-learning
 topic: multimodal
-source: arXiv
+source: 'arXiv: Can image generation help visual reasoning? An empirical study (arXiv:2611.34935)'
 source_url: https://arxiv.org/abs/2611.34935
 date: 2026-11-25
 keywords:

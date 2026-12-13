@@ -3,7 +3,8 @@ title: 'fork() for Agents: Agent Kernel for Non-blocking LLM Orchestration'
 diataxis: Explanation
 domain: ai-infrastructure
 topic: agent-infrastructure
-source: arXiv
+source: 'arXiv: fork() for Agents: Agent Kernel for Non-blocking LLM Orchestration
+  (arXiv:2611.31727)'
 source_url: https://arxiv.org/abs/2611.31727
 date: 2026-11-26
 keywords:

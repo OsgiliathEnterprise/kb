@@ -3,7 +3,7 @@ title: 'DéjàVu: Plurality Consensus by First Repetition'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: distributed-systems
-source: arXiv
+source: 'arXiv: DéjàVu: Plurality Consensus by First Repetition (arXiv:2611.34534)'
 source_url: https://arxiv.org/abs/2611.34534
 date: 2026-11-25
 keywords:

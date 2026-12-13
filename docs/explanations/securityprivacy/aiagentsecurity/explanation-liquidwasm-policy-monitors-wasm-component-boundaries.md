@@ -1,12 +1,12 @@
 ---
-title: 'Type-Correct Is Not Enough: Lessons from Policy Monitors at WebAssembly Component
-  Boundaries'
+title: 'Type-Correct Is Not Enough: Lessons from Policy Monitors at WebAssembly Component'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security
-source: arXiv
+source: 'arXiv: Type-Correct Is Not Enough: Lessons from Policy Monitors at WebAssembly
+  Component (arXiv:2612.13498)'
 source_url: https://arxiv.org/abs/2612.13498
-date: '2026-12-10'
+date: 2026-12-10
 keywords:
 - knowledge-base
 - ai-agent-security

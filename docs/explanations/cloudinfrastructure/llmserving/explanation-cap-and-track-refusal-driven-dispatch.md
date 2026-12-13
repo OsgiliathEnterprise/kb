@@ -3,7 +3,8 @@ title: 'Cap-and-Track: Optimizing LLM Inference Request Dispatch Across Shifting
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: Cap-and-Track: Optimizing LLM Inference Request Dispatch Across Shifting
+  Capacity (arXiv:2611.24891)'
 source_url: https://arxiv.org/abs/2611.24891
 date: 2026-11-19
 keywords:

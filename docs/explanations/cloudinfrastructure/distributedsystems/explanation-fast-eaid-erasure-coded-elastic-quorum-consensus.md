@@ -3,7 +3,7 @@ title: Fast Paxos meets Erasure-Codes and Elastic Quorums
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: distributed-systems
-source: arXiv
+source: 'arXiv: Fast Paxos meets Erasure-Codes and Elastic Quorums (arXiv:2612.12481)'
 source_url: https://arxiv.org/abs/2612.12481
 date: 2026-12-09
 keywords:

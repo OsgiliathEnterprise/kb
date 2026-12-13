@@ -1,6 +1,5 @@
 ---
-title: 'WebRTC Card Skimming: The Black Friday 2026 Retail Campaign and Why CSP Misses
-  It'
+title: 'WebRTC Card Skimming: The Black Friday 2026 Retail Campaign and Why CSP Misses'
 diataxis: Explanation
 domain: security-privacy
 topic: web-security

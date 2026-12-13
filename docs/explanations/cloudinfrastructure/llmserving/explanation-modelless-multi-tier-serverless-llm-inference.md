@@ -3,7 +3,8 @@ title: 'ModelLess: A Serverless System for Multi-Tier LLM Inference on Shared GP
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: ModelLess: A Serverless System for Multi-Tier LLM Inference on Shared
+  GPUs (arXiv:2611.32634)'
 source_url: https://arxiv.org/abs/2611.32634
 date: 2026-11-24
 keywords:

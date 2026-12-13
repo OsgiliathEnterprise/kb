@@ -1,10 +1,10 @@
 ---
 title: Where LLM Agents Get Stuck Debugging Databases — Access, Not Reasoning, Is
-  the Bottleneck
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development
-source: arXiv
+source: 'arXiv: Where LLM Agents Get Stuck Debugging Databases — Access, Not Reasoning,
+  Is (arXiv:2611.17304)'
 source_url: https://arxiv.org/abs/2611.17304
 date: 2026-11-13
 keywords:

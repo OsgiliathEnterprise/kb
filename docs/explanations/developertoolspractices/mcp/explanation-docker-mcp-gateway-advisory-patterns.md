@@ -1,6 +1,5 @@
 ---
-title: 'Docker MCP Gateway: What 10 Advisories in 11 Months Reveal About Enforcement
-  That Cannot Prove Itself'
+title: 'Docker MCP Gateway: What 10 Advisories in 11 Months Reveal About Enforcement'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: mcp

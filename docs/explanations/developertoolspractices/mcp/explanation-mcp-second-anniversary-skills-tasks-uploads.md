@@ -1,6 +1,5 @@
 ---
-title: 'MCP at Two: Skills over MCP, Tasks, Elicitation, and the Extensions-First
-  Strategy for Agent-Native Protocols'
+title: 'MCP at Two: Skills over MCP, Tasks, Elicitation, and the Extensions-First'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: mcp

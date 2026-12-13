@@ -1,10 +1,10 @@
 ---
-title: 'DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving
-  and Online RLVR'
+title: 'DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput
+  Serving (arXiv:2612.04814)'
 source_url: https://arxiv.org/abs/2612.04814
 date: 2026-12-06
 keywords:

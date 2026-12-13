@@ -1,12 +1,12 @@
 ---
 title: Software Engineering After Human Comprehension? Review the Checks Instead of
-  Code
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents
-source: arXiv
+source: 'arXiv: Software Engineering After Human Comprehension? Review the Checks
+  Instead of (arXiv:2612.01434)'
 source_url: https://arxiv.org/abs/2612.01434
-date: '2026-12-03'
+date: 2026-12-03
 keywords:
 - knowledge-base
 - ai-coding-agents

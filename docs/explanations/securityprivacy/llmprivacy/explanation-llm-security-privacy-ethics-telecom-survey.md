@@ -3,7 +3,8 @@ title: A Survey of Security, Privacy, and Ethics of Large Language Models in Tel
 diataxis: Explanation
 domain: security-privacy
 topic: llm-privacy
-source: arXiv
+source: 'arXiv: A Survey of Security, Privacy, and Ethics of Large Language Models
+  in Telecom (arXiv:2611.34868)'
 source_url: https://arxiv.org/abs/2611.34868
 date: 2026-11-28
 keywords:

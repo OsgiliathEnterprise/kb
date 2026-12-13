@@ -3,7 +3,7 @@ title: What Survives Preregistered Testing in Multi-Agent Handoffs?
 diataxis: Explanation
 domain: ai-machine-learning
 topic: multi-agent-systems
-source: arXiv
+source: 'arXiv: What Survives Preregistered Testing in Multi-Agent Handoffs? (arXiv:2612.04274)'
 source_url: https://arxiv.org/abs/2612.04274
 date: 2026-12-03
 keywords:

@@ -3,7 +3,8 @@ title: 'DispersedBFT: Bottleneck-Free Primary-Backup Consensus using Dispersed R
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: distributed-systems
-source: arXiv
+source: 'arXiv: DispersedBFT: Bottleneck-Free Primary-Backup Consensus using Dispersed
+  Replication (arXiv:2611.24833)'
 source_url: https://arxiv.org/abs/2611.24833
 date: 2026-11-19
 keywords:

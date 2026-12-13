@@ -1,10 +1,10 @@
 ---
-title: 'MGraph: A Multi-Level Graph-Based System for Observing, Diagnosing, and Simulating
-  Large-Scale LLM Training'
+title: 'MGraph: A Multi-Level Graph-Based System for Observing, Diagnosing, and Simulating'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: ml-ops
-source: arXiv
+source: 'arXiv: MGraph: A Multi-Level Graph-Based System for Observing, Diagnosing,
+  and Simulating (arXiv:2612.11421)'
 source_url: https://arxiv.org/abs/2612.11421
 date: 2026-12-07
 keywords:

@@ -3,7 +3,8 @@ title: 'Weave: Routing-Adaptive Runtime Warp Scheduling for MoE Megakernels'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: gpu-compute
-source: arXiv
+source: 'arXiv: Weave: Routing-Adaptive Runtime Warp Scheduling for MoE Megakernels
+  (arXiv:2611.27765)'
 source_url: https://arxiv.org/abs/2611.27765
 date: 2026-11-23
 keywords:

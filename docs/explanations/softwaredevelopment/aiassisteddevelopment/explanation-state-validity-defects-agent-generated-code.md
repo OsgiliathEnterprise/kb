@@ -3,7 +3,7 @@ title: Diagnosing State Validity in Agent-Generated Code
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development
-source: arXiv
+source: 'arXiv: Diagnosing State Validity in Agent-Generated Code (arXiv:2612.05893)'
 source_url: https://arxiv.org/abs/2612.05893
 date: 2026-12-05
 keywords:

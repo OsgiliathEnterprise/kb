@@ -3,7 +3,7 @@ title: 'Berth: SLO-Preserving GPU Sharing Without New Preemption'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: gpu-compute
-source: arXiv
+source: 'arXiv: Berth: SLO-Preserving GPU Sharing Without New Preemption (arXiv:2611.25091)'
 source_url: https://arxiv.org/abs/2611.25091
 date: 2026-11-20
 keywords:

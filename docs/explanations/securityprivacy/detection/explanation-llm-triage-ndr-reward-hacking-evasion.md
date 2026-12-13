@@ -1,12 +1,12 @@
 ---
-title: 'Dynamic Reasoning in Next-Gen Detection and Response: An Empirical Study of
-  LLM Triage, Reinforcement Tuning, and Adversarial Evasion'
+title: 'Dynamic Reasoning in Next-Gen Detection and Response: An Empirical Study of'
 diataxis: Explanation
 domain: security-privacy
 topic: detection
-source: arXiv
+source: 'arXiv: Dynamic Reasoning in Next-Gen Detection and Response: An Empirical
+  Study of (arXiv:2611.33470)'
 source_url: https://arxiv.org/abs/2611.33470
-date: '2026-11-27'
+date: 2026-11-27
 keywords:
 - knowledge-base
 - detection

@@ -1,12 +1,12 @@
 ---
-title: 'Generalized Tensor Parallelism: Powering Trillion-Parameter LLM Training at
-  10+ EFLOP/s'
+title: 'Generalized Tensor Parallelism: Powering Trillion-Parameter LLM Training at'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: distributed-systems
-source: arXiv
+source: 'arXiv: Generalized Tensor Parallelism: Powering Trillion-Parameter LLM Training
+  at (arXiv:2611.32057)'
 source_url: https://arxiv.org/abs/2611.32057
-date: '2026-11-25'
+date: 2026-11-25
 keywords:
 - knowledge-base
 - distributed-systems

@@ -1,6 +1,5 @@
 ---
 title: Deploying the OpenTelemetry Collector as a Kubernetes DaemonSet with k8sattributes
-  for Dynatrace (Helm or Operator)
 diataxis: How-to Guide
 domain: cloud-infrastructure
 topic: distributed-tracing
@@ -137,4 +136,4 @@ Pin a precise image tag in production — never `latest`.
 - [OpenTelemetry Collector Helm chart — official docs](https://opentelemetry.io/docs/platforms/kubernetes/helm/collector/)
 - [k8sattributes processor and the kubernetesAttributes preset — official docs](https://opentelemetry.io/docs/platforms/kubernetes/collector/components/)
 - [Dynatrace docs — Configure the OTel Collector (delta temporality requirement)](https://docs.dynatrace.com/docs/ingest-from/opentelemetry/collector/configuration)
-- Related in KB: [OpenTelemetry goes GA](../../../explanations/cloudinfrastructure/distributedtracing/explanation-opentelemetry-ga.md), Plan a distributed tracing deployment, Instrument a Python Flask app with the OTel Collector
+- Related in KB: [OpenTelemetry goes GA](../../../explanations/cloud-infrastructure/observability/explanation-opentelemetry-ga.md), Plan a distributed tracing deployment, Instrument a Python Flask app with the OTel Collector

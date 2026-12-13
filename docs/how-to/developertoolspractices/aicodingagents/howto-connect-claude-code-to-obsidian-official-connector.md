@@ -1,6 +1,5 @@
 ---
 title: How to Connect Claude Code to Obsidian With the Official Connector (Agent Skills,
-  Not MCP)
 diataxis: How-to Guide
 domain: developer-tools-practices
 topic: ai-coding-agents

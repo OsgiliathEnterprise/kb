@@ -1,6 +1,5 @@
 ---
-title: 'WireGuard''s Post-Quantum Response: the 256-bit PSK Mitigation and WireGuard
-  v2'
+title: 'WireGuard''''s Post-Quantum Response: the 256-bit PSK Mitigation and WireGuard'
 diataxis: Explanation
 domain: security-privacy
 topic: network-security
@@ -43,7 +42,7 @@ Donenfeld confirms he has **begun investigating updating the protocol for a Wire
 | No offline channel, but run a managed WireGuard | Ask whether the provider derives PQ KEX over an established tunnel into the PSK slot; do this yourself if self-hosting |
 | Neither possible today | Stay on current WireGuard (X25519 handshake) and track v2; treat captured traffic as harvest-now-decrypt-later exposure until then |
 
-This mirrors the broader migration order from the NSA advisory: confidentiality first, hybrid/PQ key exchange as the bridge, protocol versioning as the long-term mechanism — compare [post-quantum Wi-Fi key establishment with hybrid ML-KEM](../../../how-to/securityprivacy/networksecurity/how-to-post-quantum-wifi-key-establishment-ml-kem.md) and [OpenSSH's PQ KEX defaults](../ssh/explanation-openssh-post-quantum-kex-migration.md).
+This mirrors the broader migration order from the NSA advisory: confidentiality first, hybrid/PQ key exchange as the bridge, protocol versioning as the long-term mechanism — compare post-quantum Wi-Fi key establishment with hybrid ML-KEM and [OpenSSH's PQ KEX defaults](../ssh/explanation-openssh-post-quantum-kex-migration.md).
 
 ![WireGuard post-quantum mitigations](explanation-wireguard-post-quantum-psk-mitigation-v2.svg)
 

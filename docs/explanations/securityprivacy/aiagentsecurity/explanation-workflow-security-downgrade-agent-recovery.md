@@ -3,7 +3,8 @@ title: 'The Detour Is the Danger: Preserving Security During LLM Agent Recovery'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security
-source: arXiv
+source: 'arXiv: The Detour Is the Danger: Preserving Security During LLM Agent Recovery
+  (arXiv:2611.33605)'
 source_url: https://arxiv.org/abs/2611.33605
 date: 2026-11-26
 keywords:

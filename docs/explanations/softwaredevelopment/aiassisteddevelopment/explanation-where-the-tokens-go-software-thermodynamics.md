@@ -3,7 +3,7 @@ title: 'Where the Tokens Go: Heat, Entropy and Error in Agentic Coding'
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development
-source: arXiv
+source: 'arXiv: Where the Tokens Go: Heat, Entropy and Error in Agentic Coding (arXiv:2611.23375)'
 source_url: https://arxiv.org/abs/2611.23375
 date: 2026-11-19
 keywords:

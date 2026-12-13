@@ -5,7 +5,7 @@ domain: ai-machine-learning
 topic: dl-architectures
 source: HackerNews / Weight Space Labs
 source_url: https://weightspacelabs.ai/theta/
-date: '2026-12-09'
+date: 2026-12-09
 keywords:
 - knowledge-base
 - dl-architectures

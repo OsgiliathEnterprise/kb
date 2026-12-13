@@ -1,10 +1,10 @@
 ---
-title: 'The Price of Hiding the Route: Lower Bounds and Mechanisms for Routing Privacy
-  in Mixture-of-Experts Inference'
+title: 'The Price of Hiding the Route: Lower Bounds and Mechanisms for Routing Privacy'
 diataxis: Explanation
 domain: security-privacy
 topic: llm-privacy
-source: arXiv
+source: 'arXiv: The Price of Hiding the Route: Lower Bounds and Mechanisms for Routing
+  Privacy (arXiv:2612.10721)'
 source_url: https://arxiv.org/abs/2612.10721
 date: 2026-12-07
 keywords:

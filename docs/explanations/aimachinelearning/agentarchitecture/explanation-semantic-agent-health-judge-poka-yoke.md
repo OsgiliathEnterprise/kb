@@ -1,6 +1,5 @@
 ---
-title: 'Beyond 200 OK: Inline NLI Judges, Poka-Yoke Gates, and Andon for Silent Agent
-  Failures'
+title: 'Beyond 200 OK: Inline NLI Judges, Poka-Yoke Gates, and Andon for Silent Agent'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture

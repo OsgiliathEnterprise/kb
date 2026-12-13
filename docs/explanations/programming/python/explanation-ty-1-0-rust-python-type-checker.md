@@ -1,6 +1,5 @@
 ---
-title: 'ty 1.0: Astral''s Rust Python Type Checker — Architecture, Benchmarks, and
-  New Capabilities'
+title: 'ty 1.0: Astral''''s Rust Python Type Checker — Architecture, Benchmarks, and'
 diataxis: Explanation
 domain: programming
 topic: python

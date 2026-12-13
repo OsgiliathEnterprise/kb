@@ -3,7 +3,8 @@ title: 'Evolve Where It Matters: Coverage-Guided Self-Evolution of Agent Skills'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture
-source: arXiv
+source: 'arXiv: Evolve Where It Matters: Coverage-Guided Self-Evolution of Agent Skills
+  (arXiv:2611.25429)'
 source_url: https://arxiv.org/abs/2611.25429
 date: 2026-11-20
 keywords:

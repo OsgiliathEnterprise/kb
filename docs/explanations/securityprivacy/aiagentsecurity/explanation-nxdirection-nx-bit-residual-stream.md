@@ -3,7 +3,7 @@ title: 'NXDirection: Bringing the NX-bit to the Residual Stream'
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security
-source: arXiv
+source: 'arXiv: NXDirection: Bringing the NX-bit to the Residual Stream (arXiv:2612.11013)'
 source_url: https://arxiv.org/abs/2612.11013
 date: 2026-12-07
 keywords:

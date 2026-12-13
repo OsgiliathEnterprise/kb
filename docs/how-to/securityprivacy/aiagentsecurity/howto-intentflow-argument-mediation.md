@@ -1,11 +1,10 @@
 ---
-title: 'Intent-Conditioned Argument Mediation for Tool-Using LLM Agents: Blocking
-  Trusted-but-Unauthorized Arguments'
+title: 'Intent-Conditioned Argument Mediation for Tool-Using LLM Agents: Blocking'
 diataxis: How-to Guide
 domain: security-privacy
 topic: ai-agent-security
 source: 'arXiv: Intent-Conditioned Argument Mediation for Tool-Using LLM Agents: Blocking
-  Trusted-but-Unauthorized Arguments (arXiv:2611.30745)'
+  (arXiv:2611.30745)'
 source_url: https://arxiv.org/abs/2611.30745
 date: 2026-11-24
 keywords:

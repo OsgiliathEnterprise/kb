@@ -1,6 +1,5 @@
 ---
 title: Build a Production Streaming LLM API with FastAPI + Ollama (SSE, Concurrency
-  Limits, Clean Cancellation)
 diataxis: How-to Guide
 domain: AI-LLM
 topic: Ollama

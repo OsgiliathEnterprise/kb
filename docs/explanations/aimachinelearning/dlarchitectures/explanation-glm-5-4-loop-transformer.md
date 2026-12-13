@@ -1,6 +1,5 @@
 ---
-title: 'GLM-5.4 and the Loop Transformer: Reusing 28 Layers Twice for Depth Without
-  Parameters'
+title: 'GLM-5.4 and the Loop Transformer: Reusing 28 Layers Twice for Depth Without'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: dl-architectures

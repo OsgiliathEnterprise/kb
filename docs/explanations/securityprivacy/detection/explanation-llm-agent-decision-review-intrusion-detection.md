@@ -1,10 +1,10 @@
 ---
 title: Should LLM Agents Override a Strong Intrusion Detector? Measuring Corrections
-  and Harms
 diataxis: Explanation
 domain: security-privacy
 topic: detection
-source: arXiv
+source: 'arXiv: Should LLM Agents Override a Strong Intrusion Detector? Measuring
+  Corrections (arXiv:2612.06885)'
 source_url: https://arxiv.org/abs/2612.06885
 date: 2026-12-07
 keywords:

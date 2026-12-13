@@ -1,10 +1,10 @@
 ---
-title: 'Write, Return, Reserve: KV Memory for Multi-User CPU LLM Servers under a Memory
-  Budget'
+title: 'Write, Return, Reserve: KV Memory for Multi-User CPU LLM Servers under a Memory'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: Write, Return, Reserve: KV Memory for Multi-User CPU LLM Servers under
+  a Memory (arXiv:2612.02487)'
 source_url: https://arxiv.org/abs/2612.02487
 date: 2026-12-03
 keywords:

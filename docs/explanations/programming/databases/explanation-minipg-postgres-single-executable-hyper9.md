@@ -5,7 +5,7 @@ domain: programming
 topic: databases
 source: HackerNews
 source_url: https://progrium.github.io/minipg/
-date: '2026-11-26'
+date: 2026-11-26
 keywords:
 - knowledge-base
 - databases

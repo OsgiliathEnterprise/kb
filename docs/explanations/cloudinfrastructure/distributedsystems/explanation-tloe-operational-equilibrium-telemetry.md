@@ -1,10 +1,10 @@
 ---
-title: 'Top-Level Operational Equilibrium: When is the response of a distributed system
-  predictable from its own telemetry?'
+title: 'Top-Level Operational Equilibrium: When is the response of a distributed system'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: distributed-systems
-source: arXiv
+source: 'arXiv: Top-Level Operational Equilibrium: When is the response of a distributed
+  system (arXiv:2611.20780)'
 source_url: https://arxiv.org/abs/2611.20780
 date: 2026-11-18
 keywords:

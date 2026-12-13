@@ -1,12 +1,11 @@
 ---
-title: 'Bare Metal Qwen3: A 24 KB Pure-Assembly OS that Runs LLM Inference with No
-  Kernel, No libc'
+title: 'Bare Metal Qwen3: A 24 KB Pure-Assembly OS that Runs LLM Inference with No'
 diataxis: Example
 domain: cloud-infrastructure
 topic: llm-serving
 source: HackerNews (GitHub llm.asm)
 source_url: https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os
-date: '2026-11-26'
+date: 2026-11-26
 keywords:
 - knowledge-base
 - llm-serving

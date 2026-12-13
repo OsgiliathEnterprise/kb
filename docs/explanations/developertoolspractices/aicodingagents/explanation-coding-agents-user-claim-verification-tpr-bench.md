@@ -1,10 +1,11 @@
 ---
-title: 'Proceeding After Seeing: When Coding Agents Act on Users'' False Claims About
-  the Code'
+title: 'Proceeding After Seeing: When Coding Agents Act on Users'''' False Claims
+  About'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents
-source: arXiv
+source: 'arXiv: Proceeding After Seeing: When Coding Agents Act on Users'''' False
+  Claims About (arXiv:2612.01056)'
 source_url: https://arxiv.org/abs/2612.01056
 date: 2026-12-07
 keywords:

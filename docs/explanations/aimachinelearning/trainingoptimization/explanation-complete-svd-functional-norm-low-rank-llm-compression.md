@@ -3,9 +3,10 @@ title: 'Complete-SVD: A Functional Norm Approach to Low-Rank LLM Compression'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: training-optimization
-source: arXiv
+source: 'arXiv: Complete-SVD: A Functional Norm Approach to Low-Rank LLM Compression
+  (arXiv:2611.26059)'
 source_url: https://arxiv.org/abs/2611.26059
-date: '2026-11-21'
+date: 2026-11-21
 keywords:
 - knowledge-base
 - training-optimization

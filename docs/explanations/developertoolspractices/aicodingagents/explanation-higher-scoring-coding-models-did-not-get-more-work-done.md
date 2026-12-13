@@ -3,7 +3,7 @@ title: Higher-Scoring Coding Models Did Not Get More Work Done
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents
-source: arXiv
+source: 'arXiv: Higher-Scoring Coding Models Did Not Get More Work Done (arXiv:2611.23216)'
 source_url: https://arxiv.org/abs/2611.23216
 date: 2026-11-18
 keywords:

@@ -1,6 +1,5 @@
 ---
-title: 'Post-Quantum Cryptography Is Still Safe: Anthropic''s Lattice Cryptanalysis
-  Explained'
+title: 'Post-Quantum Cryptography Is Still Safe: Anthropic''''s Lattice Cryptanalysis'
 diataxis: Explanation
 domain: security-privacy
 topic: quantum-cryptography

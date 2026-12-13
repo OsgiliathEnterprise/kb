@@ -3,9 +3,10 @@ title: 'BridgeHammer: DNN Backdoor Attack via CPU-iGPU Shared-memory Rowhammer'
 diataxis: Explanation
 domain: security-privacy
 topic: hardware-security
-source: arXiv
+source: 'arXiv: BridgeHammer: DNN Backdoor Attack via CPU-iGPU Shared-memory Rowhammer
+  (arXiv:2611.34684)'
 source_url: https://arxiv.org/abs/2611.34684
-date: '2026-11-27'
+date: 2026-11-27
 keywords:
 - knowledge-base
 - hardware-security

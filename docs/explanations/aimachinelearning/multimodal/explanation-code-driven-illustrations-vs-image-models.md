@@ -1,6 +1,5 @@
 ---
-title: 'Code-Driven AI Illustrations vs Bitmap Image Models: Why LLMs Write Code Instead
-  of Pixels'
+title: 'Code-Driven AI Illustrations vs Bitmap Image Models: Why LLMs Write Code Instead'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: multimodal

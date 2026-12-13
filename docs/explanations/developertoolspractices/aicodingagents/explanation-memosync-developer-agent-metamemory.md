@@ -3,7 +3,7 @@ title: 'MemoSync: Co-Managing Developer-Agent Metamemory Across Contexts'
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents
-source: arXiv
+source: 'arXiv: MemoSync: Co-Managing Developer-Agent Metamemory Across Contexts (arXiv:2611.24165)'
 source_url: https://arxiv.org/abs/2611.24165
 date: 2026-11-23
 keywords:

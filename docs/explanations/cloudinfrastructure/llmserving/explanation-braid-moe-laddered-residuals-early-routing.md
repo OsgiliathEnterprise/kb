@@ -3,7 +3,8 @@ title: Breaking Routing And Inter-device Dependencies in Mixture-of-Experts
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: Breaking Routing And Inter-device Dependencies in Mixture-of-Experts
+  (arXiv:2611.32572)'
 source_url: https://arxiv.org/abs/2611.32572
 date: 2026-11-24
 keywords:

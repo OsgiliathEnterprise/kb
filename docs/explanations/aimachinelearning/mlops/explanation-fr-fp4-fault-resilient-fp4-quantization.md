@@ -3,7 +3,7 @@ title: 'FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: ml-ops
-source: arXiv
+source: 'arXiv: FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs (arXiv:2612.15379)'
 source_url: https://arxiv.org/abs/2612.15379
 date: 2026-12-10
 keywords:

@@ -3,9 +3,10 @@ title: 'RankServe: Rank-Aware CPU-GPU Scheduling for Memory-Constrained MoE Serv
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: RankServe: Rank-Aware CPU-GPU Scheduling for Memory-Constrained MoE
+  Serving (arXiv:2611.31869)'
 source_url: https://arxiv.org/abs/2611.31869
-date: '2026-11-25'
+date: 2026-11-25
 keywords:
 - knowledge-base
 - llm-serving

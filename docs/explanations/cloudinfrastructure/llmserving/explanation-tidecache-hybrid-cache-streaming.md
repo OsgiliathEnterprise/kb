@@ -1,10 +1,10 @@
 ---
-title: 'TideCache: Efficient Hybrid LLM Serving with Transparent Cache Management
-  and Layer-Wise Streaming'
+title: 'TideCache: Efficient Hybrid LLM Serving with Transparent Cache Management'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: TideCache: Efficient Hybrid LLM Serving with Transparent Cache Management
+  (arXiv:2611.26619)'
 source_url: https://arxiv.org/abs/2611.26619
 date: 2026-11-19
 keywords:

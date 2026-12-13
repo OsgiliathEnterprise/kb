@@ -1,10 +1,10 @@
 ---
-title: 'GNoF: A Low-SM-Overhead GPU-Native NVMe-over-Fabrics Completion Path for Data-Intensive
-  GPU Workloads'
+title: 'GNoF: A Low-SM-Overhead GPU-Native NVMe-over-Fabrics Completion Path for Data-Intensive'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: gpu-compute
-source: arXiv
+source: 'arXiv: GNoF: A Low-SM-Overhead GPU-Native NVMe-over-Fabrics Completion Path
+  for Data-Intensive (arXiv:2611.21288)'
 source_url: https://arxiv.org/abs/2611.21288
 date: 2026-11-18
 keywords:

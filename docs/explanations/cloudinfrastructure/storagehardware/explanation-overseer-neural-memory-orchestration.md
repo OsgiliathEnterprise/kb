@@ -3,7 +3,7 @@ title: Neural Memory Orchestration
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: storage-hardware
-source: arXiv
+source: 'arXiv: Neural Memory Orchestration (arXiv:2611.23857)'
 source_url: https://arxiv.org/abs/2611.23857
 date: 2026-11-22
 keywords:

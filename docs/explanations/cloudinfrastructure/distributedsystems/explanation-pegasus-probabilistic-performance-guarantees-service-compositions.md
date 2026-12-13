@@ -1,10 +1,10 @@
 ---
-title: 'Pegasus: Probabilistic Performance Guarantees for On-Demand Provisioning of
-  Service Compositions'
+title: 'Pegasus: Probabilistic Performance Guarantees for On-Demand Provisioning of'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: distributed-systems
-source: arXiv
+source: 'arXiv: Pegasus: Probabilistic Performance Guarantees for On-Demand Provisioning
+  of (arXiv:2612.06197)'
 source_url: https://arxiv.org/abs/2612.06197
 date: 2026-12-05
 keywords:

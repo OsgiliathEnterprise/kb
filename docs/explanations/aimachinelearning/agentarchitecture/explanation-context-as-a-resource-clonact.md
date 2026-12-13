@@ -3,7 +3,7 @@ title: Context as a Resource
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture
-source: arXiv
+source: 'arXiv: Context as a Resource (arXiv:2611.26346)'
 source_url: https://arxiv.org/abs/2611.26346
 date: 2026-11-21
 keywords:

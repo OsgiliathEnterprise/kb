@@ -1,10 +1,10 @@
 ---
-title: 'Agentic-Grep: Grep-Centric Context Management with Feedback-Trained Reranking
-  for Software Issue Localization'
+title: 'Agentic-Grep: Grep-Centric Context Management with Feedback-Trained Reranking'
 diataxis: How-to Guide
 domain: developer-tools-practices
 topic: ai-coding-agents
-source: arXiv
+source: 'arXiv: Agentic-Grep: Grep-Centric Context Management with Feedback-Trained
+  Reranking (arXiv:2612.13150)'
 source_url: https://arxiv.org/abs/2612.13150
 date: 2026-12-09
 keywords:

@@ -1,10 +1,10 @@
 ---
-title: 'From Correctness to Consistency: Redefining Reliability for the Agentware
-  Era'
+title: 'From Correctness to Consistency: Redefining Reliability for the Agentware'
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development
-source: arXiv
+source: 'arXiv: From Correctness to Consistency: Redefining Reliability for the Agentware
+  (arXiv:2611.27829)'
 source_url: https://arxiv.org/abs/2611.27829
 date: 2026-11-23
 keywords:

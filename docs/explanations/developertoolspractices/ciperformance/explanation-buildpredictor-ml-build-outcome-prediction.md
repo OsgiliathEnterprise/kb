@@ -3,7 +3,7 @@ title: Anticipating Future Build Results with BuildPredictor
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ci-performance
-source: arXiv
+source: 'arXiv: Anticipating Future Build Results with BuildPredictor (arXiv:2611.26476)'
 source_url: https://arxiv.org/abs/2611.26476
 date: 2026-11-25
 keywords:

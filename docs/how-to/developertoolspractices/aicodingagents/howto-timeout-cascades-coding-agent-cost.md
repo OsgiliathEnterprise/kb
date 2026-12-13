@@ -3,7 +3,7 @@ title: Reducing Inference Cost of Coding Agents with Timeout Cascades
 diataxis: How-to Guide
 domain: developer-tools-practices
 topic: ai-coding-agents
-source: arXiv
+source: 'arXiv: Reducing Inference Cost of Coding Agents with Timeout Cascades (arXiv:2611.24324)'
 source_url: https://arxiv.org/abs/2611.24324
 date: 2026-11-19
 keywords:

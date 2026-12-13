@@ -1,6 +1,5 @@
 ---
-title: 'LLM Incident Triage on Multi-Engine Data Platforms: Lineage, Evidence Assembly,
-  Constrained Output, Grading'
+title: 'LLM Incident Triage on Multi-Engine Data Platforms: Lineage, Evidence Assembly,'
 diataxis: Explanation
 domain: AI-LLM
 topic: MLOps-DevOps

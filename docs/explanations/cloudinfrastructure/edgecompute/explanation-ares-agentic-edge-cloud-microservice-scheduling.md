@@ -1,10 +1,10 @@
 ---
-title: 'Agentic AI over Edge-Cloud Networks: Task-Centric Microservice Orchestration
-  under Communication Constraints'
+title: 'Agentic AI over Edge-Cloud Networks: Task-Centric Microservice Orchestration'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: edge-compute
-source: arXiv
+source: 'arXiv: Agentic AI over Edge-Cloud Networks: Task-Centric Microservice Orchestration
+  (arXiv:2612.05769)'
 source_url: https://arxiv.org/abs/2612.05769
 date: 2026-12-03
 keywords:

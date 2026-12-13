@@ -1,10 +1,10 @@
 ---
-title: 'Verify the Verifier: Specification-Grounded LLM Cross-Checking for Bugs That
-  Escape UVM Scoreboards'
+title: 'Verify the Verifier: Specification-Grounded LLM Cross-Checking for Bugs That'
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development
-source: arXiv
+source: 'arXiv: Verify the Verifier: Specification-Grounded LLM Cross-Checking for
+  Bugs That (arXiv:2611.26588)'
 source_url: https://arxiv.org/abs/2611.26588
 date: 2026-11-20
 keywords:

@@ -3,9 +3,9 @@ title: 'AutoCache: Agentic Search for LLM Prefix Cache Compression'
 diataxis: How-to Guide
 domain: cloud-infrastructure
 topic: llm-serving
-source: arXiv
+source: 'arXiv: AutoCache: Agentic Search for LLM Prefix Cache Compression (arXiv:2612.03651)'
 source_url: https://arxiv.org/abs/2612.03651
-date: '2026-12-03'
+date: 2026-12-03
 keywords:
 - knowledge-base
 - llm-serving

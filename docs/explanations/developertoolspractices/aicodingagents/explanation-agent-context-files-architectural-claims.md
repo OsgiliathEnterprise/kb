@@ -1,12 +1,12 @@
 ---
 title: Does the Agent's Map Match the Territory? Architectural Claims in AI Agent
-  Context Files and Their Fit with the Code
 diataxis: Explanation
 domain: developer-tools-practices
 topic: ai-coding-agents
-source: arXiv
+source: 'arXiv: Does the Agent''s Map Match the Territory? Architectural Claims in
+  AI Agent (arXiv:2611.29916)'
 source_url: https://arxiv.org/abs/2611.29916
-date: '2026-11-25'
+date: 2026-11-25
 keywords:
 - knowledge-base
 - ai-coding-agents

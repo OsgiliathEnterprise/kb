@@ -3,7 +3,8 @@ title: 'FLAME: Federated Laplace-Aligned Mixture of Experts for Personalized LLM
 diataxis: Explanation
 domain: security-privacy
 topic: federated-learning
-source: arXiv
+source: 'arXiv: FLAME: Federated Laplace-Aligned Mixture of Experts for Personalized
+  LLM Fine-Tuning (arXiv:2611.41732)'
 source_url: https://arxiv.org/abs/2611.41732
 date: 2026-11-30
 keywords:

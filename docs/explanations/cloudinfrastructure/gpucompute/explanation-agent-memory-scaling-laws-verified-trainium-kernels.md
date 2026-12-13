@@ -3,9 +3,10 @@ title: Agent Memory Scaling Laws for Verified Trainium Kernel Generation
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: gpu-compute
-source: arXiv
+source: 'arXiv: Agent Memory Scaling Laws for Verified Trainium Kernel Generation
+  (arXiv:2612.04978)'
 source_url: https://arxiv.org/abs/2612.04978
-date: '2026-12-05'
+date: 2026-12-05
 keywords:
 - knowledge-base
 - gpu-compute

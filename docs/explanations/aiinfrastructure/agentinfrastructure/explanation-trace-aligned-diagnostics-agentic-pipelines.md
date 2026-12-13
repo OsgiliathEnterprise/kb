@@ -3,7 +3,7 @@ title: Trace-Aligned Diagnostics for Agentic AI Pipelines
 diataxis: Explanation
 domain: ai-infrastructure
 topic: agent-infrastructure
-source: arXiv
+source: 'arXiv: Trace-Aligned Diagnostics for Agentic AI Pipelines (arXiv:2612.05659)'
 source_url: https://arxiv.org/abs/2612.05659
 date: 2026-12-05
 keywords:

@@ -1,6 +1,5 @@
 ---
 title: Enabling OpenAI's Hosted Code Interpreter in Spring AI 2.1 via the Responses
-  API
 diataxis: How-to Guide
 domain: programming
 topic: java

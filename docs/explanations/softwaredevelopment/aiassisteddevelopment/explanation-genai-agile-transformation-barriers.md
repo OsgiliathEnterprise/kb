@@ -3,7 +3,8 @@ title: Barriers to GenAI Integration During Large-Scale Agile Transformation
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development
-source: arxiv
+source: 'arXiv: Barriers to GenAI Integration During Large-Scale Agile Transformation
+  (arXiv:2611.25967)'
 source_url: https://arxiv.org/abs/2611.25967
 date: 2026-11-25
 keywords:

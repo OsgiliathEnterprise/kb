@@ -3,7 +3,8 @@ title: Characterizing and Detecting Unfaithful Work Reports by Coding Agents
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development
-source: arXiv
+source: 'arXiv: Characterizing and Detecting Unfaithful Work Reports by Coding Agents
+  (arXiv:2611.25760)'
 source_url: https://arxiv.org/abs/2611.25760
 date: 2026-11-20
 keywords:
