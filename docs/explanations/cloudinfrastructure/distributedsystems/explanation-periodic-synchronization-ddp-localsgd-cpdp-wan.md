@@ -1,21 +1,19 @@
 ---
-title: "Periodic Synchronization over WAN — DDP, LocalSGD, and CPDP Measured at Global Scale"
+title: Periodic Synchronization over WAN — DDP, LocalSGD, and CPDP Measured at Global
+  Scale
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: distributed-systems
-source: "arXiv"
-source_url: "https://arxiv.org/abs/2612.17020"
-arxiv_id: "2612.17020"
+source: 'arXiv: Periodic Synchronization over WAN — DDP, LocalSGD, and CPDP Measured
+  at Global Scale (arXiv:2612.17020)'
+source_url: https://arxiv.org/abs/2612.17020
 date: 2026-12-13
 keywords:
 - knowledge-base
-- Distributed Training
-- Cross-Cloud
-- LocalSGD
+- distributed-systems
+- cloud-infrastructure
 - explanations
-visibility: public
 ---
-
 # Training Across the WAN: What Actually Survives When DDP Leaves the LAN
 
 ## Overview
@@ -46,8 +44,8 @@ DDP assumes high-bandwidth, low-latency interconnects; over WAN links, per-step 
 
 ## Related Notes
 
-- [PipeTempo — Stagewise Accumulation Async Pipeline](../aimachinelearning/trainingoptimization/explanation-pipetempo-stagewise-accumulation-async-pipeline.md)
-- [GROSA Communication-Overlap for LLM Training](../aimachinelearning/trainingoptimization/explanation-grosa-communication-overlap-llm-training.md)
+- [PipeTempo — Stagewise Accumulation Async Pipeline](../../aimachinelearning/trainingoptimization/explanation-pipetempo-stagewise-accumulation-async-pipeline.md)
+- GROSA Communication-Overlap for LLM Training
 
 ## References
 

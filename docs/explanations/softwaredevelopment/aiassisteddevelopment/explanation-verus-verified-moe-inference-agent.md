@@ -1,21 +1,18 @@
 ---
-title: "From Vibe-Coding to Verified-Coding — LLM Agents + Formal Methods for MoE Inference"
+title: From Vibe-Coding to Verified-Coding — LLM Agents + Formal Methods for MoE Inference
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development
-source: "arXiv"
-source_url: "https://arxiv.org/abs/2612.16993"
-arxiv_id: "2612.16993"
+source: 'arXiv: From Vibe-Coding to Verified-Coding — LLM Agents + Formal Methods
+  for MoE Inference (arXiv:2612.16993)'
+source_url: https://arxiv.org/abs/2612.16993
 date: 2026-12-13
 keywords:
 - knowledge-base
-- AI-Assisted Development
-- Formal Verification
-- LLM Agents
+- ai-assisted-development
+- software-development
 - explanations
-visibility: public
 ---
-
 # Vibe-Coding → Verified-Coding: Agentic Generation of Formally Verified Rust for a Sparse-MoE Inference Path
 
 ## Overview
@@ -45,8 +42,8 @@ Functional correctness only — verified against the written specification, not 
 
 ## Related Notes
 
-- [Agentic DevSecOps for Supply-Chain Security](explanation-agentic-devsecops-supply-chain.md)
-- [LLM-Guided Discovery of Heuristics](explanation-llm-guided-heuristic-discovery.md)
+- Agentic DevSecOps for Supply-Chain Security
+- LLM-Guided Discovery of Heuristics
 
 ## References
 

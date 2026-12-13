@@ -1,21 +1,18 @@
 ---
-title: "CAST — Composable Attack Scenarios with Traceable Labels for Provenance IDS"
-diataxis: Reference
+title: CAST — Composable Attack Scenarios with Traceable Labels for Provenance IDS
+diataxis: Explanation
 domain: security-privacy
 topic: detection
-source: "arXiv"
-source_url: "https://arxiv.org/abs/2612.17030"
-arxiv_id: "2612.17030"
+source: 'arXiv: CAST — Composable Attack Scenarios with Traceable Labels for Provenance
+  IDS (arXiv:2612.17030)'
+source_url: https://arxiv.org/abs/2612.17030
 date: 2026-12-13
 keywords:
 - knowledge-base
-- Intrusion Detection
-- Provenance
-- Security Benchmarks
-- Reference
-visibility: public
+- detection
+- security-privacy
+- explanations
 ---
-
 # CAST: A Composable, Regenerable Provenance-IDS Benchmark
 
 ## Overview
@@ -53,9 +50,9 @@ PIDS research depends on datasets whose environments, activities, telemetry, and
 
 ## Related Notes
 
-- [EVIDENCE-anchored Graded Reward Shaping for Provenance APT Detection](explanation-evidence-anchored-graded-reward-shaping-provenance-apt.md)
-- [Provenance-Guided Sessionization for Insider Threat Detection](explanation-provenance-guided-sessionization-insider-threat.md)
-- [Semantic Detection of Webshell File Inclusion](explanation-semantic-webshell-file-inclusion-detection.md)
+- EVIDENCE-anchored Graded Reward Shaping for Provenance APT Detection
+- Provenance-Guided Sessionization for Insider Threat Detection
+- Semantic Detection of Webshell File Inclusion
 
 ## References
 

@@ -1,20 +1,18 @@
 ---
-title: "Anytime-Valid LLM Evaluation — Cost-Aware Adaptive Generation Depth"
-diataxis: Reference
+title: Anytime-Valid LLM Evaluation — Cost-Aware Adaptive Generation Depth
+diataxis: Explanation
 domain: ai-llm
 topic: llm-evaluation
-source: "arXiv"
-source_url: "https://arxiv.org/abs/2612.17256"
-arxiv_id: "2612.17256"
+source: 'arXiv: Anytime-Valid LLM Evaluation — Cost-Aware Adaptive Generation Depth
+  (arXiv:2612.17256)'
+source_url: https://arxiv.org/abs/2612.17256
 date: 2026-12-13
 keywords:
 - knowledge-base
-- LLM Evaluation
-- Sequential Testing
-- Reference
-visibility: public
+- llm-evaluation
+- ai-llm
+- explanations
 ---
-
 # Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth
 
 ## Overview
@@ -45,9 +43,9 @@ Repeated generations from the same task are correlated and therefore **not indep
 
 ## Related Notes
 
-- [SAGE Structured Attribute-Grounded Evaluation](explanation-sage-structured-attribute-grounded-evaluation.md)
-- [LLM-as-a-Judge for Clinical Reasoning](explanation-llm-judge-clinical-reasoning-eval.md)
-- [Uncertainty Quantification for LLMs](explanation-uncertainty-quantification-llm-sampling-regression.md)
+- SAGE Structured Attribute-Grounded Evaluation
+- LLM-as-a-Judge for Clinical Reasoning
+- Uncertainty Quantification for LLMs
 
 ## References
 

@@ -1,20 +1,18 @@
 ---
-title: "Mini-Frontier-Lab — Benchmark for Recursive Self-Improvement Agents"
-diataxis: Reference
+title: Mini-Frontier-Lab — Benchmark for Recursive Self-Improvement Agents
+diataxis: Explanation
 domain: ai-machine-learning
 topic: self-improving-models
-source: "arXiv"
-source_url: "https://arxiv.org/abs/2612.17333"
-arxiv_id: "2612.17333"
+source: 'arXiv: Mini-Frontier-Lab — Benchmark for Recursive Self-Improvement Agents
+  (arXiv:2612.17333)'
+source_url: https://arxiv.org/abs/2612.17333
 date: 2026-12-13
 keywords:
 - knowledge-base
-- Self-Improving Models
-- AI Agents
-- Reference
-visibility: public
+- self-improving-models
+- ai-machine-learning
+- explanations
 ---
-
 # Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?
 
 ## Overview
@@ -58,8 +56,8 @@ The difficulty mechanism is the **chain-of-environments**: an agent carries its 
 
 ## Related Notes
 
-- [Skill-Hierarchies for Compositional Generalization](explanation-skill-hierarchies-compositional-generalization.md)
-- [Agentic context engineering](explanation-agentic-context-engineering.md)
+- Skill-Hierarchies for Compositional Generalization
+- Agentic context engineering
 
 ## References
 

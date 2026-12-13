@@ -1,21 +1,18 @@
 ---
-title: "OPSD Thinking Collapse — Practice-Driven Automatisation in Self-Distillation"
+title: OPSD Thinking Collapse — Practice-Driven Automatisation in Self-Distillation
 diataxis: Explanation
 domain: ai-machine-learning
 topic: training-optimization
-source: "arXiv"
-source_url: "https://arxiv.org/abs/2612.17319"
-arxiv_id: "2612.17319"
+source: 'arXiv: OPSD Thinking Collapse — Practice-Driven Automatisation in Self-Distillation
+  (arXiv:2612.17319)'
+source_url: https://arxiv.org/abs/2612.17319
 date: 2026-12-13
 keywords:
 - knowledge-base
-- Training Optimization
-- LLM Post-Training
-- Self-Distillation
+- training-optimization
+- ai-machine-learning
 - explanations
-visibility: public
 ---
-
 # On-Policy Self-Distillation as Automatisation: When and Why Thinking Collapses
 
 ## Overview
@@ -46,9 +43,9 @@ Students inherit the teacher's trust in its context. If the privileged context i
 
 ## Related Notes
 
-- [RL for Reasoning-Task Fine-Tuning](explanation-rl-reasoning-task-finetuning.md)
-- [DFT for Reasoning RL Stability](explanation-dft-reasoning-rl-stability.md)
-- [Reinforcement Fine-Tuning of Reasoning LLMs for NISQ QPU Compilation](explanation-nisq-quantum-compiler-reinforcement-finetuning.md)
+- RL for Reasoning-Task Fine-Tuning
+- DFT for Reasoning RL Stability
+- Reinforcement Fine-Tuning of Reasoning LLMs for NISQ QPU Compilation
 
 ## References
 

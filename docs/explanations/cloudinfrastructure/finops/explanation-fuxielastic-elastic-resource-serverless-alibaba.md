@@ -1,21 +1,19 @@
 ---
-title: "FuxiElastic — Elastic Resource Management for Multi-Tenant Serverless at Alibaba Scale"
+title: FuxiElastic — Elastic Resource Management for Multi-Tenant Serverless at Alibaba
+  Scale
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: finops
-source: "arXiv"
-source_url: "https://arxiv.org/abs/2612.16813"
-arxiv_id: "2612.16813"
+source: 'arXiv: FuxiElastic — Elastic Resource Management for Multi-Tenant Serverless
+  at Alibaba Scale (arXiv:2612.16813)'
+source_url: https://arxiv.org/abs/2612.16813
 date: 2026-12-13
 keywords:
 - knowledge-base
-- Serverless
-- Cloud Infrastructure
-- Resource Scheduling
+- finops
+- cloud-infrastructure
 - explanations
-visibility: public
 ---
-
 # FuxiElastic: Production Elastic Resource Management for Multi-Tenant Serverless (Alibaba MaxCompute)
 
 ## Overview
@@ -52,8 +50,8 @@ For anyone operating Kubernetes/serverless platforms: the paper validates combin
 
 ## Related Notes
 
-- [Straggler-Resilient Training via Elastic Trainable Subnetworks](../aimachinelearning/trainingoptimization/explanation-elastic-trainable-subnetworks-straggler-resilience.md)
-- [KubeSentinel](../cloudinfrastructure/kubernetes/explanation-kubesentinel-resilience-validation.md)
+- Straggler-Resilient Training via Elastic Trainable Subnetworks
+- KubeSentinel
 
 ## References
 

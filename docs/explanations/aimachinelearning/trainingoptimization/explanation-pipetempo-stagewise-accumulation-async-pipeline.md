@@ -1,21 +1,18 @@
 ---
-title: "PipeTempo — Stagewise Accumulation for Asynchronous Pipeline-Parallel LLM Training"
+title: PipeTempo — Stagewise Accumulation for Asynchronous Pipeline-Parallel LLM Training
 diataxis: Explanation
 domain: ai-machine-learning
 topic: training-optimization
-source: "arXiv"
-source_url: "https://arxiv.org/abs/2612.17260"
-arxiv_id: "2612.17260"
+source: 'arXiv: PipeTempo — Stagewise Accumulation for Asynchronous Pipeline-Parallel
+  LLM Training (arXiv:2612.17260)'
+source_url: https://arxiv.org/abs/2612.17260
 date: 2026-12-13
 keywords:
 - knowledge-base
-- Training Optimization
-- Distributed Systems
-- Pipeline Parallelism
+- training-optimization
+- ai-machine-learning
 - explanations
-visibility: public
 ---
-
 # PipeTempo: Stagewise Accumulation Breaks the Synchronous-Step Bottleneck in Pipeline Parallelism
 
 ## Overview
@@ -47,9 +44,9 @@ Choose async PP with per-stage accumulation when pipeline depth is high (≥12 s
 
 ## Related Notes
 
-- [GPUDirect Storage Overlap for LLM Checkpointing](explanation-gpudirect-storage-overlap-llm-checkpointing.md)
-- [GROSA Communication-Overlap for LLM Training](explanation-grosa-communication-overlap-llm-training.md)
-- [Elastic Trainable Subnetworks for Straggler Resilience](explanation-elastic-trainable-subnetworks-straggler-resilience.md)
+- GPUDirect Storage Overlap for LLM Checkpointing
+- GROSA Communication-Overlap for LLM Training
+- Elastic Trainable Subnetworks for Straggler Resilience
 
 ## References
 
