@@ -34,4 +34,4 @@ Records (steps/events in the trajectory) get dual-granularity encodings (word + 
 Agent observability tooling in this KB (failure recovery, trajectory analysis, production agent reliability) needs exactly this: cheap, targeted post-mortems for failed runs in CI and production. The 8-point gap between local and full-trace diagnosis is a design lesson for anyone building agent-eval dashboards — localize first, then diagnose the pinpointed record.
 ## References
 - Paper: https://arxiv.org/abs/2611.33022
-- Related: [[explanation-coding-agent-failure-prediction-confounds]], [[howto-diagnose-agent-failure-mode-before-fixing]], 
+- Related: [[explanation-coding-agent-failure-prediction-confounds]], [[howto-diagnose-agent-failure-mode-before-fixing]]

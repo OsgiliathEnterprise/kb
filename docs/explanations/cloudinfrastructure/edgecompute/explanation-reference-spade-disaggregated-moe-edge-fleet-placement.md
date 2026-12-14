@@ -41,4 +41,4 @@ Key modeling insight: the placement objective must be **congestion-aware** (char
 Complements the KB's edge-serving line (LEDGE request-level simulator, edge-inference offloading notes): Spade supplies the *fleet-planning* layer — a knapsack/DP + MILP formulation anyone building on-prem heterogeneous inference clusters (consumer RTX GPUs, DGX Spark, commodity LAN) can adapt, plus a quantitative case that congestion-aware (KV-transfer-aware) placement is what makes disaggregation pay off outside the datacenter. Note for tooling: the planner's inputs are (device inventory, layer costs, demand profile, SLO) → outputs (replica grouping, prefill/decode roles, layer partition) — a clean candidate for a coded AI tool.
 ## References
 - Paper: https://arxiv.org/abs/2611.32881 (Le, La, Taherkordi, Eliassen, Hoai Ha)
-- Related: [[reference-ledge-edge-llm-serving-simulator]], , 
+- Related: [[reference-ledge-edge-llm-serving-simulator]]

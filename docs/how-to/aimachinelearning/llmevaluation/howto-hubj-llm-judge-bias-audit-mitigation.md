@@ -39,4 +39,4 @@ Existing bias-handling for LLM judges relies on pre-discovered bias lists (so no
 Judge reliability gates everything built on automated evaluation in this KB (benchmark notes, RLVR reward signals, agent self-evaluation). A discover→quantify→correct loop driven by human disagreement data gives eval teams a concrete, cheap alternative to static bias checklists.
 ## References
 - Paper: https://arxiv.org/abs/2611.33065
-- Related: [[reference-llm-judge-scoring-topology]], [[explanation-bidirectional-adversarial-llm-evaluation]], 
+- Related: [[reference-llm-judge-scoring-topology]], [[explanation-bidirectional-adversarial-llm-evaluation]]

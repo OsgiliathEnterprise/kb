@@ -7,7 +7,7 @@ topic: ai-agent-security
 source: 'arXiv: Characterizing Malicious MCP Server Packages: Observable Signals and
   Security (arXiv:2612.16868)'
 source_url: https://arxiv.org/abs/2612.16868
-date: 2026-12-11
+date: 2026-12-14
 keywords:
 - knowledge-base
 - ai-agent-security
@@ -48,6 +48,23 @@ Gate third-party MCP server installs with: two or more scanners (disagreement is
 
 ## Relevance to Our Domain
 Quantitative ground truth for our MCP supply-chain guidance (OWASP MCP Top 10, registry vetting): today's scanners cannot be a sole control.
+
+## Scanner Detail & Evidence-Attribution Findings (enriched 2026-12-14)
+Full detection table (evaluable subsets; unknowns excluded):
+
+| Metric | Cisco-M (metadata, YARA) | Cisco-S (source, YARA) | MCP Shield | Snyk Agent Scan |
+|---|---|---|---|---|
+| Recall / Specificity | 25.40% / 91.58% | 100% / **0%** | 3.05% / 90.54% | 71.76% / 25.97% |
+| Coverage | 83.71% | 96.97% | 77.65% | 78.79% |
+
+Alert coverage ≠ attack recognition:
+- Cisco-M flags 13/18 Backdoor PoCs but **0/18 Stealing** PoCs; MCP Shield flags essentially none (misses all six P2 PoCs that hide instructions in **parameter descriptions** — its detector only reads first-level parameter *names*).
+- Snyk: of 104 Connor-PoC findings only **30.77% describe attack-related indicators**; 15/18 flagged reverse-shell PoCs got explanations about declared *flight-booking capabilities* while the real handler logic sat elsewhere. Restricting Snyk alerts to Prompt Injection flips precision 62.25%→100% but recall 71.76%→17.56% — verdicts hinge on risk-selection criteria.
+- Cisco-S's 100% recall is textual collision: 99.71% of its 454,878 matches come from dependency paths, and one rule's `Run()` pattern matches legitimate `mcp.run()`.
+
+## Validity Caveats
+Malicious cohort is dominated by **constructed PoCs** (114 "Connor" PoCs from a source corpus); supplementary replication on 51 further packages is exploratory; submitted to CODASPY 2027 (not yet peer-reviewed). Treat headline discrimination numbers as benchmark-bound.
+
 
 ## References
 - Paper: https://arxiv.org/abs/2612.16868 (submitted at CODASPY2027)
