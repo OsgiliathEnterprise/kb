@@ -276,7 +276,7 @@ const sidebars = {
           type: 'category',
           label: 'Dataprotection',
           link: {type: 'generated-index', title: 'Dataprotection', slug: 'how-to/cloudinfrastructure/dataprotection'},
-          items: ['how-to/cloudinfrastructure/dataprotection/howto-google-drive-backup-rclone-docker-no-sudo', 'how-to/cloudinfrastructure/dataprotection/howto-postgres-321-backups-restore-drill'],
+          items: ['how-to/cloudinfrastructure/dataprotection/howto-backup-success-size-vs-last-good-flock-cron', 'how-to/cloudinfrastructure/dataprotection/howto-google-drive-backup-rclone-docker-no-sudo', 'how-to/cloudinfrastructure/dataprotection/howto-postgres-321-backups-restore-drill'],
         },
         {
           type: 'category',
@@ -992,7 +992,7 @@ const sidebars = {
           type: 'category',
           label: 'Edgecompute',
           link: {type: 'generated-index', title: 'Edgecompute', slug: 'explanations/cloudinfrastructure/edgecompute'},
-          items: ['explanations/cloudinfrastructure/edgecompute/explanation-agentic-intelligence-edge-lifecycle-orchestration', 'explanations/cloudinfrastructure/edgecompute/explanation-ares-agentic-edge-cloud-microservice-scheduling', 'explanations/cloudinfrastructure/edgecompute/explanation-end-edge-cloud-split-computing-llm-vlm-vla-agentic', 'explanations/cloudinfrastructure/edgecompute/explanation-netlify-edge-functions-firecracker-microvms', 'explanations/cloudinfrastructure/edgecompute/explanation-reference-shape-aware-mm-placement-edge-llm-inference', 'explanations/cloudinfrastructure/edgecompute/explanation-reference-spade-disaggregated-moe-edge-fleet-placement', 'explanations/cloudinfrastructure/edgecompute/explanation-worldmpc-reliable-agent-execution-edge'],
+          items: ['explanations/cloudinfrastructure/edgecompute/explanation-agentic-intelligence-edge-lifecycle-orchestration', 'explanations/cloudinfrastructure/edgecompute/explanation-ares-agentic-edge-cloud-microservice-scheduling', 'explanations/cloudinfrastructure/edgecompute/explanation-end-edge-cloud-split-computing-llm-vlm-vla-agentic', 'explanations/cloudinfrastructure/edgecompute/explanation-netlify-edge-functions-firecracker-microvms', 'explanations/cloudinfrastructure/edgecompute/explanation-prefix-sharded-ofac-fuzzy-screening-cloudflare-workers', 'explanations/cloudinfrastructure/edgecompute/explanation-reference-shape-aware-mm-placement-edge-llm-inference', 'explanations/cloudinfrastructure/edgecompute/explanation-reference-spade-disaggregated-moe-edge-fleet-placement', 'explanations/cloudinfrastructure/edgecompute/explanation-worldmpc-reliable-agent-execution-edge'],
         },
         {
           type: 'category',
@@ -1446,6 +1446,12 @@ const sidebars = {
           label: 'Dnssecurity',
           link: {type: 'generated-index', title: 'Dnssecurity', slug: 'explanations/securityprivacy/dnssecurity'},
           items: ['explanations/securityprivacy/dnssecurity/explanation-dangling-dns-elastic-ip-takeover', 'explanations/securityprivacy/dnssecurity/explanation-dns-security-benchmark-dmarc-caa-gaps', 'explanations/securityprivacy/dnssecurity/explanation-domain-redemption-vs-pending-delete', 'explanations/securityprivacy/dnssecurity/explanation-spider-hop-by-hop-dns-encryption'],
+        },
+        {
+          type: 'category',
+          label: 'Documentsecurity',
+          link: {type: 'generated-index', title: 'Documentsecurity', slug: 'explanations/securityprivacy/documentsecurity'},
+          items: ['explanations/securityprivacy/documentsecurity/explanation-pdf-fake-redaction-and-local-pixel-burnin'],
         },
         {
           type: 'category',

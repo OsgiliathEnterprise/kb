@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 858.0 348.0" width="858" height="348">
+<rect x="16.0" y="-4.0" width="858.0" height="348.0" fill="#ffffff"/>
+<rect x="40.0" y="70.0" width="250.0" height="55.0" rx="8" fill="#ffe8cc" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="340.0" y="70.0" width="230.0" height="55.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="620.0" y="70.0" width="230.0" height="55.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="620.0" y="165.0" width="230.0" height="55.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="340.0" y="165.0" width="230.0" height="55.0" rx="8" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="165.0" width="250.0" height="75.0" rx="8" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="280.0" width="250.0" height="40.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 290.0 95.0 L 340.0 95.0"/><line x1="340.0" y1="95.0" x2="327.4" y2="88.9"/><line x1="340.0" y1="95.0" x2="327.4" y2="101.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 570.0 95.0 L 620.0 95.0"/><line x1="620.0" y1="95.0" x2="607.4" y2="88.9"/><line x1="620.0" y1="95.0" x2="607.4" y2="101.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 735.0 125.0 L 735.0 165.0"/><line x1="735.0" y1="165.0" x2="741.1" y2="152.4"/><line x1="735.0" y1="165.0" x2="728.9" y2="152.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 570.0 192.0 L 618.0 147.0"/><line x1="618.0" y1="147.0" x2="604.6" y2="151.1"/><line x1="618.0" y1="147.0" x2="613.0" y2="160.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 165.0 240.0 L 165.0 285.0"/><line x1="165.0" y1="285.0" x2="171.1" y2="272.4"/><line x1="165.0" y1="285.0" x2="158.9" y2="272.4"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="34.4">Prefix-sharded OFAC-style fuzzy screening on serverless edge (&lt;2ms CPU)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="89.2">Stage 1 (daily build):</tspan><tspan x="55.0" y="106.7">8 Treasury CSVs -&gt; NFKD + legal-</tspan><tspan x="55.0" y="124.2">prefix stripping -&gt; 27 shards +</tspan><tspan x="55.0" y="141.7">wallets.json O(1) + meta.json</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="355.0" y="89.2">Stage 2 (query):</tspan><tspan x="355.0" y="106.7">pick &lt;=3 shards (raw prefix,</tspan><tspan x="355.0" y="124.2">stripped prefix, key token),</tspan><tspan x="355.0" y="141.7">parallel edge-cache fetch</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="635.0" y="89.2">Stage 3 (score):</tspan><tspan x="635.0" y="106.7">zero-alloc rejects (lenRatio</tspan><tspan x="635.0" y="124.2">&lt;0.62, charCodeAt), then</tspan><tspan x="635.0" y="141.7">0.42 dice + 0.38 lev + 0.20 jaccard</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="635.0" y="184.2">Verdicts: BLOCK &gt;=90,</tspan><tspan x="635.0" y="201.7">REVIEW 75-89, CLEAR &lt;75;</tspan><tspan x="635.0" y="219.2">Stage 4: parallel LEI/DNS/wallet</tspan><tspan x="635.0" y="236.7">+ SHA-256 audit receipt</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="355.0" y="184.2">Isolate-local WeakMap cache of</tspan><tspan x="355.0" y="201.7">pre-tokenized shards (repeat</tspan><tspan x="355.0" y="219.2">queries skip prep)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="183.2">Each entity indexed under every</tspan><tspan x="55.0" y="200.7">reachable key: raw prefix (p.json),</tspan><tspan x="55.0" y="218.2">stripped name (s.json), aliases,</tspan><tspan x="55.0" y="235.7">inverted LAST, First names</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="301.2">Naive per-request full scan =</tspan><tspan x="55.0" y="318.7">CPU timeout on 10ms free tier</tspan></text>
+</svg>
