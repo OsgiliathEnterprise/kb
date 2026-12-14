@@ -53,4 +53,4 @@ Persistent agent memory (RAG stores, scratchpads, learned preferences) is becomi
 ## References
 - Paper: https://arxiv.org/abs/2612.13381
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.13381
-- Related in vault: [A Write-Path Reconciliation Leak in Shared Agent Memory](../../../explanations/securityprivacy/aiagentsecurity/explanation-write-path-reconciliation-leak-shared-agent-memory.md), SRGuard
+- Related in vault: [A Write-Path Reconciliation Leak in Shared Agent Memory](../../../explanations/securityprivacy/aiagentsecurity/explanation-write-path-reconciliation-leak-shared-agent-memory.md), [SRGuard](howto-srguard-step-by-step-reasoning-guard-ipi.md)

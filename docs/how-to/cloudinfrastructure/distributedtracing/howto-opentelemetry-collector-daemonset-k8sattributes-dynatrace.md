@@ -137,4 +137,4 @@ Pin a precise image tag in production — never `latest`.
 - [OpenTelemetry Collector Helm chart — official docs](https://opentelemetry.io/docs/platforms/kubernetes/helm/collector/)
 - [k8sattributes processor and the kubernetesAttributes preset — official docs](https://opentelemetry.io/docs/platforms/kubernetes/collector/components/)
 - [Dynatrace docs — Configure the OTel Collector (delta temporality requirement)](https://docs.dynatrace.com/docs/ingest-from/opentelemetry/collector/configuration)
-- Related in KB: [OpenTelemetry goes GA](../../../explanations/cloud-infrastructure/observability/explanation-opentelemetry-ga.md), Plan a distributed tracing deployment, Instrument a Python Flask app with the OTel Collector
+- Related in KB: [OpenTelemetry goes GA](../../Cloud & Infrastructure/Observability/explanation-opentelemetry-ga.md), Plan a distributed tracing deployment, Instrument a Python Flask app with the OTel Collector

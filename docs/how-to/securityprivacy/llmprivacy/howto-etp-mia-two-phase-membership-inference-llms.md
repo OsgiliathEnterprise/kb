@@ -40,7 +40,7 @@ The two-phase design separates *learning which signals work* from *applying them
 A directly applicable technique for **LLM privacy auditing** — useful both offensively (red-teaming a model's memorization) and defensively (verifying that fine-tunes or RAG pipelines don't leak sensitive records). It slots alongside our existing notes on string-based likelihood-ratio MIA and statistical training-data auditing, and strengthens the case for robust privacy safeguards in any LLM deployment that ingests proprietary or regulated data.
 
 ## Related Notes
-- String-LRA: Membership Inference via LLM Table Synthesis — another MIA construction; compare two-phase feature-selected ensembling vs likelihood-ratio approaches.
+- [String-LRA: Membership Inference via LLM Table Synthesis](howto-string-lra-membership-inference-llm-table-synthesis.md) — another MIA construction; compare two-phase feature-selected ensembling vs likelihood-ratio approaches.
 - [Statistical Training-Data Auditing of LLMs](../../../explanations/securityprivacy/llmprivacy/explanation-statistical-training-data-auditing-llms.md) — the auditing framing that ETP-MIA operationalizes.
 - [Exact Training-Data Theft in Federated Learning](../../../explanations/securityprivacy/llmprivacy/explanation-exact-training-data-theft-federated-learning.md) — related memorization/extraction risk in a different training regime.
 

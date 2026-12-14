@@ -40,9 +40,9 @@ Evaluated on a 64-GPU CloudMatrix scale-up domain (Ascend 910) with Qwen3, Llama
 This sits squarely in distributed training / ML-Ops. As deployments consolidate more accelerators into a single high-bandwidth scale-up domain (multi-GPU nodes, NVL72-class racks), the choice of parallelism axis becomes a first-order efficiency decision. ScaleWeave gives a concrete, adoptable argument for 2D decomposition — useful alongside our existing notes on sharding search and heterogeneous pipeline training.
 
 ## Related Notes
-- SMART-Sharding: Scaling Per-tensor Sharding Search in LLM Training — complementary cost-model-driven parallelism search.
+- [SMART-Sharding: Scaling Per-tensor Sharding Search in LLM Training](howto-smart-sharding-per-tensor-sharding-search.md) — complementary cost-model-driven parallelism search.
 - [SPICE: Sparse Parameter Gossip Pretraining](../../../explanations/aimachinelearning/trainingoptimization/explanation-spice-sparse-parameter-gossip-pretraining.md) — another communication-aware pretraining strategy.
-- ASHE: Heterogeneous Pipeline Parallel Training — pipeline-axis parallelism for heterogeneous fleets.
+- [ASHE: Heterogeneous Pipeline Parallel Training](howto-ashe-heterogeneous-pipeline-parallel-training.md) — pipeline-axis parallelism for heterogeneous fleets.
 - [Ring AllReduce Idle-Time Stochastic Analysis](../../../explanations/aimachinelearning/trainingoptimization/explanation-ring-allreduce-idle-time-stochastic-analysis.md) — communication overhead modeling that informs 2D vs 1D trade-offs.
 
 ## References

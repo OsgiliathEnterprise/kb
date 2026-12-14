@@ -37,7 +37,7 @@ On a range of code-generation benchmarks, TCG reports improvements in both the c
 This is a practical pattern for AI-assisted development tooling: rather than only improving the model or the prompt, improve the *verification harness* (tests) and wire its feedback back into generation. It aligns with our existing notes on verifiable agentic SWE and verification-guided code generation, and offers a concrete three-part recipe (diversity / reliability / utilization) that can be dropped into CI-assisted coding workflows.
 
 ## Related Notes
-- Option-GRPO: Unseen SDK Code Generation — RL-based code generation for unfamiliar APIs.
+- [Option-GRPO: Unseen SDK Code Generation](howto-option-grpo-unseen-sdk-code-generation.md) — RL-based code generation for unfamiliar APIs.
 - [Information-Aware Verifiable Agentic SWE](../../../explanations/softwaredevelopment/aiassisteddevelopment/explanation-information-aware-verifiable-agentic-swe.md) — using verifiable signals to steer agentic software engineering.
 - [OceanCoder: Verification-Guided LLM Simulation Code](howto-oceancoder-verification-guided-llm-simulation-code.md) — verification in the loop for domain-specific code.
 - [Verify the Verifier: LLM Cross-Check of UVM Scoreboard Escapes](../../../explanations/softwaredevelopment/aiassisteddevelopment/explanation-verify-the-verifier-llm-cross-check-uvm-scoreboard-escapes.md) — meta-level on trusting the verification layer itself.

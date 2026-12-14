@@ -42,7 +42,7 @@ In a defense stack, **upstream defenses alter the context or tools available to 
 
 ## Relevance to Our Domain
 
-This is directly actionable for anyone hardening an agent deployment: before trusting a low ASR number from your defense stack, verify that *normal* task completion didn't drop in tandem — the paper shows the two metrics move together precisely when stacking is broken. The three failure modes (information loss, execution order, mitigation scope) are a ready-made audit checklist for MCP-based agents and tool-restricted deployments, and complement our existing notes on prompt-injection defenses (CapLite, PIPETTE purple-teaming) by addressing the *composition* layer rather than individual defenses.
+This is directly actionable for anyone hardening an agent deployment: before trusting a low ASR number from your defense stack, verify that *normal* task completion didn't drop in tandem — the paper shows the two metrics move together precisely when stacking is broken. The three failure modes (information loss, execution order, mitigation scope) are a ready-made audit checklist for MCP-based agents and tool-restricted deployments, and complement our existing notes on prompt-injection defenses (CapLite, [PIPETTE purple-teaming](howto-pipette-purple-team-prompt-injection-defense.md)) by addressing the *composition* layer rather than individual defenses.
 
 ## References
 

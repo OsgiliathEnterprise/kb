@@ -67,7 +67,7 @@ Three conceptual takeaways:
 - **Vision tower stays BF16** (separate 0.93 GB mmproj); MTP module not yet quantized.
 - **KV cache and activations remain BF16** — quantizing those is the stated next step, which is
   what would let long contexts fit on 16 GB consumer GPUs (cf. the BF16-KV cache work in
-  Fast 4-bit KV-cache decoding).
+  [Fast 4-bit KV-cache decoding](../../../how-to/cloudinfrastructure/gpucompute/howto-fast-4bit-kv-cache-decoding-hopper-gpus.md)).
 - Decode speed (RTX PRO 6000, 512 greedy tokens): 3-bit ≈ 88.9 tok/s @4K down to 70.7 @64K;
   2.5-bit ≈ 99.2 @4K; 2-bit ≈ 111.7 @4K. The size-matched third-party baseline is Unsloth's
   UD-IQ3_XXS (10.9 GB) at 94.7 tok/s @4K — so at like-for-like ~10 GB size, NariQ 3-bit decodes
@@ -95,7 +95,7 @@ comparison against the published tables.
 
 ## Related
 
-- Fast 4-bit KV-Cache Decoding on Hopper GPUs
+- [Fast 4-bit KV-Cache Decoding on Hopper GPUs](../../../how-to/cloudinfrastructure/gpucompute/howto-fast-4bit-kv-cache-decoding-hopper-gpus.md)
 - [Certisum: MXFP4 Bitwise-Reproducible Training](../mlreproducibility/explanation-certisum-mxfp4-bitwise-training.md)
 
 ## References

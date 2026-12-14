@@ -112,7 +112,7 @@ answer**, not cost per million tokens — report it that way.
 ## Related
 
 - [[Typed Plans and Lightweight Judges for Reliable Tool-Calling Agents]](explanation-typed-plans-lightweight-judges-tool-calling.md)
-- OAK-Forge: Measuring and Mitigating Verdict Errors in AI-Infrastructure Agents
+- [OAK-Forge: Measuring and Mitigating Verdict Errors in AI-Infrastructure Agents](../../../how-to/aiinfrastructure/agentinfrastructure/howto-oak-forge-verdict-error-mitigation.md)
 
 ## References
 

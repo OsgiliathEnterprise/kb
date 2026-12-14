@@ -83,4 +83,4 @@ Dollar losses follow the prices/obligations of hand-crafted companies; company-s
 - Paper: https://arxiv.org/abs/2612.12320
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.12320
 - Related benchmark: EconSafeBench — executable economic worlds, 828 cases, violation rates 8.5–40.6%: https://arxiv.org/abs/2611.18612
-- Related in vault: SRGuard, MemSurgeon, RudderBench
+- Related in vault: [SRGuard](../../../how-to/securityprivacy/aiagentsecurity/howto-srguard-step-by-step-reasoning-guard-ipi.md), [MemSurgeon](../../../how-to/securityprivacy/aiagentsecurity/howto-memsurgeon-tracing-repairing-poisoned-agent-memory.md), RudderBench

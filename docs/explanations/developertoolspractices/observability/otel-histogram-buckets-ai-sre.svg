@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36.0 -4.0 948.0 368.0" width="948" height="368">
+<rect x="36.0" y="-4.0" width="948.0" height="368.0" fill="#ffffff"/>
+<rect x="60.0" y="100.0" width="380.0" height="40.0" rx="8" fill="#ffc9c9" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="60.0" y="150.0" width="380.0" height="40.0" rx="8" fill="#ffc9c9" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="560.0" y="100.0" width="400.0" height="40.0" rx="8" fill="#b2f2bb" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="560.0" y="180.0" width="400.0" height="40.0" rx="8" fill="#b2f2bb" stroke="#1971c2" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 460.0 120.0 L 540.0 120.0"/><line x1="540.0" y1="120.0" x2="527.4" y2="113.9"/><line x1="540.0" y1="120.0" x2="527.4" y2="126.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="34.4">DB connection-pool wait_time recorded in SECONDS - histogram bucket resolution decides what an AI SRE agent 'sees'</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="81.2">Default SDK buckets (designed for ms):</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="70.0" y="120.4">[0,5,10,...,10000] -&gt; first bucket (0,5] s</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="70.0" y="170.4">~100% of samples in one bucket (pool waits &lt;&lt; 5 s)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#c92a2a" text-anchor="start"><tspan x="60.0" y="215.4">p99 read by agent: ~ 4,950 ms</tspan><tspan x="60.0" y="231.7">(idle, busy, or saturated - identical!)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="560.0" y="81.2">Fix A: explicit_bucket_boundaries_advisory</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="570.0" y="120.4">[0.0001 ... 10] s - p99 error 4-45% (interp bias)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="560.0" y="161.2">Fix B: View + ExponentialBucketHistogramAggregation</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="570.0" y="200.4">base2 exponential - p99 error &lt;1% at every quantile</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#2b8a3e" text-anchor="start"><tspan x="560.0" y="245.4">p99 read by agent: 1.30 / 20.5 / 527 ms</tspan><tspan x="560.0" y="261.6">(matches real 1.30 / 20.4 / 524 ms)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#495057" text-anchor="start"><tspan x="60.0" y="311.2">Rule: before an agent reasons over a metric, check the metric's resolution.</tspan><tspan x="60.0" y="328.7">Garbage percentiles in -&gt; confident garbage out.</tspan></text>
+</svg>

@@ -55,4 +55,4 @@ We operate agents that consume web content and tool output; IPI is the canonical
 ## References
 - Paper: https://arxiv.org/abs/2612.12436
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.12436
-- Related in vault: MemSurgeon, EconSecBench
+- Related in vault: [MemSurgeon](howto-memsurgeon-tracing-repairing-poisoned-agent-memory.md), EconSecBench

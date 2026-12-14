@@ -6,7 +6,7 @@ domain: security-privacy
 topic: tls-ssl
 source: DEV.to Tech News
 source_url: https://dev.to/u11d/december-2026-pqc-news-accelerating-your-migration-strategy-jp8
-date: 2026-12-04
+date: 2026-12-14
 keywords:
 - knowledge-base
 - tls-ssl
@@ -51,6 +51,40 @@ NIST approved both halves on 13 August 2024:
 | FIPS 203 | Key encapsulation (key establishment) | CRYSTALS-KYBER | ML-KEM |
 | FIPS 204 | Digital signatures, module-lattice-based | CRYSTALS-Dilithium | ML-DSA |
 
+## Hybrid key exchange: the actual mechanics
+
+[RFC 10024](https://www.rfc-editor.org/rfc/rfc10024.html) (Standards Track, August 2026) defines three hybrid groups for TLS 1.3: `X25519MLKEM768`, `SecP256r1MLKEM768`, `SecP384r1MLKEM1024` — ML-KEM combined with an elliptic-curve exchange, secure as long as *at least one* component holds. No single algorithm covers all three open uncertainties (quantum break of curves, lattice confidence erosion, undisclosed government discoveries); a hybrid covers each unless two land at once.
+
+Cost: an `X25519MLKEM768` client share is 1216 bytes (1184 ML-KEM + 32 X25519), server share 1120 bytes. **OpenSSL 3.5.0+ (8 April 2025) already defaults to it**: ML-KEM/ML-DSA/SLH-DSA added, default supported-groups prefer hybrid, default keyshares `X25519MLKEM768` + X25519.
+
+### Verify what each terminator actually negotiates
+
+Requires an OpenSSL **3.5 or later client** (the release that added ML-KEM). Per terminator:
+
+```bash
+openssl version
+printf 'GET / HTTP/1.1\r\nHost: <host>\r\nConnection: close\r\n\r\n' | openssl s_client -connect <host>:443 -tls1_3 -groups X25519MLKEM768 -brief
+printf 'GET / HTTP/1.1\r\nHost: <host>\r\nConnection: close\r\n\r\n' | openssl s_client -connect <host>:443 -tls1_3 -brief
+```
+
+Procedure: (1) confirm client build ≥ 3.5; (2) run the group-restricted handshake — it can only complete if the terminator accepts `X25519MLKEM768`; a failure is an *open question*, not proof of absence (rule out connectivity, TLS 1.3 support, ciphersuites, client auth first; rerun with `-trace`); (3) run the unrestricted handshake and read which group the default client lands on; (4) done when every terminator passes step 2 with its policy group and step 3 reports the same group. The `Connection: close` request body matters — non-interactive `s_client` runs can close prematurely or hang without it.
+
+### CVE-2026-2673: a hybrid-capable server that settles for less
+
+OpenSSL [advisory of 13 March 2026](https://openssl-library.org/news/secadv/20260313.txt), rated **Low**: TLS 1.3 servers on OpenSSL 3.5/3.6 whose group configuration uses the `DEFAULT` keyword can settle on a classical group (e.g. X25519) when the client's *initial keyshare* omits the hybrid — even though both sides support it. Fixed in **3.5.6 and 3.6.2** (3.6.0/3.6.1 affected); until you upgrade, spell out the group list without `DEFAULT`. Note: a clean pass on the `s_client` checks above does *not* clear this bug — modern clients offer `X25519MLKEM768` in their initial keyshare by default, so the defect only triggers with older-client initial keyshares.
+
+## CNSA 2.0 systems need ML-KEM-1024, not OpenSSL's default
+
+CNSA 2.0 general-use algorithms are **ML-KEM-1024 and ML-DSA-87**. The NSA "will not require NSS developers to use hybrid certified products"; where TLS hybrid key exchange is needed, the only RFC 10024 group using ML-KEM-1024 is `SecP384r1MLKEM1024`. An NSS endpoint negotiating `X25519MLKEM768` from OpenSSL defaults does not meet that bar.
+
+## This week's checklist (verification procedure consolidated)
+
+1. Run the `s_client` checks above against every TLS terminator you own.
+2. Search server configs for `DEFAULT` in the group list (CVE-2026-2673 exposure).
+3. Check whether any certificate in your chain has an **ECDSA P-256 CA key** — Chrome stops trusting those on 15 March 2027; get a replacement from a non-P-256 CA (ideally CNSA 1.0 compliant) before then.
+4. If you still run **RSA-1024** anywhere: that's the finding from this batch that applies to you today (post-RSA-896).
+5. Find out whether your signature algorithms can change without a code release or hardware swap — that is the slower job.
+
 ## Adoption numbers (December 2026)
 - **Quantum Aether**: about 6 in 10 responding sites in the Tranco top 10,000 negotiate `X25519MLKEM768`.
 - **Cloudflare**: 73% of human traffic to its network uses post-quantum encryption.
@@ -78,6 +112,10 @@ The practical consequence for web operators: Chrome's 15 March 2027 deadline is 
 ## Related notes
 - [Cloudflare Becomes a Public Certificate Authority — GlobalSign Root, ACME+ARI, and Merkle Tree Certificates](explanation-cloudflare-public-ca-mtc-post-quantum.md) — the MTC mechanism Let's Encrypt's February 2027 GA will use
 - [The eMudhra d=4 Incident: How Weak ECDSA Private Exponents Were Almost Found (and Finally Were)](explanation-emudhra-weak-ecdsa-keys-small-private-d.md) — a reminder that classical CA key hygiene is still the weak link
+- [NSA Advises Immediate Transition to Post-Quantum Cryptography](../quantumcryptography/explanation-nssa-pqc-immediate-transition-advisory-dec2026.md) — the advisory itself and its firmware/root-of-trust emphasis
+- [Post-Quantum Right Answers for December 2026](../quantumcryptography/explanation-pqc-right-answers-december-2026-tls-signatures.md) — practitioner checklist framing (X25519MLKEM768 + ML-DSA + switch-readiness inventory)
+- [Decoding the NSA PQC Advisory](../quantumcryptography/explanation-nsa-advisory-pqc-algorithm-level-reading.md) — algorithm-level decoding of the advisory
+- [P256 Break: What Is Known (December 2026)](../quantumcryptography/explanation-p256-break-what-is-known-december-2026.md) — what is and is not established about the undisclosed discovery
 
 ## References
 - [December 2026 PQC News: Accelerating Your Migration Strategy (DEV.to)](https://dev.to/u11d/december-2026-pqc-news-accelerating-your-migration-strategy-jp8)

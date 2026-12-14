@@ -3,7 +3,7 @@ title: Daily News Digest — 2026-11-26
 diataxis: Explanation
 domain: news-digests
 topic: ''
-source: ''''
+source: daily-news-digest
 date: 2026-11-26
 ---
 # 📰 Daily News Digest - 2026-11-26
