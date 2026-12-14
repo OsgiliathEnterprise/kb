@@ -54,6 +54,14 @@ Semantic caches reuse an LLM response when the incoming query embedding is near 
 
 **Practical default**: LFU is the strongest simple default under this protocol; deployment decisions should first establish answer validity, then test sub-point policy differences with exact search.
 
+## Robustness checks & stated limits (added 2026-12-14, verified against arXiv v2)
+
+- **Randomized arrival orders + exact index**: rerunning all 18 settings on 5 random permutations per corpus raises the bound on gains over LFU from 0.041 pp to **0.089 pp** (GDSF on QQP); the exact (non-HNSW) index adds ≤ 0.11 pp to any policy. Differences below ~0.05 pp should not be read as a policy ordering.
+- **Threshold is an encoder-specific operating point**: reusing MiniLM's threshold under gte-base makes every request a hit with zero evictions; after recalibration, LFU's absolute hit rate shifts +19.0 pp (LMSYS) / −4.6 pp (QQP).
+- **MOSS (clustered workload) inversion**: every policy hits 97.6%, yet only 24.7–27.0% of sampled hits are answer-substitutable (quality-adjusted 24.1–26.4%); streaming SISO — worst on raw hits elsewhere — attains the highest judged-YES rate there.
+- **Five validity limits**: exact-duplicate removal (35% of LMSYS first utterances were repeats — excluded); permuted reruns are not independent traces; prefill ≠ continuous warmup; HNSW approximation cost; single 8B judge family with no human check on LMSYS/MOSS verdicts.
+- Semantic-redundancy policy costs 3.4–5.9× LRU's per-query time and never beats LFU by more than 0.009 pp — a concrete argument against geometry-aware eviction under insert-on-miss semantics.
+
 ## Relevance to Our Domain
 
 This is lookup material for the LLM Serving topic in the KB:
@@ -66,5 +74,6 @@ This is lookup material for the LLM Serving topic in the KB:
 ## References
 
 - Paper: https://arxiv.org/abs/2608.20280
+- HTML (v2): https://arxiv.org/html/2608.20280v2
 - PDF: https://arxiv.org/pdf/2608.20280
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2608.20280

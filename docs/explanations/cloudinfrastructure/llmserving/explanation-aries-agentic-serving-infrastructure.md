@@ -42,6 +42,14 @@ Three findings from open-harness and production-trace experiments:
 
 A complementary security analysis shows the sandbox attack surface must be reduced for agent-native serving to be safe.
 
+## Quantified findings (added 2026-12-14, verified against arXiv HTML)
+
+- **Tool/harness overhead dominates the critical path**: tool execution accounts for **13–48% of total latency** across datasets/harnesses (48% for Hermes Agent on Terminal-Bench 2); the harness itself spends up to 9% of end-to-end time on orchestration; voice-mode tasks add 7.5–11.5% for voice processing. Tool-call latencies have a severe long tail spanning multiple orders of magnitude.
+- **Trajectory state amplification**: under a fixed 25 GB KV budget (Qwen3.6), average agent context reduces maximum resident concurrency from **>176 to 40 requests — a 4.4× capacity reduction** vs. conventional inference.
+- **Context sufficiency is task-dependent**: OpenClaw on DeepResearch Bench peaks at 95% success at 160K context; Terminal-Bench 2 and SWE-Bench Pro plateau or degrade beyond small/mid windows. Memory pressure caps effective batching (median 22 concurrent requests under a 32-session backlog; p95 queueing delay 7.9 s).
+- **Sandbox elasticity economics**: sandboxes are idle >80% of the time (CPU) and >50% (memory); tearing down sandboxes after each tool call cuts instance cost by 65%, but repeated snapshot C/R pushes total customer cost to **4.9×** the persistent baseline — a false choice today's pricing forces; an ideal mechanism could cut total cost ~**3×** vs. always-on.
+- **Experimental setup**: harnesses OpenHands, Hermes Agent, OpenClaw; benchmarks SWE-Bench Pro, Terminal-Bench 2, DeepResearch Bench; Qwen3.6-35B-A3B-FP8 served by SGLang on a single H100 (94 GB HBM); production traces from 10 LLM-serving instances + 100 agent sandboxes over an 8-hour workday.
+
 ## The Proposed Vision
 
 The paper argues for agent-native serving systems built around:
@@ -59,4 +67,7 @@ This paper is a strong signal that "LLM serving" and "agent serving" are becomin
 
 - Paper: https://arxiv.org/abs/2607.29069
 - PDF: https://arxiv.org/pdf/2607.29069
+- HTML: https://arxiv.org/html/2607.29069
+- Published: ACM Symposium on Cloud Computing 2026 (Vol. 2) — https://dl.acm.org/doi/10.1145/3828161.3857887
+- Lab page: https://hyscale-lab.github.io/research/llm-agentic/aries/
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2607.29069
