@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36.0 -4.0 868.0 548.0" width="868" height="548">
+<rect x="36.0" y="-4.0" width="868.0" height="548.0" fill="#ffffff"/>
+<rect x="60.0" y="80.0" width="820.0" height="100.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="60.0" y="220.0" width="820.0" height="100.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="60.0" y="360.0" width="820.0" height="100.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 470.0 180.0 L 470.0 220.0"/><line x1="470.0" y1="220.0" x2="476.1" y2="207.4"/><line x1="470.0" y1="220.0" x2="463.9" y2="207.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 470.0 320.0 L 470.0 360.0"/><line x1="470.0" y1="360.0" x2="476.1" y2="347.4"/><line x1="470.0" y1="360.0" x2="463.9" y2="347.4"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="26" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="40.8">OXIL three-tier context caching hierarchy</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="22" fill="#1e1e1e" text-anchor="start"><tspan x="80.0" y="109.6">T1  HotSessionPool - unified RAM</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="15" fill="#495057" text-anchor="start"><tspan x="80.0" y="140.0">4 LRU slots (10% RAM, 4-32 GiB) | 4-checkpoint rewind ring &lt;1ms | parked_side calls | BLAKE3 turn token cache</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="22" fill="#1e1e1e" text-anchor="start"><tspan x="80.0" y="249.6">T2  HYPIC mid-context cache</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="15" fill="#495057" text-anchor="start"><tspan x="80.0" y="280.0">Pre-RoPE position-independent keys (EPIC LegoLink) | affine GDN state composition | DriftGuard fail-closed -&gt; exact recompute</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="22" fill="#1e1e1e" text-anchor="start"><tspan x="80.0" y="389.6">T3  NVMe SSD LRU</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="15" fill="#495057" text-anchor="start"><tspan x="80.0" y="420.0">async safetensors streaming, zero wait on decode path | mmap + Blake3 verify | --ssd-max-gb LRU | 1M-token cold resume ~24s</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1864ab" text-anchor="start"><tspan x="60.0" y="492.8">TurboQuant4: 6.2 MB / 1K tokens KV -&gt; ~1M live tokens in 43.2 GiB on a 64 GB M1 Max</tspan></text>
+</svg>
