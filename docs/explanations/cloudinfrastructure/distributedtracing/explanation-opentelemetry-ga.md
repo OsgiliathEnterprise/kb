@@ -150,7 +150,11 @@ The CNCF's post-graduation retrospective (Villela & Lee, Aug 31, 2026) fills in 
 - **Predecessors formally archived** — OpenTracing archived January 2022, OpenCensus archived July 2023; OTel is now unambiguously the single standard they merged into (2019).
 - **Growth metrics (CNCF announcement)** — 12,000+ contributions from **2,800+ companies** (the earlier figure of "2,000+" undercounts) and hundreds of maintainers across language-specific SIGs; second-highest velocity CNCF project behind Kubernetes.
 - **Signals** — traces, logs, and metrics are all GA, and **profiling** has been added as a fourth first-class OTel signal.
-- **Ecosystem tooling maturing around the Collector** — OpAMP (agent fleet management), the OTel Operator (Kubernetes), OTel Weaver (semantic-convention linting/codegen), and the OpenTelemetry Injector for zero-code instrumentation.
+- **Ecosystem tooling maturing around the Collector** — OpAMP (agent fleet management), the OTel Operator (Kubernetes), OTel Weaver (semantic-convention linting/codegen), OTel Arrow (columnar telemetry transport), and the OpenTelemetry Injector for zero-code instrumentation.
+- **Graduation requirements met** — a third-party independent security audit (including the OpenTelemetry Collector) plus a formal governance review; TOC sponsors Emily Fox and Davanum Srinivas conducted the technical due diligence (TOC application: cncf/toc#1739).
+- **Production adopters cited by CNCF** — GitHub and Farfetch among publicly referenced production users.
+- **Language/signal expansion (2026)** — Kotlin Multiplatform SDK added; **Profiles** promoted to official alpha as the newest OTel signal.
+- **Current CNCF DevStats (Dec 2026 check)** — ~31.9k total contributors, ~4.6k contributing organizations (project health dashboard, cncf.io/projects/opentelemetry).
 
 Practical takeaway for adopters: with GA status and all major observability vendors backing the standard, new instrumentation should default to OTel APIs/SDKs regardless of which backend you buy — the switching cost that used to justify proprietary SDKs is largely gone.
 
@@ -202,4 +206,6 @@ Placeholder: OpenTelemetry Architecture Overview
 - [OpenTelemetry has graduated… now what? (CNCF blog, Aug 31 2026 retrospective)](https://www.cncf.io/blog/2026/08/31/opentelemetry-has-graduated-now-what-2/)
 - [CNCF Announces OpenTelemetry's Graduation (May 21 2026 announcement)](https://www.cncf.io/announcements/2026/05/21/cloud-native-computing-foundation-announces-opentelemetrys-graduation-solidifying-status-as-the-de-facto-observability-standard/)
 - [CNCF Project Graduation Criteria](https://github.com/cncf/toc/blob/main/process/graduation_criteria.md)
+- [OpenTelemetry | CNCF project page (graduation dates, health stats)](https://www.cncf.io/projects/opentelemetry/)
+- [OTel blog: OpenTelemetry Has Graduated… Now what?](https://opentelemetry.io/blog/2026/otel-grad-now-what)
 - [OpenTelemetry Official Site](https://opentelemetry.io/)
