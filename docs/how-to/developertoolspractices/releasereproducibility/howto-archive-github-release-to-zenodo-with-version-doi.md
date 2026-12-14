@@ -111,6 +111,14 @@ Zenodo's official FAQ (published 2026-01-28) formalizes the failure taxonomy thi
 - The `.zenodo.json`-over-`CITATION.cff` precedence from Step 3 is confirmed as official behavior in the same FAQ.
 - **Rate-limit failures are a real deposit hazard:** Zenodo fetches the release using the maintainer's GitHub OAuth token, which shares the account's 5,000 req/hour quota with every other app. A 403 during ingestion leaves Zenodo holding the failed release id, so webhook redeliveries return 409 and nothing retries automatically — treat "ingestion pending forever" as a failed state and re-create the release rather than waiting. This vindicates Step 6's rule that an *unknown* result requires locating the existing record before any new deposit.
 
+## 2026-12 refresh: GitLab integration launched, GitHub OAuth reauth required
+
+Zenodo announced (2026-12-01) **native GitLab.com release archival** — same model as GitHub: connect the account in Zenodo settings, toggle projects, and each new GitLab release mints a version DOI. Practical impacts for GitHub users of this workflow:
+
+- **Reauthorization:** Zenodo changed how it connects to code platforms; on next use, **GitHub may prompt to reauthorize Zenodo**. Zenodo dropped admin access to repository hooks and added a scoped public-repository collaborator-read permission instead.
+- **InvenioRDM adopters:** self-hosted InvenioRDM instances get GitLab (and other VCS) support via the new **Invenio-VCS** module (EVERSE project).
+- The support portal now documents GitHub **and** GitLab failure modes side by side (`support.zenodo.org/help/en-gb/24-github-gitlab-integration/...`); the empty-error-message known issue still has its fix on the 2026 roadmap.
+
 ## References
 
 - [Zenodo FAQ: Why does my GitHub release fail with an error? (2026-01)](https://support.zenodo.org/help/en-gb/24-github-integration/204-why-does-my-github-release-fail-with-an-error)
