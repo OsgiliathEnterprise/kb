@@ -1,0 +1,51 @@
+---
+title: RSI-Compass — A Two-Axis Framework for Evaluating Recursive Self-Improvement
+diataxis: Explanation
+domain: ai-machine-learning
+topic: self-improving-models
+source: arXiv
+source_url: https://arxiv.org/abs/2612.18769
+date: 2026-12-14
+keywords:
+- knowledge-base
+- self-improving-models
+- ai-machine-learning
+- explanations
+---
+# RSI-Compass: Evaluation Framework for Autonomous and Recursive Self-Improvement
+
+## Overview
+
+RSI-Compass (Hypervolve AI) is an extensible framework for measuring what AI systems actually achieve when they try to improve research artifacts — and themselves. Its core move is disambiguation: most "self-improvement" claims conflate *what* is being improved, *how far* the improvement moves from the original, and *who* made the improvement. RSI-Compass separates these with a two-axis taxonomy plus a difference-in-differences metric, then runs 10 tasks across 5 scientific domains against open agent systems.
+
+## Taxonomy Specification
+
+**Axis 1 — transition distance**: how far the produced artifact moves from its starting point (small patch → substantially new method).
+
+**Axis 2 — recursion order**:
+
+| Tier | Loop ownership | Meaning |
+|------|---------------|---------|
+| Tier 0 | External human/orchestrator | Autonomous *research* on artifacts |
+| Tier 1 | System improves an improvement-process component once | One-round self-improvement |
+| Tier 2 | System improves the improver, iteratively | True recursive self-improvement (RSI) |
+
+**Metric — Δ_RSI**: a difference-in-differences score. Improvements are compared against a controlled arm (same artifact, same time budget, no-improvement control), neutralizing base-artifact quality and model-capability confounds.
+
+**Task suite**: 10 tasks spanning 5 domains (mathematics, physics, machine learning, chemistry, biology), each with a starting artifact, verifier, and scoring rubric; loop components (proposer, verifier, memory) are pluggable.
+
+## Key Empirical Findings
+
+- **No dominant system**: leaderboard rankings reshuffle across tasks, domains, and tiers — per-task rankings do not predict per-domain behavior.
+- **External-loop self-improvement (Tier 0) is reliable**: positive in-domain gains on 10/10 tasks, positive near-transfer on 13/15 task–baseline pairs, positive on held-out OOD tasks — improvements are not mere overfitting to the verifier.
+- **Naive one-round evolution is fragile**: evolving on the 40k Mixed40K pool produced *negative* transfer (−5% and −10% on two baselines); gains are pool- and model-specific.
+- **Evolution closes the capability gap**: mid-tier agents after self-evolution become competitive with static frontier models on the same tasks.
+
+## Relevance to Our Domain
+
+The reference table to consult before accepting any self-improving-agent claim: ask *which tier*, *what control arm*, *what Δ vs. control*. The negative-transfer results are a caution for anyone running evolutionary loops over shared pools; the Tier-0 reliability results support shipping external-loop improvement (proposal→verify→adopt) in agentic pipelines today.
+
+## References
+
+- Paper: https://arxiv.org/abs/2612.18769
+- Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.18769
