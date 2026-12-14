@@ -25,18 +25,24 @@ Ruf & Detyniecki (PSL/CRI, AAAI-27 track) formalize a serving-side inequity: und
 - Energy: NVIDIA A100, 5 open models, 4 precision levels, direct GPU power measurement.
 - Companion experiment: 7 LLMs × 4 multilingual datasets measuring answer-quality degradation from language choice.
 
+## Formal Definition
+
+Token overhead: Ω(ℓ,T) = N(ℓ,T) / N(r,T) for semantically parallel content under tokenizer T, with reference language r = English. Ω > 1 means excess token burden and **directly predicts context consumption** (half the effective context window at 2× tokens). Its *energy* implication is conditional — it approximates the energy ratio only when completion terms are comparable or prefill dominates (tested in the short-generation regime). Built on prior token-inflation measures (Petrov et al. 2023; Kanjirangat et al. 2025) and cost-asymmetry evidence (Ahia et al. 2023).
+
 ## Key Reference Numbers
 
 | Quantity | Measured value |
 |----------|---------------|
-| Average token overhead vs. English | **1.46×–2.96×** across tokenizers (16–196% extra tokens) |
-| Worst case | **8.14×** (Thai under DeepSeek-R1-Distill) |
-| Chinese overhead | 0.94×–1.89× — sign flips with tokenizer vocabulary; not uniformly penalized |
-| Energy per **completion** token | **4.1–4.5 J** |
-| Energy per **prompt** token | 0.02–0.05 J (~100× cheaper) |
-| Token count → energy variance explained | **R² = 0.926–0.989** (6/7 models) |
-| Added explanatory power of language indicator | ≤ **0.061 pp** R² |
-| Per-request tax for English-prompted low-resource tasks | 0.86×–1.38× energy vs. native-language baseline |
+| Average token overhead vs. English | **1.46×–2.96×** across tokenizers (o200k_base lowest, DeepSeek highest) |
+| Worst case | **8.14×** (Thai under DeepSeek); Hindi 6.00× DeepSeek / 4.79× cl100k; Arabic 3.81× DeepSeek / 3.03× cl100k |
+| Mandarin overhead | 0.94×–1.89× — sign flips with tokenizer vocabulary; not uniformly penalized |
+| CJK/Indic mitigation by CJK-strong tokenizers | Qwen2.5 vs cl100k: −44.8% Mandarin, −36.9% Japanese, −40.1% Thai; BLOOM: −50.2% Mandarin, −72.7% Hindi; Llama: −49.3% Thai, −47.1% Hindi |
+| Energy per **completion** token | **4.13–4.51 J** |
+| Energy per **prompt** token | 0.019–0.046 J (~100× cheaper) |
+| Token count → energy variance explained | **R² = 0.926–0.989** (6/7 models); adding a non-native language indicator moves R² by ≤ 0.061 pp |
+| Residual language effects | Small but real for 3/7 models: Llama −0.86 J, Qwen −1.51 J, Yandex −1.02 J (HC3-robust CIs exclude 0) |
+| Per-request tax, non-native prompting | 0.86× (Typhoon TH→AR) to 1.38× (EXAONE KO→AR) Joules/sample |
+| Fleet scale (1M requests, GPU-board kWh) | e.g. Typhoon 33.2/28.5, EXAONE 15.0/20.7 native/non-native (lower bounds — exclude CPU/memory/cooling) |
 
 ## Interpretation
 
@@ -46,7 +52,17 @@ Because the language indicator adds ~nothing beyond token count, the tax is a **
 
 For capacity planning and green-AI SLOs on multilingual serving: energy budgets should be kept in *token* units with language-mix profiles, not per-request averages. Design levers this suggests: tokenizer-aware model selection per language market, output-verbosity control, and measuring cost dashboards per language cohort rather than globally.
 
+## Scope & Limits
+
+Results apply to **short prompts** (72–604 prompt tokens, 1st–99th pct 97–469) on **dense, non-reasoning models**, one hardware platform (single A100), GPU-board power only (no CPU/memory/cooling), LLM-judge quality without human validation. Decode dominates energy at these lengths; longer contexts can shift the balance to prefill (quadratic attention, KV-cache). MoE/reasoning models are out of scope. Absolute joule figures are setting-specific lower bounds — not pricing/policy inputs without broader replication.
+
+## Reproducibility
+
+Portable code for all four experiments, LLM-as-judge evaluation, and derived CSVs: https://github.com/borisruf/language-energy-tax
+
 ## References
 
 - Paper: https://arxiv.org/abs/2612.18774
+- HTML full text: https://arxiv.org/html/2612.18774
+- Code/data: https://github.com/borisruf/language-energy-tax
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.18774
