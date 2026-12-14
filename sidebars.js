@@ -936,12 +936,6 @@ const sidebars = {
         },
         {
           type: 'category',
-          label: 'Observability',
-          link: {type: 'generated-index', title: 'Observability', slug: 'explanations/cloud-infrastructure/observability'},
-          items: ['explanations/cloud-infrastructure/observability/explanation-opentelemetry-ga'],
-        },
-        {
-          type: 'category',
           label: 'Agentplatforms',
           link: {type: 'generated-index', title: 'Agentplatforms', slug: 'explanations/cloudinfrastructure/agentplatforms'},
           items: ['explanations/cloudinfrastructure/agentplatforms/explanation-cloudflare-artifacts-agent-git-repos'],
@@ -981,6 +975,12 @@ const sidebars = {
           label: 'Distributedsystems',
           link: {type: 'generated-index', title: 'Distributedsystems', slug: 'explanations/cloudinfrastructure/distributedsystems'},
           items: ['explanations/cloudinfrastructure/distributedsystems/explanation-astrellm-orbital-llm-serving', 'explanations/cloudinfrastructure/distributedsystems/explanation-checkco-checkpoint-coordinated-load-balancing', 'explanations/cloudinfrastructure/distributedsystems/explanation-copula-stochastic-node-sharing', 'explanations/cloudinfrastructure/distributedsystems/explanation-dejavu-plurality-consensus-first-repetition', 'explanations/cloudinfrastructure/distributedsystems/explanation-dexattention-distributed-sparse-attention', 'explanations/cloudinfrastructure/distributedsystems/explanation-diloco-moe-routing-stability-infrequent-sync', 'explanations/cloudinfrastructure/distributedsystems/explanation-dispersedbft-dispersed-replication-consensus', 'explanations/cloudinfrastructure/distributedsystems/explanation-distributed-ab-crown-nn-verification-gpu-clusters', 'explanations/cloudinfrastructure/distributedsystems/explanation-dmodel-comm-compute-overlap-scheduling', 'explanations/cloudinfrastructure/distributedsystems/explanation-dynamic-usp-variable-length-dit-training', 'explanations/cloudinfrastructure/distributedsystems/explanation-facetmoe-fine-grained-moe-training-system', 'explanations/cloudinfrastructure/distributedsystems/explanation-fast-eaid-erasure-coded-elastic-quorum-consensus', 'explanations/cloudinfrastructure/distributedsystems/explanation-forktide-lineage-aware-sandbox-placement', 'explanations/cloudinfrastructure/distributedsystems/explanation-generalized-tensor-parallelism-gtp', 'explanations/cloudinfrastructure/distributedsystems/explanation-halfbit-optimizer-state-fault-tolerance', 'explanations/cloudinfrastructure/distributedsystems/explanation-lcsched-serverless-stream-scheduling', 'explanations/cloudinfrastructure/distributedsystems/explanation-libra-batch-parallelism-cotuning', 'explanations/cloudinfrastructure/distributedsystems/explanation-omnicxl-streaming-speech-cxl-shared-memory', 'explanations/cloudinfrastructure/distributedsystems/explanation-pegasus-probabilistic-performance-guarantees-service-compositions', 'explanations/cloudinfrastructure/distributedsystems/explanation-periodic-synchronization-ddp-localsgd-cpdp-wan', 'explanations/cloudinfrastructure/distributedsystems/explanation-rank-provenance-gap-distributed-llm-training', 'explanations/cloudinfrastructure/distributedsystems/explanation-reference-multilevel-gpu-graph-partitioning', 'explanations/cloudinfrastructure/distributedsystems/explanation-reference-starmpi-svd-distributed-tensor-svd', 'explanations/cloudinfrastructure/distributedsystems/explanation-reference-ultrasim-packet-level-gpu-cluster-simulator', 'explanations/cloudinfrastructure/distributedsystems/explanation-sou-multi-cluster-workflow-offloading-makespan-simulation', 'explanations/cloudinfrastructure/distributedsystems/explanation-stephen-sequencer-aided-coordination-verification', 'explanations/cloudinfrastructure/distributedsystems/explanation-streaming-pde-solvers-near-node-flash', 'explanations/cloudinfrastructure/distributedsystems/explanation-tloe-operational-equilibrium-telemetry', 'explanations/cloudinfrastructure/distributedsystems/explanation-unitfl-low-latency-heterogeneous-federated-learning-edge-cloud', 'explanations/cloudinfrastructure/distributedsystems/explanation-verifiable-task-lifecycles-autonomous-economic-agents'],
+        },
+        {
+          type: 'category',
+          label: 'Distributedtracing',
+          link: {type: 'generated-index', title: 'Distributedtracing', slug: 'explanations/cloudinfrastructure/distributedtracing'},
+          items: ['explanations/cloudinfrastructure/distributedtracing/explanation-opentelemetry-ga'],
         },
         {
           type: 'category',

@@ -73,9 +73,9 @@ Kubernetes deliberately makes **no deletion decision** — cleanup policy is lef
 - **SLO target**: 9% of condition transitions should reflect within 60 s of the triggering pod event; on very large clusters, update delay can make `lastTransitionTime` slightly inaccurate (shorter than reality, never longer).
 - **Design choice**: a dedicated status field (`UnusedSince *metav1.Time`) was considered and rejected in favor of a condition — conditions are Kubernetes-idiomatic, reuse existing PVC condition infrastructure, and give tooling standardized fields.
 
-## Status tracking (Nov 2026) & one API-shape gotcha
+## Status tracking (Nov 2026 → re-checked 2026-12-14) & one API-shape gotcha
 
-- KEP-5541 is still **open at stage/beta** — no GA milestone is committed yet (assignee Roman Bednar, sig-storage). The alpha code PR ([k/k #137862](https://github.com/kubernetes/kubernetes/pull/137862)) carried the v1.35 milestone; beta promotion is [k/k #139620](https://github.com/kubernetes/kubernetes/pull/139620) for v1.37. The official docs page confirms: *Beta since v1.37, enabled by default*.
+- **2026-12-14 re-check:** feature gate table still shows `PersistentVolumeClaimUnusedSinceTime` at **Beta, default `true`, since 1.37** (no stable entry); KEP-5541 tracking issue remains **open at stage/beta** — still no GA milestone for v1.38. GA remains "a future release" per the KEP, gated on beta running enabled-by-default for at least one release plus no major bugs and conformance tests. The alpha code PR ([k/k #137862](https://github.com/kubernetes/kubernetes/pull/137862)) carried the v1.35 milestone; beta promotion is [k/k #139620](https://github.com/kubernetes/kubernetes/pull/139620) for v1.37. The official docs page confirms: *Beta since v1.37, enabled by default*.
 - **Gotcha — it's a condition, not a field**: despite the gate name `PersistentVolumeClaimUnusedSinceTime`, there is **no `status.unusedSince` scalar**. All data lives in `status.conditions[type=Unused]`. Code or policies written against `status.unusedSince` silently match nothing — gate names stick early and describe intent, not final API shape.
 
 ## Lifecycle & references
@@ -97,4 +97,6 @@ Alpha v1.36 → Beta (enabled by default) v1.37 → GA planned for a future rele
 - [Kubernetes Blog: v1.37 PVC last-used tracking (Beta)](https://kubernetes.io/blog/2026-09-21/kubernetes-v1-37-pvc-last-used-time/)
 - [KEP-5541: Report Last Used Time On a PVC](https://www.kubernetes.dev/resources/keps/5541/)
 - [PR #139620: Promote PersistentVolumeClaimUnusedSinceTime to Beta](https://github.com/kubernetes/kubernetes/pull/139620)
+- [Kubernetes feature gates reference (stage table, re-checked 2026-12-14)](https://kubernetes.io/docs/reference/command-line-tools-reference/feature-gates/)
+- [bex.co: Reaping orphaned PVCs with v1.37's last-used timestamp (operational write-up, 2026-10-07)](https://bex.co/blog/2026-10-07/pvc-last-used-time-beta-orphaned-volume-reaping)
 - [Kubernetes v1.37 release notes (Garhwal)](https://kubernetes.io/blog/2026-08-26/kubernetes-v1-37-release/)

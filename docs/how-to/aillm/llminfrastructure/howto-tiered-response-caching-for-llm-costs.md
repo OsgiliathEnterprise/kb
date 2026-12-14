@@ -116,6 +116,18 @@ Before changing behavior, run the cache in shadow mode: log what you *would* hav
 - [ ] Validation gate on all write-back paths
 - [ ] Invalidation wired to content updates
 
+## Production Gateway Patterns (added 2026-12-14, KB Zookeeper enrichment)
+
+Production LLM gateways (LiteLLM proxy + Redis/Valkey/Qdrant) implement this tier design directly — `type: redis` for Tier 1, `type: redis-semantic` for Tier 2 — and their operational docs surface traps that match (and extend) the steps above:
+
+- **Semantic caching breaks on agentic/multi-turn traffic.** Each new turn is the previous request plus a small delta, so consecutive-turn embeddings are ~0.99 similar: at any practical threshold, every turn replays the *previous turn's* cached response — symptoms include an agent repeating the same tool call forever. Raising `similarity_threshold` does not reliably fix it, and assistant `tool_calls` are not part of the embedded text, making turns even harder to distinguish. Mitigations: keep semantic cache for single-shot traffic only; exclude agent traffic via virtual-key metadata `"cache": {"no-cache": true}` or `mode: default_off`; if agents need caching, use exact-match only (any conversation change → clean miss).
+- **Tenant/end-user isolation is narrower than you think.** A semantic cache key omits the prompt itself, so isolation comes only from the virtual key/team/organization — every end user behind one key shares one semantic bucket and can be served another user's response (tool calls included). Set `semantic_cache_scope: end_user` to isolate per end user. This is the concrete failure mode behind Step 4's scope rule.
+- **The embedding call is on the hot path.** The semantic lookup embeds every prompt inline before the request can reach the model; LiteLLM caps it at 5 s, after which the request proceeds as a miss (`x-litellm-semantic-similarity: 0.0`). Budget embedding latency into your SLOs; a hanging embedding endpoint costs seconds, not a stall. The `x-litellm-semantic-similarity` response header is the observable for hit quality.
+- **In-memory cache doesn't survive horizontal scaling.** A per-worker in-memory cache means N workers keep N independent caches and hit rate drops roughly by worker count — use Redis/ElastiCache/Memorystore past a single worker (same lesson as sharding any Tier-1 store).
+- **Provider passthrough routes bypass the cache entirely** (e.g. `/anthropic/v1/messages` passthrough), and caching only runs on `supported_call_types` — audit which routes actually benefit.
+- **Savings benchmarks (Redis docs):** repeated-query workloads (FAQ bots, helpdesks, internal knowledge assistants) see **≥30% token-spend reduction** without measurable quality regression; an uncached repeat query costs **10–100x** a cache lookup once embedding + retrieval + generation are counted. Consistent with the worked example above.
+- **Verify with observables, not projections:** gateway cache ping endpoints, `cache_hit` hidden params / similarity headers, and per-team spend dashboards — synthetic demo prompts overstate hit rates.
+
 ## References
 
 - [Why an old caching trick is your secret to lower LLM costs — The New Stack](https://thenewstack.io/llm-response-caching-costs/)
@@ -125,6 +137,11 @@ Before changing behavior, run the cache in shadow mode: log what you *would* hav
 
 - [GPTCache: An Open-Source Semantic Cache for LLM Applications (ACL NLPOSS 2023)](https://aclanthology.org/2023.nlposs-1.24.pdf) — the reference open-source implementation of the Tier-2 design here: pluggable embedding backends, scalar+vector storage, and evictor policies; its eval reports latency/cost gains concentrated exactly on the boilerplate-heavy workloads described above.
 - [GPTCache docs](https://gptcache.readthedocs.io/en/latest/) — includes a benchmark of similarity-threshold selection per embedding model; matches Step 2's "validate thresholds against real queries" warning.
+- [LiteLLM docs: Semantic Caching (Redis/Valkey/Qdrant backends, agentic-traffic warning, end-user scope)](https://docs.litellm.ai/docs/proxy/caching_semantic)
+- [LiteLLM docs: Caching overview (exact vs semantic, backend matrix)](https://docs.litellm.ai/docs/proxy/caching)
+- [Redis docs: Redis with LiteLLM (response cache, semantic cache, router counters)](https://redis.io/docs/latest/integrate/litellm/)
+- [Redis docs: Semantic cache use case (≥30% spend reduction benchmark, 10–100x per-query cost)](https://redis.io/docs/latest/develop/use-cases/semantic-cache/)
+- [TrueFoundry: LiteLLM response caching — local vs Redis, semantic cache, TTL, failure modes](https://www.truefoundry.com/blog/litellm-caching)
 - [GPT Semantic Cache: Reducing LLM Costs and Latency via Semantic caching (arXiv 2411.05276)](https://arxiv.org/abs/2411.05276) — academic treatment of the hit-vs-correct trade-off when serving approximate matches.
 - [From Exact Hits to Close Enough: Semantic Caching for LLM (arXiv 2603.03301)](https://arxiv.org/abs/2603.03301) — recent work on calibration of the acceptance threshold, i.e. making the "close enough" decision statistically rather than by hand-tuned cosine cutoff.
 
