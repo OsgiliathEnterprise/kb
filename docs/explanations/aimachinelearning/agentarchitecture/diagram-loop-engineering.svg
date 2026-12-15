@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="56.0 -4.0 798.0 428.0" width="798" height="428">
+<rect x="56.0" y="-4.0" width="798.0" height="428.0" fill="#ffffff"/>
+<rect x="80.0" y="80.0" width="200.0" height="70.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="360.0" y="80.0" width="200.0" height="70.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="360.0" y="200.0" width="200.0" height="70.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="640.0" y="80.0" width="190.0" height="70.0" rx="8" fill="#d0bfff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="640.0" y="200.0" width="190.0" height="70.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="360.0" y="330.0" width="200.0" height="70.0" rx="8" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="80.0" y="330.0" width="200.0" height="70.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="640.0" y="330.0" width="190.0" height="70.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 285.0 115.0 L 355.0 115.0"/><line x1="355.0" y1="115.0" x2="342.4" y2="108.9"/><line x1="355.0" y1="115.0" x2="342.4" y2="121.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 565.0 115.0 L 635.0 115.0"/><line x1="635.0" y1="115.0" x2="622.4" y2="108.9"/><line x1="635.0" y1="115.0" x2="622.4" y2="121.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 735.0 155.0 L 735.0 195.0"/><line x1="735.0" y1="195.0" x2="741.1" y2="182.4"/><line x1="735.0" y1="195.0" x2="728.9" y2="182.4"/></g>
+<g stroke="#1971c2" stroke-width="1.5" fill="none"><path d="M 640.0 240.0 L 590.0 240.0 L 590.0 270.0 L 560.0 270.0"/><line x1="560.0" y1="270.0" x2="569.4" y2="274.6"/><line x1="560.0" y1="270.0" x2="569.4" y2="265.4"/></g>
+<g stroke="#e8590c" stroke-width="1.5" fill="none"><path d="M 460.0 200.0 L 460.0 155.0"/><line x1="460.0" y1="155.0" x2="453.9" y2="167.6"/><line x1="460.0" y1="155.0" x2="466.1" y2="167.6"/></g>
+<g stroke="#b2bec3" stroke-width="1.5" fill="none"><path d="M 460.0 275.0 L 460.0 325.0"/><line x1="460.0" y1="325.0" x2="466.1" y2="312.4"/><line x1="460.0" y1="325.0" x2="453.9" y2="312.4"/></g>
+<g stroke="#b2bec3" stroke-width="1.5" fill="none"><path d="M 360.0 365.0 L 280.0 365.0"/><line x1="280.0" y1="365.0" x2="292.6" y2="371.1"/><line x1="280.0" y1="365.0" x2="292.6" y2="358.9"/></g>
+<g stroke="#e03131" stroke-width="1.5" fill="none"><path d="M 280.0 350.0 L 280.0 350.0 L 340.0 220.0 L 380.0 190.0"/><line x1="380.0" y1="190.0" x2="366.3" y2="192.6"/><line x1="380.0" y1="190.0" x2="373.6" y2="202.5"/></g>
+<g stroke="#e03131" stroke-width="1.5" fill="none"><path d="M 830.0 365.0 L 775.0 365.0 L 775.0 270.0"/><line x1="775.0" y1="270.0" x2="768.9" y2="282.6"/><line x1="775.0" y1="270.0" x2="781.1" y2="282.6"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="90.0" y="36.0">An agent loop with backpressure, feedback and a kill switch</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="95.0" y="106.2">Measurable goal</tspan><tspan x="95.0" y="123.7">(meta-stable aim)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="375.0" y="106.2">Loop: produce PR</tspan><tspan x="375.0" y="123.7">(1 measurable purpose)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="375.0" y="226.2">Stop trigger: open PRs</tspan><tspan x="375.0" y="243.7">&gt;= L -&gt; pause loop</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="655.0" y="106.2">Human review +</tspan><tspan x="655.0" y="123.7">automerge (ratio A)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="655.0" y="226.2">Deploy -&gt; usage &amp;</tspan><tspan x="655.0" y="243.7">bug feedback (close loop)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="375.0" y="356.2">Harness in repo:</tspan><tspan x="375.0" y="373.7">instructions + evals</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="95.0" y="356.2">Supervisor loop</tspan><tspan x="95.0" y="373.7">(can rewrite instructions)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="655.0" y="356.2">Kill switch (manual)</tspan><tspan x="655.0" y="373.7">+ cheap rollback</tspan></text>
+</svg>
