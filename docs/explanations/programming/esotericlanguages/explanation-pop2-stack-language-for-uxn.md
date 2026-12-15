@@ -5,7 +5,7 @@ domain: programming
 topic: esoteric-languages
 source: HackerNews
 source_url: https://wiki.xxiivv.com/site/pop2.html
-date: 2026-10-25
+date: 2026-12-15
 keywords:
 - knowledge-base
 - esoteric-languages
@@ -140,3 +140,4 @@ POP-2 is a compact demonstration of how far you can push the "ALGOL syntax + sta
 - [XXIIVV wiki — uxn (the VM POP-2 compiles to)](https://wiki.xxiivv.com/site/uxn.html) — Uxn reference: Uxntal language, Varvara devices, emulators (x11/sdl2/win32/html5)
 - [Uxn devlog — a virtual machine](https://wiki.xxiivv.com/site/uxn_devlog.html) — design rationale: Uxn as the portability layer ("Uxn is to Varvara what the 6502 is to the classic Nintendo")
 - [awesome-uxn (Hundred Rabbits)](https://github.com/hundredrabbits/awesome-uxn) — community index of Uxn ports, libraries, and tools
+- [Uxn guide (100r.co)](https://100r.co/site/uxn_guide.html) — maintained guide to the Uxn/Varvara system (VM + I/O devices + ROM format); useful for cross-checking Deviation 4's device model against the current implementation

@@ -6,7 +6,7 @@ topic: llm-serving
 source: 'arXiv: Exploiting Learned Routing Patterns for Efficient Mixture-of-Experts
   Inference (arXiv:2612.06435)'
 source_url: https://arxiv.org/abs/2612.06435
-date: 2026-12-03
+date: 2026-12-15
 keywords:
 - knowledge-base
 - llm-serving
@@ -53,7 +53,20 @@ Experiments cover two regimes, with routing obtained by applying each layer's ro
 
 LLM serving on multi-node GPU clusters is a core KB topic. This gives a concrete, deployable policy (EWMA load tracking + budgeted hot-expert replication) and — equally valuable — the boundary conditions for when such replication is worth the memory, with measured transfer-reduction and payback numbers.
 
+## Related Work (added 2026-12-15 by KB Zookeeper audit)
+
+ExpertScaler sits in a fast-moving line of **budgeted expert-replication** work for MoE serving:
+
+- **CRAFT — Cost-Aware Expert Replica Allocation with Fine-Grained Layerwise Estimations** (Zhao et al., arXiv:2603.28768, Amazon + U. Toronto, 2026). Shows that existing replication schemes (e.g., vLLM-style EPLB) systematically **over-replicate** — many replicas add marginal benefit while eating GPU memory and hurting throughput. CRAFT allocates replicas per layer by estimated replication benefit, maximizing load balance under a fixed memory budget; 1.14× avg (up to 1.2×) end-to-end throughput over existing replication techniques, no training/model changes. This corroborates ExpertScaler's "replication is a memory-budget regime problem" framing and pushes it from per-expert to per-layer granularity.
+- **Expert Streaming** (Ma et al., arXiv:2603.27624, 2026). Attacks the same hot-expert/workload-imbalance problem in the **low-batch, on-device** regime: Fully Sharded Expert Data-parallelism (FSE-DP) on multi-chiplet accelerators streams fine-grained expert shards along dynamic trajectories over high-bandwidth die-to-die links, with 1.22–2.0× speedups. Complementary regime to ExpertScaler's datacenter cross-node setting.
+- **φ-balancing for MoE training** (arXiv:2605.15403) tackles router skew at *training* time, i.e., reducing the imbalance ExpertScaler compensates for at *serving* time — the two approaches are orthogonal.
+
+Practical takeaway for operators: treat hot-expert replication as a budgeted, measured policy (EWMA load tracking, per-layer benefit estimation, payback accounting), verify the interconnect is actually the bottleneck before spending replica memory, and re-check the regime (single NVSwitch node vs cross-node) after any topology change.
+
 ## References
 
 - Paper: https://arxiv.org/abs/2612.06435
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.06435?fields=title,citationCount,year
+- CRAFT: https://arxiv.org/abs/2603.28768
+- Expert Streaming: https://arxiv.org/abs/2603.27624
+- φ-balancing: https://arxiv.org/abs/2605.15403
