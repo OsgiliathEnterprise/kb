@@ -7,7 +7,7 @@ topic: llm-evaluation
 source: 'arXiv: CATCH: Counterfactual Assessment of Trajectory Context Handling for
   Long-Horizon (arXiv:2612.15367)'
 source_url: https://arxiv.org/abs/2612.15367
-date: 2026-12-10
+date: 2026-12-15
 keywords:
 - knowledge-base
 - llm-evaluation
@@ -35,6 +35,15 @@ Long-horizon agents must decide what to retain *before* knowing which parts of a
 ## Relevance to Our Domain
 For agent infrastructure and memory-system design, CATCH gives an actionable triage: measure availability, readout, and actionability separately, because each has a different fix (defer commitment vs. query-generation vs. storing decision rules with facts). The counterfactual-pair construction is a reusable eval-design pattern for our own agent benchmarks.
 
+## Metadata (verified 2026-12-15)
+- Submitted: 2026-12-09 (v1), cs.AI, license CC BY 4.0; accepted at AAAI 2027 (incl. supplementary cross-model and tool-use evaluations)
+- DOI: https://doi.org/10.48550/arXiv.2612.15367
+- Authors: Jinhao Chen* , Xinyu Li* (co-first), Qinyi Jiang, Tianyu Wo (corresponding) — Beihang / SJTU / Renmin
+
+## Design pattern takeaway
+The **commit-then-reveal** discipline is the transferable eval-design idea: any memory/context pipeline claim should be tested by committing the retained state *before* the probe exists, otherwise the evaluation silently leaks the query into the selection step.
+
 ## References
 - Paper: https://arxiv.org/abs/2612.15367
+- HTML full text: https://arxiv.org/html/2612.15367v1
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.15367

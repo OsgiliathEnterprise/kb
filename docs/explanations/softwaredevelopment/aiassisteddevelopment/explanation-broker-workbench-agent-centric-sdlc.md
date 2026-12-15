@@ -7,7 +7,7 @@ topic: ai-assisted-development
 source: 'arXiv: Rebuilding an Enterprise Software Development Lifecycle Around Coding
   Agents: (arXiv:2612.15607)'
 source_url: https://arxiv.org/abs/2612.15607
-date: 2026-12-11
+date: 2026-12-15
 keywords:
 - knowledge-base
 - ai-assisted-development
@@ -34,6 +34,12 @@ Much Agile ceremony is a **proxy for low-bandwidth human communication**. When p
 ## Relevance to Our Domain
 A rare rigorous industrial datapoint for our AI-assisted-dev coverage: the transferable lesson is not "use coding agents" but the **verification gate redesign** — machine-checkable constraints become the correctness backbone precisely because generation is cheap, and human/agent review layers on top by risk tier. The retire-don't-automate heuristic and executable-discovery pipeline are directly adoptable patterns; the validity caveats should be quoted whenever these numbers are cited.
 
+## Metadata (verified 2026-12-15)
+- Submitted: 2026-12-09 (v1), cs.SE, license CC BY-SA 4.0
+- DOI: https://doi.org/10.48550/arXiv.2612.15607
+- Authors: Remo H. Jansen, Sarah Kellerman, Barry Owens, Anthony Siggers, Kiara McFadden
+
 ## References
 - Paper: https://arxiv.org/abs/2612.15607
-- Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.15607 (unreachable at enrichment time)
+- HTML full text: https://arxiv.org/html/2612.15607v1
+- Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.15607
