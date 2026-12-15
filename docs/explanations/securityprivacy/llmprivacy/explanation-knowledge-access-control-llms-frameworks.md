@@ -7,7 +7,7 @@ topic: llm-privacy
 source: 'arXiv: Knowledge Access Control for Large Language Models: Foundations, Frameworks,
   (arXiv:2612.15133)'
 source_url: https://arxiv.org/abs/2612.15133
-date: 2026-12-10
+date: 2026-12-15
 keywords:
 - knowledge-base
 - llm-privacy
@@ -40,4 +40,5 @@ As enterprises deploy RAG and agent stacks over corpora with heterogeneous confi
 ## References
 - Paper: https://arxiv.org/abs/2612.15133
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.15133
-- Related: [[explanation-rag-bastion-retrieval-gateway-enforcement]], [[explanation-jailbreak-defense-rlhde]]
+- Related reading: [A Survey on Unlearning in Large Language Models (arXiv:2510.25117)](https://arxiv.org/abs/2510.25117) — background for the paper's claim that unlearning-style revocation is unreliable as an access-control primitive
+- Related: `explanation-rag-bastion-retrieval-gateway-enforcement` and `explanation-jailbreak-defense-rlhde` — *no KB notes yet (flagged 2026-12-15)*
