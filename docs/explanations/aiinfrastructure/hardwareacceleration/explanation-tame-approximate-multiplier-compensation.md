@@ -1,5 +1,5 @@
 ---
-title: TAME — Training-Free Error Compensation for Approximate-Multiplier Transformer
+title: TAME — Training-Free Approximate Multiplier Error Compensation for Transformer
   Accelerators
 diataxis: Explanation
 domain: ai-infrastructure
@@ -41,6 +41,12 @@ The economics of AxMs hinge on the compensation cost being tiny relative to the 
 ## Relevance to Our Domain
 
 For the KB's AI-infrastructure coverage, TAME is the reference data point for **algorithm-hardware co-design at the inference tier**: energy-per-token reductions that require no model retraining, no weight surgery, and use only a calibration corpus — the same operational surface as post-training quantization toolkits already used in ML-Ops. Pairs naturally with KB notes on quantization and LLM serving efficiency.
+
+## Paper Metadata
+
+- Authors: Chang Meng, Xiangfei Hu, Yuyang Ye, Nirvana Meratnia (4 authors)
+- Submitted: 11 Dec 2026 (v1, 305 KB); primary subject cs.AR, cross-list cs.LG
+- DOI: 10.48550/arXiv.2612.18973; license: arXiv nonexclusive distribution
 
 ## References
 

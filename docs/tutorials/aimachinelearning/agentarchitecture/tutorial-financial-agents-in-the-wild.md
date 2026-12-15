@@ -50,6 +50,13 @@ Practitioners and researchers debate five recurring issues, useful as a checklis
 
 The KB's tutorials/aimachinelearning track needs learning material that goes beyond single-agent loops; this tutorial's five-point open-problem checklist (evaluation, reliability, governance, reproducibility, autonomy) transfers directly to the enterprise agent deployments covered elsewhere in the KB, and its live-evaluation argument reinforces the KB's stance on contamination-aware benchmarking.
 
+## Paper Metadata
+
+- Authors: Enrico Santus, Ioana Baldini (2 authors)
+- Submitted: 11 Dec 2026 (v1, 73 KB); primary subject cs.CL, cross-list cs.AI
+- Length: 2 pages plus references — a conference tutorial proposal/syllabus, not an empirical study; calibrate expectations accordingly (the value is the curated structure and the panel's open-problems checklist)
+- DOI: 10.48550/arXiv.2612.18915; license: CC BY-SA 4.0
+
 ## References
 
 - Paper: https://arxiv.org/abs/2612.18915
