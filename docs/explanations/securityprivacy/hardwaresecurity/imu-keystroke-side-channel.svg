@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36.0 46.0 1168.0 488.0" width="1168" height="488">
+<rect x="36.0" y="46.0" width="1168.0" height="488.0" fill="#ffffff"/>
+<rect x="60.0" y="200.0" width="190.0" height="90.0" rx="0" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="340.0" y="70.0" width="260.0" height="80.0" rx="0" fill="#ffe8cc" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="340.0" y="330.0" width="260.0" height="80.0" rx="0" fill="#ffe8cc" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="690.0" y="200.0" width="220.0" height="90.0" rx="0" fill="#d0bfff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="1000.0" y="200.0" width="180.0" height="90.0" rx="0" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="690.0" y="440.0" width="490.0" height="70.0" rx="0" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 255.0 220.0 L 335.0 120.0"/><line x1="335.0" y1="120.0" x2="322.3" y2="126.0"/><line x1="335.0" y1="120.0" x2="331.9" y2="133.7"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 255.0 270.0 L 335.0 380.0"/><line x1="335.0" y1="380.0" x2="332.6" y2="366.2"/><line x1="335.0" y1="380.0" x2="322.6" y2="373.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 605.0 120.0 L 685.0 220.0"/><line x1="685.0" y1="220.0" x2="681.9" y2="206.3"/><line x1="685.0" y1="220.0" x2="672.3" y2="214.0"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 605.0 360.0 L 685.0 260.0"/><line x1="685.0" y1="260.0" x2="672.3" y2="266.0"/><line x1="685.0" y1="260.0" x2="681.9" y2="273.7"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 915.0 245.0 L 995.0 245.0"/><line x1="995.0" y1="245.0" x2="982.4" y2="238.9"/><line x1="995.0" y1="245.0" x2="982.4" y2="251.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="155.0" y="237.8">Unprivileged</tspan><tspan x="155.0" y="257.8">attacker code</tspan><tspan x="155.0" y="277.8">(app / dependency)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="470.0" y="102.8">Timing oracle</tspan><tspan x="470.0" y="122.8">HIDIdleTime &gt;100kHz poll</tspan><tspan x="470.0" y="142.8">+ CGEventSource (no TCC)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="470.0" y="362.8">AppleSPUHIDDevice</tspan><tspan x="470.0" y="382.8">800 Hz accel + gyro</tspan><tspan x="470.0" y="402.8">(admin group + console UID)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="800.0" y="237.8">Residual CNN per</tspan><tspan x="800.0" y="257.8">130ms window -&gt; key guess</tspan><tspan x="800.0" y="277.8">-&gt; LM decodes words</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="1090.0" y="237.8">Recovered text</tspan><tspan x="1090.0" y="257.8">87.9% (timing-assisted)</tspan><tspan x="1090.0" y="277.8">BRUTUS CER 2.5-10.9%</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="935.0" y="487.8">Defenses: TCC on IOKit IMU path, rate limit to &lt;=100-200 Hz (Top-5 96% -&gt; 8-31%), driver noise injection, whoreads detector</tspan></text>
+</svg>
