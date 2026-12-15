@@ -5,7 +5,7 @@ domain: programming
 topic: python
 source: DEV.to Tech News
 source_url: https://dev.to/sameerqaisar17/python-logging-how-to-stop-using-print-for-debugging-54b6
-date: 2026-10-12
+date: 2026-12-15
 keywords:
 - knowledge-base
 - python
@@ -138,7 +138,54 @@ logger.addHandler(fh)
 logger.addHandler(ch)
 ```
 
-In library code, log with a module-scoped logger (`logging.getLogger(__name__)`) and let the *application* configure handlers — never call `basicConfig()` from inside a library.
+In library code, log with a module-scoped logger (`logging.getLogger(__name__)`) and let the *application* configure handlers — never call `basicConfig()` from inside a library. Libraries should attach only a `NullHandler` to their top-level logger; they must never call `basicConfig()` *or* `dictConfig()` themselves.
+
+## Production: dictConfig instead of basicConfig
+
+`basicConfig` is a script-level convenience; the production idiom is a single **`logging.config.dictConfig()`** call at application startup. One declarative dict configures version, disable_existing_loggers, formatters, handlers (class + level + formatter), and the per-logger tree — no import side effects, no handler-attachment races, and it's easy to load from a file or environment:
+
+```python
+import logging.config
+
+LOGGING_CONFIG = {
+    "version": 1,
+    "disable_existing_loggers": False,   # keep third-party lib loggers alive
+    "formatters": {
+        "standard": {"format": "%(asctime)s [%(levelname)s] %(name)s: %(message)s"},
+    },
+    "handlers": {
+        "console": {
+            "class": "logging.StreamHandler",
+            "level": "INFO",
+            "formatter": "standard",
+            "stream": "ext://sys.stderr",
+        },
+        "file": {
+            "class": "logging.handlers.RotatingFileHandler",
+            "level": "DEBUG",
+            "formatter": "standard",
+            "filename": "app.log",
+            "maxBytes": 10_000_000,
+            "backupCount": 5,
+        },
+    },
+    "loggers": {
+        "": {"handlers": ["console"], "level": "WARNING"},          # root
+        "myapp": {"handlers": ["console", "file"], "level": "DEBUG",
+                  "propagate": False},
+    },
+}
+
+logging.config.dictConfig(LOGGING_CONFIG)
+```
+
+Production checklist beyond this tutorial's scope:
+
+- **Use `RotatingFileHandler`/`TimedRotatingFileHandler`** — a plain `filename=` in `basicConfig` never rotates and will fill the disk.
+- **Use lazy percent-style args** — `logger.info("user %s logged in", user_id)`, not an f-string: the formatting is skipped entirely when the level is disabled.
+- **Pass exceptions correctly** — `logger.exception(...)` inside `except`, or `logger.error(..., exc_info=True)` anywhere.
+- **Structured/JSON logging** for anything aggregated (ELK/Loki): either a JSON formatter on the stdlib, or [structlog](https://www.structlog.org/) binding correlation IDs via `contextvars` (a 2026-standard pattern for request tracing in FastAPI/Django middleware).
+- **`disable_existing_loggers: False`** unless you fully own the logger tree, otherwise third-party library logging silently vanishes.
 
 ## Key takeaways
 
@@ -153,3 +200,6 @@ In library code, log with a module-scoped logger (`logging.getLogger(__name__)`)
 - [Python Logging: How to Stop Using print() for Debugging (DEV.to)](https://dev.to/sameerqaisar17/python-logging-how-to-stop-using-print-for-debugging-54b6)
 - [Python logging module documentation](https://docs.python.org/3/library/logging.html)
 - [Logging Cookbook (official recipes: named loggers, handlers, formatters)](https://docs.python.org/3/howto/logging-cookbook.html)
+- [logging.config — Logging configuration (official dictConfig reference)](https://docs.python.org/3.14/library/logging.config.html)
+- [logging.handlers — RotatingFileHandler / TimedRotatingFileHandler](https://docs.python.org/3/library/logging.handlers.html)
+- [structlog (structured logging with contextvars correlation IDs)](https://www.structlog.org/)

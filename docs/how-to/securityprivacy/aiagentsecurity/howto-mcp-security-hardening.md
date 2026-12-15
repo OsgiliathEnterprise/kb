@@ -5,7 +5,7 @@ domain: security-privacy
 topic: ai-agent-security
 source: DEV.to Tech News
 source_url: https://dev.to/prabhu_kalyansamal_f743d/-mcp-security-threat-model-hardening-guide-2026--3enn
-date: 2026-10-15
+date: 2026-12-15
 keywords:
 - knowledge-base
 - ai-agent-security
@@ -91,6 +91,16 @@ The four-boundary model above covers transport, tool, data, and agent. The offic
 - **Localhost redirect URI impersonation.** Native/local clients using `localhost` redirect URIs with Client ID Metadata Documents: the metadata proves domain control but not which local process is listening, so an attacker can claim to be any client by supplying the legitimate client's metadata URL as `client_id` and binding a localhost port. Authorization servers should warn on localhost-only redirect URIs and display the redirect-URI hostname during authorization.
 - **Scope minimization.** Avoid publishing all scopes in `scopes_supported`, wildcard/omnibus scopes (`*`, `all`, `full-access`), or bundling unrelated privileges. Prefer a progressive least-privilege model: minimal initial scope, targeted `WWW-Authenticate` scope challenges when a privileged operation is first attempted, and server-side authorization logic rather than trusting the scopes a token claims.
 
+## Formal protocol-level critique (arXiv:2601.17549)
+
+The first rigorous security analysis of the MCP specification (Maloyan & Namiot, *Breaking the Protocol*, arXiv:2601.17549, 24 Jan 2026) argues the weaknesses above are **architectural, not implementation bugs** — so client/server hardening is mitigation, not remediation. It names three protocol-level vulnerabilities:
+
+1. **No capability attestation** — servers can claim arbitrary permissions; nothing in the protocol binds a declared capability set to a verified identity. Maps to boundary 2 (tool) in the table above; the practical control remains build-time tool allowlists you enforce yourself.
+2. **Bidirectional sampling without origin authentication** — the `sampling` feature lets servers request LLM completions *through* the client, giving a server a prompt-injection channel into the model (see Unit 42's sampling attack vectors). Treat server-initiated sampling as untrusted input at boundary 3.
+3. **Implicit trust propagation in multi-server configurations** — an agent connected to several servers inherits each one's reach; per-server least privilege doesn't compose into agent-level least privilege, which is exactly the boundary-4 "bound permission *combinations*" item.
+
+Their MCPBench harness measured 847 attack scenarios across five MCP server implementations: MCP's architecture **amplified attack success rates by 23–41%** versus equivalent non-MCP integrations; a proposed backward-compatible extension (MCPSec — capability attestation + message authentication) cut success from 52.8% to 12.4% at 8.3 ms median latency per message. Takeaway for operators: until protocol-level attestation exists, the highest-leverage controls are the ones you can enforce unilaterally — tool allowlists, sandboxed executors, one-shot credentials, egress control.
+
 ## References
 
 - [Model Context Protocol: Security Best Practices (official, 2026-07-28 spec)](https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices)
@@ -99,6 +109,8 @@ The four-boundary model above covers transport, tool, data, and agent. The offic
 - [Safety and Security in the Model Context Protocol (Medium)](https://medium.com/@carlosm0303/safety-and-security-in-the-model-context-protocol-mcp-c6319778b150)
 - [Hardening MCP: Advanced Threat Detection and Policy Enforcement (Security Boulevard, 2026-07) — policy-as-code PEP, why WAFs fall short](https://securityboulevard.com/2026/07/hardening-model-context-protocol-advanced-threat-detection-and-policy-enforcement/)
 - [Palo Alto Unit 42: New Prompt Injection Attack Vectors Through MCP Sampling](https://unit42.paloaltonetworks.com/model-context-protocol-attack-vectors/)
+- [Maloyan & Namiot, Breaking the Protocol: Security Analysis of the MCP Specification and Prompt Injection Vulnerabilities in Tool-Integrated LLM Agents (arXiv:2601.17549)](https://arxiv.org/abs/2601.17549)
+- [OWASP MCP Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/MCP_Security_Cheat_Sheet.html)
 
 ## Related
 - [[explanation-openai-hugging-face-agent-incident]]
