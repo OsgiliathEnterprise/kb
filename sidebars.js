@@ -142,6 +142,12 @@ const sidebars = {
         },
         {
           type: 'category',
+          label: 'Gpuclusteroperations',
+          link: {type: 'generated-index', title: 'Gpuclusteroperations', slug: 'how-to/aiinfrastructure/gpuclusteroperations'},
+          items: ['how-to/aiinfrastructure/gpuclusteroperations/howto-gpu-server-72h-burn-in-acceptance'],
+        },
+        {
+          type: 'category',
           label: 'Llmbeyondtext',
           link: {type: 'generated-index', title: 'Llmbeyondtext', slug: 'how-to/aillm/llmbeyondtext'},
           items: ['how-to/aillm/llmbeyondtext/howto-ai-meeting-transcription-pipelines'],
@@ -788,7 +794,7 @@ const sidebars = {
           type: 'category',
           label: 'Llminfrastructure',
           link: {type: 'generated-index', title: 'Llminfrastructure', slug: 'explanations/aillm/llminfrastructure'},
-          items: ['explanations/aillm/llminfrastructure/explanation-cerebras-wafer-pipeline-trillion-parameter-models', 'explanations/aillm/llminfrastructure/explanation-claude-message-threads-beta', 'explanations/aillm/llminfrastructure/explanation-claude-vs-gpt-prompt-cache-ttl-cost', 'explanations/aillm/llminfrastructure/explanation-deepseek-search-fetch-api', 'explanations/aillm/llminfrastructure/explanation-fairinference-token-latency-fairness-llm-serving', 'explanations/aillm/llminfrastructure/explanation-fine-tuning-memory-accounting-lora-qlora', 'explanations/aillm/llminfrastructure/explanation-ggml-1-0-stable-tensor-api', 'explanations/aillm/llminfrastructure/explanation-janas-moe-ssd-streaming-llm-inference', 'explanations/aillm/llminfrastructure/explanation-llm-inference-parallelism-compute-communication-tradeoffs', 'explanations/aillm/llminfrastructure/explanation-openai-jalapeno-chip-first-benchmarks', 'explanations/aillm/llminfrastructure/explanation-prefixbench-h100-prefix-reuse-ttft', 'explanations/aillm/llminfrastructure/explanation-qwen3-embedding-cloud-tpu-vllm', 'explanations/aillm/llminfrastructure/explanation-reference-snoopie-multi-gpu-communication-profiler', 'explanations/aillm/llminfrastructure/explanation-scale-to-zero-vs-always-on-gpu-break-even', 'explanations/aillm/llminfrastructure/explanation-tpu-sync-kv-cache-transfer', 'explanations/aillm/llminfrastructure/explanation-vram-budget-kv-cache-sizing-formulas'],
+          items: ['explanations/aillm/llminfrastructure/explanation-cerebras-wafer-pipeline-trillion-parameter-models', 'explanations/aillm/llminfrastructure/explanation-claude-message-threads-beta', 'explanations/aillm/llminfrastructure/explanation-claude-vs-gpt-prompt-cache-ttl-cost', 'explanations/aillm/llminfrastructure/explanation-deepseek-search-fetch-api', 'explanations/aillm/llminfrastructure/explanation-fairinference-token-latency-fairness-llm-serving', 'explanations/aillm/llminfrastructure/explanation-fine-tuning-memory-accounting-lora-qlora', 'explanations/aillm/llminfrastructure/explanation-ggml-1-0-stable-tensor-api', 'explanations/aillm/llminfrastructure/explanation-janas-moe-ssd-streaming-llm-inference', 'explanations/aillm/llminfrastructure/explanation-kv-cache-memory-math-12-open-models', 'explanations/aillm/llminfrastructure/explanation-llm-inference-parallelism-compute-communication-tradeoffs', 'explanations/aillm/llminfrastructure/explanation-openai-jalapeno-chip-first-benchmarks', 'explanations/aillm/llminfrastructure/explanation-prefixbench-h100-prefix-reuse-ttft', 'explanations/aillm/llminfrastructure/explanation-qwen3-embedding-cloud-tpu-vllm', 'explanations/aillm/llminfrastructure/explanation-reference-snoopie-multi-gpu-communication-profiler', 'explanations/aillm/llminfrastructure/explanation-scale-to-zero-vs-always-on-gpu-break-even', 'explanations/aillm/llminfrastructure/explanation-tpu-sync-kv-cache-transfer', 'explanations/aillm/llminfrastructure/explanation-vram-budget-kv-cache-sizing-formulas'],
         },
         {
           type: 'category',
@@ -915,6 +921,12 @@ const sidebars = {
           label: 'Agentpayments',
           link: {type: 'generated-index', title: 'Agentpayments', slug: 'explanations/apidesign/agentpayments'},
           items: ['explanations/apidesign/agentpayments/explanation-x402-agentic-payments-brave-search-api'],
+        },
+        {
+          type: 'category',
+          label: 'Commercereturns',
+          link: {type: 'generated-index', title: 'Commercereturns', slug: 'explanations/apidesign/commercereturns'},
+          items: ['explanations/apidesign/commercereturns/explanation-shopify-returns-api-returnprocess'],
         },
         {
           type: 'category',
@@ -1589,7 +1601,7 @@ const sidebars = {
           type: 'category',
           label: 'Networksecurity',
           link: {type: 'generated-index', title: 'Networksecurity', slug: 'explanations/securityprivacy/networksecurity'},
-          items: ['explanations/securityprivacy/networksecurity/explanation-cve-2026-139281-conntrack-ipv6-firewall-bypass', 'explanations/securityprivacy/networksecurity/explanation-orchestrated-chaos-http3-race-exploits', 'explanations/securityprivacy/networksecurity/explanation-reference-tls-scanner-ml-kem-ground-truth-lab-dataset', 'explanations/securityprivacy/networksecurity/explanation-rrc-ping-pong-preauth-dos-loops-4g-5g', 'explanations/securityprivacy/networksecurity/explanation-tor-0-4-9-17-relay-ddos-defense', 'explanations/securityprivacy/networksecurity/explanation-wireguard-post-quantum-psk-mitigation-v2'],
+          items: ['explanations/securityprivacy/networksecurity/explanation-cloudflare-programmable-flow-protection-ga', 'explanations/securityprivacy/networksecurity/explanation-cve-2026-139281-conntrack-ipv6-firewall-bypass', 'explanations/securityprivacy/networksecurity/explanation-orchestrated-chaos-http3-race-exploits', 'explanations/securityprivacy/networksecurity/explanation-reference-tls-scanner-ml-kem-ground-truth-lab-dataset', 'explanations/securityprivacy/networksecurity/explanation-rrc-ping-pong-preauth-dos-loops-4g-5g', 'explanations/securityprivacy/networksecurity/explanation-tor-0-4-9-17-relay-ddos-defense', 'explanations/securityprivacy/networksecurity/explanation-wireguard-post-quantum-psk-mitigation-v2'],
         },
         {
           type: 'category',

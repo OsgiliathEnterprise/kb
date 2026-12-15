@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="126.0 -14.0 848.0 603.0" width="848" height="603">
+<rect x="126.0" y="-14.0" width="848.0" height="603.0" fill="#ffffff"/>
+<rect x="150.0" y="60.0" width="480.0" height="60.0" rx="8" fill="#d0bfff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="150.0" y="150.0" width="480.0" height="60.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="150.0" y="240.0" width="480.0" height="60.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="150.0" y="330.0" width="480.0" height="60.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="150.0" y="420.0" width="480.0" height="60.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="150.0" y="510.0" width="225.0" height="55.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="405.0" y="510.0" width="225.0" height="55.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="680.0" y="420.0" width="270.0" height="55.0" rx="8" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="680.0" y="60.0" width="270.0" height="100.0" rx="8" fill="#e9ecef" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 390.0 120.0 L 390.0 150.0"/><line x1="390.0" y1="150.0" x2="394.6" y2="140.6"/><line x1="390.0" y1="150.0" x2="385.4" y2="140.6"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 390.0 210.0 L 390.0 240.0"/><line x1="390.0" y1="240.0" x2="394.6" y2="230.6"/><line x1="390.0" y1="240.0" x2="385.4" y2="230.6"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 390.0 300.0 L 390.0 330.0"/><line x1="390.0" y1="330.0" x2="394.6" y2="320.6"/><line x1="390.0" y1="330.0" x2="385.4" y2="320.6"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 390.0 390.0 L 390.0 420.0"/><line x1="390.0" y1="420.0" x2="394.6" y2="410.6"/><line x1="390.0" y1="420.0" x2="385.4" y2="410.6"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 300.0 480.0 L 262.0 510.0"/><line x1="262.0" y1="510.0" x2="275.7" y2="507.0"/><line x1="262.0" y1="510.0" x2="268.1" y2="497.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 480.0 480.0 L 518.0 510.0"/><line x1="518.0" y1="510.0" x2="511.9" y2="497.4"/><line x1="518.0" y1="510.0" x2="504.3" y2="507.0"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 630.0 450.0 L 680.0 448.0"/><line x1="680.0" y1="448.0" x2="667.2" y2="442.4"/><line x1="680.0" y1="448.0" x2="667.7" y2="454.6"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 630.0 110.0 L 680.0 110.0"/><line x1="680.0" y1="110.0" x2="667.4" y2="103.9"/><line x1="680.0" y1="110.0" x2="667.4" y2="116.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="150.0" y="26.0">PFP: how each ingress UDP packet is evaluated</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="165.0" y="80.8">Ingress UDP packet</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="165.0" y="102.4">(Magic Transit protected prefix)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="165.0" y="170.8">1. Allowlist match?</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="165.0" y="192.4">-&gt; PASS</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="165.0" y="260.8">2. Rule expression match?</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="165.0" y="282.4">per datacenter; no match -&gt; PASS</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="165.0" y="350.8">3. Program blocklisted this source IP?</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="165.0" y="372.4">-&gt; DROP (program not run)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="165.0" y="440.8">4. Run cf_ebpf_main</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="165.0" y="462.4">eBPF, user space, after DDoS mitigations</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="165.0" y="539.2">CF_EBPF_PASS -&gt; origin</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="420.0" y="539.2">CF_EBPF_DROP + tag</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="695.0" y="440.4">Program cannot run?</tspan><tspan x="695.0" y="456.6">FAIL OPEN (packet passes)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="695.0" y="82.4">At upload: clang -&gt; eBPF,</tspan><tspan x="695.0" y="98.7">pfp-verifier (PREVAIL,</tspan><tspan x="695.0" y="114.9">abstract interpretation)</tspan><tspan x="695.0" y="131.2">proves safety on ALL paths</tspan><tspan x="695.0" y="147.4">(max 10,000 instructions)</tspan></text>
+</svg>

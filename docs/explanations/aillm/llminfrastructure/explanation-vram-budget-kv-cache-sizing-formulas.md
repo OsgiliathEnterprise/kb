@@ -113,4 +113,4 @@ ollama create llama33-dev -f ./llama33-70b-fast.modelfile
 - Original article: [Llama 3.3 70B on Consumer GPU: The VRAM Calculation Math and KV-Cache Allocation Formula](https://dev.to/thezerodollardev/llama-33-70b-on-consumer-gpu-the-vram-calculation-math-and-kv-cache-allocation-formula-ho6)
 - Cross-check: [Understanding context length and memory usage — r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA/comments/1j7r1sm/understanding_context_length_and_memory_usage/)
 - Cross-check: [Ollama KV cache quantization: q8_0 vs f16 — SSD Nodes](https://www.ssdnodes.com/learn/ollama-kv-cache-quantization)
-- Related: [[howto-prevent-ollama-silent-cpu-fallback]], [[explanation-quantization-formats-gguf-gptq-awq]], [[explanation-fine-tuning-memory-accounting-lora-qlora]]
+- Related: [[howto-prevent-ollama-silent-cpu-fallback]], [[explanation-quantization-formats-gguf-gptq-awq]], [[explanation-fine-tuning-memory-accounting-lora-qlora]], [[explanation-kv-cache-memory-math-12-open-models]]
