@@ -5,7 +5,7 @@ domain: programming
 topic: rust
 source: Developpez
 source_url: https://rust.developpez.com/actu/386430/La-version-1-98-de-Rust-introduit-des-methodes-algebriques-pour-les-nombres-a-virgule-flottante-le-formatage-des-entiers-avec-mise-en-memoire-tampon-et-ameliore-la-documentation-de-ManuallyDrop/
-date: 2026-10-19
+date: 2026-12-15
 keywords:
 - knowledge-base
 - rust
@@ -77,6 +77,42 @@ it stays non-UB. See the [ManuallyDrop docs](https://doc.rust-lang.org/stable/st
 
 ![Diagram 1 — explanation-rust-1-98-algebraic-float-and-buffered-formatting](explanation-rust-1-98-algebraic-float-and-buffered-formatting-excalidraw-1.svg)
 
+## Subsequent releases (verified 2026-12-15)
+
+Rust has shipped two stable releases since 1.98.0. The `algebraic_*` methods and
+`format_into` introduced in 1.98 are unchanged and stable in both.
+
+**1.99.0 (2026-10-01)** — LLVM 23 upgrade. Highlights relevant to low-level/systems
+work (the same audience as this note):
+
+- C-variadic function definitions stabilized (`extern "C" fn(...)`), including via
+  `#[unsafe(naked)]` functions.
+- Guarantee added that `UnsafeCell` contents may be accessed without going through
+  `get()` (the `invalid_reference_casting` lint was adjusted accordingly).
+- `#[my_macro] mod foo;` stabilized — outlined modules anywhere in a macro body.
+- `RangeInclusive` iteration optimized; side effect: an *exhausted* `a..=b` range's
+  `start()`/`end()`/slice-index behavior may differ (these were never guaranteed).
+- `riscv64-unknown-linux-musl` promoted to Tier 2 with host tools.
+- Cargo disables incremental compilation by default when `CI` env var is set.
+
+**1.100.0 (2026-11-12)** — the bigger one for std performance work:
+
+- **Never type (`!`) stabilized** as a real type.
+- **Custom allocators stabilized** — `std::alloc::{Allocator, Global, System}`,
+  `Box::new_in`, `Box::from_raw_in`, `Arc`/`Rc`/`Box` allocator impls. Pairs naturally
+  with `format_into`/`NumBuffer` in allocation-hot formatting paths.
+- `extern "custom"` calling conventions stabilized.
+- `-Cprofile-sample-use` (PGO from sampled profiles) stabilized; next-gen trait solver
+  enabled by default in orphanck.
+- `wasm32-wasip3` promoted to Tier 2; std now uses Unicode 18.0.0.
+- Breaking-ish: some ARMv7-A hardfloat targets lost the erroneous `d32` baseline
+  feature (fix with `-Ctarget-feature=+d32`); several `Box` impls generalized to
+  arbitrary allocators can surface new type-inference errors.
+
+**Current channel status (2026-12-15):** stable **1.100.1** (2026-11-27, fixes a
+const-`Iterator` inference regression backported from 1.100.0), beta 1.101.0
+(due 2026-12-24), nightly 1.102.0 (due 2027-02-04).
+
 ## Takeaways
 
 - Reach for `algebraic_*` in hot numeric loops where strict IEEE
@@ -94,6 +130,10 @@ it stays non-UB. See the [ManuallyDrop docs](https://doc.rust-lang.org/stable/st
 - [`std::intrinsics` algebraic counterparts, e.g. `fmul_algebraic`](https://doc.rust-lang.org/stable/std/intrinsics/fn.fmul_algebraic.html)
 - [itoa-benchmark](https://github.com/dtolnay/itoa-benchmark)
 - [itoa crate documentation (docs.rs)](https://docs.rs/itoa/latest/itoa/)
+- [Announcing Rust 1.100.0 — Rust Blog (2026-11-12)](https://blog.rust-lang.org/2026/11/12/Rust-1.100.0/)
+- [1.99.0 changelog — releases.rs](https://releases.rs/docs/1.99.0/)
+- [1.100.0 changelog — releases.rs](https://releases.rs/docs/1.100.0/)
+- [Rust versions overview — releases.rs](https://releases.rs/)
 
 ## Related
 - [[explanation-react-rerender-vs-expensive-work]]
