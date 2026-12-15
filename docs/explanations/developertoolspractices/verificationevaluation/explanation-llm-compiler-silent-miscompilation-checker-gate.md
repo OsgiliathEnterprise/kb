@@ -5,7 +5,7 @@ domain: developer-tools-practices
 topic: verification-evaluation
 source: arXiv
 source_url: https://arxiv.org/abs/2612.19294
-date: '2026-12-15'
+date: 2026-12-15
 keywords:
 - knowledge-base
 - verification-evaluation

@@ -6,7 +6,7 @@ domain: ai-machine-learning
 topic: resource-optimization
 source: arXiv
 source_url: https://arxiv.org/abs/2612.20134
-date: '2026-12-15'
+date: 2026-12-15
 keywords:
 - knowledge-base
 - resource-optimization

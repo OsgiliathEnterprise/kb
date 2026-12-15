@@ -6,7 +6,7 @@ topic: incident-response
 source: 'arXiv: PostScore: Measuring Incident Postmortem Quality and Its Relationship
   to Future Incident Rates (arXiv:2612.21360)'
 source_url: https://arxiv.org/abs/2612.21360
-date: 2026-12-15
+date: 2026-12-16
 keywords:
 - knowledge-base
 - incident-response
@@ -17,7 +17,7 @@ keywords:
 
 ## Overview
 
-PostScore (Pham et al., Microsoft Research, Dec 2026) is the first quality-assessment framework for incident postmortems, built on a decade of Microsoft incident records. It exists because field-completion metrics measure authoring convention, not analysis: learning content migrates freely across postmortem fields, and a filled-in field only proves *someone typed something*.
+PostScore (Pham, Ma, Bansal, Rajmohan, Dang, Zhang & Zhang — Microsoft Research, arXiv:2612.21360, Dec 2026; accepted at ICSE-SEIP 2027) is the first quality-assessment framework for incident postmortems, built on a decade of Microsoft incident records. It exists because field-completion metrics measure authoring convention, not analysis: learning content migrates freely across postmortem fields, and a filled-in field only proves *someone typed something*.
 
 ## Framework Specification
 

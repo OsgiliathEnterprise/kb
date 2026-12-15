@@ -7,7 +7,7 @@ topic: supply-chain
 source: 'arXiv: VSGuard: Detecting Malicious Visual Studio Code Extensions via Agentic
   Code Analysis and Permission-Flow Verification (arXiv:2612.22547)'
 source_url: https://arxiv.org/abs/2612.22547
-date: '2026-12-15'
+date: 2026-12-15
 keywords:
 - knowledge-base
 - supply-chain

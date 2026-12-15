@@ -7,7 +7,7 @@ topic: ai-assisted-dev
 source: 'arXiv: Auditing the Winner: An Upper Bound on What Critic Disagreement Adds
   Beyond the Selector on SWE-Agent Trajectories (arXiv:2612.22849)'
 source_url: https://arxiv.org/abs/2612.22849
-date: '2026-12-15'
+date: 2026-12-15
 keywords:
 - knowledge-base
 - ai-assisted-dev

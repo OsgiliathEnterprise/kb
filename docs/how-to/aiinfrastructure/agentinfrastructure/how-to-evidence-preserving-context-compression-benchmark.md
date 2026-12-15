@@ -7,7 +7,7 @@ topic: agent-infrastructure
 source: 'arXiv: Testing Context Compression for Long AI Agent Runs with Evidence-Preserving
   Benchmarks (arXiv:2612.22551)'
 source_url: https://arxiv.org/abs/2612.22551
-date: '2026-12-15'
+date: 2026-12-15
 keywords:
 - knowledge-base
 - agent-infrastructure

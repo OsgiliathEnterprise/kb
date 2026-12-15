@@ -6,7 +6,7 @@ domain: cloud-infrastructure
 topic: distributed-systems
 source: arXiv
 source_url: https://arxiv.org/abs/2612.20183
-date: '2026-12-15'
+date: 2026-12-15
 keywords:
 - knowledge-base
 - distributed-systems

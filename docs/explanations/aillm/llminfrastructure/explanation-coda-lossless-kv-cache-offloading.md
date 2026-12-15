@@ -7,7 +7,7 @@ topic: LLM-Infrastructure
 source: 'arXiv: Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading
   (arXiv:2612.22688)'
 source_url: https://arxiv.org/abs/2612.22688
-date: '2026-12-15'
+date: 2026-12-15
 keywords:
 - knowledge-base
 - LLM-Infrastructure

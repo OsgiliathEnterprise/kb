@@ -5,7 +5,7 @@ domain: ai-machine-learning
 topic: ml-ops
 source: arXiv
 source_url: https://arxiv.org/abs/2612.20313
-date: '2026-12-15'
+date: 2026-12-15
 keywords:
 - knowledge-base
 - ml-ops

@@ -7,7 +7,7 @@ topic: LLM-Infrastructure
 source: 'arXiv: BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching
   (arXiv:2612.22935)'
 source_url: https://arxiv.org/abs/2612.22935
-date: '2026-12-15'
+date: 2026-12-15
 keywords:
 - knowledge-base
 - LLM-Infrastructure

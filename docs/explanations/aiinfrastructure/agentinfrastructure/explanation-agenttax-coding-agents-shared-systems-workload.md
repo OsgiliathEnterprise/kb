@@ -6,7 +6,7 @@ topic: agent-infrastructure
 source: 'arXiv: AgentTax: Understanding AI Coding Agents as an Emerged Systems Workload
   (arXiv:2612.22614)'
 source_url: https://arxiv.org/abs/2612.22614
-date: '2026-12-15'
+date: 2026-12-15
 keywords:
 - knowledge-base
 - agent-infrastructure
