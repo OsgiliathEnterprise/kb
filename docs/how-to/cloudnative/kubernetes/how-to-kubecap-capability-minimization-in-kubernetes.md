@@ -54,7 +54,17 @@ Directly actionable for Kubernetes security hardening:
 - **74.67% unconfigured** is a useful audit statistic when arguing for capability hardening in your own clusters
 - Cross-links: pairs with our cache-consistent controller scaling note (same domain, different concern — this one is the security side of workload configuration)
 
+## Baseline Hardening Until Tooling Exists (enriched 2026-12-15)
+
+While KubeCap-style inference is not yet a commodity CI gate, the platform-level defaults that catch the 74.67%-unconfigured majority today:
+
+- **Pod Security Standards** (`restricted` profile) enforce `capabilities: drop: ["ALL"]` plus seccomp `RuntimeDefault` and non-root at admission time — the coarse-grained safety net KubeCap refines per workload.
+- Standard audit query: flag workloads without an explicit `securityContext.capabilities.drop` — the same gap KubeCap's empirical study quantifies.
+- KubeCap's repaired manifests are a drop-in refinement: start from `drop: ALL`, then re-add only the per-workload minimal set the tool derives from reachable syscalls.
+
 ## References
 
 - Paper: https://arxiv.org/abs/2608.26699
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2608.26699
+- Pod Security Standards: https://kubernetes.io/docs/concepts/security/pod-security-standards/
+- Configure a Security Context: https://kubernetes.io/docs/tasks/configure-pod-container/security-context/

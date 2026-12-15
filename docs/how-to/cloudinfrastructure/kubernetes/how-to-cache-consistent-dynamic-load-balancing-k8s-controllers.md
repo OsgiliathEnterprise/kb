@@ -54,8 +54,23 @@ This is a compact, transferable design pattern for anyone scaling cache-backed w
 - **Cache locking as a first-class operation**: the paper makes explicit that "lock during reassignment" is not an afterthought; any design where workers serve from local caches needs a defined lock/sync protocol around ownership changes
 - **Per-kind cache divergence is a real hazard**: independent caches per object kind must be synchronized via a shared version identifier — a subtlety that bites any multi-resource controller
 
+## Industry Alignment — Server-Side Sharded List & Watch (enriched 2026-12-15)
+
+The paper's client-side sharding approach now has a server-side counterpart in upstream Kubernetes: **server-side sharded list and watch** (alpha feature gate) lets each controller instance list/watch only the slice of the UID space it owns, via **shard selectors** — CEL expressions, typically `shardRange(object.metadata.uid, <low>, <high>)`, attached to list/watch/inform operations.
+
+- This removes the "every instance receives every event, then filters" waste that the paper's virtual-node scheme also eliminates — but pushes the partitioning into the API server, so non-owned objects never cross the network at all.
+- Client support landed in **Fabric8 Kubernetes Client 7.8** (`withShardSelector(...)` on any list/watch/inform/delete call; requires the alpha feature gate enabled on the cluster).
+- Practical takeaway: today, combine both layers — server-side shard selectors to cut watch fan-out, and the paper's stable virtual-node labels so shard *ownership* can move between instances without a label-rewrite storm when the fleet scales.
+
+```java
+// Fabric8 7.8: this instance only sees the first half of the UID space
+String shard = "shardRange(object.metadata.uid, '0x0000000000000000', '0x8000000000000000')";
+client.configMaps().withShardSelector(shard).inform(handler);
+```
+
 ## References
 
 - Paper: https://arxiv.org/abs/2608.00454
 - PDF: https://arxiv.org/pdf/2608.00454
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2608.00454
+- Fabric8 7.8 shard selectors announcement: https://blog.marcnuri.com/fabric8-kubernetes-client-7-8

@@ -55,8 +55,16 @@ FleetSieve slots into the LLM Serving / ML-Ops topic alongside the KB's serving-
 - **Model capacity and tail latency jointly**: SLO-aware sizing must account for p99, not just mean throughput; a configuration that looks fine on average can violate the tail SLO
 - **Conservative/optimistic stopping rule**: comparing two allocations and stopping when the gap is small is a cheap, general way to know when further profiling isn't worth its cost
 
+## Related Work (enriched 2026-12-15)
+
+- **Tangram** (arXiv:2606.16907) — decouples parallelization decisions from GPU heterogeneity, the complementary problem: FleetSieve picks TP/replica configs on a fixed grid; Tangram handles heterogeneous fleets where the hardware mix is the free variable.
+- **NVIDIA Tensor Flop Utilization (TFU)** — fleet-wide efficiency metric (share of peak Tensor Core throughput achieved per job); a natural post-decision KPI to validate that a FleetSieve-chosen configuration actually delivers its predicted utilization in production.
+
 ## References
 
 - Paper: https://arxiv.org/abs/2608.19659
 - PDF: https://arxiv.org/pdf/2608.19659
+- HTML: https://arxiv.org/html/2608.19659v1
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2608.19659
+- Tangram: https://arxiv.org/html/2606.16907v1
+- NVIDIA TFU: https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/
