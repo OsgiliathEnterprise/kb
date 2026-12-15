@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 16.0 978.0 464.0" width="978" height="464">
+<rect x="16.0" y="16.0" width="978.0" height="464.0" fill="#ffffff"/>
+<rect x="40.0" y="40.0" width="240.0" height="56.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="460.0" y="40.0" width="240.0" height="56.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="220.0" width="240.0" height="56.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="460.0" y="220.0" width="240.0" height="56.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="400.0" width="660.0" height="56.0" rx="8" fill="#d3f9d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 310.0 68.0 L 430.0 68.0"/><line x1="430.0" y1="68.0" x2="417.4" y2="61.9"/><line x1="430.0" y1="68.0" x2="417.4" y2="74.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 310.0 248.0 L 430.0 248.0"/><line x1="430.0" y1="248.0" x2="417.4" y2="241.9"/><line x1="430.0" y1="248.0" x2="417.4" y2="254.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="50.0" y="69.2">Agent / tool wrapper</tspan><tspan x="50.0" y="86.7">calls refund API</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1971c2" text-anchor="start"><tspan x="310.0" y="55.6">POST /v1/refunds</tspan><tspan x="310.0" y="70.6">(idem key)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="470.0" y="69.2">Payment provider</tspan><tspan x="470.0" y="86.7">SAVES refund OK</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#e03131" text-anchor="start"><tspan x="730.0" y="125.2">reply LOST after write -&gt; client timeout</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="50.0" y="249.2">Retry (same call,</tspan><tspan x="50.0" y="266.7">NEW random key)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1971c2" text-anchor="start"><tspan x="310.0" y="235.6">POST /v1/refunds</tspan><tspan x="310.0" y="250.6">(dedup defeated)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="470.0" y="249.2">TWO refunds saved</tspan><tspan x="470.0" y="266.7">NO error in logs</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="50.0" y="429.2">FIX: business-derived idempotency key  refund:{order_id}:{request_id}  + same key/params on retry, in the TOOL WRAPPER</tspan></text>
+</svg>
