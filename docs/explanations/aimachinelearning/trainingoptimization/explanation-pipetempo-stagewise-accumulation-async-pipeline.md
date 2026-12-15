@@ -45,7 +45,7 @@ Choose async PP with per-stage accumulation when pipeline depth is high (≥12 s
 ## Related Notes
 
 - GPUDirect Storage Overlap for LLM Checkpointing
-- GROSA Communication-Overlap for LLM Training
+- GROSA Communication-Overlap for LLM Training — *no KB note yet; source unverified on web/arXiv as of 2026-12-15 (flagged)*
 - Elastic Trainable Subnetworks for Straggler Resilience
 
 ## References
