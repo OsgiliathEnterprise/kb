@@ -1,9 +1,16 @@
 ---
-title: 'BOLT-KV: Rethinking KV Movement in Confidential LLM Serving'
+title: BOLT-KV — Rethinking KV Movement in Confidential LLM Serving
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: ''
+source: 'arXiv: BOLT-KV: Rethinking KV Movement in Confidential LLM Serving (arXiv:2612.22447)'
+source_url: https://arxiv.org/abs/2612.22447
+date: 2026-12-15
+keywords:
+- knowledge-base
+- llm-serving
+- cloud-infrastructure
+- explanations
 ---
 # BOLT-KV: Rethinking KV Movement in Confidential LLM Serving
 

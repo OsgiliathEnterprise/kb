@@ -1,9 +1,16 @@
 ---
-title: 'KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents'
+title: KV-Cheese — Proactive Learned KV Eviction for Long-Horizon Agents
 diataxis: Explanation
 domain: ai-infrastructure
 topic: agent-infrastructure
-source: ''
+source: 'arXiv: KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents (arXiv:2612.22802)'
+source_url: https://arxiv.org/abs/2612.22802
+date: 2026-12-15
+keywords:
+- knowledge-base
+- agent-infrastructure
+- ai-infrastructure
+- explanations
 ---
 # KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents
 

@@ -1,9 +1,17 @@
 ---
-title: How to Evolve MCP Tools from Production Agent Failures (the AIRun Loop)
+title: AIRun — How to Evolve MCP Tools from Production Agent Failures
 diataxis: How-to Guide
 domain: developer-tools-practices
 topic: mcp
-source: ''
+source: 'arXiv: AIRun: A Production Framework for Failure-Driven MCP Tool Evolution
+  (arXiv:2612.21382)'
+source_url: https://arxiv.org/abs/2612.21382
+date: 2026-12-15
+keywords:
+- knowledge-base
+- mcp
+- developer-tools-practices
+- how-to
 ---
 # How to Evolve MCP Tools from Production Agent Failures (the AIRun Loop)
 

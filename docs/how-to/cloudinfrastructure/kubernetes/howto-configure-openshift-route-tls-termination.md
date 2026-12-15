@@ -87,4 +87,4 @@ Mount the secret at `/etc/tls/private` in the Deployment, then the Route can **o
 ## References
 
 - [OpenShift Routes: edge, reencrypt or passthrough — DEV.to](https://dev.to/florient_4262fab5463a691/openshift-routes-edge-reencrypt-or-passthrough-choosing-without-breaking-your-tls-termination-2l1p)
-- Related in KB: Kubernetes-Ingress howto, [Kubernetes Security](../kubernetes/Security/)
+- Related in KB: Kubernetes-Ingress howto, [Least-privilege sandbox for AI agents on Kubernetes](howto-least-privilege-sandbox-ai-agents-kubernetes.md)

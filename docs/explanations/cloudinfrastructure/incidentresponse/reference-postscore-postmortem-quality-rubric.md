@@ -1,9 +1,17 @@
 ---
-title: 'PostScore: Reference Rubric for Incident Postmortem Quality'
+title: PostScore — Reference Rubric for Incident Postmortem Quality
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: incident-response
-source: ''
+source: 'arXiv: PostScore: Measuring Incident Postmortem Quality and Its Relationship
+  to Future Incident Rates (arXiv:2612.21360)'
+source_url: https://arxiv.org/abs/2612.21360
+date: 2026-12-15
+keywords:
+- knowledge-base
+- incident-response
+- cloud-infrastructure
+- explanations
 ---
 # PostScore: Reference Rubric for Incident Postmortem Quality
 

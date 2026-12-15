@@ -1,9 +1,17 @@
 ---
-title: 'Zevo: Autonomous Model Development as Search over Interacting Model Systems'
+title: Zevo — Autonomous Model Development as Self-Improving Multi-Agent Search
 diataxis: Explanation
 domain: ai-machine-learning
 topic: self-improving-models
-source: ''
+source: 'arXiv: From Zero to Evolved: Autonomous Model Development for Self-Improvement
+  with Zevo (arXiv:2612.22933)'
+source_url: https://arxiv.org/abs/2612.22933
+date: 2026-12-15
+keywords:
+- knowledge-base
+- self-improving-models
+- ai-machine-learning
+- explanations
 ---
 # Zevo: Autonomous Model Development as Search over Interacting Model Systems
 

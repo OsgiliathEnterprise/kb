@@ -1,9 +1,16 @@
 ---
-title: Do AI-Generated Tests Verify Anything? Coverage Certifies Execution, Not Verification
+title: Do AI-Generated Tests Verify Anything? — Coverage Is Not Verification
 diataxis: Explanation
 domain: software-engineering
 topic: ai-assisted-dev
-source: ''
+source: 'arXiv: Do AI-Generated Tests Verify Anything? (arXiv:2612.22284)'
+source_url: https://arxiv.org/abs/2612.22284
+date: 2026-12-15
+keywords:
+- knowledge-base
+- ai-assisted-dev
+- software-engineering
+- explanations
 ---
 # Do AI-Generated Tests Verify Anything? Coverage Certifies Execution, Not Verification
 

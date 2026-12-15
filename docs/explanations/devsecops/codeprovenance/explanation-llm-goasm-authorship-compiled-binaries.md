@@ -1,9 +1,17 @@
 ---
-title: 'Behind the Assembly Line: LLM Authorship Fingerprints Survive Go Compilation'
+title: Behind the Assembly Line — LLM Authorship Detection Survives Go Compilation
 diataxis: Explanation
 domain: devsecops
 topic: code-provenance
-source: ''
+source: 'arXiv: Behind The Assembly Line: Detecting LLM Authorship in Compiled Go
+  Binaries (arXiv:2612.22549)'
+source_url: https://arxiv.org/abs/2612.22549
+date: 2026-12-15
+keywords:
+- knowledge-base
+- code-provenance
+- devsecops
+- explanations
 ---
 # Behind the Assembly Line: LLM Authorship Fingerprints Survive Go Compilation
 
