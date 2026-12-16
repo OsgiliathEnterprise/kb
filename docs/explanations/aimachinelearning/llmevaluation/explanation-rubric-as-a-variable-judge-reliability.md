@@ -6,7 +6,7 @@ domain: ai-machine-learning
 topic: llm-evaluation
 source: arXiv
 source_url: https://arxiv.org/abs/2612.22475
-date: 2026-12-15
+date: 2026-12-16
 keywords:
 - knowledge-base
 - llm-evaluation
@@ -38,6 +38,19 @@ A rubric is a *construction*, not a property of the task — it selects and word
 ## Relevance to Our Domain
 Any evaluation harness in our ML-Ops stack that leans on LLM-as-judge with scoring criteria needs this sanity check built in — pairwise comparisons and model-selection decisions made from single-rubric scores can be an order of magnitude less reliable than they appear.
 
+## Corroborating Literature (2026)
+The rubric-sensitivity finding is converging from several independent directions:
+- **Rubric-only classifiers** (Judging LLM-as-a-Judge: Concerning Rubric Artifacts, EMNLP 2026): classifiers trained on rubric *text alone*, without seeing any response, can partially anticipate scores — rubric formulations encode recoverable evaluative signal. Counterfactual probes show judges reverse verdicts on answer-level evidence changes only ~37.7% of the time, and on reversed-criterion rubrics only 16.8–32.2% of the time. https://aclanthology.org/2026.emnlp-main.2612/
+- **Perturbation robustness** (RubricRobustness, PMLR v306): on HealthBench/WildBench, benchmarks respond sharply to semantic negation (slopes ≈ −0.38 / −0.55) but barely punish irrelevant additions — >35% of sentences must be polluted before a 25% score drop. https://proceedings.mlr.press/v306/sharma26b.html
+- **Scale-direction bias** (Rubric Semantics or Numerical Priors?, arXiv:2611.25588): flipping numeric anchors ("5 = Excellent" → "1 = Excellent") with semantics fixed changes verdicts beyond decoding noise in 30/35 judge×benchmark configurations; raw agreement misleads unless floor-normalized against test-retest consistency. https://arxiv.org/abs/2611.25588
+- **Position bias** (Am I More Pointwise or Pairwise?, EMNLP Findings 2026): rubric-based judging behaves like multiple-choice — judges prefer options at specific list positions (model-specific direction); permuting rubric option order attenuates it, and a few random permutations suffice. https://aclanthology.org/2026.findings-emnlp.1444/
+
+**Combined hardening checklist for our harness:** report judge family × rubric variant grids; run answer-perturbation and criterion-reversal probes; permute rubric option order; floor-normalize consistency against repeat-run baselines; publish rubric provenance.
+
 ## References
 - Paper: https://arxiv.org/abs/2612.22475
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.22475
+- Rubric Artifacts (EMNLP 2026): https://aclanthology.org/2026.emnlp-main.2612/
+- RubricRobustness (PMLR): https://proceedings.mlr.press/v306/sharma26b.html
+- Scale-Direction Bias: https://arxiv.org/abs/2611.25588
+- Position Bias in Rubric Judges: https://aclanthology.org/2026.findings-emnlp.1444/

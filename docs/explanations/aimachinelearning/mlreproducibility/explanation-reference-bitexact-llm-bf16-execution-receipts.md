@@ -7,7 +7,7 @@ topic: ml-reproducibility
 source: 'arXiv: BitExact LLM: Cross-Hardware Bit-Identical BF16 Inference with Cryptographic
   (arXiv:2612.14014)'
 source_url: https://arxiv.org/abs/2612.14014
-date: 2026-12-10
+date: 2026-12-16
 keywords:
 - knowledge-base
 - ml-reproducibility
@@ -39,10 +39,21 @@ Standard LLM inference drifts when batch size, KV-cache layout, kernel choice, o
 ## When to Use This Pattern
 Audit-grade reproducibility where a third party must verify *exactly* what a model output was and on what arithmetic path: regulated decisions, evidence chains, model-behavior attestation, cross-provider output equivalence. The cost is throughput — this is a verification engine, not a serving fast path. Complements (not replaces) runtime inference stacks; code is open source.
 
+## Scope Boundaries & Deployment Caveats (from paper §5)
+- **Supported surface:** single-GPU 1B–8B Llama/Qwen2.5/Qwen3 checkpoints, ≤4,096 positions (2,048 in standalone int8), NVIDIA sm_89/sm_90 + CPU. **Not supported:** sm_70 (V100 — Triton 3.0 TTGIR compile failure), Apple MPS, multi-GPU tensor parallelism, MoE/70B models. Constants artifact costs ~3 bytes per BF16 weight (~4.8 GB for a 1B model).
+- **Unchecked bounds:** runtime flags catch output overflow (|y| &lt; 2^62) and shift losses on o_proj/down_proj/LM head, but five invariants (e.g., K ≤ 52,593 per linear, sparse residual count r &lt; 2,048) rely on validated model geometries rather than runtime assertions — feed an unusual architecture and overflow may slip through silently.
+- **Security-relevant defaults:** Ed25519 receipt signatures and ledger signatures are **opt-in** (`require_signature=True` / `expected_pubkey_hex`), and legacy `.pt` pickle constants loading is enabled unless `allow_legacy_pickle=False` — for untrusted inputs, set both explicitly. Cross-device identity depends on a shared `constants_sha256`; regenerating constants on untested hosts (e.g., ARM) requires digest verification.
+- **Zero-torch verification:** receipt schema, Merkle root, Ed25519 signature, and ledger-chain checks need no PyTorch/GPU (`cryptography` only); full execution verification replays all tokens in one teacher-forced prefill pass (`/v1/verify`) and returns typed verdicts (INVALID_SIGNATURE, CONSTANTS_MISMATCH, LOGITS_MISMATCH, TOKEN_MISMATCH, OVERFLOW_DETECTED…).
+- **Compliance ledger:** `bitexact serve --ledger` exports bundles for regulatory profiles **eu-ai-act-art12, sr-26-2, hipaa, general**, and can chain multi-step agent turns via `session_id` / `parent_receipt_hash`.
+- **Caveat on "proof":** community review (Vector, M. Kristiansen) notes digest/signature checks verify *record consistency*, not full execution correctness — an auditor must decide which execution claims the receipt actually supports. The author's blog distinguishes current main results from historical vLLM/H800/M4 measurements at pinned commit `a030ba7`.
+
 ## See Also
 - [[explanation-certisum-mxfp4-bitwise-training]] — bitwise-identical MXFP4 *training* across platforms (same repo topic, training side)
 
 ## References
 - Paper: https://arxiv.org/abs/2612.14014 (cs.LG, cs.CR, cs.DC; 9 pages, 2 figures, 2 tables) — Yu Mao (sole author); submitted 2026-12-08 (v1). All claims cross-checked against the arXiv abstract.
+- Full HTML: https://arxiv.org/html/2612.14014
 - Code: https://github.com/mynotwo/bitexact-llm
+- Author blog (implementation-update notes): https://mynotwo.github.io/blog/bitexact-inference/
+- Independent skeptical review: https://vector.madskristiansen.com/articles/bitexact-llm-reports-matching-h100-and-cpu-results-with-integer-inference-34561
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.14014
