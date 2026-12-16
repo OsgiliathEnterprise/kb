@@ -1,12 +1,12 @@
 ---
-title: 'CSS Gradient Color Interpolation: The ''''in oklab'''' / ''''in oklch''''
-  Fix for'
+title: 'CSS Gradient Color Interpolation: The ''in oklab'' / ''in oklch'' Fix for
+  Muddy Midpoints'
 diataxis: Example
 domain: programming
 topic: frontend-javascript
 source: DEV.to Tech News
 source_url: https://dev.to/gotoolsonline/why-your-css-gradients-look-muddy-in-the-middle-and-the-one-word-fix-4phj
-date: 2026-11-20 (enriched by KB Zookeeper)
+date: 2026-12-16
 keywords:
 - knowledge-base
 - frontend-javascript

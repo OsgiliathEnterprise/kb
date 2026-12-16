@@ -114,6 +114,13 @@ The invariant: **any action anywhere in the system can be traced back to the hum
 initiated it** — so a bad outcome in the logs reconstructs accountability in real time instead of a two-week
 postmortem.
 
+## Spec landscape update (verified 2026-12-16)
+
+Two live standards moves that sharpen these patterns:
+
+- **MCP authorization, protocol version 2026-07-28**: the MCP spec now hardens the OAuth stack for Pattern 4 (per-tool authorization). Protected MCP servers act as OAuth 2.1 resource servers and **MUST** implement Protected Resource Metadata (RFC 9728); clients **MUST** send the RFC 8707 `resource` parameter in both authorization and token requests (audience binding — tokens can't be replayed at a different MCP server). Dynamic Client Registration is **deprecated** in favor of **Client ID Metadata Documents (CIMD)**, clients MUST validate the RFC 9207 `iss` parameter (mixup-attack defense), and step-up authorization defines explicit scope-accumulation rules. This is the pattern-4 machinery becoming a required baseline rather than an option. See [MCP Authorization spec (2026-07-28)](https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization/index).
+- **OAuth 2.1 is still a draft, and converging**: `draft-ietf-oauth-v2-1-18` (2026-12-11) is at WG-document stage with an IESG submission milestone of Dec 2026; if approved it obsoletes RFC 6749/6750, making PKCE + narrowed flows the default. Plan against the draft, not a published RFC — the "OAuth 2.1 draft" wording in Pattern 2 is current as of this date. See [draft-ietf-oauth-v2-1](https://datatracker.ietf.org/doc/draft-ietf-oauth-v2-1/).
+
 ## Objections worth answering
 
 - *"Overkill for internal tools."* Every mature cloud security incident started with "this is just an internal
@@ -142,6 +149,8 @@ applied to a new class of workload. Start with pattern one — the other four fo
 - [SPIFFE / SPIRE workload identity](https://spiffe.io/)
 - [OAuth 2.0 Token Exchange (RFC 8693)](https://datatracker.ietf.org/doc/html/rfc8693)
 - [SPIFFE Conformance: `act` claim (RFC 8693)](https://datatracker.ietf.org/doc/html/rfc8693#section-3)
+- [MCP Authorization specification, protocol version 2026-07-28](https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization/index)
+- [OAuth 2.1 Authorization Framework — draft-ietf-oauth-v2-1-18](https://datatracker.ietf.org/doc/draft-ietf-oauth-v2-1/)
 
 ## Diagram
 ![Diagram 1 — explanation-ai-agent-identity-patterns-production](explanation-ai-agent-identity-patterns-production-excalidraw-1.svg)
