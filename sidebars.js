@@ -448,6 +448,12 @@ const sidebars = {
         },
         {
           type: 'category',
+          label: 'Codequality',
+          link: {type: 'generated-index', title: 'Codequality', slug: 'how-to/developertoolspractices/codequality'},
+          items: ['how-to/developertoolspractices/codequality/howto-find-dead-code-per-ecosystem-knip-vulture-deadcode-cargo-machete'],
+        },
+        {
+          type: 'category',
           label: 'Gitworkflow',
           link: {type: 'generated-index', title: 'Gitworkflow', slug: 'how-to/developertoolspractices/gitworkflow'},
           items: ['how-to/developertoolspractices/gitworkflow/howto-configure-git-hooks-precommit-husky-secret-scanning', 'how-to/developertoolspractices/gitworkflow/howto-enable-expiring-credentials-github-cli'],
@@ -505,6 +511,12 @@ const sidebars = {
           label: 'Homenetworking',
           link: {type: 'generated-index', title: 'Homenetworking', slug: 'how-to/networking/homenetworking'},
           items: ['how-to/networking/homenetworking/howto-extract-pppoe-credentials-from-isp-router'],
+        },
+        {
+          type: 'category',
+          label: 'Android',
+          link: {type: 'generated-index', title: 'Android', slug: 'how-to/programming/android'},
+          items: ['how-to/programming/android/howto-google-signin-error-10-native-accountmanager'],
         },
         {
           type: 'category',
@@ -788,7 +800,7 @@ const sidebars = {
           type: 'category',
           label: 'Llmevaluation',
           link: {type: 'generated-index', title: 'Llmevaluation', slug: 'explanations/aillm/llmevaluation'},
-          items: ['explanations/aillm/llmevaluation/explanation-liquid-ai-reward-hacking-sandbox-recognition', 'explanations/aillm/llmevaluation/explanation-pretraining-loss-vs-eci-pacing-frontier', 'explanations/aillm/llmevaluation/explanation-sok-jailbreak-evaluation-score-effectiveness-gap'],
+          items: ['explanations/aillm/llmevaluation/explanation-liquid-ai-reward-hacking-sandbox-recognition', 'explanations/aillm/llmevaluation/explanation-pretraining-loss-vs-eci-pacing-frontier', 'explanations/aillm/llmevaluation/explanation-radaibench-checklist-vs-full-report-gap', 'explanations/aillm/llmevaluation/explanation-sok-jailbreak-evaluation-score-effectiveness-gap'],
         },
         {
           type: 'category',
@@ -1463,7 +1475,7 @@ const sidebars = {
           type: 'category',
           label: 'Webrealtime',
           link: {type: 'generated-index', title: 'Webrealtime', slug: 'explanations/programming/webrealtime'},
-          items: ['explanations/programming/webrealtime/explanation-apple-google-wallet-live-update-sync'],
+          items: ['explanations/programming/webrealtime/explanation-apple-google-wallet-live-update-sync', 'explanations/programming/webrealtime/explanation-undertone-offline-sound-relay-messaging'],
         },
         {
           type: 'category',

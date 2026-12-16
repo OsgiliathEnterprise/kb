@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36.0 -14.0 948.0 518.0" width="948" height="518">
+<rect x="36.0" y="-14.0" width="948.0" height="518.0" fill="#ffffff"/>
+<rect x="60.0" y="80.0" width="220.0" height="110.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="390.0" y="80.0" width="220.0" height="110.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="720.0" y="80.0" width="220.0" height="110.0" rx="8" fill="#d0bfff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="60.0" y="330.0" width="880.0" height="150.0" rx="8" fill="#f1f3f5" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 285.0 135.0 L 385.0 135.0"/><line x1="385.0" y1="135.0" x2="372.4" y2="128.9"/><line x1="385.0" y1="135.0" x2="372.4" y2="141.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 615.0 135.0 L 715.0 135.0"/><line x1="715.0" y1="135.0" x2="702.4" y2="128.9"/><line x1="715.0" y1="135.0" x2="702.4" y2="141.1"/></g>
+<g stroke="#2f9e44" stroke-width="1.5" fill="none"><path d="M 170.0 200.0 L 780.0 290.0"/><line x1="780.0" y1="290.0" x2="768.4" y2="282.1"/><line x1="780.0" y1="290.0" x2="766.7" y2="294.2"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="26.0">Undertone: encrypted message over sound, store-carry-and-forward relay</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="80.0" y="110.4">SENDER (browser)</tspan><tspan x="80.0" y="126.7">text -&gt; encrypt (E2E)</tspan><tspan x="80.0" y="142.9">-&gt; acoustic modem</tspan><tspan x="80.0" y="159.2">-&gt; speaker</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="410.0" y="110.4">RELAY (3rd device)</tspan><tspan x="410.0" y="126.7">stores SEALED PACKET</tspan><tspan x="410.0" y="142.9">no contact / no key</tspan><tspan x="410.0" y="159.2">TTL-bounded</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="740.0" y="110.4">RECIPIENT (browser)</tspan><tspan x="740.0" y="126.7">mic -&gt; modem -&gt; decrypt</tspan><tspan x="740.0" y="142.9">confirms delivery</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1971c2" text-anchor="start"><tspan x="285.0" y="117.6">ultrasonic tones</tspan><tspan x="285.0" y="132.6">(carrier)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1971c2" text-anchor="start"><tspan x="605.0" y="117.6">carried physically,</tspan><tspan x="605.0" y="132.6">replayed by sound</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#2f9e44" text-anchor="start"><tspan x="330.0" y="241.6">direct path when in earshot (no relay needed)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="15" fill="#1e1e1e" text-anchor="start"><tspan x="80.0" y="354.0">TRUST &amp; IDENTITY (per-device keys in browser site data)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="90.0" y="382.4">- Contacts paired by comparing a 6-digit code in person (SAS-style out-of-band check)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="90.0" y="408.4">- Public feed: signed posts flood phone-to-phone; Trust keeps more, Vouch propagates trust,</tspan><tspan x="90.0" y="424.6">  Mute hides + refuses to carry; unknown authors get limited storage</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="90.0" y="454.4">- Music messages: encrypted payload embedded in a song WAV (no auto-relay); Ringtone mode fallback when ultrasound fails</tspan></text>
+</svg>
