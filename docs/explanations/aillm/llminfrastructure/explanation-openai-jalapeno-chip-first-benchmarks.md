@@ -5,7 +5,7 @@ domain: AI-LLM
 topic: LLM-Infrastructure
 source: TheNewStack
 source_url: https://thenewstack.io/openai-jalapeno-inference-chip/
-date: 2026-11-13
+date: 2026-12-16
 keywords:
 - knowledge-base
 - LLM-Infrastructure
@@ -86,6 +86,15 @@ the workload shifts between compute-heavy and memory-bound phases.
 - Early vendor-side claims put Jalapeño at **~50% better cost efficiency than standard GPUs** for LLM inference workloads — consistent in direction with the InferenceX work-per-watt numbers above, but a separate marketing-level figure.
 - Market reaction at the June 24, 2026 unveiling was muted (Nvidia ≈ −1%, Broadcom flat), suggesting investors priced it as incremental rather than disruptive at announcement time.
 
+## December 2026 update (added 2026-12-16, KB Zookeeper enrichment)
+
+- **AgentX results finally landed (Dec 14, 2026)** — the key gap flagged above is now closed. On SemiAnalysis' long-context, multi-turn AgentX suite (Muse Spark 1.3/Open 816B, FP4), Jalapeño delivered **22.1M tok/s per all-in utility MW at 4.36 s P90 E2E latency vs Vera Rubin NVL72's 1.29M tok/s at 4.39 s — up to ~17× Rubin's performance per watt** on that slice. ([InferenceX](https://inferencex.semianalysis.com/news/2026-12-14-agentx-jalapeno-muse-spark))
+- **A0 production without a respin** (Broadcom, Dec 10, 2026): AI-assisted design moved most Jalapeño chips from first silicon straight to the A0 production stage with no extra design revision; B0 is already in the fab. All public results to date come from A0 silicon — "just 9 months into the program" (SemiAnalysis). ([TokenPost](https://www.tokenpost.com/news/technology/72954), [Locsic audit](https://locsic.com/thinking/jalapeno-first-results-audit/))
+- **Baseline correction accepted**: SemiAnalysis now treats **Vera Rubin (HBM4), not Blackwell**, as the fair peer; on tokens-per-dollar Jalapeño was head-to-head with Rubin *without* speculative decoding, while Rubin used it — so Jalapeño's cost picture can still improve 3–5× once spec-decode lands. ([InferenceX analysis](https://inferencex.semianalysis.com/blog/openai-jalapeno-better-than-nvidia))
+- **First large external deployment in talks (Dec 1–3, 2026)**: OpenAI negotiating with SoftBank-owned **SB Energy to deploy ~300 MW of Jalapeño (~700 W/processor, 128-chip racks = 1.7 exaflops 4-bit + 27.5 TB HBM4, 2,048-ASIC pods) at the 1.2 GW Freebird/Stargate campus in Milam County, Texas** — unsigned, and multibillion-dollar construction financing (rates "in the high teens") still under negotiation. ([Baxtel/Reuters](https://baxtel.com/news/openai-in-talks-to-deploy-300mw-of-jalapeno-chips-at-sb-energy-s-texas-site), [BigGo](https://finance.biggo.com/news/4cc9a48a-d030-41b0-a2c7-d73d5569ee0d))
+- **Chips become an external product line**: CFO Sarah Friar (Wells Fargo TMT, Dec 7, 2026) said the custom-chip program is OpenAI's **"#1 investment priority" for 2027** and OpenAI **plans to sell Jalapeño to the wider industry**. Broadcom's Sept guidance: OpenAI at **1.3 GW in FY2027 → >5 GW in FY2028**, making it Broadcom's second-largest XPU customer. ([Yahoo Finance](https://finance.yahoo.com/technology/ai/articles/openai-reportedly-makes-chips-top-153618895.html), [EE Times](https://www.eetimes.com/broadcom-bets-on-a-bigger-market-for-custom-ai-chips/))
+- **Timeline reality check**: despite the "late-2026 start" target, The Information reports **large-volume shipments are not expected before late 2027**; OpenAI has not disclosed a launch date for the Texas Jalapeño capacity.
+
 ## References
 
 - [The New Stack: OpenAI's Jalapeño chip tackles a problem AI agents make worse](https://thenewstack.io/openai-jalapeno-inference-chip/)
@@ -97,6 +106,9 @@ the workload shifts between compute-heavy and memory-bound phases.
 - [Tom's Hardware: Broadcom and OpenAI unveil custom-built Jalapeño inference processor](https://www.tomshardware.com/tech-industry/artificial-intelligence/broadcom-and-openai-unveil-custom-built-jalapeno-inference-processor-openais-first-chip-is-a-massive-reticle-sized-asic-built-in-an-ultra-fast-nine-month-development-cycle)
 - [Tom's Hardware (Hot Chips 2026): OpenAI's Jalapeño AI ASIC unpacked — architecture detail and Blackwell comparison](https://www.tomshardware.com/tech-industry/artificial-intelligence/hot-chips-2026-openais-jalapeno-ai-asic-unpacked-accelerator-developed-using-ai-achieves-efficiency-and-throughput-gains-against-power-hungry-blackwell)
 - [SemiAnalysis: OpenAI Jalapeño — Better Than Nvidia Blackwell](https://newsletter.semianalysis.com/p/openai-jalapeno-better-than-nvidia) — independent analysis and 2027 production-ramp schedule
+- [SemiAnalysis InferenceX (Dec 14, 2026): Jalapeño up to 17× Rubin's perf/W on AgentX](https://inferencex.semianalysis.com/news/2026-12-14-agentx-jalapeno-muse-spark)
+- [SemiAnalysis InferenceX (Aug 25, 2026): lab-verified InferenceX report](https://inferencex.semianalysis.com/blog/openai-jalapeno-better-than-nvidia)
+- [EE Times (Dec 15, 2026): Broadcom Bets on a Bigger Market for Custom AI Chips](https://www.eetimes.com/broadcom-bets-on-a-bigger-market-for-custom-ai-chips/)
 
 ## Related
 - [[explanation-qwen3-embedding-cloud-tpu-vllm]]
