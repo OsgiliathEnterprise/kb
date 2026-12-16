@@ -654,7 +654,7 @@ const sidebars = {
           type: 'category',
           label: 'Networksecurity',
           link: {type: 'generated-index', title: 'Networksecurity', slug: 'how-to/securityprivacy/networksecurity'},
-          items: ['how-to/securityprivacy/networksecurity/howto-post-quantum-wifi-key-establishment-ml-kem', 'how-to/securityprivacy/networksecurity/howto-runtime-attestation-5g-ue-trace-5g', 'how-to/securityprivacy/networksecurity/howto-triage-fortimanager-auth-bypass-fg-ir-26-290'],
+          items: ['how-to/securityprivacy/networksecurity/howto-post-quantum-wifi-key-establishment-ml-kem', 'how-to/securityprivacy/networksecurity/howto-runtime-attestation-5g-ue-trace-5g', 'how-to/securityprivacy/networksecurity/howto-triage-fortimanager-auth-bypass-fg-ir-26-290', 'how-to/securityprivacy/networksecurity/howto-ufw-enable-order-avoid-ssh-lockout'],
         },
         {
           type: 'category',
@@ -764,7 +764,7 @@ const sidebars = {
           type: 'category',
           label: 'Hardwareacceleration',
           link: {type: 'generated-index', title: 'Hardwareacceleration', slug: 'explanations/aiinfrastructure/hardwareacceleration'},
-          items: ['explanations/aiinfrastructure/hardwareacceleration/explanation-reference-libtt-tenstorrent-compiler-runtime', 'explanations/aiinfrastructure/hardwareacceleration/explanation-tame-approximate-multiplier-compensation', 'explanations/aiinfrastructure/hardwareacceleration/explanation-tritfabric-ternary-35b-llm-fpga'],
+          items: ['explanations/aiinfrastructure/hardwareacceleration/explanation-amda-zero-rocm-cuda-on-amd-gpus', 'explanations/aiinfrastructure/hardwareacceleration/explanation-reference-libtt-tenstorrent-compiler-runtime', 'explanations/aiinfrastructure/hardwareacceleration/explanation-tame-approximate-multiplier-compensation', 'explanations/aiinfrastructure/hardwareacceleration/explanation-tritfabric-ternary-35b-llm-fpga'],
         },
         {
           type: 'category',
@@ -1010,7 +1010,7 @@ const sidebars = {
           type: 'category',
           label: 'Azure',
           link: {type: 'generated-index', title: 'Azure', slug: 'explanations/cloudinfrastructure/azure'},
-          items: ['explanations/cloudinfrastructure/azure/explanation-key-vault-certificate-renewal-propagation'],
+          items: ['explanations/cloudinfrastructure/azure/explanation-azure-sql-failover-groups-vs-active-geo-replication', 'explanations/cloudinfrastructure/azure/explanation-key-vault-certificate-renewal-propagation'],
         },
         {
           type: 'category',
