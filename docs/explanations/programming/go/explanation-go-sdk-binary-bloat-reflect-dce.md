@@ -58,6 +58,31 @@ func init() {
 - For basic LLM calls, **plain `net/http` against the REST API** is the robust fix — the author replaced both SDKs with direct HTTP calls and the build became snappy again (top HN suggestion on the post).
 - If you must use SDKs, isolate them in a separate binary/service so the template-heavy front-end binary doesn't pay the reflection tax.
 
+## HN follow-up (2026-12-15): vendor responses, workarounds, independent reproduction
+
+**Vendor fixes shipped in-thread.** An OpenAI engineer cut **20% off openai-go binary size immediately** after the post ([commit bcf0945](https://github.com/openai/openai-go/commit/bcf09451608efc003)), followed by another **10%** ([PR #1411](https://github.com/openai/openai-go/pull/1411)), and said an **endpoint-only "Responses API" package** is under discussion. An Anthropic engineer published a workaround: **store only the service you call, not the whole client** —
+
+```go
+- type server struct{ client anthropic.Client }
++ type server struct{ messages anthropic.MessageService }
+- &server{client: anthropic.NewClient()}
++ &server{messages: anthropic.NewClient().Messages}
+```
+
+Holding the full `Client` keeps every service type reachable, so with `html/template` linked in nothing can be pruned; in their test server this took the binary **48.1 MB → 30.2 MB** (→ 20.4 MB with `-ldflags="-s -w"` debug-symbol strip).
+
+**Reflection killers are more numerous than `html/template` alone.** A Go desktop-app maintainer (Juggler) hit the same wall and found **four** things disabling method pruning: `html/template`, gRPC's `x/net/trace` (dragged in by Google's genai SDK), a GUI framework's reflection-based method binding, and — worst — **genai shipping its test record/replay client in non-`_test.go` files**, whose package-level `go-cmp` comparers call `reflect.Type.Method`, retaining most of the OpenAI/Anthropic SDKs' unused methods just from importing genai. Fixing all four took their binary **>120 MB → 80 MB**.
+
+**Independent reproduction** (Go 1.26, `anthropic-sdk-go` v1.84.0, `openai-go/v4` v4.8.0): plain-HTTP call 8.8 MB; both SDKs 52 MB; both SDKs **+ `html/template` 60.7 MB; and storing the client structs behind an interface (`map[string]any`) with a template present → 97.2 MB** (67.9 MB with `-s -w`). Key refinement: the multiplier fires when client types become **linker-reachable via an interface value** (dependency containers, context values, logger calls) — the template alone only adds ~7–9 MB. SDKs cost ~43 MB over plain HTTP *before* any reflection (OpenAI ≈ 32 MB is the bulk; module sizes: ~243k lines OpenAI, ~148k lines Anthropic; ~174 + ~101 `apijson.RegisterUnion` init calls counted).
+
+**CI-detectable symptom** — count pruned-proof exported `*Service` methods that made it into the binary:
+
+```sh
+go tool nm ./your-binary | grep -cE ' T .*\(\*[A-Za-z]*Service\)\.[A-Z][A-Za-z]*$'
+```
+
+The reproducer's builds printed **2** (healthy, matches code) vs **924** (pruning disabled). If the count is in the hundreds, something in your program switched method pruning off.
+
 ## Related KB notes
 
 - `explanation-go-gc-swap-stw-pause.md` — other Go runtime/linker-level production surprises
@@ -69,3 +94,5 @@ func init() {
 - [reflect.Value.MethodByName docs (DCE caveat)](https://pkg.go.dev/reflect#Value.MethodByName)
 - [anthropic-sdk-go issue #487: 2 GB build requirement](https://github.com/anthropics/anthropic-sdk-go/issues/487)
 - [openai-go audiovoice.go union example](https://github.com/openai/openai-go/blob/main/audiovoice.go)
+- [HN discussion with OpenAI/Anthropic engineer replies](https://news.ycombinator.com/item?id=50906767)
+- [Independent reproduction: ten builds, interface-reachability refinement](https://rubankarthick.com/blog/a-go-developer-says-the-anthropic-and-openai-sdks-added-75-mb-to-his-binary-what)

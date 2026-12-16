@@ -4,7 +4,8 @@ diataxis: Explanation
 domain: cloud-infrastructure
 topic: distributed-tracing
 source: ''
-source_url: https://thenewstack.io/opentelemetry-hits-general-availability/
+source_url: https://thenewstack.io/opentelemetry-hits-general-availability/ - "https://agentmarketcap.ai/blog/2026/04/10/opentelemetry-genai-semantic-conventions-agent-observability-2026"
+  - "https://www.cncf.io/announcements/2026/05/21/cloud-native-computing-foundation-announces-opentelemetrys-graduation-solidifying-status-as-the-de-facto-observability-standard/"
 date: 2026-05-23
 keywords:
 - knowledge-base
