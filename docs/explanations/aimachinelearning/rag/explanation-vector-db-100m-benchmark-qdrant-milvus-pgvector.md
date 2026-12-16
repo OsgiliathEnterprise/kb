@@ -6,7 +6,7 @@ domain: ai-machine-learning
 topic: rag
 source: DEV.to Tech News
 source_url: https://dev.to/grfdsasdvef/qdrant-vs-milvus-vs-pgvector-100m-vector-hann-throughput-and-p99-latency-52gi
-date: 2026-12-15
+date: 2026-12-16
 keywords:
 - knowledge-base
 - rag
@@ -70,6 +70,14 @@ Binary quantization with oversample+rescore beat fp32 on throughput by 28% (grap
 - **Milvus/Zilliz**: corpus index exceeds single-node RAM math (~150 GB), billion-scale sharding, or hybrid BM25+vector search needed. Disk-ANN variant (3.9 GB RAM/node, 2.3× p99) is the only tested config that fits 500M vectors on commodity hardware.
 - **pgvector**: vectors as a feature of an existing transactional Postgres app under ~10M rows. If a vendor pitches pgvector at 100M, ask for their p99.9 graph.
 
+## Cross-validation against other published benchmarks (enriched 2026-12-16)
+
+How these findings hold up against independent studies — the *directional* patterns replicate; the absolute numbers never do:
+
+- **Seven-system academic study (FAISS, Qdrant, Milvus, Weaviate, Chroma, pgvector, LanceDB; 6 datasets, 15 metrics; arXiv:2608.12812)** confirms the ranking this note uses for the full-DB systems: **Qdrant leads on latency among full databases** (4.55 ms median, tightest P99/P50 ratio 1.85 on SIFT1M), while pgvector shows a tight *relative* tail (ratio 1.63) but a **2.8× on-disk penalty** from Postgres row storage — consistent with the 102 GB index / MVCC bloat story above. FAISS tops raw throughput (866 QPS) only by being an in-process library without DB features. Two warnings from that study generalize: all systems collapse to 0.10–0.45 recall on *unclustered random* vectors (real-embedding recall numbers do not bound worst-case behavior), and untuned default configs systematically understate Milvus/FAISS ceilings.
+- **Matched-recall methodology test (Qdrant 1.19 / Weaviate 1.27 / Milvus 2.5 / pgvector on identical HNSW `m=16, efC=200`)** reproduces the pgvector build-time drag (parallel HNSW build was 617 s of an ~11 min pipeline; slowest of the four) and adds one nuance this note's Qdrant-optimism should carry: **Qdrant's background optimizer runs during queries, making its *tail* latency noisy** even when the median is excellent — load-test the tail before committing to a p99/p99.9 SLA. It also shows footprint extremes the 100M run only hints at: Milvus standalone is really three processes (server + etcd + MinIO) and paid ~4× Qdrant's RAM/disk per vector.
+- **Where the benchmarks disagree**: smaller 1M-scale studies rank pgvector 2nd on single-thread QPS and one 10-database vendor benchmark puts pgvectoscale well ahead of Qdrant/Milvus at 94% recall. Read that as scope, not contradiction — pgvector is competitive below ~10M and with pgvectoscale's disk-ANN variant; it is the **100M + concurrency + filtering** regime (open-loop QPS, autovacuum overlap, post-filter emptiness) where this note's 38–71 QPS collapse appears. Every study agrees the durable part is the method: pin versions, sweep `ef_search`, and compare latency **at matched recall**, because absolute numbers shift with every release (Milvus has since jumped a major version).
+
 ## Related Notes
 
 - [How to Build Hybrid RAG Retrieval: BM25 + Vector Search Merged with Reciprocal Rank Fusion](../../../how-to/aimachinelearning/rag/howto-hybrid-search-bm25-rrf.md)
@@ -81,3 +89,6 @@ Binary quantization with oversample+rescore beat fp32 on throughput by 28% (grap
 - Cross-reference on pgvector vs Qdrant filtering and ops: [Encore: pgvector vs Qdrant (2026)](https://encore.dev/articles/pgvector-vs-qdrant)
 - pgvector 0.8.0 iterative index scans: [Supabase pgvector HNSW filtering write-up](https://www.datastudios.org/post/supabase-pgvector-embeddings-hnsw-indexes-filtering-and-rag-performance)
 - Binary quantization + rescore at scale: [pgvector vs Qdrant 10M benchmark](https://deepakbagada.in/research/pgvector-vs-qdrant-10m-vectors-benchmark-2026)
+- Seven-system academic evaluation (FAISS/Qdrant/Milvus/Weaviate/Chroma/pgvector/LanceDB): https://arxiv.org/html/2608.12812
+- Matched-parameter latency-at-recall methodology (Qdrant 1.19 / Milvus 2.5 / Weaviate 1.27 / pgvector): https://computingforgeeks.com/qdrant-weaviate-milvus-pgvector/
+- Vendor-side 10-database recall-QPS comparison (incl. pgvectoscale): https://mariadb.org/big-vector-search-benchmark-10-databases-comparison/
