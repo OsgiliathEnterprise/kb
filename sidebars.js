@@ -742,6 +742,12 @@ const sidebars = {
         },
         {
           type: 'category',
+          label: 'Testing',
+          link: {type: 'generated-index', title: 'Testing', slug: 'how-to/softwaredevelopment/testing'},
+          items: ['how-to/softwaredevelopment/testing/howto-detect-and-surface-flaky-playwright-tests'],
+        },
+        {
+          type: 'category',
           label: 'Aiassisteddev',
           link: {type: 'generated-index', title: 'Aiassisteddev', slug: 'how-to/softwareengineering/aiassisteddev'},
           items: ['how-to/softwareengineering/aiassisteddev/how-to-adversarial-review-structured-disagreement-code-review', 'how-to/softwareengineering/aiassisteddev/how-to-gse-globally-reusable-skills-coding-agents', 'how-to/softwareengineering/aiassisteddev/how-to-petri-net-guided-llm-test-generation', 'how-to/softwareengineering/aiassisteddev/how-to-swe-prime-trajectory-selection-for-coding-agent-sft', 'how-to/softwareengineering/aiassisteddev/howto-checkpoint-evidence-long-agent-tasks'],
@@ -957,6 +963,12 @@ const sidebars = {
           label: 'Agentpayments',
           link: {type: 'generated-index', title: 'Agentpayments', slug: 'explanations/apidesign/agentpayments'},
           items: ['explanations/apidesign/agentpayments/explanation-x402-agentic-payments-brave-search-api'],
+        },
+        {
+          type: 'category',
+          label: 'Apipredictability',
+          link: {type: 'generated-index', title: 'Apipredictability', slug: 'explanations/apidesign/apipredictability'},
+          items: ['explanations/apidesign/apipredictability/explanation-error-code-specificity-agent-retry-decisions'],
         },
         {
           type: 'category',

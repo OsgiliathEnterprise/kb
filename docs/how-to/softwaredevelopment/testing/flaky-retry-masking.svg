@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36.0 -4.0 768.0 338.0" width="768" height="338">
+<rect x="36.0" y="-4.0" width="768.0" height="338.0" fill="#ffffff"/>
+<rect x="60.0" y="90.0" width="190.0" height="70.0" rx="8" fill="#e7f5ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="320.0" y="90.0" width="190.0" height="70.0" rx="8" fill="#d3f9d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="580.0" y="90.0" width="200.0" height="70.0" rx="8" fill="#ffe3e3" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="320.0" y="240.0" width="460.0" height="70.0" rx="8" fill="#e7f5ff" stroke="#1971c2" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 255.0 125.0 L 315.0 125.0"/><line x1="315.0" y1="125.0" x2="302.4" y2="118.9"/><line x1="315.0" y1="125.0" x2="302.4" y2="131.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 515.0 125.0 L 575.0 125.0"/><line x1="575.0" y1="125.0" x2="562.4" y2="118.9"/><line x1="575.0" y1="125.0" x2="562.4" y2="131.1"/></g>
+<g stroke="#1971c2" stroke-width="1.5" fill="none" stroke-dasharray="7 5"><path d="M 415.0 165.0 L 415.0 235.0"/><line x1="415.0" y1="235.0" x2="421.1" y2="222.4"/><line x1="415.0" y1="235.0" x2="408.9" y2="222.4"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="36.0">How retries mask flaky tests (exit 0 on a green build)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="75.0" y="120.8">Test attempt 1</tspan><tspan x="75.0" y="140.8">FAILS (timing)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="335.0" y="120.8">Retry passes</tspan><tspan x="335.0" y="140.8">status = 'flaky'</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="595.0" y="112.8">Run exit code 0</tspan><tspan x="595.0" y="132.8">GREEN build —</tspan><tspan x="595.0" y="152.8">flakiness hidden</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1971c2" text-anchor="start"><tspan x="335.0" y="262.8">--fail-on-flaky-tests: same run reports</tspan><tspan x="335.0" y="282.8">flaky=8, failed=0 -&gt; exit code 1.</tspan><tspan x="335.0" y="302.8">Build goes RED, someone has to look.</tspan></text>
+</svg>
