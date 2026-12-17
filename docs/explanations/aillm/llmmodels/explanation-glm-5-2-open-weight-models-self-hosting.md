@@ -84,6 +84,21 @@ On August 14, 2026 Z.ai released **GLM-5.3**, which shares GLM-5.2's base entire
 
 For the model-swap advice above this reinforces the point: the open-weight frontier moves fast enough that a config-level swap (not a rewrite) is the only sane way to stay current — and the same self-hosting economics apply, since 5.3 inherits 5.2's architecture.
 
+## GLM-5.4: the Loop Transformer bet (Nov 2026)
+
+On **November 23, 2026** Z.ai shipped **GLM-5.4**, its first flagship on a **Loop Transformer** architecture: a group of weight-shared layers (28 layers of the GLM-5 base) runs **two iterations** per forward pass, refining hidden states without adding parameters — Z.ai claims intelligence comparable to 2T–3T-parameter models from a ~700–750B model. Key engineering choices that keep looping deployable at 750B scale:
+
+- **Gated Progressive Updates** — naively overwriting hidden states across loop iterations blows up activation norms; GLM-5.4 adds independent per-token gates per iteration that proportionally write candidate updates into the residual stream. Trained gates self-organize: pass 1 builds global context with small gate values, pass 2 opens the gates for full refinement, and gate size adapts to token difficulty.
+- **Hybrid KV cache** — instead of a full KV cache per loop, the second pass reuses the sparse KV selected in the first pass and keeps only its own new KV in a local sliding window. An extra loop costs one sliding window of KV, not a full context cache — critical at 1M context.
+- **Sparse attention index reuse** — pass 2 directly reuses pass 1's IndexShare-style attention indices, adding zero indexing overhead with near-identical quality.
+- **Evidence** — validated progressively on 1B/4B/30B/750B bases; a controlled iso-parameter ablation on a 30B model showed clear gains with only ~10% extra training compute, largest on math, scientific reasoning and long-context. Average thinking output *drops* 10–14% (reasoning shifts from explicit tokens into the loop's implicit depth). Known wart: "marathon thinking" loops on hard problems (which nonetheless improves accuracy).
+- **Positioning: "Generalized Coding"** — code as the substrate for non-software tasks: self-narrated music videos, complete games (physics, combat, art), FreeCAD engineering-grade CAD (6-axis robotic arm), GLSL-shader 3D. Served at up to 200 tok/s off-peak, 70–80 tok/s at peak.
+- **Open weights status** — unlike 5.2 (MIT) and 5.3 (custom license), GLM-5.4 launched via Coding Plan/ZCode/API with open weights only *promised* "responsibly after safety hardening". For the model-swap thesis this is the cautionary footnote: the newest flagship being API-only is exactly the access-not-ownership risk the Fable pull demonstrated — keep the *self-hostable* tier (5.2 MIT / 5.3 weights) in the swap pool.
+
+## GLM-5.5 outlook (as of Dec 2026)
+
+Per Zhipu management at a November 27, 2026 investor briefing: **~3T parameters (4× GLM-5.4)**, a **new architecture** (5.4's Loop Transformer called a *transitional* design), pretraining complete, post-training in final phase, targeting end of 2026. Reuters (Nov 26) reported a possible slip to Q1 2027 blamed on US distillation crackdowns and compute-rental rules; Zhipu denied it and held the December target. No model card, weights, benchmarks, license or pricing as of early December 2026 — treat any "GLM-5.5" leaderboard entry (e.g. the "Gestalt"/"HungerG" anonymous models) as community guesswork. An unconfirmed signal of the new architecture: a large SGLang PR adding a `glm5_next` model with hybrid linear SSM layers, DeepSeek Sparse Attention and Manifold-Constrained Hyper-Connections.
+
 ## References
 
 - [Losing Fable made the best case yet for AI models you can run yourself — The New Stack](https://thenewstack.io/losing-fable-open-weight-glm/)
@@ -95,3 +110,5 @@ For the model-swap advice above this reinforces the point: the open-weight front
 - [zai-org/GLM-5.3 — Hugging Face model card (benchmarks, serving stacks, reasoning_effort/clear_thinking notes)](https://huggingface.co/zai-org/GLM-5.3)
 - [GLM-5.3 weights go public — AI/TLDR (license: custom glm-5.3, BF16+FP8, Aug 28 2026)](https://ai-tldr.dev/releases/zai-glm-5-3-open-weights/)
 - [GLM-5.3 released as open model, $10B revenue security-review clause (GIGAZINE, Aug 29 2026)](https://gigazine.net/gsc_news/en/20260829-glm-5-3-open/)
+- [GLM-5.4: Toward Generalized Coding with Our First Loop Transformer — Z.ai blog (Nov 23, 2026)](https://z.ai/blog/glm-5.4)
+- [What Is GLM-5.5? Zhipu's 3T-Parameter Open-Weight Contender — Kie.ai (updated Dec 2, 2026)](https://kie.ai/blog/what-is-glm-5-5)

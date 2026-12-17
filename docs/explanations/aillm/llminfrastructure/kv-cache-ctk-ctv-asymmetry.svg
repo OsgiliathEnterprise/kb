@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36.0 -4.0 688.0 468.0" width="688" height="468">
+<rect x="36.0" y="-4.0" width="688.0" height="468.0" fill="#ffffff"/>
+<rect x="60.0" y="90.0" width="220.0" height="70.0" rx="8" fill="#ffd8a8" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="400.0" y="90.0" width="240.0" height="70.0" rx="8" fill="#ffc9c9" stroke="#c92a2a" stroke-width="1.5"/>
+<rect x="60.0" y="220.0" width="220.0" height="70.0" rx="8" fill="#d0ebff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="400.0" y="220.0" width="240.0" height="70.0" rx="8" fill="#b2f2bb" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="60.0" y="350.0" width="580.0" height="90.0" rx="8" fill="#fff3bf" stroke="#f08c00" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 280.0 125.0 L 400.0 125.0"/><line x1="400.0" y1="125.0" x2="387.4" y2="118.9"/><line x1="400.0" y1="125.0" x2="387.4" y2="131.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 280.0 255.0 L 400.0 255.0"/><line x1="400.0" y1="255.0" x2="387.4" y2="248.9"/><line x1="400.0" y1="255.0" x2="387.4" y2="261.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="36.0">KV-cache quantization asymmetry in llama.cpp (-ctk / -ctv)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="70.0" y="109.6">KEYS: channel outliers</tspan><tspan x="70.0" y="124.6">(softmax(QK^T) selects</tspan><tspan x="70.0" y="139.6">where the model looks)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="410.0" y="109.6">-ctk q4_0: outlier stretches</tspan><tspan x="410.0" y="124.6">block scale -&gt; 31 channels</tspan><tspan x="410.0" y="139.6">become noise</tspan><tspan x="410.0" y="154.6">PPL 7.99 -&gt; 1589.95</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="70.0" y="239.6">VALUES: smooth, applied</tspan><tspan x="70.0" y="254.6">post-softmax (weighted avg</tspan><tspan x="70.0" y="269.6">damps rounding noise)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="410.0" y="239.6">-ctv q4_0 safe:</tspan><tspan x="410.0" y="254.6">PPL 8.007, 96.7% top-p</tspan><tspan x="410.0" y="269.6">agreement, half memory</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="70.0" y="370.4">64K Speed Paradox: quantized KV decode inside Flash Attention = 56% of f16 at 64K</tspan><tspan x="70.0" y="386.6">(83% at 8K). KV quant is a CAPACITY tool, not a speed booster.</tspan><tspan x="70.0" y="402.9">Rule: keep f16 if it fits w/ ~1.5GB headroom; q8_0 only to avoid DDR5 spill (-80-90%).</tspan></text>
+</svg>

@@ -154,6 +154,12 @@ const sidebars = {
         },
         {
           type: 'category',
+          label: 'Hardwareacceleration',
+          link: {type: 'generated-index', title: 'Hardwareacceleration', slug: 'how-to/aiinfrastructure/hardwareacceleration'},
+          items: ['how-to/aiinfrastructure/hardwareacceleration/howto-local-coding-agent-rig-sizing-2026'],
+        },
+        {
+          type: 'category',
           label: 'Llmbeyondtext',
           link: {type: 'generated-index', title: 'Llmbeyondtext', slug: 'how-to/aillm/llmbeyondtext'},
           items: ['how-to/aillm/llmbeyondtext/howto-ai-meeting-transcription-pipelines'],
@@ -818,7 +824,7 @@ const sidebars = {
           type: 'category',
           label: 'Llminfrastructure',
           link: {type: 'generated-index', title: 'Llminfrastructure', slug: 'explanations/aillm/llminfrastructure'},
-          items: ['explanations/aillm/llminfrastructure/explanation-bigrabbit-concurrent-local-moe-serving', 'explanations/aillm/llminfrastructure/explanation-cerebras-wafer-pipeline-trillion-parameter-models', 'explanations/aillm/llminfrastructure/explanation-claude-message-threads-beta', 'explanations/aillm/llminfrastructure/explanation-claude-vs-gpt-prompt-cache-ttl-cost', 'explanations/aillm/llminfrastructure/explanation-coda-lossless-kv-cache-offloading', 'explanations/aillm/llminfrastructure/explanation-deepseek-search-fetch-api', 'explanations/aillm/llminfrastructure/explanation-fairinference-token-latency-fairness-llm-serving', 'explanations/aillm/llminfrastructure/explanation-fine-tuning-memory-accounting-lora-qlora', 'explanations/aillm/llminfrastructure/explanation-ggml-1-0-stable-tensor-api', 'explanations/aillm/llminfrastructure/explanation-janas-moe-ssd-streaming-llm-inference', 'explanations/aillm/llminfrastructure/explanation-kv-cache-memory-math-12-open-models', 'explanations/aillm/llminfrastructure/explanation-llm-inference-parallelism-compute-communication-tradeoffs', 'explanations/aillm/llminfrastructure/explanation-llm-lossless-compression-ilogs', 'explanations/aillm/llminfrastructure/explanation-openai-jalapeno-chip-first-benchmarks', 'explanations/aillm/llminfrastructure/explanation-prefixbench-h100-prefix-reuse-ttft', 'explanations/aillm/llminfrastructure/explanation-qwen3-embedding-cloud-tpu-vllm', 'explanations/aillm/llminfrastructure/explanation-reference-snoopie-multi-gpu-communication-profiler', 'explanations/aillm/llminfrastructure/explanation-scale-to-zero-vs-always-on-gpu-break-even', 'explanations/aillm/llminfrastructure/explanation-tpu-sync-kv-cache-transfer', 'explanations/aillm/llminfrastructure/explanation-vram-budget-kv-cache-sizing-formulas'],
+          items: ['explanations/aillm/llminfrastructure/explanation-bigrabbit-concurrent-local-moe-serving', 'explanations/aillm/llminfrastructure/explanation-cerebras-wafer-pipeline-trillion-parameter-models', 'explanations/aillm/llminfrastructure/explanation-claude-message-threads-beta', 'explanations/aillm/llminfrastructure/explanation-claude-vs-gpt-prompt-cache-ttl-cost', 'explanations/aillm/llminfrastructure/explanation-coda-lossless-kv-cache-offloading', 'explanations/aillm/llminfrastructure/explanation-deepseek-search-fetch-api', 'explanations/aillm/llminfrastructure/explanation-fairinference-token-latency-fairness-llm-serving', 'explanations/aillm/llminfrastructure/explanation-fine-tuning-memory-accounting-lora-qlora', 'explanations/aillm/llminfrastructure/explanation-ggml-1-0-stable-tensor-api', 'explanations/aillm/llminfrastructure/explanation-janas-moe-ssd-streaming-llm-inference', 'explanations/aillm/llminfrastructure/explanation-kv-cache-memory-math-12-open-models', 'explanations/aillm/llminfrastructure/explanation-kv-cache-quantization-ctk-ctv-asymmetric-collapse', 'explanations/aillm/llminfrastructure/explanation-llm-inference-parallelism-compute-communication-tradeoffs', 'explanations/aillm/llminfrastructure/explanation-llm-lossless-compression-ilogs', 'explanations/aillm/llminfrastructure/explanation-openai-jalapeno-chip-first-benchmarks', 'explanations/aillm/llminfrastructure/explanation-prefixbench-h100-prefix-reuse-ttft', 'explanations/aillm/llminfrastructure/explanation-qwen3-embedding-cloud-tpu-vllm', 'explanations/aillm/llminfrastructure/explanation-reference-snoopie-multi-gpu-communication-profiler', 'explanations/aillm/llminfrastructure/explanation-scale-to-zero-vs-always-on-gpu-break-even', 'explanations/aillm/llminfrastructure/explanation-tpu-sync-kv-cache-transfer', 'explanations/aillm/llminfrastructure/explanation-vram-budget-kv-cache-sizing-formulas'],
         },
         {
           type: 'category',
@@ -1535,7 +1541,7 @@ const sidebars = {
           type: 'category',
           label: 'Databasesecurity',
           link: {type: 'generated-index', title: 'Databasesecurity', slug: 'explanations/securityprivacy/databasesecurity'},
-          items: ['explanations/securityprivacy/databasesecurity/explanation-postgres-type-confusion-rce-cve-2026-6460'],
+          items: ['explanations/securityprivacy/databasesecurity/explanation-pgbouncer-1-26-2-ten-cve-anatomy', 'explanations/securityprivacy/databasesecurity/explanation-postgres-type-confusion-rce-cve-2026-6460'],
         },
         {
           type: 'category',
@@ -1601,7 +1607,7 @@ const sidebars = {
           type: 'category',
           label: 'Kernelexploitation',
           link: {type: 'generated-index', title: 'Kernelexploitation', slug: 'explanations/securityprivacy/kernelexploitation'},
-          items: ['explanations/securityprivacy/kernelexploitation/explanation-cve-2025-13032-avast-sandbox-double-fetch-lpe', 'explanations/securityprivacy/kernelexploitation/explanation-cve-2026-143532-tcp-port-hijack-reuseport', 'explanations/securityprivacy/kernelexploitation/explanation-cve-2026-98432-ipv4-tcp-uaf-rce', 'explanations/securityprivacy/kernelexploitation/explanation-cve-2026-99362-nfs2root-nfsd-preauth-root', 'explanations/securityprivacy/kernelexploitation/explanation-ps5-relapse-browser-to-kernel-exploit-chain'],
+          items: ['explanations/securityprivacy/kernelexploitation/explanation-cve-2025-13032-avast-sandbox-double-fetch-lpe', 'explanations/securityprivacy/kernelexploitation/explanation-cve-2026-143532-tcp-port-hijack-reuseport', 'explanations/securityprivacy/kernelexploitation/explanation-cve-2026-145930-dirty-wrap-ktls-page-cache-lpe', 'explanations/securityprivacy/kernelexploitation/explanation-cve-2026-98432-ipv4-tcp-uaf-rce', 'explanations/securityprivacy/kernelexploitation/explanation-cve-2026-99362-nfs2root-nfsd-preauth-root', 'explanations/securityprivacy/kernelexploitation/explanation-ps5-relapse-browser-to-kernel-exploit-chain'],
         },
         {
           type: 'category',
