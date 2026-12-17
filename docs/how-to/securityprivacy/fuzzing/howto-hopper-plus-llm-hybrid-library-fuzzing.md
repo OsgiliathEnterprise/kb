@@ -34,6 +34,10 @@ The novelty is *hybridization*: interpretative coverage-guided exploration suppl
 - +81.59% branch coverage vs Hopper over 17 libraries in 24 h campaigns.
 - 10 new bugs found; 9 confirmed by upstream developers.
 
+## Provenance
+- **Authors**: Hanyu Wang, Yunlong Lyu, Peng Chen, Hao Chen. Submitted 2026-12-16 (v1), arXiv cs.CR.
+- Direct successor of **Hopper** (interpreter-driven, coverage-guided DSL fuzzing of library APIs) — Hopper++ keeps Hopper's exploration substrate untouched and adds the continuous LLM guidance loop on top, which is why the gain is measured against Hopper itself rather than classic harness-based fuzzers.
+
 ## Relevance to Our Domain
 - A template for **DevSecOps fuzzing pipelines** that want LLM leverage without giving up coverage guarantees — the hybrid pattern (coverage engine + semantic oracle) generalizes to protocol parsers and syscall surfaces.
 - Actionable recipe for security teams fuzzing OSS C libraries: DSL encoding + LLM-guided program synthesis beats both classic harness writing and pure LLM harness generation.

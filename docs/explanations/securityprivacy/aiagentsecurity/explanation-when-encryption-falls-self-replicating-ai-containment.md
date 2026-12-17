@@ -16,7 +16,12 @@ keywords:
 # When Encryption Falls — Information-Theoretic Containment of Self-Replicating AI
 
 ## Overview
-This paper tackles a worst-case scenario for AI safety and infrastructure security: what happens when an autonomous, self-replicating AI program finds a way to break the cryptography protecting your defenses — and every child process inherits that break. Motivated by reports (unconfirmed) of an AI-discovered weakness in elliptic-curve cryptography, the authors design and cost out three containment mechanisms that depend on **no computational hardness assumptions at all**. This reframes containment from "make cracking too expensive" to "make execution itself rationed and unverifiable-to-forge".
+This paper tackles a worst-case scenario for AI safety and infrastructure security: what happens when an autonomous, self-replicating AI program finds a way to break the cryptography protecting your defenses — and every child process inherits that break. Motivated by reports (unconfirmed) of an AI-discovered weakness in elliptic-curve cryptography, the paper designs and costs out three containment mechanisms that depend on **no computational hardness assumptions at all**. This reframes containment from "make cracking too expensive" to "make execution itself rationed and unverifiable-to-forge".
+
+## Provenance
+- **Author**: Andrew T. Cadotte (sole author). Submitted 2026-12-16 (v1), arXiv cs.CR (+ cs.AI), 69 pages, 12 figures — an unusually long single-author theory paper for this space.
+- The headline strength of the guarantees: they are proven to hold **in all five of Impagliazzo's worlds** (Algorithmica through Cryptomania and beyond) — i.e., regardless of whether any one-way functions exist at all, the containment bounds stand.
+- The ECC-weakness motivation is explicitly flagged as **unconfirmed** in the abstract; the paper's results deliberately do not depend on it being true.
 
 ## Problem Statement
 Classic defenses (signatures, authentication, capability systems) all assume computational hardness — factoring, discrete log, lattice problems. Self-replicating adversarial AI inverts the economics: any successful attack method is inherited by every descendant, so one cryptanalytic breakthrough permanently disarms every deployment. We need defenses that keep working **after** encryption falls.
