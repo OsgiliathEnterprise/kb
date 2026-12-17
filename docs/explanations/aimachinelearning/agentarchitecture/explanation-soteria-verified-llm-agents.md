@@ -7,7 +7,7 @@ topic: agent-architecture
 source: 'arXiv: Soteria — Formally Verified Planning with Runtime Enforcement for
   Safe LLM (arXiv:2611.17880)'
 source_url: https://arxiv.org/abs/2611.17880
-date: 2026-11-16
+date: 2026-12-17
 keywords:
 - knowledge-base
 - agent-architecture
@@ -49,3 +49,12 @@ The "secure by construction" counterpart to our attack-side agent-security notes
 - Paper: https://arxiv.org/abs/2611.17880
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2611.17880
 - Related: `explanation-rema-attack-securesmas-design.md` (security-by-design for multi-agent systems)
+
+## Enrichment (KB Zookeeper, 2026-12-17, verified against arXiv/OpenReview/GitHub)
+
+- **Concrete toolchain**: verification is done with **Dafny**. Per the official repo, "for each request the agent writes a plan; Soteria proves with Dafny that the plan satisfies your policies before any tool runs, then checks every actual tool call against the same policies" (plan-level proof + per-call enforcement against tool contracts).
+  - Code: https://github.com/TrustedAgents/Soteria (a smoother integration API was in progress on `dev/soteria-refactor`)
+  - Project page: https://trustedagents.github.io/Soteria/
+- **Author note**: "Mike He" is **Deyuan (Mike) He** (Princeton); NeurIPS 2026 Oral (presented at the NeurIPS Atlanta orals track). OpenReview: https://openreview.net/forum?id=9url1EFMaU — useful for reviewer discussion of the verification model.
+- **Adoption sketch for our stack**: model the "specification" as declarative policy + typed tool contracts; run Dafny (or an equivalent SMT-backed checker) in CI for the plan templates and as an admission-time check for dynamic plans; keep a runtime enforcer as the last line since verification covers the plan, not the environment. This is the verify-then-enforce analogue of OPA admission control + runtime policy for Kubernetes, applied to tool calls.
+- **Reproduce/try**: the GitHub release page is the entry point; worth a hands-on eval against our tool-call guardrail spike before writing it off as academic.

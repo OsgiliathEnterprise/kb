@@ -7,7 +7,7 @@ topic: LLM-Models
 source: 'arXiv: ArchSpace — A Public Platform for Recording, Reviewing and Referencing
   LLM (arXiv:2611.17332)'
 source_url: https://arxiv.org/abs/2611.17332
-date: 2026-11-13
+date: 2026-12-17
 keywords:
 - knowledge-base
 - LLM-Models
@@ -49,3 +49,9 @@ For teams making build-versus-adopt decisions on model architectures, ArchSpace 
 - Paper: https://arxiv.org/abs/2611.17332
 - Related baselines: OLMo3 (allenai), Qwen3.5 (Alibaba)
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2611.17332
+
+## Enrichment (KB Zookeeper, 2026-12-17, verified against arXiv/HF)
+- **Verified metadata**: arXiv:2611.17332, cs.CL (+cs.LG), v1 12 Nov 2026 → v2 13 Nov 2026. Lead author Jie Wang, 13 co-authors incl. Bowen Zhou and Qi Zhang. DOI: https://doi.org/10.48550/arXiv.2611.17332 (CC-BY-4.0).
+- **Platform artifacts are live**: the initial baselines are published as a Hugging Face collection — `ArchSpace-Collection` (e.g. https://huggingface.co/collections/ArchSpace-Collection/qwen35-baseline) — and the paper has a Hugging Face Papers page (https://huggingface.co/papers/2611.17332). The Qwen3.5/OLMo3 baselines are therefore pullable, not just described.
+- **Concrete workflow to adopt**: submit a proposal = hypothesis + small-scale experiments + fitted scaling law predicting loss at target scale; community review promotes validated ideas to *baselines that later submissions must beat* — treat the baseline stack as a versioned dependency when evaluating architecture claims.
+- **Watch item**: track whether the scaling-law pre-screening becomes a de-facto reviewer standard at labs (the paper explicitly frames it as "widely adopted in industry" but unpublished).
