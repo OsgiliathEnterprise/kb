@@ -640,6 +640,12 @@ const sidebars = {
         },
         {
           type: 'category',
+          label: 'Dnssecurity',
+          link: {type: 'generated-index', title: 'Dnssecurity', slug: 'how-to/securityprivacy/dnssecurity'},
+          items: ['how-to/securityprivacy/dnssecurity/howto-automated-spf-dmarc-health-audit-dnspython'],
+        },
+        {
+          type: 'category',
           label: 'Emailsecurity',
           link: {type: 'generated-index', title: 'Emailsecurity', slug: 'how-to/securityprivacy/emailsecurity'},
           items: ['how-to/securityprivacy/emailsecurity/howto-defend-password-spraying-residential-proxies', 'how-to/securityprivacy/emailsecurity/howto-outlook-dmarc-enforcement-fix', 'how-to/securityprivacy/emailsecurity/howto-remediate-cisco-esa-root-rce-cve-2026-131530', 'how-to/securityprivacy/emailsecurity/howto-spf-10-lookup-budget-audit'],
@@ -1022,7 +1028,7 @@ const sidebars = {
           type: 'category',
           label: 'Httpframeworks',
           link: {type: 'generated-index', title: 'Httpframeworks', slug: 'explanations/backendengineering/httpframeworks'},
-          items: ['explanations/backendengineering/httpframeworks/explanation-nestjs-platform-node-adapter-routing', 'explanations/backendengineering/httpframeworks/explanation-spring-compose-html-fullstack-rendering'],
+          items: ['explanations/backendengineering/httpframeworks/explanation-nestjs-platform-node-adapter-routing', 'explanations/backendengineering/httpframeworks/explanation-spring-compose-html-fullstack-rendering', 'explanations/backendengineering/httpframeworks/explanation-x-forwarded-vs-rfc7239-forwarded-spring'],
         },
         {
           type: 'category',

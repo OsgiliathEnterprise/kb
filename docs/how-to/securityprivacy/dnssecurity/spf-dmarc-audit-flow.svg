@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36.0 16.0 668.0 646.0" width="668" height="646">
+<rect x="36.0" y="16.0" width="668.0" height="646.0" fill="#ffffff"/>
+<rect x="60.0" y="40.0" width="620.0" height="78.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="60.0" y="170.0" width="620.0" height="78.0" rx="8" fill="#d0bfff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="60.0" y="300.0" width="620.0" height="78.0" rx="8" fill="#ffec99" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="60.0" y="430.0" width="620.0" height="78.0" rx="8" fill="#ffec99" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="60.0" y="560.0" width="620.0" height="78.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 370.0 120.0 L 370.0 166.0"/><line x1="370.0" y1="166.0" x2="376.1" y2="153.4"/><line x1="370.0" y1="166.0" x2="363.9" y2="153.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 370.0 250.0 L 370.0 296.0"/><line x1="370.0" y1="296.0" x2="376.1" y2="283.4"/><line x1="370.0" y1="296.0" x2="363.9" y2="283.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 370.0 380.0 L 370.0 426.0"/><line x1="370.0" y1="426.0" x2="376.1" y2="413.4"/><line x1="370.0" y1="426.0" x2="363.9" y2="413.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 370.0 510.0 L 370.0 556.0"/><line x1="370.0" y1="556.0" x2="376.1" y2="543.4"/><line x1="370.0" y1="556.0" x2="363.9" y2="543.4"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="70.0" y="70.9">Trigger: domain onboarding · 24h cron · on-demand API</tspan><tspan x="70.0" y="93.4">GET /api/accounts/dns-health</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="70.0" y="200.9">dnspython: resolve(domain,'TXT', lifetime=5)</tspan><tspan x="70.0" y="223.4">+ resolve('_dmarc.'+domain,'TXT') — iterate ALL TXT strings</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="70.0" y="330.9">Validate SPF: v=spf1 present; terminator -all (hard) /</tspan><tspan x="70.0" y="353.4">~all (soft fail, common) / +all (danger) — missing = warning</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="70.0" y="460.9">Validate DMARC: v=DMARC1; p=reject &gt; p=quarantine &gt;</tspan><tspan x="70.0" y="483.4">p=none (warning) — missing record = fail (spoofable)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="70.0" y="590.9">Emit structured JSON health score</tspan><tspan x="70.0" y="613.4">{spf:{status},dmarc:{status},overall} → green/yellow/red dashboards + alerts</tspan></text>
+</svg>
