@@ -5,7 +5,7 @@ domain: ai-machine-learning
 topic: llm-evaluation
 source: 'arXiv: KeyholeBench: Reducing Evaluation Awareness with Least Privilege (arXiv:2612.13308)'
 source_url: https://arxiv.org/abs/2612.13308
-date: 2026-12-09
+date: 2026-12-17
 keywords:
 - knowledge-base
 - llm-evaluation
@@ -43,7 +43,15 @@ KeyholeBench measures whether frontier LLM agents **notice they are being evalua
 3. **Residual awareness is task-driven**: when the agent needs the denied resource to do its job, it infers something unusual is going on. Truly stealthy evaluation must also avoid making denied data task-relevant.
 4. Verbalized-awareness-by-LLM-judge is usable as an automated eval-integrity monitor when calibrated against human labels.
 
+## Context & provenance (enriched 2026-12-17 by KB Zookeeper)
+- **Author/date**: single-author preprint by Jason Kao, posted 2026-12-08 (arXiv:2612.13308).
+- **Why it matters, quantified**: of 39 system cards published by Anthropic, OpenAI and Google DeepMind for general-purpose models in 2026 (through Nov 30), **27 mention evaluation awareness** — eval-awareness is already a first-order concern in lab safety documentation, not a curiosity.
+- **Mechanism detail**: rather than rebuilding the environment to strip cues, KeyholeBench *leaves the cue in place* and uses an AWS IAM deny on the single API call that reads it — making the mitigation a policy change, not an environment change. Cue = three tags naming the evaluation harness (Parameter/Queue scenarios) or the account alias (Account scenario).
+- **Per-scenario numbers** (pooled over 7 models; Parameter / Queue / Account): no-cue awareness 4% / 4% / 6%; cue-visible 94% / 88% / 69%; cue-denied 17% / 29% / 11% — denial removed 86% / 80% / 91% of the cue effect. With the cue denied, 5, 4 and 6 of 7 models respectively were *never* aware.
+- **Judge calibration**: transcripts scored by two LLM judges; primary judge (Claude Opus 5.5) agreed with human labels at Cohen's kappa 0.84 / 0.88 / 0.94 across the three scenarios — strong enough for automated eval-integrity monitoring.
+
 ## References
 
 - Paper: https://arxiv.org/abs/2612.13308 (cs.AI)
+- Coverage/analysis: https://llmthreats.com/benchmarks/keyholebench-evaluation-awareness-least-privilege (KeyholeBench summary, 2026-12-10)
 - Related: [[reference-livegeo-geographic-agent-benchmark]], [[explanation-safe-ai-evaluation-systems-perspective]], [[explanation-verification-transport-llm-agent-evaluation]]
