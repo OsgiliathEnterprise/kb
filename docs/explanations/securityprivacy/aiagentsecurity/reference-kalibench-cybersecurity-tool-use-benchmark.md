@@ -5,7 +5,7 @@ domain: security-privacy
 topic: ai-agent-security
 source: arXiv
 source_url: https://arxiv.org/abs/2610.02206
-date: 2026-10-12
+date: 2026-12-17
 keywords:
 - knowledge-base
 - ai-agent-security
@@ -52,6 +52,8 @@ For DevSecOps teams building LLM-driven security copilots, KaliBench offers a re
 ## References
 
 - Paper: https://arxiv.org/abs/2610.02206
+- NeurIPS 2026 poster (Evaluations & Datasets Track): https://neurips.cc/virtual/2026/poster/139673
 - Project / code: https://risys-lab.github.io/KaliBench/ · https://github.com/RISys-Lab/KaliBench
 - Verified dataset (Hugging Face): https://huggingface.co/datasets/RISys-Lab/KaliBench
+- Paper page (Hugging Face): https://huggingface.co/papers/2610.02206
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2610.02206

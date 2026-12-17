@@ -1,5 +1,5 @@
 ---
-title: Check Whether cgroup v1 Nodes Will Brk During a Kubernetes Upgrade to v1.35+
+title: Check Whether cgroup v1 Nodes Will Brick During a Kubernetes Upgrade to v1.35+
 diataxis: How-to Guide
 domain: cloud-infrastructure
 topic: kubernetes
@@ -12,7 +12,7 @@ keywords:
 - cloud-infrastructure
 - how-to
 ---
-# Check Whether cgroup v1 Nodes Will Brk During a Kubernetes Upgrade to v1.35+
+# Check Whether cgroup v1 Nodes Will Brick During a Kubernetes Upgrade to v1.35+
 
 Since **Kubernetes v1.35**, the kubelet setting `failCgroupV1` defaults to **`true`**: on a node still running **cgroup v1**, the kubelet refuses to start, so the node goes `NotReady` — and on a **control-plane node it is worse**, because the kubelet starts the API server and etcd as static pods, so after a reboot they do not come back either. cgroup v1 support has been deprecated starting with v1.35 (see [the Kubernetes blog](https://kubernetes.io/blog/2026-10-06/kubernetes-cgroups-v2-shift/)), and the `failCgroupV1` escape hatch is slated for removal (community reports point to v1.38).
 
