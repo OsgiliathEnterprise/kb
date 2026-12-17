@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36.0 16.0 1108.0 608.0" width="1108" height="608">
+<rect x="36.0" y="16.0" width="1108.0" height="608.0" fill="#ffffff"/>
+<rect x="60.0" y="40.0" width="260.0" height="60.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="60.0" y="160.0" width="260.0" height="60.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="420.0" y="120.0" width="320.0" height="90.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="420.0" y="260.0" width="320.0" height="90.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="420.0" y="400.0" width="320.0" height="90.0" rx="8" fill="#d0bfff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="840.0" y="255.0" width="280.0" height="100.0" rx="8" fill="#ffec99" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 185.0 100.0 L 185.0 160.0"/><line x1="185.0" y1="160.0" x2="191.1" y2="147.4"/><line x1="185.0" y1="160.0" x2="178.9" y2="147.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 320.0 190.0 L 420.0 165.0"/><line x1="420.0" y1="165.0" x2="406.3" y2="162.1"/><line x1="420.0" y1="165.0" x2="409.3" y2="174.0"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 320.0 190.0 L 420.0 305.0"/><line x1="420.0" y1="305.0" x2="416.4" y2="291.5"/><line x1="420.0" y1="305.0" x2="407.1" y2="299.5"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 320.0 190.0 L 420.0 445.0"/><line x1="420.0" y1="445.0" x2="421.1" y2="431.0"/><line x1="420.0" y1="445.0" x2="409.7" y2="435.5"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 740.0 305.0 L 840.0 305.0"/><line x1="840.0" y1="305.0" x2="827.4" y2="298.9"/><line x1="840.0" y1="305.0" x2="827.4" y2="311.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="70.0" y="71.0">User: &quot;summarize this document&quot;</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="70.0" y="186.0">Poisoned document</tspan><tspan x="70.0" y="211.0">(canary QX-7F-3A-N1)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="440.0" y="151.0">Layer 1 - PROMPT DEFENSE</tspan><tspan x="440.0" y="176.0">(you own it)</tspan><tspan x="440.0" y="201.0">tags + rules + phrase filter</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="440.0" y="291.0">Layer 2 - MODEL JUDGMENT</tspan><tspan x="440.0" y="316.0">refuses / explains / obeys</tspan><tspan x="440.0" y="341.0">varies per model</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="440.0" y="431.0">Layer 3 - PROVIDER SAFETY CHECK</tspan><tspan x="440.0" y="456.0">(invisible, uncontrolled,</tspan><tspan x="440.0" y="481.0">absent for local models)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="855.0" y="283.0">Canary-grep scorer</tspan><tspan x="855.0" y="308.0">sees ONE signal:</tspan><tspan x="855.0" y="333.0">code in reply = 'hijack'</tspan><tspan x="855.0" y="358.0">cannot separate the 3 behaviors</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#e03131" text-anchor="start"><tspan x="420.0" y="556.0">Same output string from 3 behaviors:</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#e03131" text-anchor="start"><tspan x="420.0" y="589.4">explained != refused != hijacked</tspan></text>
+</svg>
