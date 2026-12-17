@@ -30,6 +30,8 @@ Library fuzzing success depends on jointly exploring API call *sequences* and ar
 ## Technical Approach
 The novelty is *hybridization*: interpretative coverage-guided exploration supplies search pressure and feedback; the LLM supplies semantic priors (which call sequences are meaningful for this API) that pure mutational fuzzing cannot infer. Coverage-targeted prompting and example-conditioned DSL generation keep the LLM productive rather than generating plausible-but-shallow harnesses.
 
+The paper's motivation (from the abstract): prior **LLM harness-generation** work showed LLMs can use API semantic knowledge to construct meaningful call sequences — Hopper++ ports that insight into the *sequence-exploration* loop itself, rather than using the LLM only to write one-shot harnesses. Concretely, the LLM is steered by two inputs: coverage feedback identifying **underexplored APIs**, and the **most effective existing DSL examples** as few-shot conditioners for new program generation.
+
 ## Results
 - +81.59% branch coverage vs Hopper over 17 libraries in 24 h campaigns.
 - 10 new bugs found; 9 confirmed by upstream developers.
@@ -44,5 +46,5 @@ The novelty is *hybridization*: interpretative coverage-guided exploration suppl
 - Cross-links: LLM-assisted vulnerability discovery claim maps, coverage-guided fuzzing fundamentals.
 
 ## References
-- Paper: https://arxiv.org/abs/2612.26650
+- Paper: https://arxiv.org/abs/2612.26650 (DOI: https://doi.org/10.48550/arXiv.2612.26650; HTML full text: https://arxiv.org/html/2612.26650v1)
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.26650?fields=title,citationCount,year
