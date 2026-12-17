@@ -3,13 +3,13 @@ title: Steelhead — Interleaving Partially Synchronous and Asynchronous Commit 
   on a Shared DAG
 diataxis: Explanation
 domain: system-design
-topic: Distributed-Systems-Foundations
+topic: distributed-systems-foundations
 source: arXiv
 source_url: https://arxiv.org/abs/2609.30163
 date: 2026-12-04
 keywords:
 - knowledge-base
-- Distributed-Systems-Foundations
+- distributed-systems-foundations
 - system-design
 - explanations
 ---

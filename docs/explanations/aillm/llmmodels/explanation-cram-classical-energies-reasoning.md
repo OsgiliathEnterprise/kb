@@ -2,16 +2,16 @@
 title: CRAM — Classical Energy Descent Learns to Reason 1,000× Faster than Looped
   Models
 diataxis: Explanation
-domain: AI-LLM
-topic: LLM-Models
+domain: ai-llm
+topic: llm-models
 source: 'arXiv: CRAM — Classical Energy Descent Learns to Reason 1,000× Faster than
   Looped (arXiv:2611.17309)'
 source_url: https://arxiv.org/abs/2611.17309
 date: 2026-11-14
 keywords:
 - knowledge-base
-- LLM-Models
-- AI-LLM
+- llm-models
+- ai-llm
 - explanations
 ---
 # CRAM: Classical Energies Learn to Reason 1,000× Faster than Looped Models

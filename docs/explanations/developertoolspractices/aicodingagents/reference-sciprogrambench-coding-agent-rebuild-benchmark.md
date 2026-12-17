@@ -5,7 +5,7 @@ domain: developer-tools-practices
 topic: ai-coding-agents
 source: arXiv
 source_url: https://arxiv.org/abs/2612.26678
-date: '2026-12-17'
+date: 2026-12-17
 keywords:
 - knowledge-base
 - ai-coding-agents

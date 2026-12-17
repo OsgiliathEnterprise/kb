@@ -50,6 +50,9 @@ keywords:
 
 - [[explanation-ai-native-vs-ai-enabled-transformation]]
 
+## Sources
+
+- arXiv: https://arxiv.org/abs/2601.07051
 ---
 *Référence : arXiv:2611.25967 (cs.SE) — Barriers to GenAI Integration During Large-Scale Agile Transformation, Moe, Berntzen, Barbala, Stray (nov. 2026). 10 pages, accepté aux Proceedings of the 60th Hawaii International Conference on System Sciences (HICSS 2027). Abstract vérifié contre arxiv_meta.xml le 2026-11-22 ; claims audités contre arxiv.org/html/2611.25967v1.*
 

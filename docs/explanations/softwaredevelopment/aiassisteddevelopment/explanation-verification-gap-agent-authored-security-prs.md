@@ -6,7 +6,7 @@ domain: software-development
 topic: ai-assisted-development
 source: arXiv
 source_url: https://arxiv.org/abs/2612.25697
-date: '2026-12-17'
+date: 2026-12-17
 keywords:
 - knowledge-base
 - ai-assisted-development

@@ -6,7 +6,7 @@ domain: cloud-infrastructure
 topic: llm-serving
 source: arXiv
 source_url: https://arxiv.org/abs/2612.26609
-date: '2026-12-17'
+date: 2026-12-17
 keywords:
 - knowledge-base
 - llm-serving

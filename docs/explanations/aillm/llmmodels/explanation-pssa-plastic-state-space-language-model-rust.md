@@ -1,15 +1,15 @@
 ---
 title: PSSA — A Plastic State-Space Language Model Written From Scratch in Rust
 diataxis: Explanation
-domain: AI-LLM
-topic: LLM-Models
+domain: ai-llm
+topic: llm-models
 source: HackerNews
 source_url: https://github.com/Sparticle62ops/pssa
 date: 2026-12-04
 keywords:
 - knowledge-base
-- LLM-Models
-- AI-LLM
+- llm-models
+- ai-llm
 - explanations
 ---
 # PSSA — A Plastic State-Space Language Model Written From Scratch in Rust

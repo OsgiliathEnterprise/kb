@@ -1,15 +1,15 @@
 ---
 title: 'GLM-5.2 and the Open-Weight Case: Why Losing a Hosted Model Proves the Point'
 diataxis: Explanation
-domain: AI-LLM
-topic: LLM-Models
+domain: ai-llm
+topic: llm-models
 source: TheNewStack
 source_url: https://thenewstack.io/losing-fable-open-weight-glm/
 date: 2026-09-11
 keywords:
 - knowledge-base
-- LLM-Models
-- AI-LLM
+- llm-models
+- ai-llm
 - explanations
 ---
 # GLM-5.2 and the Open-Weight Case: Why Losing a Hosted Model Proves the Point

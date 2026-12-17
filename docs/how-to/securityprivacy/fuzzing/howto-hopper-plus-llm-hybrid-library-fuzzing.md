@@ -5,7 +5,7 @@ domain: security-privacy
 topic: fuzzing
 source: arXiv
 source_url: https://arxiv.org/abs/2612.26650
-date: '2026-12-17'
+date: 2026-12-17
 keywords:
 - knowledge-base
 - fuzzing

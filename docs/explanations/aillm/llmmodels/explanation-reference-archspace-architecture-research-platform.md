@@ -2,16 +2,16 @@
 title: ArchSpace — A Public Platform for Recording, Reviewing and Referencing LLM
   Architecture Research
 diataxis: Explanation
-domain: AI-LLM
-topic: LLM-Models
+domain: ai-llm
+topic: llm-models
 source: 'arXiv: ArchSpace — A Public Platform for Recording, Reviewing and Referencing
   LLM (arXiv:2611.17332)'
 source_url: https://arxiv.org/abs/2611.17332
 date: 2026-12-17
 keywords:
 - knowledge-base
-- LLM-Models
-- AI-LLM
+- llm-models
+- ai-llm
 - explanations
 ---
 # ArchSpace: Recording, Reviewing, and Referencing LLM Architecture Research

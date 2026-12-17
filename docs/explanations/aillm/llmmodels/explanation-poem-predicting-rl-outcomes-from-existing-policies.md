@@ -1,15 +1,15 @@
 ---
 title: PoEM — Predicting RL Post-Training Outcomes Without Running the RL
 diataxis: Explanation
-domain: AI-LLM
-topic: LLM-Models
+domain: ai-llm
+topic: llm-models
 source: arXiv
 source_url: https://arxiv.org/abs/2609.30226
 date: 2026-12-07
 keywords:
 - knowledge-base
-- LLM-Models
-- AI-LLM
+- llm-models
+- ai-llm
 - explanations
 ---
 # PoEM: Predicting RL Outcomes from Existing Policies

@@ -2,13 +2,13 @@
 title: Error Ownership and Retry Storms — How Uber Contains Cross-Service Retry Amplification
 diataxis: Explanation
 domain: system-design
-topic: Distributed-Systems-Foundations
+topic: distributed-systems-foundations
 source: HackerNews
 source_url: https://www.uber.com/us/en/blog/protecting-against-retry-storms/
 date: 2026-09-18
 keywords:
 - knowledge-base
-- Distributed-Systems-Foundations
+- distributed-systems-foundations
 - system-design
 - explanations
 ---

@@ -38,6 +38,9 @@ Plutôt que de s'appuyer sur le Chain-of-Thought (issu du prompting), l'auteur *
 - [[explanation-reasoning-models-sequential-rl-scaling]] (pour comparaison — le CoT internalisé par RL)
 - arXiv:2511.07083 — Increasing AI Explainability by LLM Driven Standard Processes (prédécesseur direct de la méthode QOC-LLM)
 
+## Sources
+
+- arXiv: https://arxiv.org/abs/2511.07083
 ---
 *Référence : arXiv:2611.26282 (cs.CL, cs.AI) — What If Chain-of-Thought Is Not Enough?, M. Jansen (nov. 2026). Abstract vérifié contre arxiv_meta.xml le 2026-11-22 ; claims audités contre arxiv.org/html/2611.26282v1.*
 

@@ -6,7 +6,7 @@ domain: security-privacy
 topic: ai-agent-security
 source: arXiv
 source_url: https://arxiv.org/abs/2612.27093
-date: '2026-12-17'
+date: 2026-12-17
 keywords:
 - knowledge-base
 - ai-agent-security
