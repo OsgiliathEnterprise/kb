@@ -7,7 +7,7 @@ topic: llm-models
 source: 'arXiv: CRAM — Classical Energy Descent Learns to Reason 1,000× Faster than
   Looped (arXiv:2611.17309)'
 source_url: https://arxiv.org/abs/2611.17309
-date: 2026-11-14
+date: 2026-12-17
 keywords:
 - knowledge-base
 - llm-models
@@ -42,7 +42,7 @@ Two takeaways for our reasoning-model coverage: energy-based descent is a credib
 
 ## Extensions & reception
 - Hardware angle (Neurohive coverage): a CRAM-based ML accelerator is projected to reach up to **~2,500× energy savings** vs conventional methods — the energy-descent formulation maps well to dedicated silicon because inference is local, iterative, and needs no deep unrolled graph in memory.
-- Paper submitted 2026-11-12 (Hoover, Blayney & Whittington — the Whittington group behind much of the looped/latent-reasoning line, making the benchmark critique self-targeted and notable).
+- Paper submitted 2026-11-12, last arXiv revision **2026-12-04** (Hoover, Blayney & Whittington — the Whittington group behind much of the looped/latent-reasoning line, making the benchmark critique self-targeted and notable). Official arXiv title: *"Classical Energies Learn to Reason, 1,000x Faster than Looped Models"*.
 - Caveat for replication: results are on synthetic constraint puzzles (Sudoku-Extreme, Maze-Unique) with per-puzzle trainable energies; transfer to open-ended language reasoning is untested — do not cite as "energy models beat LLMs at reasoning".
 
 ## References

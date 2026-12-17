@@ -84,6 +84,11 @@ Three performance techniques on top of the single hash:
 3. **`ShardedAtomicFilter`**: spreads writes across many backing filter shards, reducing the chance that multiple
    cores fight over the same data — important on a large fleet of top-of-line bare-metal servers.
 
+## Project status (checked 2026-12-17)
+
+`jcalabro/gloom` — "High Performance Bloom Filters for Go" — is actively maintained: ~42 stars, last push 2026-10-17,
+0 open issues, not archived. Safe to depend on for new Go services; re-check upstream before pinning long-term.
+
 ## Related
 
 - Roaring bitmaps (Lemire) are the other data structure that "makes the world go around" for high-throughput
