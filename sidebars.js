@@ -160,6 +160,12 @@ const sidebars = {
         },
         {
           type: 'category',
+          label: 'Devenvironments',
+          link: {type: 'generated-index', title: 'Devenvironments', slug: 'how-to/aillm/devenvironments'},
+          items: ['how-to/aillm/devenvironments/howto-claude-code-slack-claude-tag-vs-slack-mcp'],
+        },
+        {
+          type: 'category',
           label: 'Llmbeyondtext',
           link: {type: 'generated-index', title: 'Llmbeyondtext', slug: 'how-to/aillm/llmbeyondtext'},
           items: ['how-to/aillm/llmbeyondtext/howto-ai-meeting-transcription-pipelines'],
@@ -1625,7 +1631,7 @@ const sidebars = {
           type: 'category',
           label: 'Mobilesecurity',
           link: {type: 'generated-index', title: 'Mobilesecurity', slug: 'explanations/securityprivacy/mobilesecurity'},
-          items: ['explanations/securityprivacy/mobilesecurity/explanation-android-17-qpr2-zero-click-decoder-ims-rce', 'explanations/securityprivacy/mobilesecurity/explanation-android-wap-push-zero-click-telephony-dos'],
+          items: ['explanations/securityprivacy/mobilesecurity/explanation-android-17-qpr2-zero-click-decoder-ims-rce', 'explanations/securityprivacy/mobilesecurity/explanation-android-wap-push-zero-click-telephony-dos', 'explanations/securityprivacy/mobilesecurity/explanation-cve-2026-86990-cmcapture-sourcetoken-camera-bypass'],
         },
         {
           type: 'category',
@@ -1685,7 +1691,7 @@ const sidebars = {
           type: 'category',
           label: 'Supplychain',
           link: {type: 'generated-index', title: 'Supplychain', slug: 'explanations/securityprivacy/supplychain'},
-          items: ['explanations/securityprivacy/supplychain/explanation-1password-nov-2026-backend-github-incident', 'explanations/securityprivacy/supplychain/explanation-checksum-vs-signature-trusted-reference', 'explanations/securityprivacy/supplychain/explanation-dep-vet-cold-warm-audit-cache-ttl', 'explanations/securityprivacy/supplychain/explanation-hcsec-2026-64-hashicorp-ci-intrusion', 'explanations/securityprivacy/supplychain/explanation-litellm-1-107-0-pypi-compromise-cook-stealer', 'explanations/securityprivacy/supplychain/explanation-malicious-thoughts-compiled-checkpoint-malware', 'explanations/securityprivacy/supplychain/explanation-microsoft-agent-framework-pypi-compromise', 'explanations/securityprivacy/supplychain/explanation-quantized-llm-supply-chain-verifiability-gap', 'explanations/securityprivacy/supplychain/explanation-reference-ai-supply-chain-ecosystem-dataset', 'explanations/securityprivacy/supplychain/explanation-reference-eu-cra-oem-smart-devices-sbom-gap', 'explanations/securityprivacy/supplychain/explanation-reference-patchlessbench-coding-agent-window-recall', 'explanations/securityprivacy/supplychain/explanation-reference-xbom-openc2-cross-layer-context-discovery', 'explanations/securityprivacy/supplychain/explanation-scarva-agentic-supply-chain-analysis', 'explanations/securityprivacy/supplychain/explanation-tanstack-mini-shai-hulud-npm-worm-supply-chain-attack', 'explanations/securityprivacy/supplychain/explanation-vsguard-malicious-vscode-extension-detection'],
+          items: ['explanations/securityprivacy/supplychain/explanation-1password-nov-2026-backend-github-incident', 'explanations/securityprivacy/supplychain/explanation-checksum-vs-signature-trusted-reference', 'explanations/securityprivacy/supplychain/explanation-dep-vet-cold-warm-audit-cache-ttl', 'explanations/securityprivacy/supplychain/explanation-hcsec-2026-64-hashicorp-ci-intrusion', 'explanations/securityprivacy/supplychain/explanation-litellm-1-107-0-pypi-compromise-cook-stealer', 'explanations/securityprivacy/supplychain/explanation-malicious-thoughts-compiled-checkpoint-malware', 'explanations/securityprivacy/supplychain/explanation-microsoft-agent-framework-pypi-compromise', 'explanations/securityprivacy/supplychain/explanation-quantized-llm-supply-chain-verifiability-gap', 'explanations/securityprivacy/supplychain/explanation-redis-github-actions-ci-compromise-dec-2026', 'explanations/securityprivacy/supplychain/explanation-reference-ai-supply-chain-ecosystem-dataset', 'explanations/securityprivacy/supplychain/explanation-reference-eu-cra-oem-smart-devices-sbom-gap', 'explanations/securityprivacy/supplychain/explanation-reference-patchlessbench-coding-agent-window-recall', 'explanations/securityprivacy/supplychain/explanation-reference-xbom-openc2-cross-layer-context-discovery', 'explanations/securityprivacy/supplychain/explanation-scarva-agentic-supply-chain-analysis', 'explanations/securityprivacy/supplychain/explanation-tanstack-mini-shai-hulud-npm-worm-supply-chain-attack', 'explanations/securityprivacy/supplychain/explanation-vsguard-malicious-vscode-extension-detection'],
         },
         {
           type: 'category',
