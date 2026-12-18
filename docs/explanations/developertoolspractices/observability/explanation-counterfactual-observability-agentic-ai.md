@@ -102,6 +102,7 @@ Confidence improves when: checkpoints are immutable, dependencies explicit, side
 ## References
 
 - Original article: [Counterfactual Observability for Agentic AI (DZone)](https://dzone.com/articles/counterfactual-agent-observability)
+- OpenTelemetry GenAI semantic conventions — agent spans (the emerging standard substrate for the `DecisionEvent` model above): [GenAI agent and framework spans](https://opentelemetry.io/docs/specs/semconv/gen-ai/gen-ai-agent-spans/), [generative client AI spans](https://opentelemetry.io/docs/specs/semconv/gen-ai/gen-ai-spans/)
 - OpenTelemetry moving past the three pillars: [DZone](https://dzone.com/articles/opentelemetry-moves-past-the-three-pillars)
 - Distributed tracing full guide: [DZone](https://dzone.com/articles/distributed-tracing-a-full-guide)
 - Queueing theory for LLM inference (nondeterminism context): [DZone](https://dzone.com/articles/queueing-theory-for-llm-inference)
