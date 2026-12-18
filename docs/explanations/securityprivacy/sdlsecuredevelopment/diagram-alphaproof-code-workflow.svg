@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36.0 36.0 1708.0 398.0" width="1708" height="398">
+<rect x="36.0" y="36.0" width="1708.0" height="398.0" fill="#ffffff"/>
+<rect x="60.0" y="60.0" width="300.0" height="150.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="460.0" y="60.0" width="300.0" height="150.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="860.0" y="60.0" width="300.0" height="150.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="300.0" y="300.0" width="560.0" height="110.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="60.0" y="300.0" width="190.0" height="110.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 365.0 135.0 L 455.0 135.0"/><line x1="455.0" y1="135.0" x2="442.4" y2="128.9"/><line x1="455.0" y1="135.0" x2="442.4" y2="141.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 765.0 135.0 L 855.0 135.0"/><line x1="855.0" y1="135.0" x2="842.4" y2="128.9"/><line x1="855.0" y1="135.0" x2="842.4" y2="141.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 1010.0 215.0 L 800.0 330.0"/><line x1="800.0" y1="330.0" x2="814.0" y2="329.3"/><line x1="800.0" y1="330.0" x2="808.1" y2="318.6"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="90.0" y="94.4">STAGE 1  Specification (TRUSTED)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="80.0" y="127.8">Human + spec-writer agent</tspan><tspan x="80.0" y="147.8">draft Lean theorems;</tspan><tspan x="80.0" y="167.8">reviewer agents critique;</tspan><tspan x="80.0" y="187.8">human approves spec</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="490.0" y="94.4">STAGE 2  Compile + Semantics</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="480.0" y="127.8">Unmodified libsignal Rust</tspan><tspan x="480.0" y="147.8">+ CLI harness, stock rustc</tspan><tspan x="480.0" y="167.8">-&gt; AArch64 ELF loaded in Lean</tspan><tspan x="480.0" y="187.8">with formal Arm semantics</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="890.0" y="94.4">STAGE 3  Proving (UNTRUSTED)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="880.0" y="127.8">Prover agents + ProofLib;</tspan><tspan x="880.0" y="147.8">gatekeeper accepts only if</tspan><tspan x="880.0" y="167.8">Lean kernel checks proof AND</tspan><tspan x="880.0" y="187.8">comparator matches spec</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="330.0" y="329.4">OUTPUT: 23 headline theorems (9 computational + 14 symbolic)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="330.0" y="360.8">zero sorrys | ~4M lines Lean | 15k spec + 15k AArch64 semantics (trusted core)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="75.0" y="327.8">TCB: spec, AArch64</tspan><tspan x="75.0" y="347.8">semantics, Lean kernel,</tspan><tspan x="75.0" y="367.8">build scripts</tspan><tspan x="75.0" y="387.8">(NOT rustc / Rust src)</tspan></text>
+</svg>
