@@ -5,7 +5,7 @@ domain: programming
 topic: python
 source: HackerNews
 source_url: https://astral.sh/blog/ty-1.0
-date: 2026-12-03
+date: 2026-12-18
 keywords:
 - knowledge-base
 - python
@@ -56,6 +56,13 @@ Type-aware linting, dead-code elimination, unused dependency analysis, and type-
 ## Post-1.0 releases
 
 **ty 1.1.0** shipped on 2026-12-03, two days after 1.0 — a bug-fix release with no new features. Notable fixes: Django `pk` and relation `<field>_id` type inference (including `to_field` pointing at another relation), preserving `NewType` through protocols whose methods return `Self` (e.g. `ExitStack.enter_context`) and through class-wrapping `NewType`s, enum member `name`/`value` inference using Python's override rules, reporting `cyclic-class-definition` for every class in an overlapping inheritance cycle regardless of base order, and no longer crashing on an IPython escape command (`!pwd`) where a type is expected in a notebook.
+
+**Release cadence since:** 1.0 (2026-12-01) → **1.5.0 (2026-12-17, latest)** — roughly a release every 1–3 days in the first weeks post-1.0, mirroring Ruff's cadence (ty ships in the same repo/infra as Ruff; PRs reference `astral-sh/ruff`).
+
+**ty 1.5.0 highlights (verified 2026-12-18):**
+- *Semantic correctness:* Pydantic models are now treated as **unhashable by default** (catches passing a mutable model where `Hashable` is required; frozen models and subclasses with their own `__hash__` are exempt); `{**data}` value inference from closed `TypedDict` declared fields (optional fields + Typed extra items included); unconditional `sys.exit()` no longer poisons earlier exports as `Never` for importers; consistent overload resolution when the same unpacked tuple parameter starts at different positions.
+- *Performance:* imports check faster when dependencies use wildcard imports with a literal `__all__` (export list read without parsing the whole module — helps with e.g. Transformers); Salsa bumped to **0.29.0** (faster cached type-lookup, fixes an incremental-analysis race); many call/overload/literal-inference fast paths.
+- *LSP:* faster auto-import completions on short queries in re-export-heavy packages, faster Go-to-Definition/Find-References for overloaded calls, LSP stays responsive when a directory is deleted mid-diagnostics; trailing `# ty: ignore` in PEP 723 metadata no longer silences diagnostics for the whole script.
 
 ## References
 

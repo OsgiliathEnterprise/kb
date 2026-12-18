@@ -6,7 +6,7 @@ domain: cloud-infrastructure
 topic: aws
 source: DEV.to Tech News
 source_url: https://dev.to/jcbone16/deployer-sur-aws-avec-github-actions-sans-cles-dacces-oidc-controles-et-un-retour-arriere-3gja
-date: 2026-11-10
+date: 2026-12-18
 keywords:
 - knowledge-base
 - aws
@@ -134,6 +134,15 @@ Key details: `id-token: write` is what enables OIDC; the `concurrency` group ser
 ## Step 3: Rollback that has actually been executed
 
 The rollback path is written in the repo and **run at least once deliberately** before it's needed — an untested rollback is just a hope. Because images are SHA-tagged, rolling back means rendering the previous task definition with the last known-good image and redeploying; the deploy role's `ecr:DescribeImages` permission exists precisely so the pipeline can verify that image still exists before attempting this.
+
+## Version currency (verified 2026-12-18)
+
+The workflow above pins `aws-actions/configure-aws-credentials@v4`; the action has since moved through v5 to **v6** (latest **v6.3.3**, 2026-12-15). Same inputs (`role-to-assume`, `aws-region`), so bumping is a one-line change per job, but v6 adds behavior worth knowing:
+
+- **v6.2.0 (Jun 2026):** session tags added by default (who/what assumed the role shows up in CloudTrail), regex validation on `role-session-name`, custom STS endpoint support, retry + logging hardening.
+- **v6.3.0 (Sep 2026):** `translate-env-variables` option — translate the emitted credential env vars for non-bash shells.
+- **v6.3.1–v6.3.3 (Nov–Dec 2026):** proxy fixes (abort on non-200 CONNECT), proxy masked as secret in logs, `account-ids` handling fix, and **optional timeouts for stalled STS requests so they can be retried** (a common source of silent CI hangs).
+- Security note: pin to a **commit SHA**, not a moving major tag, in the deploy workflow — the whole point of this pattern is auditability; a tag re-point is exactly the supply-chain gap OIDC was meant to close.
 
 ## References
 
