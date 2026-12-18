@@ -58,8 +58,26 @@ llama-server \
 
 If the agent repeats the same failed file edit: confirm `-c ≥ 32768` (schema truncation) and drop `--temp` to 0.1–0.2 so JSON arguments and diff headers stay deterministic.
 
+## What each memory tier unlocks (enriched 2026-12-18 by KB Zookeeper, from the source guide's sizing matrix)
+
+| Memory tier | Unlocks | Model class | Context |
+|---|---|---|---|
+| 16 GB VRAM | FIM autocomplete + RAG | 8B–14B Q4_K_M | 16K–32K |
+| 24 GB VRAM | Daily IDE coding agent | 32B dense / 35B MoE | 32K (Q8 KV) |
+| 32 GB VRAM | Multi-file refactor + batch | 32B Q5–Q6 / 35B MoE | 64K–128K |
+| 64–128 GB unified | Reasoning + local vaults | 70B–120B+ Q4/Q8 | 64K–256K |
+
+Assumes full-VRAM or unified-memory placement (no slow DDR4/DDR5 spill) and quantized KV for long-context agent sessions.
+
+**Can a 16 GB GPU (RTX 5060 Ti / 4060 Ti 16 GB) run a coding agent?** Yes for Tier 2 (14B at 32K), and surprisingly well for Qwen4-35B-A3B with **partial DDR5 offload at ~28–42 tok/s** (only 3B params are active per token) — but 100% GPU-resident 32–35B still needs 24 GB (used 3090 or 4090).
+
+**Tier 4 alternatives beyond the RTX 5090 / Mac Studio:** RTX 4090 24 GB is a used-market stand-in for the 3090 at higher bandwidth; a **NVIDIA DGX Spark** (128 GB unified) is the vendor-ecosystem path for 70B–120B long-context; the no-compromise desktop build should spec a **1000 W ATX 3.1 PSU** with the 5090. For Tier 2, the RTX 5060 Ti / 5070 Ti 16 GB cards have superseded older 16 GB cards. On the no-compromise rig the 35B MoE leaves headroom for a **2B MTP speculative-decoding head** plus 128K context simultaneously.
+
+Verify any claim in this note against your own hardware with `llama-bench` (ships with llama.cpp) rather than trusting published tok/s figures.
+
 ## References
 
 - Original article: [Local Coding Agents in 2026 (localaihardware.dev guide)](https://localaihardware.dev/guides/local-coding-agent-minimum-models-and-hardware-tiers-2026)
 - VRAM/KV sizing calculator: [Local AI Hardware Lab Calculator](https://localaihardware.dev/)
 - Related in this KB: `explanation-vram-budget-kv-cache-sizing-formulas.md` (AI-LLM/LLM-Infrastructure), `explanation-kv-cache-quantization-ctk-ctv-asymmetric-collapse.md`, `explanation-bigrabbit-concurrent-local-moe-serving.md`
+- Upstream primary sources: [llama.cpp (ggml-org, GitHub)](https://github.com/ggml-org/llama.cpp) · [llama-bench](https://github.com/ggml-org/llama.cpp/tree/master/tools/llama-bench) · [Hugging Face model cards](https://huggingface.co/models)

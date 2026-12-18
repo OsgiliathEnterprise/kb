@@ -796,12 +796,6 @@ const sidebars = {
         },
         {
           type: 'category',
-          label: 'Payments',
-          link: {type: 'generated-index', title: 'Payments', slug: 'how-to/systemdesign/payments'},
-          items: ['how-to/systemdesign/payments/howto-handle-ach-return-codes-r01-r85'],
-        },
-        {
-          type: 'category',
           label: 'Search',
           link: {type: 'generated-index', title: 'Search', slug: 'how-to/systemdesign/search'},
           items: ['how-to/systemdesign/search/howto-rag-freshness-incremental-indexing-sync-production'],
