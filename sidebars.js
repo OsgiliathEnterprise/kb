@@ -486,7 +486,7 @@ const sidebars = {
           type: 'category',
           label: 'Mcp',
           link: {type: 'generated-index', title: 'Mcp', slug: 'how-to/developertoolspractices/mcp'},
-          items: ['how-to/developertoolspractices/mcp/how-to-airun-failure-driven-mcp-tool-evolution', 'how-to/developertoolspractices/mcp/howto-accessibility-mcp-server-feedback-loop', 'how-to/developertoolspractices/mcp/howto-audit-shared-cached-mcp-work-provenance', 'how-to/developertoolspractices/mcp/howto-azure-mcp-server-scoped-agent-access', 'how-to/developertoolspractices/mcp/howto-bifrost-mcp-server-gateway-management', 'how-to/developertoolspractices/mcp/howto-connect-remote-mcp-server-claude-code-cursor', 'how-to/developertoolspractices/mcp/howto-coordinate-multi-agent-swarms-sqlite-task-board-mcp', 'how-to/developertoolspractices/mcp/howto-fix-spawn-npx-enoent-windows-mcp', 'how-to/developertoolspractices/mcp/howto-map-http-api-parameters-to-mcp-tool-schemas', 'how-to/developertoolspractices/mcp/howto-publish-mcp-server-claude-connectors-directory', 'how-to/developertoolspractices/mcp/howto-readonly-sql-server-mcp-for-ai-assistants', 'how-to/developertoolspractices/mcp/howto-repairing-mcp-software-fix-patterns', 'how-to/developertoolspractices/mcp/howto-screen-mcp-marketplace-endpoints-before-connecting', 'how-to/developertoolspractices/mcp/howto-slipmark-mcp-codex-verdict-attestation', 'how-to/developertoolspractices/mcp/howto-soak-test-mcp-server-with-mcpload', 'how-to/developertoolspractices/mcp/howto-tobira-database-mcp-server'],
+          items: ['how-to/developertoolspractices/mcp/how-to-airun-failure-driven-mcp-tool-evolution', 'how-to/developertoolspractices/mcp/howto-accessibility-mcp-server-feedback-loop', 'how-to/developertoolspractices/mcp/howto-audit-shared-cached-mcp-work-provenance', 'how-to/developertoolspractices/mcp/howto-azure-mcp-server-scoped-agent-access', 'how-to/developertoolspractices/mcp/howto-bifrost-mcp-server-gateway-management', 'how-to/developertoolspractices/mcp/howto-connect-remote-mcp-server-claude-code-cursor', 'how-to/developertoolspractices/mcp/howto-coordinate-multi-agent-swarms-sqlite-task-board-mcp', 'how-to/developertoolspractices/mcp/howto-fix-spawn-npx-enoent-windows-mcp', 'how-to/developertoolspractices/mcp/howto-map-http-api-parameters-to-mcp-tool-schemas', 'how-to/developertoolspractices/mcp/howto-mcp-server-health-check-probes', 'how-to/developertoolspractices/mcp/howto-publish-mcp-server-claude-connectors-directory', 'how-to/developertoolspractices/mcp/howto-readonly-sql-server-mcp-for-ai-assistants', 'how-to/developertoolspractices/mcp/howto-repairing-mcp-software-fix-patterns', 'how-to/developertoolspractices/mcp/howto-screen-mcp-marketplace-endpoints-before-connecting', 'how-to/developertoolspractices/mcp/howto-slipmark-mcp-codex-verdict-attestation', 'how-to/developertoolspractices/mcp/howto-soak-test-mcp-server-with-mcpload', 'how-to/developertoolspractices/mcp/howto-tobira-database-mcp-server'],
         },
         {
           type: 'category',
@@ -1148,7 +1148,7 @@ const sidebars = {
           type: 'category',
           label: 'Kubernetes',
           link: {type: 'generated-index', title: 'Kubernetes', slug: 'explanations/cloudinfrastructure/kubernetes'},
-          items: ['explanations/cloudinfrastructure/kubernetes/explanation-gvisor-cncf-donation-agent-sandbox', 'explanations/cloudinfrastructure/kubernetes/explanation-ineffective-occupancy-gpu-clusters', 'explanations/cloudinfrastructure/kubernetes/explanation-janus-permission-guided-intrusion-detection', 'explanations/cloudinfrastructure/kubernetes/explanation-k8s-control-plane-scale-failure-modes', 'explanations/cloudinfrastructure/kubernetes/explanation-k8s-device-management-dra', 'explanations/cloudinfrastructure/kubernetes/explanation-k8s-v1-37-pod-certificates-cluster-trust-bundles', 'explanations/cloudinfrastructure/kubernetes/explanation-k8s-v1-37-pvc-last-used-time', 'explanations/cloudinfrastructure/kubernetes/explanation-k8s-v1-38-sneak-peek-breaking-changes', 'explanations/cloudinfrastructure/kubernetes/explanation-kube-proxy-ipvs-removal-1-40-migration', 'explanations/cloudinfrastructure/kubernetes/explanation-kubernetes-1-38-conditional-authorization-cedar', 'explanations/cloudinfrastructure/kubernetes/explanation-kuberoot-router-api-server-without-containers', 'explanations/cloudinfrastructure/kubernetes/explanation-kueue-karpenter-capacitybuffer-admission', 'explanations/cloudinfrastructure/kubernetes/explanation-reference-scalebench-kubernetes-autoscaling-platform', 'explanations/cloudinfrastructure/kubernetes/explanation-securing-kubernetes-ai-agent-workloads'],
+          items: ['explanations/cloudinfrastructure/kubernetes/explanation-gvisor-cncf-donation-agent-sandbox', 'explanations/cloudinfrastructure/kubernetes/explanation-ineffective-occupancy-gpu-clusters', 'explanations/cloudinfrastructure/kubernetes/explanation-janus-permission-guided-intrusion-detection', 'explanations/cloudinfrastructure/kubernetes/explanation-k8s-control-plane-scale-failure-modes', 'explanations/cloudinfrastructure/kubernetes/explanation-k8s-device-management-dra', 'explanations/cloudinfrastructure/kubernetes/explanation-k8s-v1-37-pod-certificates-cluster-trust-bundles', 'explanations/cloudinfrastructure/kubernetes/explanation-k8s-v1-37-pvc-last-used-time', 'explanations/cloudinfrastructure/kubernetes/explanation-k8s-v1-38-sneak-peek-breaking-changes', 'explanations/cloudinfrastructure/kubernetes/explanation-kube-proxy-ipvs-removal-1-40-migration', 'explanations/cloudinfrastructure/kubernetes/explanation-kubernetes-1-38-conditional-authorization-cedar', 'explanations/cloudinfrastructure/kubernetes/explanation-kubernetes-1-38-workload-aware-scheduling', 'explanations/cloudinfrastructure/kubernetes/explanation-kuberoot-router-api-server-without-containers', 'explanations/cloudinfrastructure/kubernetes/explanation-kueue-karpenter-capacitybuffer-admission', 'explanations/cloudinfrastructure/kubernetes/explanation-reference-scalebench-kubernetes-autoscaling-platform', 'explanations/cloudinfrastructure/kubernetes/explanation-securing-kubernetes-ai-agent-workloads'],
         },
         {
           type: 'category',
@@ -1343,7 +1343,7 @@ const sidebars = {
           type: 'category',
           label: 'Authentication',
           link: {type: 'generated-index', title: 'Authentication', slug: 'explanations/identitysecurity/authentication'},
-          items: ['explanations/identitysecurity/authentication/explanation-porta-identity-broker-invariant-fuzzing', 'explanations/identitysecurity/authentication/reference-itdrbench-agent-identity-threat-detection'],
+          items: ['explanations/identitysecurity/authentication/explanation-keycloak-broker-login-auth-bypass-cve-2026-127227', 'explanations/identitysecurity/authentication/explanation-porta-identity-broker-invariant-fuzzing', 'explanations/identitysecurity/authentication/reference-itdrbench-agent-identity-threat-detection'],
         },
         {
           type: 'category',
@@ -1373,7 +1373,7 @@ const sidebars = {
           type: 'category',
           label: 'Algorithms',
           link: {type: 'generated-index', title: 'Algorithms', slug: 'explanations/programming/algorithms'},
-          items: ['explanations/programming/algorithms/explanation-sub-n-log-n-multiplication-ai-algorithms'],
+          items: ['explanations/programming/algorithms/explanation-quadratic-string-sorting-adversarial-inputs', 'explanations/programming/algorithms/explanation-sub-n-log-n-multiplication-ai-algorithms'],
         },
         {
           type: 'category',
@@ -1721,7 +1721,7 @@ const sidebars = {
           type: 'category',
           label: 'Tlsssl',
           link: {type: 'generated-index', title: 'Tlsssl', slug: 'explanations/securityprivacy/tlsssl'},
-          items: ['explanations/securityprivacy/tlsssl/explanation-cctld-hijack-counterfeit-tls-certificates', 'explanations/securityprivacy/tlsssl/explanation-cloudflare-public-ca-mtc-post-quantum', 'explanations/securityprivacy/tlsssl/explanation-emudhra-weak-ecdsa-keys-small-private-d', 'explanations/securityprivacy/tlsssl/explanation-go-emudhra-distrusted-intermediates-cve-2026-111943', 'explanations/securityprivacy/tlsssl/explanation-post-quantum-migration-deadlines-december-2026', 'explanations/securityprivacy/tlsssl/explanation-pqc-top1000-readiness-survey-dec2026', 'explanations/securityprivacy/tlsssl/explanation-ssl-tls-three-jobs', 'explanations/securityprivacy/tlsssl/explanation-tls-1-3-handshake-1rtt-0rtt', 'explanations/securityprivacy/tlsssl/explanation-vanity-rsa-modulus-badcert', 'explanations/securityprivacy/tlsssl/explanation-xray-core-pinned-cert-mitm-bypass'],
+          items: ['explanations/securityprivacy/tlsssl/explanation-cctld-hijack-counterfeit-tls-certificates', 'explanations/securityprivacy/tlsssl/explanation-cloudflare-public-ca-mtc-post-quantum', 'explanations/securityprivacy/tlsssl/explanation-emudhra-weak-ecdsa-keys-small-private-d', 'explanations/securityprivacy/tlsssl/explanation-go-emudhra-distrusted-intermediates-cve-2026-111943', 'explanations/securityprivacy/tlsssl/explanation-magnolia-post-quantum-mtc-ca', 'explanations/securityprivacy/tlsssl/explanation-post-quantum-migration-deadlines-december-2026', 'explanations/securityprivacy/tlsssl/explanation-pqc-top1000-readiness-survey-dec2026', 'explanations/securityprivacy/tlsssl/explanation-ssl-tls-three-jobs', 'explanations/securityprivacy/tlsssl/explanation-tls-1-3-handshake-1rtt-0rtt', 'explanations/securityprivacy/tlsssl/explanation-vanity-rsa-modulus-badcert', 'explanations/securityprivacy/tlsssl/explanation-xray-core-pinned-cert-mitm-bypass'],
         },
         {
           type: 'category',
@@ -2000,6 +2000,12 @@ const sidebars = {
           label: 'Linux',
           link: {type: 'generated-index', title: 'Linux', slug: 'examples/programming/linux'},
           items: ['examples/programming/linux/example-10gbe-nas-copy-benchmark-iperf-nfs-cp-rsync', 'examples/programming/linux/example-bash-thread-pool-command-queue-mkfifo-xargs', 'examples/programming/linux/example-self-sqlite-executable-self-httpd', 'examples/programming/linux/example-shell-job-control-suspend-bg-disown'],
+        },
+        {
+          type: 'category',
+          label: 'Mojo',
+          link: {type: 'generated-index', title: 'Mojo', slug: 'examples/programming/mojo'},
+          items: ['examples/programming/mojo/example-mojo-1-3-0-enum-union-guard-typed-exceptions'],
         },
         {
           type: 'category',
