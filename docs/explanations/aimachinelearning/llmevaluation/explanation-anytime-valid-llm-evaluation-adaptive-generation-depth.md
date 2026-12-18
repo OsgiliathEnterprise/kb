@@ -6,7 +6,7 @@ topic: llm-evaluation
 source: 'arXiv: Anytime-Valid LLM Evaluation — Cost-Aware Adaptive Generation Depth
   (arXiv:2612.17256)'
 source_url: https://arxiv.org/abs/2612.17256
-date: 2026-12-13
+date: 2026-12-18
 keywords:
 - knowledge-base
 - llm-evaluation
@@ -46,6 +46,18 @@ Repeated generations from the same task are correlated and therefore **not indep
 - SAGE Structured Attribute-Grounded Evaluation
 - LLM-as-a-Judge for Clinical Reasoning
 - Uncertainty Quantification for LLMs
+
+## Related Work in This Space (retrieved 2026-12-18)
+
+A quick sweep of the emerging "anytime-valid LLM evaluation" literature shows this paper is part of a fast-growing cluster applying e-values/e-processes (Shafer-style sequential inference, which retains validity at any stopping time) to LLM workflows:
+
+- **Pith — "Efficient Sequential Evaluation of Large Language Models"**: constructs anytime-valid confidence sequences for an LLM's benchmark accuracy (RIPR-based), attacking the same fixed-n waste in benchmark evaluation.
+- **Sequential-EDFL (Empirical Dynamic Formal Lift)**: applies anytime-valid sequential testing to *generation stopping* — "answer sufficiency certificates" that decide when a generation is done, the per-query analogue of this paper's per-task depth choice.
+- **E-valuator — "Reliable Agent Verifiers with Sequential Hypothesis Testing"**: uses e-values for agent-output verification, giving anytime validity over a potentially infinite sequence of verifier tests.
+- **Deadline-Valid Replay — "Anytime-Valid Testing for LLM Inference"**: another e-process-based sequential hypothesis test for inference-time regressions.
+- **TMLS.NYC, "Sequential Testing for LLM Eval Regression Gates"**: practitioner framing — the anytime-valid interval "is not a loose safety fallback; it is within a slowly growing factor of" fixed-sample power, which is the practical argument for adopting e-process gates in CI.
+
+Together these support the paper's two design bets: (1) the task (not the generation) is the experimental unit, and (2) e-process statistics let release gates stop early without inflating false positives.
 
 ## References
 

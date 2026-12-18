@@ -1,9 +1,17 @@
 ---
-title: Cov-EPLB — Balancing Second-Order Expert Load Fluctuation, Not Just the Mean
+title: 'Cov-EPLB — Covariance-Aware Expert Load Balancing (vLLM PR #71797 technical
+  report)'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: ''
+source: 'arXiv: Cov-EPLB: Covariance-Aware Expert Parallel Load Balancing (arXiv:2612.28972)'
+source_url: https://arxiv.org/abs/2612.28972
+date: 2026-12-18
+keywords:
+- knowledge-base
+- llm-serving
+- cloud-infrastructure
+- explanations
 ---
 # Cov-EPLB — Balancing Second-Order Expert Load Fluctuation, Not Just the Mean
 
