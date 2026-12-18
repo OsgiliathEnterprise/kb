@@ -1,7 +1,7 @@
 ---
 title: 'Non-Verifiable RL: Rubric Co-Design and the Ultramarine 1 Flash Cost Collapse'
 diataxis: Explanation
-domain: ai-llm
+domain: AI-LLM
 topic: llm-models
 source: DEV.to Tech News
 source_url: https://dev.to/gabby_six/the-judgment-layer-how-ai-learned-to-grade-what-it-cant-verify-em3
@@ -9,7 +9,7 @@ date: 2026-10-28
 keywords:
 - knowledge-base
 - llm-models
-- ai-llm
+- AI-LLM
 - explanations
 ---
 # Non-Verifiable RL: Rubric Co-Design and the Ultramarine 1 Flash Cost Collapse

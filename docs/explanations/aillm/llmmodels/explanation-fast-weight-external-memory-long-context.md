@@ -1,7 +1,7 @@
 ---
 title: Fast Weight External Memory — Test-Time Neural Memory for Fixed-Window LMs
 diataxis: Explanation
-domain: ai-llm
+domain: AI-LLM
 topic: llm-models
 source: arXiv
 source_url: https://arxiv.org/abs/2612.27029
@@ -9,7 +9,7 @@ date: 2026-12-17
 keywords:
 - knowledge-base
 - llm-models
-- ai-llm
+- AI-LLM
 - explanations
 ---
 # Fast Weight External Memory — Test-Time Neural Memory for Fixed-Window LMs

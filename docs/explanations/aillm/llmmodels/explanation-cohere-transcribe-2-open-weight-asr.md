@@ -2,7 +2,7 @@
 title: 'Cohere Transcribe 2: Benchmark Anatomy of the Top Open-Weight ASR Model (and
   its 450M Nano)'
 diataxis: Explanation
-domain: ai-llm
+domain: AI-LLM
 topic: llm-models
 source: HackerNews
 source_url: https://cohere.com/blog/transcribe-2
@@ -10,7 +10,7 @@ date: 2026-12-08
 keywords:
 - knowledge-base
 - llm-models
-- ai-llm
+- AI-LLM
 - explanations
 ---
 # Cohere Transcribe 2: Benchmark Anatomy of the Top Open-Weight ASR Model (and its 450M Nano)

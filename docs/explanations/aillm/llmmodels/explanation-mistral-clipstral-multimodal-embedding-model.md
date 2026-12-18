@@ -2,7 +2,7 @@
 title: 'Mistral Clipstral: A 1.24B Open-Weight Multimodal Embedding Model for Text,
   Image, and Video Search'
 diataxis: Explanation
-domain: ai-llm
+domain: AI-LLM
 topic: llm-models
 source: Developpez
 source_url: https://intelligence-artificielle.developpez.com/actu/389695/La-societe-francaise-d-IA-Mistral-lance-Clipstral-un-modele-a-poids-ouvert-pour-la-recherche-d-images-et-de-videos-1-24-milliard-de-parametres-sur-un-seul-GPU-et-gratuit-sous-licence-Apache-2-0/
@@ -10,7 +10,7 @@ date: 2026-12-02
 keywords:
 - knowledge-base
 - llm-models
-- ai-llm
+- AI-LLM
 - explanations
 ---
 # Mistral Clipstral: A 1.24B Open-Weight Multimodal Embedding Model for Text, Image, and Video Search

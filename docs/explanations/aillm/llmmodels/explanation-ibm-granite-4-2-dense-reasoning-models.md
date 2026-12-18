@@ -1,7 +1,7 @@
 ---
 title: 'IBM Granite 4.2: Dense Decoder-Only Reasoning Models with 512K Context'
 diataxis: Explanation
-domain: ai-llm
+domain: AI-LLM
 topic: llm-models
 source: TheNewStack
 source_url: https://thenewstack.io/ibm-granite-reasoning-models/
@@ -9,7 +9,7 @@ date: 2026-11-24
 keywords:
 - knowledge-base
 - llm-models
-- ai-llm
+- AI-LLM
 - explanations
 ---
 # IBM Granite 4.2: Dense Decoder-Only Reasoning Models with 512K Context

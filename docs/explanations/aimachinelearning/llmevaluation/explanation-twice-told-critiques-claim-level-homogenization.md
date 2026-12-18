@@ -7,7 +7,7 @@ topic: llm-evaluation
 source: 'arXiv: Twice-Told Critiques: Claim-Level Homogenization of Peer Review in
   the LLM (arXiv:2611.26286)'
 source_url: https://arxiv.org/abs/2611.26286
-date: 2026-11-22
+date: 2026-12-18
 keywords:
 - knowledge-base
 - llm-evaluation
@@ -29,7 +29,7 @@ keywords:
 
 - ✅ Avertissement pour les comités : un 3e reviewer LLM-assisté apporte moins de problèmes nouveaux.
 - ✅ Ouvre une piste de recherche : mesurer le recouvrement sémantique des critiques et non leur similarité de surface.
-- ⚠️ Méthode dépendante de MELD (faux positifs possibles sur textes très structurés).
+- ⚠️ Méthode dépendante de MELD (faux positifs possibles sur textes très structurés). Contexte de fiabilité des détecteurs : l'étude hCaptcha « How Well Do AI Text Detectors Work? » (2023, https://www.hcaptcha.com/blog/ai-text-detectors-fail-to-spot-llm-output) a montré sur 18 échantillons in-the-wild que **aucun détecteur public testé ne dépassait le hasard** (≤16,7 % de détection sur textes LLM/mixtes) et que les verdicts basculent en supprimant une phrase — MELD (détecteur statistique à biais d'échantillonnage) est d'une autre classe que ces outils grand public, mais la sensibilité des verdicts aux edits plaide pour traiter les flags MELD comme un signal faible, comme le fait l'auteur.
 - ❌ Ne conclut pas formellement à la causalité LLM → homogénéisation (corrélation avec le flag MELD).
 
 Code et jeux de données revues publiés sous github.com/ilyagusev/twicetold et Hugging Face (ilyagusev).

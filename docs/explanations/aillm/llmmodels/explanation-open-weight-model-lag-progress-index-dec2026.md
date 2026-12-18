@@ -2,7 +2,7 @@
 title: How Far Behind Are Open-Weight Models? Measuring the Lag with the Progress
   Index (Dec 2026)
 diataxis: Explanation
-domain: ai-llm
+domain: AI-LLM
 topic: llm-models
 source: HackerNews
 source_url: https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html
@@ -10,7 +10,7 @@ date: 2026-12-04
 keywords:
 - knowledge-base
 - llm-models
-- ai-llm
+- AI-LLM
 - explanations
 ---
 # How Far Behind Are Open-Weight Models? Measuring the Lag with the Progress Index (Dec 2026)

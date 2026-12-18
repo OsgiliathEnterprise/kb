@@ -6,7 +6,7 @@ topic: interpretability
 source: 'arXiv: RL Post-Training in Diffusion Transformers Is Activation Steering
   (arXiv:2611.26627)'
 source_url: https://arxiv.org/abs/2611.26627
-date: 2026-11-25
+date: 2026-12-18
 keywords:
 - knowledge-base
 - interpretability
@@ -37,7 +37,8 @@ Conclusion : sans nouvelles transformations input-dépendantes, le RL post-train
 ## Contexte et travaux connexes (ajouté par KB Zookeeper, vérifié via recherche web le 2026-11-25)
 
 - Le **steering d'activations** vient de la littérature LLM : ajouter un vecteur fixe aux hidden states, obtenu soit par prompts contrastifs, soit par optimisation directe. Ce papier transpose la technique aux DiT et au régime RL post-training.
-- Un résultat voisin dans l'écosystème LLM : des vecteurs de steering entraînés peuvent remplacer une LoRA et servir d'« oracles d'activations » — cohérent avec la thèse « capacité déjà présente, simplement débloquée ».
+- Un résultat voisin dans l'écosystème LLM : **Luna Nova, « Trained steering vectors may work as activation oracles » (2026-04-22, mis à jour 2026-04-24)** — sur Qwen3-8B, des vecteurs de steering entraînés par couche (~295 K paramètres trainable, 36 couches × (post-attn + post-MLP) × 4096) remplacent la LoRA du papier Activation Oracles (~175 M params, soit ≈1/600ᵉ) avec une précision Taboo proche du LoRA ; déficit net sur PersonaQA et fragilité au texte d'où sont collectées les activations. Cohérent avec la thèse « capacité déjà présente, simplement débloquée » du papier DiT. Source : https://lunnova.dev/articles/steering-vector-activation-oracle/
+- Le papier de référence pour ce cadre « activation oracle » : Karvonen et al., *Activation Oracles: Training and Evaluating LLMs as General-Purpose Activation Explainers* (arXiv 2512.15674, 2026) — c'est sa LoRA que l'expérience Luna Nova remplace par des vecteurs.
 - Le positionnement des auteurs (section Related Work du papier) ancre explicitement le travail dans ces deux lignées (steering par contrastes vs. optimisé), appliquées aux modèles d'image.
 - Point de vigilance pour la reproduction : les vecteurs sont ajustés par **velocity matching** contre des checkpoints RL-tuned **publics** — la méthode dépend donc de la disponibilité de ces checkpoints, pas d'une boucle de récompense.
 
