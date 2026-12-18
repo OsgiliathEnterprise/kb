@@ -97,6 +97,18 @@ The two open questions above are now answered by the official Antigravity CLI do
 - `--print-timeout 10m` bounds the run; terminal `status` values are `SUCCESS`, `ERROR`, `CANCELED`, `INTERRUPTED`, `INVALID`, `WAITING`, `RUNNING`, with exit code 1 on error — fail CI jobs by checking `.status != "SUCCESS"` with `jq`.
 - Conversation resume: `--continue`/`-c` or `--conversation <id>`; `--sandbox` enables terminal sandbox restrictions; `--model`/`--effort`/`--agent` override per run.
 
+## Update (2026-12-18): CLI at 1.6.0 — detached runs, MCP auto-approve, ACP multimodal
+
+Per the official changelog (google-antigravity/antigravity-cli CHANGELOG.md), `agy` has moved from the 1.0.9 baseline tested above through 1.5.x to **1.6.0**. Items that change step 5 (CI/automation) guidance:
+
+- **Shared local CLI server (`agy server`)** — `start/status/stop/restart/run`, `--server`/`--no-server`, `/detach`, and a `Shared Server` setting (`off|attach|auto-start`): interactive sessions can detach while active turns keep running in the background, with one local server shared across terminals. Bare `agy` still launches standalone (default `off`). Useful for long CI steps that outlive a shell session.
+- **Headless sessions are now excluded by default** from Remote Control conversation lists, notifications, and conversation search (visible again after interactive resume) — so `-p` jobs won't clutter Remote Control dashboards, but also won't be discoverable there; rely on `--output-format json` envelopes instead.
+- **MCP Auto mode improvement**: tool calls are auto-approved when the server advertises `readOnlyHint: true` and not `destructiveHint: true` (explicit `Deny`/`Ask` rules still win) — annotate your MCP servers with these hints to cut approval friction in automation. The safety-gate review call is also skipped when grants/allowlists/sandbox already decide the outcome (faster scripted runs).
+- **ACP gained multimodal prompts in v1.5.27** (Dec 2026) — `agy acp` accepts image/audio inputs, not just text, for ACP-capable editors.
+- `--hub`/`--hub-port` serve the embedded Web UI locally (default 4400) — convenient for debugging an automation session, but bind carefully: it warns when bound to `0.0.0.0` outside managed cloud environments.
+
+Watch the official changelog for regressions in the headless flags above before upgrading CI images: https://antigravity.google/docs/changelog/ and https://github.com/google-antigravity/antigravity-cli/blob/main/CHANGELOG.md
+
 ## Diagram
 ![Diagram 1 — howto-migrate-gemini-cli-to-antigravity-cli](howto-migrate-gemini-cli-to-antigravity-cli-excalidraw-1.svg)
 &lt;!-- Gemini CLI to Antigravity CLI migration -->

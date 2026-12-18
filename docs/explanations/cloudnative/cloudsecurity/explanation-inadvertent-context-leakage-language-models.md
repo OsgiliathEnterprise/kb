@@ -55,6 +55,12 @@ This is a direct threat model for the Cloud Security / agent-reliability topics 
 - **Capability is a risk multiplier**: the finding that stronger models leak more means the usual "bigger model = safer" intuition inverts here; capability scaling must be paired with context-hygiene controls
 - **Practical hardening signals**: keep secrets out of the generation context where possible (fetch-then-egress rather than hold-and-reason), treat classifier/RL-based reconstruction as a real threat, and add egress monitoring for predicate-level inference
 
+## Related Work & Field Progress (added 2026-12-18)
+
+- **Back-Reveal — active exfiltration via backdoored tool use** (Zhang & Pei, ACL 2026, https://arxiv.org/abs/2604.05432): the deliberate counterpart to this paper's *inadvertent* leakage. Semantic triggers embedded in fine-tuned agents make them invoke memory-access tool calls and exfiltrate stored user context through disguised retrieval calls; multi-turn interaction lets attacker-controlled retrieval responses steer later behavior, compounding leakage over a session. Confirms the two-tier threat model this paper frames: passive statistical leakage from benign outputs *and* engineered covert channels — but now with the tool layer (memory/retrieval APIs) as the carrier.
+- **Context influence — quantifying contextual privacy leakage** (Flemings et al., https://arxiv.org/abs/2410.03026): builds a differential-privacy-based metric that attributes output leakage to specific context subsets while subtracting what the model already knows parametrically. Key finding aligns with this note: leakage concentrates when the augmented context is *out-of-distribution* w.r.t. parametric knowledge — a practical triage signal for which co-located secrets are riskiest.
+- **Privacy Guard / Token Parsimony routing** (Langiu, https://arxiv.org/abs/2603.28972): a defensive pattern matching this note's "fetch-then-egress rather than hold-and-reason" hardening signal — an on-prem SLM observes context, performs abstractive summarisation + Automatic Prompt Optimisation, and re-routes high-risk queries to Zero-Trust/NDA-covered models; LIFO context compacting explicitly bounds the "emergent leakage surface." Reported 100% redaction success on personal secrets in a 1,000-sample benchmark — evidence that keeping secrets out of the generation context is tractable in practice, not just theoretically advisable.
+
 ## References
 
 - Paper: https://arxiv.org/abs/2608.19857
