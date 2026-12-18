@@ -39,7 +39,17 @@ Our LLM-serving notes treat tiered KV caches almost exclusively as a performance
 - Multi-tenant shared-GPU deployments should assume transfer-pattern probing is feasible; the growing list of cross-tenant leaks ([[explanation-routeleak-contention-leakage-cache-aware-routers]], [[explanation-beyond-kv-isolation-speculative-corpus-leakage]]) suggests routers, caches, and now the offloading control loop all leak.
 - Confidential-computing designs ([[explanation-bolt-kv-confidential-llm-serving]], [[explanation-o-moe-oblivious-moe-confidential-inference]]) should explicitly cover eviction/load *patterns*, not just block contents — an oblivious access schedule may be required.
 
+## Cross-Checks & Adjacent Literature (verified 2026-12-18)
+- **Metadata verified against arXiv**: v1 submitted 2026-12-17 (cs.CR), Chong Zhang and 8 co-authors (Peng Sun, Xiang Li, Juan Luo, Jiahui Hu, Xiaoyi Pang, Liantao Wu, Honglong Chen, Zhibo Wang). All headline numbers (96% / 90% / 85.2%) match the abstract exactly.
+- **Prior art in the same leakage family** — KvTrail's novelty claim is specifically about *query-driven CPU-GPU management decisions*; content-level KV side channels were already known:
+  - "Spill The Beans" (arXiv:2505.00817) — CPU cache side-channels leaking prompts from shared LLM serving.
+  - "The Early Bird Catches the Leak" (arXiv:2409.20002) — timing side channels against LLM inference.
+- **Where the exploitable machinery ships today**: vLLM's tiered KV-cache offloading (blog, 2026-09-10) is exactly the query-driven selection design KvTrail attacks — the paper's threat model is not hypothetical future architecture, it is shipping OSS serving stacks.
+- **Defense implication sharpened**: an *oblivious* (content-independent) load/evict schedule is the natural countermeasure for the hardware path, but note the metadata path leaks through exported bookkeeping records too — obfuscating one path does not close the other.
+
 ## References
 - Paper: https://arxiv.org/abs/2612.27785
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.27785
 - KV offloading background: https://bentoml.com/llm/inference-optimization/kv-cache-offloading
+- Related leakage: https://arxiv.org/abs/2505.00817 · https://arxiv.org/abs/2409.20002
+- vLLM tiered KV offloading: https://vllm.ai/blog/2026-09-10-tiered-kv-offloading

@@ -50,7 +50,12 @@ Results are from trace-driven simulation, not silicon or modified-GPU emulation;
 
 Completes the MoE-serving picture in our llm-serving corpus: system-level residency coordination (MoE-CORE), policy studies (cache eviction), analytical models (roofline, TPOT prediction) — and now the hardware unit on the horizon. Useful reference when reasoning about where MoE latency budgets will come from over the next hardware generation.
 
+## Cross-Checks (verified 2026-12-18)
+- **Metadata verified against arXiv**: v1 submitted 2026-12-16, cs.AR (+cs.LG, cs.PF), 7 pages / 11 figures, **submitted to DAC 2027** — consistent with the "architecture study, not deployable artifact" framing. Authors: Abhishek Tyagi, Bharadwaj Veeravalli, Xuanyao Fong. All latency deltas (−29.4% TTFT / −40.2% TPOT / −37.5% E2E) match the abstract exactly.
+- **Workload provenance**: BurstGPT is a real public trace suite (HPMLL, arXiv:2401.17644) of ChatGPT/GPT-4 API requests — so the trace-driven evaluation is reproducible against public data, a point in the paper's favor despite being simulation-only.
+
 ## References
 
 - Paper: https://arxiv.org/abs/2612.27039
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.27039
+- BurstGPT workload: https://arxiv.org/abs/2401.17644 · https://github.com/HPMLL/BurstGPT

@@ -38,6 +38,11 @@ The monitor sits between the agent's action proposal and execution. For each pro
 ## Relevance to Our Domain
 This is a concrete, deployable instance of the "separate observation from authorization" principle that recurs across our agent-security notes ([[explanation-safeserve-introspective-serving-ipi-firewall]], [[explanation-tame-contract-bounded-agent-governance]], [[how-to-sara-separating-action-induction-from-runtime-authorization]]). For platform operators it suggests a cheap first line of defense: a mission file plus deterministic parameter matching is simpler than a guardrail model and avoids the monitor-persuasion failure modes documented in [[explanation-evasionbench-instrumental-monitor-evasion]]. The AgentDojo/Progent numbers are directly comparable to other defenses evaluated on those suites.
 
+## Cross-Checks (verified 2026-12-18)
+- **Metadata verified against arXiv**: v1 submitted 2026-12-17 (cs.CR), 14 pages / 3 figures. Authors: Zezhong Ren, Yuan Li, Yuqing Zhang, Charles Zhang. All result numbers (84/185, 154 stopped, 176/195 vs 6/52 clean-blocked, Progent live 151/20) match the abstract exactly.
+- **Benchmark caveat**: AgentDojo and Progent citations are solid, but the "Janus" benchmark as used here could not be independently pinned to a public artifact in this pass — treat the Janus "no attack succeeds" line as paper-asserted until a public Janus harness is confirmed.
+- **Design-space positioning**: Rebuke is deterministic-matching (no LLM judge in the enforcement loop) — contrast with LLM-judge monitors, which are themselves persuadable (see [[explanation-evasionbench-instrumental-monitor-evasion]]); the tradeoff is approval fatigue: AgentDojo results show the gap between 84 attacks stopped automatically vs 154 with a careful approving user, i.e. **~70 attacks depend on humans saying yes correctly**.
+
 ## References
 - Paper: https://arxiv.org/abs/2612.28020
 - AgentDojo benchmark (ETH Zurich SPY Lab): https://arxiv.org/abs/2406.13352
