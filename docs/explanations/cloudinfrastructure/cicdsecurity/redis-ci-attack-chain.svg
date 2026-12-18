@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 36.0 968.0 318.0" width="968" height="318">
+<rect x="16.0" y="36.0" width="968.0" height="318.0" fill="#ffffff"/>
+<rect x="40.0" y="60.0" width="240.0" height="90.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="240.0" width="240.0" height="90.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="360.0" y="240.0" width="260.0" height="90.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="360.0" y="60.0" width="260.0" height="90.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="720.0" y="60.0" width="240.0" height="90.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="720.0" y="240.0" width="240.0" height="90.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 160.0 150.0 L 160.0 240.0"/><line x1="160.0" y1="240.0" x2="166.1" y2="227.4"/><line x1="160.0" y1="240.0" x2="153.9" y2="227.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 280.0 285.0 L 360.0 285.0"/><line x1="360.0" y1="285.0" x2="347.4" y2="278.9"/><line x1="360.0" y1="285.0" x2="347.4" y2="291.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 490.0 240.0 L 490.0 150.0"/><line x1="490.0" y1="150.0" x2="483.9" y2="162.6"/><line x1="490.0" y1="150.0" x2="496.1" y2="162.6"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 620.0 105.0 L 720.0 105.0"/><line x1="720.0" y1="105.0" x2="707.4" y2="98.9"/><line x1="720.0" y1="105.0" x2="707.4" y2="111.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 840.0 150.0 L 840.0 240.0"/><line x1="840.0" y1="240.0" x2="846.1" y2="227.4"/><line x1="840.0" y1="240.0" x2="833.9" y2="227.4"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="middle"><tspan x="160.0" y="99.2">1. Third-party test-results</tspan><tspan x="160.0" y="115.4">SaaS compromised (Dec 13)</tspan><tspan x="160.0" y="131.7">stored creds read</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="middle"><tspan x="160.0" y="279.1">2. Stolen GitHub tokens for</tspan><tspan x="160.0" y="295.4">two engineer accounts</tspan><tspan x="160.0" y="311.6">(27 commits, 9 repos)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="middle"><tspan x="490.0" y="279.1">3. Malicious workflows pushed:</tspan><tspan x="490.0" y="295.4">probe 'echo hi' + 26 payloads,</tspan><tspan x="490.0" y="311.6">branches deleted after push</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="middle"><tspan x="490.0" y="99.2">4. toJSON(secrets) dumps ALL</tspan><tspan x="490.0" y="115.4">job secrets to logs: AWS, GitHub</tspan><tspan x="490.0" y="131.7">App keys, crates.io, AI tokens</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="middle"><tspan x="840.0" y="99.2">5. Build env held APT/RPM</tspan><tspan x="840.0" y="115.4">signing key for</tspan><tspan x="840.0" y="131.7">packages.redis.io</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="middle"><tspan x="840.0" y="279.1">6. Containment: Actions off (208 repos),</tspan><tspan x="840.0" y="295.4">keys rotated to AWS KMS (Dec 16),</tspan><tspan x="840.0" y="311.6">packages re-signed</tspan></text>
+</svg>
