@@ -16,35 +16,32 @@ keywords:
 ---
 # Prefix-Cache Thrashing — Keeping the KV Prefix Cache Alive Under Agentic Load
 
+*Editorial note (2026-12-18): quantitative claims below were re-grounded against the arXiv v1 text after an audit found earlier figures unverified.*
+
 ## Overview
-Chen and Song (Soochow University) characterize a failure mode that becomes common as serving shifts from chat to agentic workloads: long, heterogeneous tool-call prompts create **high all-miss streams** that evict shared prefixes from the HBM prefix cache faster than reuse can reload them — a positive-feedback loop ("thrashing") that collapses the hit rate. The paper derives the stability region from a queueing model of cache-state transitions and shows that a simple **load cap at the scheduler** eliminates the failure mode.
+Valse, Samani and Jannesari characterize a failure mode that becomes common as serving shifts from chat to agentic workloads: multi-turn agents resend growing contexts each turn, relying on GPU prefix caches to skip redundant prefill. Above the engine's **all-miss (cache-disabled) throughput**, steady-state service *requires* high hit rates — but agentic bursts drive the cache into a thrashing regime where hits nearly vanish. They prove the stability threshold from a queueing model and show that simple **scheduler-level caps** eliminate the failure mode.
 
 ## Problem Statement
-The HBM-resident prefix cache is the dominant cost lever for agent serving (tool loops, repeated scaffolding prompts). Classical cache studies assume stationary reuse statistics; agentic traffic violates this — bursts of distinct long prompts drive the cache into a regime where hit-rate loss feeds queue growth, which feeds further eviction. Prior work lacked a *characterization* of when this positive feedback destabilizes the system.
+The HBM-resident prefix cache is the dominant cost lever for agent serving (tool loops, repeated scaffolding prompts). Above the all-miss rate, a 1-minute surge of 200 sessions on SGLang and vLLM under FCFS triggered **persistent KV-cache thrashing almost devoid of hits to run end** (30/30 initial 7B/8B runs; 8/8 on a 48 GB A40), multiplying median session latency by at least **20.8–35.4×** and uncached prefill tokens by **9.5–25.9×**. Spreading the same 200 sessions over 10 or 30 minutes still collapsed throughput on A100 and A40; on a 4-GPU TP4 32B setup, all 8 surge runs lost hits.
 
 ## Key Contribution
-- Analytical **stability region** via a queueing model of cache-state transitions, validated on vLLM with two agent workloads.
-- The stability threshold coincides with the **all-miss system capacity** (arrival rate that saturates the GPU when every request misses).
-- **Asymmetric hysteresis**: once thrashing starts, lowering load to the nominal threshold is NOT enough — recovery boundary is barely below threshold.
-- An admission-control policy — cap offered load at **1.0026× the all-miss capacity** — keeps queues bounded and hit rates high at steady state.
+- FCFS/LRU queueing proof: the **stability threshold equals the all-miss capacity, regardless of hit cost** — below it follow-ups hit; above it hits cease and queues grow linearly.
+- Fine post-surge cuts on SGLang localize the **received-load recovery boundary to 1.0055× the all-miss rate** ([0.9709, 1.0371]), matching 1.019 from measured deep-queue speed.
+- Mitigation menu: bounding concurrent sessions prevents thrashing via **lossless queuing (30/30 runs)** or shedding; a **mid-overload pausing cap** restored hits across A100, A40 and 4/4 TP4 32B runs; under processor sharing, a **pool-sized non-pausing cap n\*** eliminates collapse at all rates.
+- Multi-replica result: **load-aware escape routing is counterproductive** — it cascaded a 400-session surge to all 4 A100 replicas (3/3), inflating median latency 13.7× and uncached prefill 7.8×, while per-replica caps kept hits cluster-wide (3/3).
 
 ## Procedure (How-to Protect a Deployment)
-1. **Measure the all-miss capacity C** of the deployment: the maximum sustainable request rate when every request misses the prefix cache (send a stream of unique long prompts at max concurrency until saturation).
-2. **Measure the agentic all-miss arrival rate λ_am** of the real workload (prompts with no reusable prefix).
-3. **Check the danger zone**: if λ_am/C approaches or exceeds 1, thrashing is expected — hit rate will collapse (the paper observes a hit-rate cliff at ~1.115× threshold).
-4. **Enable scheduler load-cap admission control**: cap total offered load at ≈ **1.0026×C** (paper's steady-state setting). This bounds queue growth even under persistent all-miss bursts.
-5. **Plan recovery margins carefully**: after a thrashing episode, load must drop to ≈ **1.0055×C** or below before the hit rate recovers (two-phase workload result). Budget headroom > ~10% below the collapse point for recovery, not just for avoidance.
-6. **Monitor two signals jointly**: prefix-cache hit rate AND queue length. A hit-rate decline with rising queue is the thrashing signature — trigger admission tightening before the cliff.
-
-## Results
-- vLLM, two agent workloads: model-predicted stability boundary matches empirical collapse.
-- Hit-rate collapse observed at 1.115× the all-miss capacity; recovery boundary at 1.0055× (hysteresis).
-- With the 1.0026× load cap: bounded queues, high steady-state hit rate, failure mode eliminated.
+1. **Measure the all-miss capacity C** of the deployment: sustained request rate with the prefix cache disabled (cache-off benchmark at max concurrency).
+2. **Compare offered load λ against C.** The paper's theory is binary: at FCFS, λ > C means hits cease and queues grow linearly — burst spreading (1 min → 10–30 min) does NOT save you if sustained load still exceeds C.
+3. **Cap concurrency at the scheduler**: bound concurrent sessions so excess arrives via lossless queuing or shedding. This was sufficient to prevent thrashing in 30/30 runs.
+4. **If already in overload, pause admission** (mid-overload pausing cap) to let the drain clear trapped private-suffix load and restore hits; a pool-sized non-pausing cap n\* (processor-sharing regime) prevents collapse at any rate.
+5. **Do not enable overload escape routing to peer replicas** without per-replica caps — it spreads thrashing cluster-wide. Budget headroom per replica instead.
+6. **Plan recovery margins**: after a thrashing episode, received load must drop to ≈1.0055×C (CI [0.9709, 1.0371]) before the hit rate recovers; post-surge cuts recovered at 0.80·λ_ref but never at 1.15·λ_ref. Auto-scalers that only react at the collapse point will oscillate.
+7. **Monitor two signals jointly**: prefix-cache hit rate AND queue length. Declining hits + linearly growing queue is the thrashing signature — tighten admission before hit rate collapses.
 
 ## Relevance to Our Domain
-Complements our serving-infra line ([[explanation-cp-kv-sharding-context-parallelism]], [[reference-v3a-kv-cache-memory-budget-architecture]]): V3A budgets KV memory statically, this gives the *operational* control-theoretic bound for dynamic agentic traffic. The all-miss capacity as stability threshold is a practical Sizing rule for any agent platform running vLLM-class engines — and the hysteresis result is a warning for auto-scaling policies that react only at the collapse point.
+Complements our serving-infra line ([[explanation-cp-kv-sharding-context-parallelism]], [[reference-v3a-kv-cache-memory-budget-architecture]]): V3A budgets KV memory statically, this gives the *operational* control-theoretic bound for dynamic agentic traffic on SGLang/vLLM-class engines. The all-miss capacity as the single stability number is a practical sizing rule; the anti-pattern (escape routing) is a warning for multi-replica auto-scaling policies.
 
 ## References
 - Paper: https://arxiv.org/abs/2612.29390
-- Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.29390
 - Related: explanation-agentic-inference-storage-backed-kv, explanation-cov-eplb-covariance-aware-eplb

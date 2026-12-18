@@ -1,5 +1,5 @@
 ---
-title: Nobody Reads the Code Anymore — Why AI-Written Code Breaks Review-Based Governance
+title: Nobody Reads the Code Anymore — Price the Risk Instead of Guarding the Code
 diataxis: Explanation
 domain: software-development
 topic: ai-assisted-development
@@ -12,27 +12,25 @@ keywords:
 - software-development
 - explanations
 ---
-# Nobody Reads the Code Anymore — The Verification Bottleneck When AI Writes the Code
+# Nobody Reads the Code Anymore — The "Let Go and Price the Risk" Position
+
+*Editorial note (2026-12-18): re-grounded against the arXiv v1 abstract after an audit; an earlier version inverted the paper's thesis (it does NOT call for stronger review gates — it argues for abandoning universal code-guarding) and misattributed its authorship.*
 
 ## Overview
-An eleven-author CACM viewpoint piece (Gousios, Krintz, Notkin, Ernst, Gay, Jackson, Sadowski, Bodik and colleagues) documents a quiet inversion in software practice: when AI writes most of the code, the scarce resource is no longer *production* but **verification**. Because no human reads most generated code, programs drift into black-box status — not by design, but through sheer volume — and the review-based governance model the profession relies on stops functioning.
-
-## Problem Statement
-Software engineering governance was built on the assumption that a human reads and understands the code being merged. AI-generated volume breaks that assumption at three levels: (1) reviewers rubber-stamp what they cannot read at speed; (2) authors themselves never build a mental model of what the agent emitted; (3) accountability chains dissolve — when a black box fails, there is no "engineer who understood it" to hold the knowledge. The result is code that is *produced, executed, deployed — and never truly read*.
+Destefanis and Graziotin open with the observation that AI agents write the code, other agents review it, and in a growing number of teams it **ships without a person reading the diff**. Against the mainstream reflex — adapt code review, governance and quality control so a person stays in control of every change — they take the contrarian position that for **business and consumer software, it is time to let go: stop guarding the code and price the remaining risk**, the way businesses price most other risks.
 
 ## Key Arguments
-- **Volume asymmetry**: generation is now near-free, verification is not; every discipline that got cheap production without new verification practices ended in quality collapse.
-- **Black boxes by attrition**: legacy systems are black boxes because original authors left; AI systems become black boxes at birth.
-- **Review-as-theater**: human code review cannot scale to machine-rate output, so it degrades into a compliance ritual rather than a correctness gate.
-- **The call to action**: treat software engineering as a discipline of *trustworthy generation* — independent verification (testing, formal methods, static analysis as first-class gates), process standards, and explicit engineering responsibility rather than author-heroics.
+- **Risk-priced checking**: how much checking a change needs should depend on **what its failure would cost**, not on a blanket "human reads every diff" rule. A pricing/expected-loss framing replaces uniform review.
+- **Review loses its point**: if nobody reads the code, human code review as a universal gate no longer does the job it was designed for.
+- **Technical debt needs a second look**: with agents doing the reading, the classic "we read it later" justification for debt changes character.
+- **Requirements come back into focus**: when implementation is cheap and unread, the specification/requirement layer is where human attention should shift (the paper's "Time for Software Engineering!" reframing).
 
 ## Position in the Field
-This is a policy/position paper, not empirical research — its force comes from authorship (a broad PL/SE consensus) and its CACM venue. It reframes the "AI code quality" debate from model capability to **process and institutional design**: the fix is sociotechnical (verification infrastructure + accountability) rather than "better prompts".
+This is a **polemic position paper**, deliberately opposing the verification-gate mainstream (independent verification, formal gates, review-as-correctness-check). Both camps start from the same observation — code production has become near-free and unread — but draw opposite prescriptions: build stronger verification infrastructure (see [[how-to-writer-reviewer-agents-tapeless-adjoints]]) vs. triage guarding effort by failure cost. The split is worth holding explicitly when designing AI-first engineering workflows.
 
 ## Relevance to Our Domain
-Serves as the conceptual umbrella for our AI-assisted-dev coverage: our code-review reliability work ([[reference-ccfbench-llm-code-review-reliability]]) and agent-written-code verification ([[how-to-writer-reviewer-agents-tapeless-adjoints]]) are exactly the "independent verification" responses this paper calls for. For platform governance: it justifies investing in verification gates (CI property tests, static analysis, differential testing) as *the* capacity constraint of AI-first engineering orgs.
+The cost-tiered checking idea maps cleanly onto our own KB/agent pipelines: gate hard where failure is expensive (security-sensitive code, published notes), gate lightly where it is cheap to roll back (drafts, internal tooling). Pairs as thesis/antithesis with our independent-verification work ([[reference-ccfbench-llm-code-review-reliability]], [[how-to-writer-reviewer-agents-tapeless-adjoints]]).
 
 ## References
 - Paper: https://arxiv.org/abs/2612.26924
-- Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.26924
 - Related: reference-ccfbench-llm-code-review-reliability, how-to-writer-reviewer-agents-tapeless-adjoints

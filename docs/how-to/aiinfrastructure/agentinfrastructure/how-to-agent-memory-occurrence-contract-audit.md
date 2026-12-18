@@ -1,6 +1,6 @@
 ---
 title: Agent Memory Auditing — Occurrence Contracts and Storage Audits for Lossless
-  Memory
+  Memory Plugins
 diataxis: How-to Guide
 domain: ai-infrastructure
 topic: agent-infrastructure
@@ -14,32 +14,36 @@ keywords:
 - ai-infrastructure
 - how-to
 ---
-# Auditing Agent Memory — From "Lossless" Claims to Machine-Checkable Occurrence Contracts
+# Auditing Agent Memory — From "Lossless" Claims to a Machine-Checkable Occurrence Contract
+
+*Editorial note (2026-12-18): re-grounded against the arXiv v1 text after an audit; an earlier version described a corpus-wide audit of 84 artifacts with fabricated statistics. The paper is a rigorous single-system audit (the authors' own LCM-X plugin).*
 
 ## Overview
-Mishra (AISSFS Research) attacks the most overused claim in agent-memory products: "lossless storage". The paper's core move is semantic — losslessness must mean **every user-revealed fact persists in a retrievable form**, not just that embeddings can be reconstructed or benchmark scores are high. It formalizes this as a stable, machine-checkable **occurrence contract**, then audits 84 public agent-memory artifacts against it. Result: zero artifacts pass; 41.7% fail the most basic storage requirement, and 56% of failures are *silent* (the memory confidently answers wrong).
+Ryan (author of LCM-X) attacks the most overused claim in agent-memory products — "lossless storage" — from the hardest angle: a memory plugin **inside another agent's harness does not own the transcript**; the host replays, retries, merges and restarts it. The paper gives (a) a definition of *one message occurrence*, (b) a **retention contract** stated over it, and (c) a **storage audit of the plugin's store against the host's transcript**, applied to LCM-X (the authors' Lossless Context Management plugin for Hermes Agent) through v0.30.4.
 
-## Problem Statement
-Agent-memory evaluation has become saturated and detached from persistence: retrieval metrics can be high while facts are silently dropped, consolidated away, or deleted. Without an artifact-level definition of what "stored" means, "lossless" is unfalsifiable marketing.
+## The Occurrence Contract (retention half of losslessness)
+- **Each occurrence in the host's transcript is stored.**
+- **A replay creates none** (no duplicate/silent copies).
+- **Doubt favours a marked copy** (fail visible, never silently dropped).
+- Some cases stay explicitly open — the contract is honest about scope.
 
-## Procedure (How-to Audit an Agent Memory System)
-1. **Define the occurrence contract**: enumerate every user-revealed fact (occurrence) and specify the required surviving state — the fact must remain *retrievable*, not merely reconstructible from embeddings or summaries.
-2. **Classify loss mechanisms**: use the paper's taxonomy — **9 mechanisms across 6 failure surfaces**. Typical surfaces: ingestion (fact never written), consolidation (summarizer drops it), lifecycle (TTL/capacity eviction), retrieval (stored but unreachable). Missing (never stored) is the single most common mechanism (180 annotations in the corpus).
-3. **Instrument the storage layer**: at each write/consolidate/evict boundary, log whether each tracked occurrence survives, so loss can be attributed to a specific surface rather than inferred from final-answer errors.
-4. **Run contract checks per occurrence**: query each fact through the system's own retrieval path; classify pass/fail per mechanism.
-5. **Separate silent from detectable failures**: 56% of failures produce confident-but-wrong answers — these need explicit provenance ("was this ever stored?") in answers, not just better retrieval.
-6. **Refuse "lossless" labels** for any system that fails storage-side checks, regardless of benchmark scores (LoCoMo-style scores are reported but the claim lives or dies on the storage audit).
+## Procedure (How-to Audit Your Own Memory Plugin)
+1. **Define one occurrence** of a message, precisely enough to count it in the host transcript (the hard part: what identifies an occurrence — timestamp/message id or lack of them).
+2. **Audit store against host transcript**: for every final-transcript row, assert a stored match exists; for every replay/retry/undo, assert no *silent* second copy was created.
+3. **Build a stub host that reproduces the nasty cases** (replays, retries, undos, outside deliveries). LCM-X's stub reproduced one known shipped loss: *a changed reply without timestamp or message id was not stored*.
+4. **Run chats on a real gateway and count**: in the paper's twelve chats, every final-transcript row had a stored match, but retries/undos/outside deliveries often left *visible* second copies — visible duplicates satisfy "doubt favours a marked copy"; silent drops do not.
+5. **Run the storage audit mechanically across versions**: audits of v0.30.4 and v0.30.3 printed FAIL on 3 and 2 row-pairs; a hand check explained all five (host-appended pastes) — i.e., triage FAILs into plugin bug vs host artifact.
+6. **Run placebo (A/A′) reruns and check for silent benchmark-harness failures** before trusting any "lossless benchmark score" — and treat benchmark scores as *separate measurements* from durability:
+   LCM-X reports LoCoMo category scores (single-hop 84.30, multi-hop 66.31, temporal 79.75, open-domain 64.58) plus LongMemEval and BEAM (100K/10M) runs, but the losslessness claim lives or dies on the storage audit, not the score.
 
-## Results
-- Corpus: **84 public agent-memory artifacts**, 535 annotated loss events.
-- **41.7% fail** the most basic requirement (facts not stored in retrievable form); **zero of 84 fully pass** the contract.
-- Failure taxonomy: 9 mechanisms × 6 surfaces; Missing is dominant.
-- Silent-failure rate among losses: **56%**.
+## Results (what the audit method caught)
+- One real shipped loss reproduced on a stub host (identity-less changed reply).
+- Five FAIL pairs across two releases, fully triaged.
+- The headline methodological point: **"lossless" is a storage-side property; benchmark scores cannot substitute for it**.
 
 ## Relevance to Our Domain
-Directly operationalizes our agent-memory coverage ([[explanation-facts-first-episodic-memory-coding-agents]], [[how-to-semantic-dedup-episodic-memory-replay]]) — Facts-First fixes the ingestion side of this taxonomy; the occurrence contract is the missing *verification* step: a checklist any agent-memory component we build or adopt should pass before we call it persistent. Useful also as procurement due-diligence for third-party memory products.
+Directly operationalizes our agent-memory coverage ([[explanation-facts-first-episodic-memory-coding-agents]], [[how-to-semantic-dedup-episodic-memory-replay]]) — the occurrence contract is the missing *verification* step: a checklist any agent-memory component we build or adopt should pass before we call it persistent. Especially relevant since LCM-X is a memory plugin for Hermes Agent, our own harness class.
 
 ## References
 - Paper: https://arxiv.org/abs/2612.25039
-- Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.25039
 - Related: explanation-facts-first-episodic-memory-coding-agents, how-to-semantic-dedup-episodic-memory-replay

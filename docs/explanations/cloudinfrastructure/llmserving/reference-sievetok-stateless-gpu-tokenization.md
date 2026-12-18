@@ -1,10 +1,10 @@
 ---
-title: 'SieveTok — Stateless Exact GPU Tokenization: Parameters and Performance Tables'
+title: 'SieveTok — Stateless Exact GPU Tokenization: Design Parameters and Performance'
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: 'arXiv: SieveTok: Stateless, Exact GPU Tokenization with Bounded Memory and
-  Per-Call State Reuse (arXiv:2612.28884)'
+source: 'arXiv: SieveTok: Stateless, Exact GPU Tokenization for Batch and Online Workloads
+  (arXiv:2612.28884)'
 source_url: https://arxiv.org/abs/2612.28884
 date: 2026-12-18
 keywords:
@@ -15,48 +15,40 @@ keywords:
 ---
 # SieveTok — Stateless Exact GPU Tokenization: Design Parameters and Numbers
 
+*Editorial note (2026-12-18): re-grounded against the arXiv v1 text after an audit found earlier comparison tables (prior-art baselines, latency tables) unverified.*
+
 ## Overview
-Narayanan and Sridharan (Cerebras Systems) present SieveTok, a GPU tokenization design that keeps the **exact** greedy longest-match output of production BPE-style tokenizers while using **zero persistent device-side hash tables**. Instead of a resident hash map, it derives every call's state from a single compact device byte array via a six-stage pipeline, then discards the derived state at the call boundary — bounded memory and exact semantics at any vocabulary size.
+Zhang and Cao present SieveTok, a **stateless, bit-for-bit exact GPU tokenizer** that serves bulk batches and low-latency requests side by side. It targets the triad production systems need: **exact IDs** (routers and KV caches hash token IDs, so any drift causes prefix-router/KV misses), **corpus-scale throughput**, and **sub-millisecond megabyte prompts** — which existing CPU engines miss (host memory-channel saturation, unbounded per-worker caches) and prior GPU tokenizers miss (altered regex splitting or lockstep-warp slowdowns).
 
-## Problem Statement
-Tokenizers sit on the critical path of routers, KV caches, and serving front-ends. Token-level trie matching on the GPU stalls; hash-table lookup fixes it but introduces correctness, memory, and lifecycle bugs in multi-process serving. The prior state of the art (RDKT) requires a **persistent** hash table sized to a worst-case vocabulary bound.
+## Two Core Observations
+1. **>90% of regex-split pieces are already single-vocabulary tokens** resolvable in one lookup.
+2. **Skipping merges makes the GPU tokenize ~3× faster than PCIe can feed it**, leaving two-thirds of SMs free for online requests.
 
-## Technical Approach (Six-Stage Pipeline)
-1. **Match** — local longest-match computation.
-2. **Load** — fetch compact byte-array entries.
-3. **Insert** — populate derived per-token state.
-4. **Conflict resolution** — first-writer-wins atomics (deterministic, exact output).
-5. **Read-back** — materialize token IDs.
-6. **Publish** — emit results; derived state (head/next/valid per token) is **reused on the next call boundary** rather than persisted.
+## Architecture
+- **Bit-parallel regex masks** split text.
+- Hits resolve in **one offline-verified L2 lookup** (no persistent device hash table).
+- Misses are **deduplicated per batch** and merged by **length-grouped warps**.
+- **Feed-idle SMs are harvested into request lanes**, isolated across SMs, work queues and copy engines — batch and online traffic co-reside without interference.
 
-Key invariant: state is call-scoped, derived fresh from the compact byte array — no device hash table survives between calls, so memory is bounded and multi-process safe.
-
-## Reference Tables
-### Throughput (tokens/sec), H100, vs prior GPU tokenizers
-| Vocab | SieveTok vs FDBS | SieveTok vs RDKT |
-|-------|------------------|------------------|
-| 70k   | **2.07× faster** | n/a (below RDKT's 33.5M config) |
-| 1.0M  | **1.50× faster** | **1.34× faster** than 33.5M RDKT |
-| ≤1.0M | **5–7× faster** than TASTY (which loses accuracy at scale) | — |
-
-### Latency per token (ms)
-| System | 70k (H100) | 70k (RTX 5000 Ada) | 1.0M (H100) |
-|--------|-----------|--------------------|-------------|
-| TASTY  | **0.104** | 0.046 | 0.740 |
-| RDKT   | 0.203     | 0.261 | — |
-| FDBS   | 1.070     | 0.949 | — |
-| SieveTok | 0.298   | **0.282** | **0.389** |
-
-Trade-off to note: at small vocab TASTY has lower per-token latency (0.104 ms vs 0.298 ms on H100) — but TASTY is inexact at scale, and SieveTok wins by ~2× at 1.0M vocab where TASTY degrades 7×.
+## Verified Performance Numbers
+| Claim | Value |
+|-------|-------|
+| Exactness | bit-for-bit match with reference IDs across **six BPE families** (vs Hugging Face tokenizers 0.22.2) |
+| Kernel bandwidth | **>100 GB/s** on modern GPUs; **13.5–19.5×** faster than the prior exact GPU kernel across seven GPU models |
+| Latency | sub-millisecond median up to **1 MiB** prompts |
+| Host-to-host (8-GPU server) | **195–326 GB/s = 42–71 billion tokens/s**, 8.1–13.5× a 128-core dual-EPYC 7763 CPU node |
+| Online lanes | **~40,000 4 KiB requests/s** at sub-ms p99 on one GPU beside a full-rate batch stream |
+| Host memory traffic | ~1.9 B/B input vs 7–10 B/B on cold CPU runs |
+| Energy | GPU boards 6.8–7.7× below the CPU node's 33.5 J/GB single-call package |
+| Hardware tested | H200, GH200, RTX 4090, A100, A40 + dual-EPYC 7763 (128-core) CPU nodes |
 
 ## Applicability Notes
-- Choose when: exact tokenizer output must be preserved, serving is multi-process (no persistent device state to corrupt), or vocabulary sizes vary widely.
-- Don't choose when: 70k-vocab single-process latency is everything and approximate tokenization is acceptable (TASTY wins there).
+- Choose when: token IDs feed prefix-aware routers / token-indexed KV caches (exactness is non-negotiable), megabyte-prompt latency matters, or you must co-serve batch tokenization with online requests on GPUs already saturated by inference.
+- The stateless design (no persistent device-side tables) removes a class of multi-process/lifecycle bugs from GPU-side tokenizer deployments.
 
 ## Relevance to Our Domain
-Tokenization cost matters in our gateway/routing layer where token counting gates KV-cache reuse and cost metering ([[reference-v3a-kv-cache-memory-budget-architecture]]). The stateless design is the interesting infra property: it removes an entire class of device-memory lifecycle bugs from GPU-side tokenizer deployments.
+Tokenization cost matters in our gateway/routing layer where token counting gates KV-cache reuse and cost metering ([[reference-v3a-kv-cache-memory-budget-architecture]]). The host-memory-traffic and request-lane numbers are the practical sizing inputs for putting tokenization on GPUs next to serving.
 
 ## References
 - Paper: https://arxiv.org/abs/2612.28884
-- Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.28884
 - Related: how-to-prefix-cache-thrashing-admission-control

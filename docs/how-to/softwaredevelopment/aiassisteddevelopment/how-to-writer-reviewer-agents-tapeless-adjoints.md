@@ -4,8 +4,9 @@ title: Writer-Reviewer Agents for Tapeless Adjoint Code — Verifying Agent-Writ
 diataxis: How-to Guide
 domain: software-development
 topic: ai-assisted-development
-source: 'arXiv: Agent-written tapeless adjoints for reverse-mode AD in Fortran: a
-  verified adjoint compiler for MAGRATHEA (arXiv:2612.26419)'
+source: 'arXiv: Agent-written tapeless adjoints: a rule-constrained writer-reviewer
+  procedure for hand-style reverse-mode automatic differentiation in C++ and CUDA
+  (arXiv:2612.26419)'
 source_url: https://arxiv.org/abs/2612.26419
 date: 2026-12-18
 keywords:
@@ -14,31 +15,31 @@ keywords:
 - software-development
 - how-to
 ---
-# Writer-Reviewer Agents for Tapeless Adjoint Code — A Reproducible Protocol for Verified Scientific Kernels
+# Writer-Reviewer Agents for Tapeless Adjoint Code — A Rule-Constrained Protocol for Verified Scientific Kernels
+
+*Editorial note (2026-12-18): re-grounded against the arXiv v1 text after an audit; an earlier version claimed a Fortran codebase, a 58,700-line size, an 82–84/84 test count and specific token-cost figures that could not be found in the paper.*
 
 ## Overview
-Brahma (Université de Genève) demonstrates that LLM agents can write **non-trivial numerical kernels** — adjoint (reverse-mode automatic-differentiation) code for the 58,700-line Fortran planetary-interior solver MAGRATHEA — *provided* a separate reviewer agent audits them against existing test infrastructure. The agents produce a **tapeless reverse-mode AD compiler**: the hand-written checkpointing and dual-array machinery disappears, replaced by nine generated code-generation rules, and gradients check out to machine precision.
+Green, Devereux, Kirner and Naumann (the AD-tooling school behind tape-based differentiation research) show that LLM agents can write **non-trivial numerical kernels** — hand-style, **tapeless reverse-mode adjoints in C++ and CUDA** — provided generation is constrained to a fixed rule set and a **separate reviewer agent** audits the result against executable ground truth. Targets include classical numerical kernels and twelve functions from **MAGRATHEA**, an open-source planetary-interior modelling code: **every target ultimately received a verified adjoint**.
 
 ## Problem Statement
-Tapeless adjoint development is brutal engineering: developers manually reverse each primal operation, recompute intermediates in sweep 2, and thread dual storage through every variable. This is exactly the kind of mechanical-but-error-prone work where both humans and agents fail silently — so the paper's real contribution is the **verification protocol**, not just the generated code.
+Tapeless adjoint development is brutal engineering: developers manually reverse each primal operation, recompute intermediates in the second sweep, and thread dual storage through every variable — mechanical but error-prone work where both humans and agents fail silently. Existing tools (OpenAD/F for Fortran 95, Tapenade for Fortran/C) generate machine-style adjoints; the paper targets *hand-style* quality via agents. The real contribution is the **verification protocol**, not just the generated code.
 
 ## Procedure (Writer-Reviewer Protocol)
-1. **Fix the ground truth first**: ensure the primal solver has a regression/gradient test suite (here: 84 tests) — the reviewer's only judge. Do not attempt agent-written kernels without executable invariants.
-2. **Encode the semantic invariants as codegen rules**: instead of asking an agent to "write the adjoint", have it apply a fixed rule set (here 9 rules for reversing each primal operation) — this constrains generation to a verifiable schema.
-3. **Writer agent generates** the adjoint module per rule, including sweep-2 recomputation logic and dual-array handling.
-4. **Reviewer agent audits** against the full test suite — reading code, running tests, cross-checking AD semantics per rule. The reviewer, not the writer, is the cost center: **227–252K tokens reviewer vs 33–64K tokens writer** per adjoint (~290K total).
-5. **Triage failures to tape mode**: run tape-mode cross-validation; residual failures here (2/84) were traced to state restoration in tape mode, i.e. primal-code issues surfaced by the audit rather than adjoint bugs.
-6. **Ship with dual verification**: machine-precision gradient checks on a single CPU core + test-suite parity against the manual implementation.
+1. **Fix the ground truth first**: executable gradient invariants are the reviewer's only judge — adjoint and forward-mode gradients must agree, checked against central differences. Do not attempt agent-written kernels without them.
+2. **Encode the semantics as a fixed rule set**: the paper uses **nine rules in three local groups** (R1–R3 establish a reversible statement sequence — single assignment, no self-overwriting dependencies; the remaining groups govern recomputation and dual handling). The writer applies rules; it is never asked to "just write the adjoint".
+3. **Writer agent generates** the adjoint per rule (C++/CUDA, hand-style).
+4. **Reviewer agent audits** code against the test tiers, cross-checking AD semantics per rule; **reviewer consistency** is itself measured as an experiment (V-level), alongside hidden tests that the writer never sees.
+5. **Evaluate in tiers**: Tier A GradBench, Tier B classical numerical kernels, Tier C MAGRATHEA functions, Tier D maintenance + ablations (rule ablation D2, CUDA variant V4) — ablations show which rules carry the correctness.
+6. **Ship with dual verification**: near-machine-precision gradient agreement + performance benchmarked fairly (single pinned CPU core, g++ -O2, primal/adjoint calls interleaved, median of 20 passes).
 
 ## Results
-- 84-test suite: **82–84 passing**; the 2 failures are tape-mode state-restoration issues (primal side), not adjoint defects.
-- Gradients at **machine precision** on a single CPU core.
-- Full review of the 58,700-line codebase, 228 files; ~290K tokens/adjoint with the reviewer dominating cost.
+- Every target (classical kernels + 12 MAGRATHEA functions) ultimately reached a **verified adjoint**; adjoint/forward-mode gradients agreed to **near machine precision** in both stages, with central-difference discrepancy checks.
+- The procedure's economics (execution time, memory, verification effort, **token cost trade-offs**) are analysed explicitly; the reviewer pass dominates effort (paper-level magnitude, figures not restated here).
 
 ## Relevance to Our Domain
-The strongest evidence yet in our line that **agent-written numerical code is trustworthy only under independent verification** — the concrete instantiation of [[explanation-nobody-reads-code-time-for-software-engineering]]'s thesis, and methodologically identical to our CCF review-reliability work. The token-cost asymmetry (reviewer ≈ 5× writer) is a budgeting number for anyone planning agentic kernel-generation projects. Also directly useful for the user's CFD/AD interests: a working pattern for reverse-mode adjoints of Fortran solvers without hand-written checkpointing.
+Strongest evidence yet in our line that **agent-written numerical code is trustworthy only under independent verification** — the concrete instantiation of the verification-gate response to [[explanation-nobody-reads-code-time-for-software-engineering]]. Directly useful pattern for the user's CFD/AD work (NSCBC/CAFD Python tools): rule-constrained writer + test-driven reviewer + tiered hidden-test audit is a reusable recipe for agent-generated differentiable kernels.
 
 ## References
 - Paper: https://arxiv.org/abs/2612.26419
-- Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.26419
 - Related: explanation-nobody-reads-code-time-for-software-engineering, reference-ccfbench-llm-code-review-reliability

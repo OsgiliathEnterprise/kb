@@ -15,7 +15,7 @@ keywords:
 # Storage-Backed KV — Why Agentic Inference Needs a Storage Tier, Not Just More HBM
 
 ## Overview
-Elturki (Pensando Systems) argues that agentic serving changes the economics of the KV cache: long-lived tool loops repeatedly reactivate the same context state, so KV is no longer ephemeral per-request state but a **reused, cacheable object** — and HBM alone can't hold the working set. Through a simple capacity model, the paper positions storage as a first-class bandwidth-constrained resource in LLM serving, alongside compute and memory.
+*Editorial note (2026-12-18): author attribution corrected after audit — the paper is by Terner, Pan, Tarasov, Stoica and Trivedi, not the previously named author.* Terner et al. argue that agentic serving changes the economics of the KV cache: long-lived tool loops repeatedly reactivate the same context state, so KV is no longer ephemeral per-request state but a **reused, cacheable object** — and HBM alone can't hold the working set. Through a simple capacity model, the paper positions storage as a first-class bandwidth-constrained resource in LLM serving, alongside compute and memory.
 
 ## Problem Statement
 Agentic workloads (multi-step tool loops, persistent sessions) amortize prefill across turns *if* KV state survives between them. HBM capacity is too scarce and expensive to retain millions of tokens of session KV, so platforms either recompute (wasting FLOPs and latency) or drop state (breaking long-horizon agents). The missing design axis: a storage tier that holds KV state and feeds decode hardware at line rate.
