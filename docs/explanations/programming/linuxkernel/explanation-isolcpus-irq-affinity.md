@@ -2,13 +2,13 @@
 title: isolcpus Takes CPUs Off the Scheduler, but Hardware IRQs Still Land There
 diataxis: Explanation
 domain: programming
-topic: linuxkernel
+topic: linux-kernel
 source: DEV.to Tech News
 source_url: https://dev.to/sunshoutkernel/isolcpus-takes-cpus-off-the-scheduler-hardware-irqs-still-land-there-ihe
 date: 2026-11-06
 keywords:
 - knowledge-base
-- linuxkernel
+- linux-kernel
 - programming
 - explanations
 ---

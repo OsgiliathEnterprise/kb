@@ -14,8 +14,6 @@ keywords:
 - security-privacy
 - explanations
 ---
-# Exit Signs: Detecting Residential-Proxy Exits by Enumerating Their Backhaul Infrastructure
-
 Residential-proxy (RESIP) providers relay customer traffic (ad fraud, credential stuffing, large-scale scraping) through end-user devices called **exits**. Prior measurement work studied the *customer* side (buying IPs) or the *exit* side (installing the client). The paper *"Exit Signs"* (Khan, Heitkönig, van der Ham-de Vos, Sperotto, van Rijswijk-Deij — University of Twente / SIDN, arXiv:2612.07426, Dec 2026) attacks the blind spot in the middle: the **backhaul infrastructure** — the servers through which exits receive customer traffic and return it to customers. Network operators carry this traffic but had no practical signal to detect exits; this work gives them one.
 
 ## How the reverse-engineering works

@@ -3,13 +3,13 @@ title: 'Long-Horizon Agents and Durable Execution: Event-Logged Recovery for Wee
   Workflows'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: MartinFowler
 source_url: https://martinfowler.com/articles/durable-execution-agents.html
 date: 2026-11-11
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

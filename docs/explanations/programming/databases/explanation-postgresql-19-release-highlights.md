@@ -13,8 +13,6 @@ keywords:
 - programming
 - explanations
 ---
-# PostgreSQL 19 Release Highlights: REPACK, Plan Advice, and the Compatibility Traps
-
 PostgreSQL 19.0 was released **2026-11-19**. It is a major release with one headline operational feature (REPACK), a new planner-control extension family (pg_plan_advice / pg_stash_advice), meaningful replication and vacuum improvements — and a set of breaking changes that make the upgrade checklist non-trivial.
 
 ## The headline features

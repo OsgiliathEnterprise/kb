@@ -13,8 +13,6 @@ keywords:
 - ai-machine-learning
 - explanations
 ---
-# Vector Database at 100M Vectors: Why Qdrant, Milvus, and pgvector Diverge on Latency and Filtering
-
 ## Overview
 
 A VectorCB v4 open-loop benchmark compared Qdrant 1.12, Milvus 2.5 (standalone and 3-node), and PostgreSQL 17 + pgvector 0.8 on a 100M × 768-dim float32 corpus (~153 GB raw vectors) on identical hardware (3× c6id.4xlarge, 16 vCPU / 32 GB RAM / 1 TB NVMe-backed SSD). Headline: **Qdrant wins single-node throughput and latency consistency; Milvus wins horizontal scalability past ~200M vectors; pgvector wins TCO and transactional guarantees below ~10M vectors and should not run 100M in production.**

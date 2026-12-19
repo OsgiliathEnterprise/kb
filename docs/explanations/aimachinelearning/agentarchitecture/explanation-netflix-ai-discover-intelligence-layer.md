@@ -2,13 +2,13 @@
 title: 'Netflix AI Discover: A Governed Agent Harness for Production Recommendations'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: Netflix TechBlog
 source_url: https://netflixtechblog.com/engineering-ai-discover-e244944cdc38
 date: 2026-11-18
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

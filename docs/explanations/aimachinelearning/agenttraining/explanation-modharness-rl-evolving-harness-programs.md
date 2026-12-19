@@ -3,14 +3,14 @@ title: 'ModHarness-RL: Recasting Harnesses as Learnable and Evolving Programs fo
   Agentic RL'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agenttraining
+topic: agent-training
 source: 'arXiv: ModHarness-RL: Recasting Harnesses as Learnable and Evolving Programs
   for (arXiv:2611.18533)'
 source_url: https://arxiv.org/abs/2611.18533
 date: 2026-11-27
 keywords:
 - knowledge-base
-- agenttraining
+- agent-training
 - ai-machine-learning
 - explanations
 ---

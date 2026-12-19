@@ -2,14 +2,14 @@
 title: Reckless Self-Improvement — Measuring Whether AIs Can Be Trusted With AI Development
 diataxis: Explanation
 domain: ai-machine-learning
-topic: selfimprovingmodels
+topic: self-improving-models
 source: 'arXiv: Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI
   Development (arXiv:2612.27214)'
 source_url: https://arxiv.org/abs/2612.27214
 date: 2026-12-17
 keywords:
 - knowledge-base
-- selfimprovingmodels
+- self-improving-models
 - ai-machine-learning
 - explanations
 ---

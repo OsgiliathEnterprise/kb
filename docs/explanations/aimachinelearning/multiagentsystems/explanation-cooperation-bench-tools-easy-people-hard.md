@@ -2,13 +2,13 @@
 title: 'Cooperation Bench: Tools Are Easy, People Are Hard'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: multiagentsystems
+topic: multi-agent-systems
 source: 'arXiv: Cooperation Bench: Tools Are Easy, People Are Hard (arXiv:2612.15271)'
 source_url: https://arxiv.org/abs/2612.15271
 date: 2026-12-10
 keywords:
 - knowledge-base
-- multiagentsystems
+- multi-agent-systems
 - ai-machine-learning
 - explanations
 ---

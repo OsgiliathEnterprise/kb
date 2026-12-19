@@ -2,13 +2,13 @@
 title: Baseline-Aware Token Spike Detection for LLM Agents
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: DEV.to
 source_url: https://dev.to/opsveritas/when-llm-agent-token-spikes-hide-real-failures-kh8
 date: 2026-10-28
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

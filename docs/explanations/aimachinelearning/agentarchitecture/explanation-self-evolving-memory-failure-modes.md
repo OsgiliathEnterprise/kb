@@ -3,14 +3,14 @@ title: 'Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of th
   Evolution Loop'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: 'arXiv: Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes
   of the (arXiv:2611.39847)'
 source_url: https://arxiv.org/abs/2611.39847
 date: 2026-12-01
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

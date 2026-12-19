@@ -2,13 +2,13 @@
 title: How the Claude Code Team Builds a Verification Layer for Coding Agents
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: claude.dev Blog
 source_url: https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/
 date: 2026-11-17
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

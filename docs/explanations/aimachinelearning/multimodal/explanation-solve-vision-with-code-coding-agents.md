@@ -14,8 +14,6 @@ keywords:
 - ai-machine-learning
 - explanations
 ---
-# Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models
-
 ## Overview
 Luo et al. (arXiv:2611.34813, submitted 2026-11-25) run a controlled head-to-head between two routes to visual reasoning: video generation models that "denoise pixels" natively, versus coding agents that **write a program rendering the answer video**. Under identical inputs, output specification, and evaluator, the symbolic (program-synthesis) route wins decisively — questioning the assumption that native visual-medium reasoning is the more reliable path.
 

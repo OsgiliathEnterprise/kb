@@ -3,13 +3,13 @@ title: 'Post-Quantum TLS in Practice: What the December 2026 Tranco Top-1000 Sur
   Actually Measured'
 diataxis: Explanation
 domain: security-privacy
-topic: tlsssl
+topic: tls-ssl
 source: DEV.to Tech News
 source_url: https://dev.to/qshiftlabs/we-checked-the-top-1000-websites-for-post-quantum-tls-half-are-ready-the-biggest-ones-less-so-5ah6
 date: 2026-12-08
 keywords:
 - knowledge-base
-- tlsssl
+- tls-ssl
 - security-privacy
 - explanations
 ---

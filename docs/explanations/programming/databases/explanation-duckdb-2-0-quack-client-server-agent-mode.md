@@ -13,8 +13,6 @@ keywords:
 - programming
 - explanations
 ---
-# DuckDB 2.0: Quack Client-Server Protocol, Agent Mode, and Storage Format Migration Rules
-
 ## Overview
 DuckDB 2.0 ("Cinnamon Teal", released Oct 2026) is the biggest feature release since 1.0 — more than two years later. Per DuckLabs' Gábor Szárnyas, the headline is that DuckDB **can now run as a server**: the Quack remote protocol ships as a first-class citizen. Two other majors ride along: a new storage format and a new extensible SQL parser (now on by default). This complements [[explanation-duckdb-2-0-async-io-recursive-ctes-variant]], which covers the performance side of the same release.
 

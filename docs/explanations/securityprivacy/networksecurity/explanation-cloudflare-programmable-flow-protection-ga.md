@@ -3,13 +3,13 @@ title: Cloudflare Programmable Flow Protection GA — Customer-Written eBPF Pack
   on the Edge
 diataxis: Explanation
 domain: security-privacy
-topic: networksecurity
+topic: network-security
 source: HackerNews
 source_url: https://blog.cloudflare.com/programmable-flow-protection-ga/
 date: 2026-12-15
 keywords:
 - knowledge-base
-- networksecurity
+- network-security
 - security-privacy
 - explanations
 ---

@@ -13,8 +13,6 @@ keywords:
 - ai-infrastructure
 - explanations
 ---
-# AgentTax: AI Coding Agents as an Emerged Systems Workload
-
 *Bintang Dwi Marthen, Yunjia Zheng, Yiyu Liu, Raminder Singh, Manasvita Joshi, Minlan Yu, Juncheng Yang. arXiv:2612.22614 (cs.DC), submitted 2026-12-14.*
 
 ## Overview

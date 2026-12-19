@@ -2,13 +2,13 @@
 title: 'Positional Embeddings in Modern LLMs: RoPE, NoPE, and Partial Rotation'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: dlarchitectures
+topic: dl-architectures
 source: Ahead of AI (Sebastian Raschka) via HackerNews
 source_url: https://magazine.sebastianraschka.com/p/understanding-positional-embeddings
 date: 2026-11-15
 keywords:
 - knowledge-base
-- dlarchitectures
+- dl-architectures
 - ai-machine-learning
 - explanations
 ---

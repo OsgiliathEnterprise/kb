@@ -13,8 +13,6 @@ keywords:
 - programming
 - explanations
 ---
-# Project Leyden: AOT Training Runs, JEP 483/514/515, and the Road to Ahead-of-Time JIT Code
-
 Project Leyden improves Java **startup and warmup** by shifting work out of the critical path to peak performance. The mechanism is not static analysis (Rice's theorem: a complicated enough program defeats any static analysis) but **dynamic observation**: run the application under observation, discover what it actually loads and compiles, and persist that knowledge for later production runs.
 
 > Key takeaway from Dan Heidinga's JavaOne 2026 update: *"Invest in your training today."* The JVM team owns the complexity of what to cache; application teams own **producing good training runs**.

@@ -13,8 +13,6 @@ keywords:
 - ai-infrastructure
 - explanations
 ---
-# fork() for Agents: Agent Kernel for Non-blocking LLM Orchestration
-
 ## Overview
 Agent-Kernel est un runtime d'orchestration de agents LLM **non-bloquant** qui transpose au « plan de contenu » des agents un patron éprouvé des systèmes distribués : la récupération sélective de sous-graphe (re-exécuter uniquement les descendants d'un nœud en échec, en préservant le travail déjà terminé). Son primitive centrale, **Sub-Graph Recovery (SGR)**, se déclenche sur une simple exception — sans vérificateur entraîné ni planificateur — et s'appuie sur un substrat durable avec garantie formelle de préservation d'état.
 

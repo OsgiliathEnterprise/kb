@@ -2,13 +2,13 @@
 title: 'Deployed Agent Safety Is a History Problem: The AI Teammate Field Study'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: arXiv
 source_url: https://arxiv.org/abs/2612.17122
 date: 2026-12-14
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

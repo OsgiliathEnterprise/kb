@@ -12,8 +12,6 @@ keywords:
 - programming
 - explanations
 ---
-# Spring AI 2.0: Composable, Agentic Tool Calling via the Advisor Chain
-
 In Spring AI 1.x each chat-model implementation carried its **own private tool-execution loop** — functional but buried, with no way to hook in, observe intermediate steps, or compose it with other behaviors. **Spring AI 2.0 lifts the tool loop into the advisor chain as a first-class, composable component.** `ChatClient` runs every request through an ordered chain of advisors and supports *looping* — an advisor can re-enter the downstream chain — and the same mechanism drives tool-call loops, structured-output retry loops, and evaluation loops alike.
 
 The single architectural dial that governs everything is **advisor ordering**: where an advisor sits relative to the tool loop — *outside* (safe default) or *inside* (every iteration) — controls memory, observability, retries, and any custom advisor.

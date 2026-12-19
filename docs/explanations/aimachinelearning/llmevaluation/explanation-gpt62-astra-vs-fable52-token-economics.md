@@ -3,13 +3,13 @@ title: 'Reasoning Effort Dominates Cost: GPT-6.2 Astra vs Claude Fable 5.2 on Pr
   Billing Tasks'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llmevaluation
+topic: llm-evaluation
 source: TheNewStack
 source_url: https://thenewstack.io/gpt-6-2-astra-vs-claude-fable-5-2/
 date: 2026-11-23
 keywords:
 - knowledge-base
-- llmevaluation
+- llm-evaluation
 - ai-machine-learning
 - explanations
 ---

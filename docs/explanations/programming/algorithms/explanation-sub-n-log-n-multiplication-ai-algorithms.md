@@ -13,8 +13,6 @@ keywords:
 - programming
 - explanations
 ---
-# What AI Math Is Like: The Sub-n-log-n Multiplication Algorithm and the Anatomy of Galactic Algorithms
-
 Vitalik Buterin's walkthrough of OpenAI's **sub-n·log(n) integer multiplication result** — published as **OpenAI math preprint #109, "Integer multiplication below n log n"** (dated 2026-09-23, publicly released 2026-10-06, claiming O(n·(log n)^(1−κ)) time for multiplying n-bit integers) is less about the algorithm's practical value — it is "galactic", with constants too large to matter — than about *what kind of mathematics AIs are producing*: legitimate constructions built from known building blocks, stacked so deep that no human could hold the whole structure in their head.
 
 ## The landscape this sits in

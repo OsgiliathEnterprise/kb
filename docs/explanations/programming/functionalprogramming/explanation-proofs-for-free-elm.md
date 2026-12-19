@@ -2,13 +2,13 @@
 title: 'Proofs for Free: How Typed Functional Languages Eliminate Whole Bug Classes'
 diataxis: Explanation
 domain: programming
-topic: functionalprogramming
+topic: functional-programming
 source: HackerNews
 source_url: https://elm-lang.org/news/proofs-for-free
 date: 2026-12-10
 keywords:
 - knowledge-base
-- functionalprogramming
+- functional-programming
 - programming
 - explanations
 ---

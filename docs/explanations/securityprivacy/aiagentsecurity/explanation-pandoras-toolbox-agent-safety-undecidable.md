@@ -2,13 +2,13 @@
 title: Pandora's Toolbox Or Why Agent Safety Cannot Be Verified
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: Pandora''s Toolbox Or Why Agent Safety Cannot Be Verified (arXiv:2611.25325)'
 source_url: https://arxiv.org/abs/2611.25325
 date: 2026-11-20
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

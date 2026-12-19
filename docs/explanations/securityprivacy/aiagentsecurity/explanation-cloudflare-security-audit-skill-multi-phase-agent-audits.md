@@ -3,13 +3,13 @@ title: Cloudflare's Security Audit Skill — Multi-Phase Agent Audits with Indep
   Verified Findings
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: HackerNews
 source_url: https://github.com/cloudflare/security-audit-skill
 date: 2026-09-17
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

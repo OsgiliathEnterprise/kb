@@ -13,8 +13,6 @@ keywords:
 - security-privacy
 - explanations
 ---
-# Vsock-net: Safe and Fast Paravirtualized Network I/O for Confidential VMs
-
 **Authors:** Yun-Tang Chang, Hao-Jung Wei, Shih-Wei Li (cs.CR, cs.NI, cs.OS; submitted 2026-12-01)
 
 ## Overview

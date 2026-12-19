@@ -2,14 +2,14 @@
 title: 'Verification Transport: Measuring Judgment Stability in LLM-Agent Evaluation'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llmevaluation
+topic: llm-evaluation
 source: 'arXiv: Verification Transport: Measuring Judgment Stability in LLM-Agent
   Evaluation (arXiv:2611.18471)'
 source_url: https://arxiv.org/abs/2611.18471
 date: 2026-11-17
 keywords:
 - knowledge-base
-- llmevaluation
+- llm-evaluation
 - ai-machine-learning
 - explanations
 ---

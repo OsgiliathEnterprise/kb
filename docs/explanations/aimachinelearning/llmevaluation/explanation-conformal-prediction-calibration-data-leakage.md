@@ -3,14 +3,14 @@ title: Conformal Prediction Under Calibration Data Leakage — When Calibration 
   Have Already Been Trained On
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llmevaluation
+topic: llm-evaluation
 source: 'arXiv: Conformal Prediction Under Calibration Data Leakage in Language Models
   (arXiv:2612.27189)'
 source_url: https://arxiv.org/abs/2612.27189
 date: 2026-12-17
 keywords:
 - knowledge-base
-- llmevaluation
+- llm-evaluation
 - ai-machine-learning
 - explanations
 ---

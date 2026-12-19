@@ -2,14 +2,14 @@
 title: Distortion-Free Semantic Watermarks for Black-Box Generative Models
 diataxis: Explanation
 domain: security-privacy
-topic: modelprovenance
+topic: model-provenance
 source: 'arXiv: Distortion-Free Semantic Watermarks for Black-Box Generative Models
   (arXiv:2611.23208)'
 source_url: https://arxiv.org/abs/2611.23208
 date: 2026-11-20
 keywords:
 - knowledge-base
-- modelprovenance
+- model-provenance
 - security-privacy
 - explanations
 ---

@@ -3,13 +3,13 @@ title: 'AMDA: Running Unmodified CUDA Binaries on AMD GPUs with a 10 MiB Pure-Ru
   Zero-ROCm Runtime'
 diataxis: Explanation
 domain: ai-infrastructure
-topic: hardwareacceleration
+topic: hardware-acceleration
 source: HackerNews
 source_url: https://github.com/cleett/amda
 date: 2026-12-16
 keywords:
 - knowledge-base
-- hardwareacceleration
+- hardware-acceleration
 - ai-infrastructure
 - explanations
 ---

@@ -2,13 +2,13 @@
 title: 'SKILL.PNG: Learning Agent Skills in Pixel Space'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: 'arXiv: SKILL.PNG: Learning Agent Skills in Pixel Space (arXiv:2611.26296)'
 source_url: https://arxiv.org/abs/2611.26296
 date: 2026-11-23
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

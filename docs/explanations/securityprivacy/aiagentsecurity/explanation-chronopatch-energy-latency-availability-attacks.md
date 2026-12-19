@@ -2,14 +2,14 @@
 title: 'ChronoPatch: Black-Box Energy-Latency Attacks on Vision-Language Models'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: ChronoPatch: Black-Box Energy-Latency Attacks on Vision-Language Models
   (arXiv:2611.26117)'
 source_url: https://arxiv.org/abs/2611.26117
 date: 2026-11-21
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

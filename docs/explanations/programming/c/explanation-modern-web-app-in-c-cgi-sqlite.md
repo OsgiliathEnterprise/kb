@@ -12,8 +12,6 @@ keywords:
 - programming
 - explanations
 ---
-# A Modern Web App in C: CGI, OpenBSD httpd, and SQLite in 2026
-
 ## Overview
 
 Corey Prophitt shipped a commercial web product — [marketyour.games](https://marketyour.games/) — using the technology that dynamic websites ran on in 1994: a C program dropped in a `cgi-bin` directory, forked per request. The product is modern in everything except its serving model: user accounts, a search dashboard for content creators, folders, payments via Stripe, transactional emails via Postmark, progressive enhancement with no JavaScript required. The stack is [BCHS](https://learnbchs.org/): **O**penBSD, **C**, **H**ttpd, **S**QLite — one statically linked binary, one SQLite file, three libraries, and the whole application fits in your head.

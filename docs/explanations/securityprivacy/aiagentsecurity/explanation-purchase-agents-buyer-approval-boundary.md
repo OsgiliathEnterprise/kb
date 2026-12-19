@@ -3,14 +3,14 @@ title: 'When the Price Matches but the Order Changes: How Purchase Agents Use Bu
   Approval'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: When the Price Matches but the Order Changes: How Purchase Agents
   Use Buyer (arXiv:2612.05226)'
 source_url: https://arxiv.org/abs/2612.05226
 date: 2026-12-06
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

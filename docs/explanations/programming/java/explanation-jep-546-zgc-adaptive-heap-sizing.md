@@ -12,8 +12,6 @@ keywords:
 - programming
 - explanations
 ---
-# JEP 546: Adaptive Heap Sizing for ZGC (JDK 28)
-
 JEP 546 (owner Erik Österlund, status *Targeted* for JDK 28, component hotspot/gc, issue JDK-8377305) makes ZGC
 manage its own heap size. Instead of you choosing `-Xmx` and `-XX:SoftMaxHeapSize` by hand, you run:
 

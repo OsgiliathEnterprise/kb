@@ -12,8 +12,6 @@ keywords:
 - programming
 - explanations
 ---
-# AnduinOS 2.0: A Declarative, Privacy-First Ubuntu 26.04 Desktop Distro
-
 AnduinOS is a free, open-source, Windows-11-styled Linux desktop distribution built on Ubuntu, created by Anduin Xue (a former Microsoft software engineer). **AnduinOS 2.0** is a major rewrite, now officially maintained by AIURSOFT LIMITED (Hong Kong) — a transition from a solo effort to an internationally supported project.
 
 ## The core architectural change: declarative build pipeline

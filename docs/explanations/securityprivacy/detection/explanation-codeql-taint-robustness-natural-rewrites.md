@@ -14,8 +14,6 @@ keywords:
 - security-privacy
 - explanations
 ---
-# Preserve the Vulnerability, Break the Alert: Testing the Robustness of CodeQL Taint Tracking with Natural Rewrites
-
 ## Overview
 
 When a SAST alert vanishes after a code change, teams almost always read it as "the vulnerability is fixed". This paper (Cao, Ding & Xu) shows that inference is unreliable for CodeQL's JavaScript taint tracking: an LLM, given **only the alert itself** and no knowledge of CodeQL's internals, can produce innocuous-looking refactorings that keep the flaw fully live while silencing the analyzer. Roughly a quarter of real detected vulnerabilities can be made invisible this way — turning alert disappearance into weak evidence of remediation.

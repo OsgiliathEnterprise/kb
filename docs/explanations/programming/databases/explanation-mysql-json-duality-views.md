@@ -12,8 +12,6 @@ keywords:
 - programming
 - explanations
 ---
-# MySQL JSON Duality Views: One Database, Two Models (MySQL 9.7)
-
 A **JSON duality view** lets MySQL hand your application a complete JSON document — an order with its customer and
 line items — while the data stays in normal relational tables. Reading the view builds the document from the rows
 on demand; **writing a document back makes MySQL work out which rows to insert, update, or delete**. Nothing is

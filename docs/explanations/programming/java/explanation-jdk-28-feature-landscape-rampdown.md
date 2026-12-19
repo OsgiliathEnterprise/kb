@@ -13,8 +13,6 @@ keywords:
 - programming
 - explanations
 ---
-# JDK 28 Feature Landscape at Ramp-Down (December 2026): What Is Final, Preview, and Incubating
-
 JDK 28 entered **ramp-down phase 1** in early December 2026 — the feature set is **frozen**. Nicolai Parlog's Newscast #118 is the first complete tour. This note is the map; deep dives on individual JEPs live next to it (`explanation-jep-540-simple-json-api-incubator.md`, `explanation-jep-548-vector-api-thirteenth-incubator-jdk28.md`, and in `../Java-Fundamentals/explanation-jdk-28-value-classes-preview.md`).
 
 ## Finalized (no flag needed at GA)

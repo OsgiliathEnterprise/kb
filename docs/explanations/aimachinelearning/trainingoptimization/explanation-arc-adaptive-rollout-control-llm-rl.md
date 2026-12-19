@@ -14,8 +14,6 @@ keywords:
 - ai-machine-learning
 - explanations
 ---
-# ARC: Adaptive Rollout Control for Efficient Synchronous LLM Reinforcement Learning
-
 **Authors:** Yihui Zhang, Tianyu Wo, Jinghao Wang, Xiao Zhou, Huitian Xue, Xiaoyang Sun, Zeying Wang, Chunming Hu, Renyu Yang
 
 

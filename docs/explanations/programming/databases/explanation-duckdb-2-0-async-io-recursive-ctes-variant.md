@@ -13,8 +13,6 @@ keywords:
 - programming
 - explanations
 ---
-# DuckDB 2.0 — Why It Is Faster: Async I/O, Rewritten Recursive CTEs, and VARIANT Shredding
-
 DuckDB 2.0 (alpha) is faster on remote data not because of a new executor, but because it **overlaps network waiting with CPU work** and stops re-reading tables for recursive queries. All benchmark numbers below are from a single M5 laptop over home internet to us-east-1, so treat them as relative, not absolute.
 
 > **Release status (verified 2026-12-04):** this note was written against the alpha. **DuckDB 2.0.0 LTS "Cinnamon Teal" (*Spatula cyanoptera*) shipped on 2026-10-21** — the announcement calls it the team's biggest feature release so far (polished Quack protocol, async I/O, first-class VARIANT, agent mode, triggers, extensible SQL parser, ~20,000 commits since 1.x). The stable channel now ships everything described here; the benchmark tables below remain alpha-era numbers and should be read as relative.

@@ -2,14 +2,14 @@
 title: 'Know the Design, Pick the Attack: Sentence-Keyed Watermarks for LLMs'
 diataxis: Explanation
 domain: security-privacy
-topic: modelprovenance
+topic: model-provenance
 source: 'arXiv: Know the Design, Pick the Attack: Sentence-Keyed Watermarks for LLMs
   (arXiv:2611.34505)'
 source_url: https://arxiv.org/abs/2611.34505
 date: 2026-11-25
 keywords:
 - knowledge-base
-- modelprovenance
+- model-provenance
 - security-privacy
 - explanations
 ---

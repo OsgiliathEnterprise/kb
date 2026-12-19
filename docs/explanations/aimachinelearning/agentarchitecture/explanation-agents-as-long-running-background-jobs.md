@@ -3,13 +3,13 @@ title: 'Treat AI Agents Like Long-Running Background Jobs: The Seven Operational
   That Actually Break Them'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: DZone AI/ML
 source_url: https://dzone.com/articles/treat-ai-agents-like-long-running-background-jobs
 date: 2026-11-20
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

@@ -12,8 +12,6 @@ keywords:
 - programming
 - explanations
 ---
-# The Goose Language: A Memory-Safe Systems Language with No Heap
-
 Goose is a memory-safe systems language with **no heap allocator, no garbage
 collector, and no lifetime annotations**, by Wouter van Oortmerssen (author of
 the Lobster language). In the project's own benchmark suite Goose runs faster

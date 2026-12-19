@@ -3,13 +3,13 @@ title: When Encryption Falls — Information-Theoretic Containment of Self-Repli
   AI
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: arXiv
 source_url: https://arxiv.org/abs/2612.27093
 date: 2026-12-17
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

@@ -3,13 +3,13 @@ title: Keeping AI Code Generation Honest — A Deterministic Control Plane for M
   LLM Workflows
 diataxis: Explanation
 domain: ai-machine-learning
-topic: multiagentsystems
+topic: multi-agent-systems
 source: DZone AI/ML
 source_url: https://dzone.com/articles/deterministic-llm-code-generation
 date: 2026-12-05
 keywords:
 - knowledge-base
-- multiagentsystems
+- multi-agent-systems
 - ai-machine-learning
 - explanations
 ---

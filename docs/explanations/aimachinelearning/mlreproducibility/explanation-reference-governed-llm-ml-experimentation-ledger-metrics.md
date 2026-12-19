@@ -3,14 +3,14 @@ title: 'Evaluating Governed LLM-Driven ML Experimentation: Lifecycle, Provenance
   and Failure Metrics'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: mlreproducibility
+topic: ml-reproducibility
 source: 'arXiv: Evaluating Governed LLM-Driven ML Experimentation: Lifecycle, Provenance,
   (arXiv:2611.23678)'
 source_url: https://arxiv.org/abs/2611.23678
 date: 2026-11-19
 keywords:
 - knowledge-base
-- mlreproducibility
+- ml-reproducibility
 - ai-machine-learning
 - explanations
 ---

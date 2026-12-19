@@ -13,8 +13,6 @@ keywords:
 - software-development
 - explanations
 ---
-# Why Johnny Can't Vibe: The Competence Paradox of AI-Assisted Software Development
-
 ## Overview
 
 A mixed-methods empirical study asking where the work *actually* went after LLMs started writing code. The premise is that models generate code but not the responsibility that writing it carried — so the effort AI-assisted development was supposed to remove does not disappear, it relocates. Studied with Bangladeshi developers: 116 survey respondents plus contextual inquiry and interviews with 14 developers building an application using their own tooling. (29 pages, 9 figures; arXiv:2611.36449, cs.SE/cs.HC, 26 Nov 2026.)

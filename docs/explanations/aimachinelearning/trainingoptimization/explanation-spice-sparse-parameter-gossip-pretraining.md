@@ -12,8 +12,6 @@ keywords:
 - ai-machine-learning
 - explanations
 ---
-# SPICE: Sparse Parameter Gossip for LLM Pretraining
-
 ## Overview
 SPICE tackles communication-efficient **decentralized pretraining** of language models across geographically distributed resources — the regime where internet bandwidth is limited and variable, and global collective communication (as in DDP) is impractical. Decentralized training replaces all-reduce with peer-to-peer gossip, but sending full-model messages makes large peer neighborhoods prohibitively expensive. SPICE makes gossip messages sparse while keeping training quality, using error feedback with *corrected parameter values* that stay directly interpretable as peer neighborhoods change.
 

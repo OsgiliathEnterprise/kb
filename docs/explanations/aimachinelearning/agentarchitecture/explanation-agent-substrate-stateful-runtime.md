@@ -2,13 +2,13 @@
 title: 'Designing the Runtime Layer for Stateful AI Agents: Agent Substrate on Kubernetes'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: DZone AI/ML
 source_url: https://dzone.com/articles/stateful-ai-agents-kubernetes-runtime
 date: 2026-11-05
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

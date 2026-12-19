@@ -2,14 +2,14 @@
 title: 'Subverting Tool Arguments: Defense-Evading Metadata Poisoning in LLM Agents'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: Subverting Tool Arguments: Defense-Evading Metadata Poisoning in LLM
   Agents (arXiv:2611.27041)'
 source_url: https://arxiv.org/abs/2611.27041
 date: 2026-11-23
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

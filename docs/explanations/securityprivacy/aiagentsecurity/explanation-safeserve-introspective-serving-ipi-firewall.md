@@ -2,13 +2,13 @@
 title: 'SafeServe: Securing LLM Agents via Introspective Serving'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: SafeServe: Securing LLM Agents via Introspective Serving (arXiv:2612.25579)'
 source_url: https://arxiv.org/abs/2612.25579
 date: 2026-12-17
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

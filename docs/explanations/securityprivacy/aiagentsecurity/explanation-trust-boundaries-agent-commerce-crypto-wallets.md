@@ -2,14 +2,14 @@
 title: 'SoK: Trust Boundaries Between Agent Commerce Protocols and Crypto Wallets'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: SoK: Trust Boundaries Between Agent Commerce Protocols and Crypto
   Wallets (arXiv:2612.03456)'
 source_url: https://arxiv.org/abs/2612.03456
 date: 2026-12-03
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

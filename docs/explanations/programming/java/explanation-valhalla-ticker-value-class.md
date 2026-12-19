@@ -12,8 +12,6 @@ keywords:
 - programming
 - explanations
 ---
-# A Valhalla Ticker in One int: Packed value class (JEP 401, JDK 28 preview)
-
 Concrete, complete demonstration of a Project Valhalla `value` class (JEP 401, preview in JDK 28) that packs a stock ticker symbol (1–5 characters from `.0-9A-Z`) into a **single `int` field**, so HotSpot's C2 compiler can scalarize it — the `int` flows through locals, arguments and returns with no heap allocation.
 
 ![Ticker packing diagram](explanation-valhalla-ticker-value-class.svg)

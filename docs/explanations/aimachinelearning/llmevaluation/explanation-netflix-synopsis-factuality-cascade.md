@@ -2,13 +2,13 @@
 title: 'Netflix Synopsis Factuality: Confidence-Gated Cascade of Specialized LLM Judges'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llmevaluation
+topic: llm-evaluation
 source: Netflix TechBlog
 source_url: https://netflixtechblog.com/fact-checking-at-scale-building-a-more-accurate-and-efficient-synopsis-factuality-system-d7d85859d808
 date: 2026-11-10
 keywords:
 - knowledge-base
-- llmevaluation
+- llm-evaluation
 - ai-machine-learning
 - explanations
 ---

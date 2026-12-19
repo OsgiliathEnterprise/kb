@@ -2,13 +2,13 @@
 title: 'ext: eBPF-Style Verifiable Policies for Self-Improving Agent Harnesses'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: HackerNews
 source_url: https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/
 date: 2026-12-03
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

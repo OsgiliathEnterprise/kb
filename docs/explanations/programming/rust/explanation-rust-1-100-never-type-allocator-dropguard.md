@@ -12,8 +12,6 @@ keywords:
 - programming
 - explanations
 ---
-# Rust 1.100 Explained: Never Type, Allocator API, DropGuard, and Cargo Lints
-
 Rust 1.100.0 (2026-11-12) is a milestone release: the **never type** finally stabilizes after 10 years and 5 failed attempts, the **`Allocator` API** core lands, and Cargo gains its own lint system. Upgrade with `rustup update stable`.
 
 ## The never type `!` is finally nameable everywhere

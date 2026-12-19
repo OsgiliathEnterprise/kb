@@ -3,13 +3,13 @@ title: 'GLM-5.4 and the Loop Transformer: Reusing 28 Layers Twice for Depth With
   Parameters'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: dlarchitectures
+topic: dl-architectures
 source: HackerNews
 source_url: https://thenewstack.io/zai-glm54-loop-transformer/
 date: 2026-11-24
 keywords:
 - knowledge-base
-- dlarchitectures
+- dl-architectures
 - ai-machine-learning
 - explanations
 ---

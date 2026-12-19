@@ -12,8 +12,6 @@ keywords:
 - software-development
 - explanations
 ---
-# Two Testing Pitfalls in Layered Systems: Over-Mocking and Snapshot Sprawl
-
 Symptom that signals both problems at once: rename a private helper and fifteen tests across three folders turn red — the behaviour hasn't moved an inch. Each cleanup then costs an afternoon of test repair, so the team quietly stops tidying. **Tests that punish improvement do more harm than having none**, and layered code makes two kinds of brittle tests easy to write.
 
 ## Pitfall 1: over-mocking (mocking inside a layer)

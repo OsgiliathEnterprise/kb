@@ -2,14 +2,14 @@
 title: 'GAIT: Verifying AI Agents'''' Conduct Against Their Declared Intent with Goal-Conditioned'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: GAIT: Verifying AI Agents'''' Conduct Against Their Declared Intent
   with Goal-Conditioned (arXiv:2612.14080)'
 source_url: https://arxiv.org/abs/2612.14080
 date: 2026-12-10
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

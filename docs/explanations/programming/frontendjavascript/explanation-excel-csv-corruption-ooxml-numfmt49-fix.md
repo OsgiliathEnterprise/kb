@@ -2,13 +2,13 @@
 title: Excel Data Corruption in CSV Exports and the Minimal OOXML numFmtId=49 Fix
 diataxis: Explanation
 domain: programming
-topic: frontendjavascript
+topic: frontend-javascript
 source: DEV.to Tech News
 source_url: https://dev.to/pavelbelov/why-excel-turns-18-digit-ids-into-720592e18-and-how-a-25-kb-ooxml-writer-fixes-it-231k
 date: 2026-12-08
 keywords:
 - knowledge-base
-- frontendjavascript
+- frontend-javascript
 - programming
 - explanations
 ---

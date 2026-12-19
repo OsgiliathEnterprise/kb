@@ -13,8 +13,6 @@ keywords:
 - programming
 - explanations
 ---
-# Mason: A Columnar Postgres Read Replica on DuckDB — Architecture, Benchmarks, When It Wins
-
 **Mason** ([embeddable-hq/mason-data](https://github.com/embeddable-hq/mason-data), Apache-2.0) is a drop-in Postgres *read replica* whose storage engine is **DuckDB**. It's a single Node.js process that keeps its config and synced data in the folder you run it in, speaks the Postgres wire protocol (default port 5433), and **matches Postgres SQL semantics, not DuckDB's** — existing Postgres queries can be pointed at it directly; Mason rewrites them on the fly into the form DuckDB runs fastest.
 
 ## Architecture

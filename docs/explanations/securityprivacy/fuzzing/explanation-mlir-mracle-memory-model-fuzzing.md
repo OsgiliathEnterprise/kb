@@ -13,8 +13,6 @@ keywords:
 - security-privacy
 - explanations
 ---
-# MLIR-MRacle: Memory-Model-Aware Metamorphic Fuzzing of Concurrent MLIR
-
 ## Overview
 MLIR-MRacle is the first fuzzing framework for **concurrent MLIR** programs that is aware of hardware memory models (x86-TSO and other mainstream relaxed models). It finds real MLIR miscompilation bugs by combining a memory-model-guided IR generator with memory-model-aware metamorphic testing — avoiding the false positives and missed bugs of prior approaches.
 

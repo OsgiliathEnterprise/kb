@@ -3,13 +3,13 @@ title: Cloudflare's Disallow AI Training Setting — Keeping Search While Refusi
   Training
 diataxis: Explanation
 domain: security-privacy
-topic: websecurity
+topic: web-security
 source: HackerNews
 source_url: https://blog.cloudflare.com/accountable-mixed-use-ai-crawlers/
 date: 2026-09-16
 keywords:
 - knowledge-base
-- websecurity
+- web-security
 - security-privacy
 - explanations
 ---

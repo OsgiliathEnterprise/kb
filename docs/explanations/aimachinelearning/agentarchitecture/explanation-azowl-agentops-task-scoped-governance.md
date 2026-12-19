@@ -2,14 +2,14 @@
 title: 'AZOWL AgentOps: Task-Scoped Governance for Deployed Agent Applications'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: 'arXiv: AZOWL AgentOps: Task-Scoped Governance for Deployed Agent Applications
   (arXiv:2611.25562)'
 source_url: https://arxiv.org/abs/2611.25562
 date: 2026-11-21
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

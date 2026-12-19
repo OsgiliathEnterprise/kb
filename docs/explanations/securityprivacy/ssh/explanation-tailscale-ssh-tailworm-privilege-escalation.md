@@ -13,8 +13,6 @@ keywords:
 - security-privacy
 - explanations
 ---
-# Tailscale SSH Privilege-Escalation Incident: The Tailworm Report, TS-2026-014..017 and the v1.104.4 Fix
-
 A two-week October 2026 episode: an external security report ("Tailworm") alleging critical flaws in Tailscale SSH and headscale, Tailscale's own accelerated investigation, and a same-week patched release. It is a useful case study in how zero-trust mesh vendors handle credible external reports of privilege-escalation bugs in a product whose entire value proposition is "authorized access, least privilege."
 
 ## Timeline and findings

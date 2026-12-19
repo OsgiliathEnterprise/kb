@@ -2,14 +2,14 @@
 title: 'SoK: Bridging Secure Multi-Party Computation Protocols and Open-Source Frameworks'
 diataxis: Explanation
 domain: security-privacy
-topic: cryptographicprimitives
+topic: cryptographic-primitives
 source: 'arXiv: SoK: Bridging Secure Multi-Party Computation Protocols and Open-Source
   Frameworks (arXiv:2612.01541)'
 source_url: https://arxiv.org/abs/2612.01541
 date: 2026-12-03
 keywords:
 - knowledge-base
-- cryptographicprimitives
+- cryptographic-primitives
 - security-privacy
 - explanations
 ---

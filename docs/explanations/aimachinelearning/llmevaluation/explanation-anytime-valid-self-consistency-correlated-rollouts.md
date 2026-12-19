@@ -3,14 +3,14 @@ title: 'Realized versus Population Reliability: Anytime-Valid Self-Consistency C
   under Correlated Reasoning'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llmevaluation
+topic: llm-evaluation
 source: 'arXiv: Realized versus Population Reliability: Anytime-Valid Self-Consistency
   Certification (arXiv:2611.26592)'
 source_url: https://arxiv.org/abs/2611.26592
 date: 2026-11-21
 keywords:
 - knowledge-base
-- llmevaluation
+- llm-evaluation
 - ai-machine-learning
 - explanations
 ---

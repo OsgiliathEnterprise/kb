@@ -2,13 +2,13 @@
 title: 'Office Party: LD_PRELOAD Skill-Composition RCE in Claude Document Skills'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: DEV.to (AIR Security research write-up)
 source_url: https://dev.to/randomchaos/claude-office-party-enables-linux-code-execution-41h
 date: 2026-11-15
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

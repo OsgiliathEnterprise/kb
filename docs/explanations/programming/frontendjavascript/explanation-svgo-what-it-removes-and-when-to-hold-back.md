@@ -2,13 +2,13 @@
 title: What an SVG Optimizer Actually Removes (and When to Tell It Not To)
 diataxis: Explanation
 domain: programming
-topic: frontendjavascript
+topic: frontend-javascript
 source: DEV.to Tech News
 source_url: https://dev.to/gotoolsonline/what-an-svg-optimizer-actually-removes-and-when-to-tell-it-not-to-3ip1
 date: 2026-12-05
 keywords:
 - knowledge-base
-- frontendjavascript
+- frontend-javascript
 - programming
 - explanations
 ---

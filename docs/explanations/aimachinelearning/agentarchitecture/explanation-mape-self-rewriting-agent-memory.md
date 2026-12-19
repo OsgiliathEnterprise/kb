@@ -2,14 +2,14 @@
 title: 'MAPE: LLM Agent Memory with Semantic Evolution — Self-Rewriting Agent Memory'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: 'arXiv: MAPE: LLM Agent Memory with Semantic Evolution — Self-Rewriting Agent
   Memory (arXiv:2611.17068)'
 source_url: https://arxiv.org/abs/2611.17068
 date: 2026-11-14
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

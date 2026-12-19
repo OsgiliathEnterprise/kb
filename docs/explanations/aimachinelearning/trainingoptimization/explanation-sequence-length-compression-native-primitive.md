@@ -14,8 +14,6 @@ keywords:
 - ai-machine-learning
 - explanations
 ---
-# Shorter Sequences, Faster Models: Sequence Length Compression as a Stackable Primitive for LLM Training and Inference — Compressing the Token Stream Natively
-
 ## Overview
 
 Existing efficiency techniques for decoder-only LLMs make per-token attention cheaper — smaller KV caches, restricted receptive fields, replaced attention operators — but they all leave the *number of tokens flowing through the network* unchanged. Feed-forward layers and token-wise projections still scale with full sequence length, so does most of the attention cost. This paper proposes compressing the token stream itself: a single normalization-projection module between the embedding layer and an otherwise unmodified transformer trunk lets a decoder-only LLM operate natively on compressed sequences, including its own generated tokens.

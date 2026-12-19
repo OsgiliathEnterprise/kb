@@ -14,8 +14,6 @@ keywords:
 - software-development
 - explanations
 ---
-# Rebuilding an Enterprise Software Development Lifecycle Around Coding Agents: An Industrial Experience Report from the London Specialty Insurance Market
-
 ## Overview
 Jansen, Kellerman, Owens, Siggers & McFadden (arXiv:2612.15607, cs.SE) report on delivering **Broker WorkBench**, a specialty insurance/reinsurance placement platform for the London market, where coding agents' collapse of software generation's marginal cost let the team abandon a Scrum-based, estimation-driven process for a continuous, agent-assisted lifecycle.
 

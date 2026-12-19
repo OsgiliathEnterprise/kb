@@ -2,13 +2,13 @@
 title: Behavioral Hijacking of World Models
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: Behavioral Hijacking of World Models (arXiv:2612.04135)'
 source_url: https://arxiv.org/abs/2612.04135
 date: 2026-12-03
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

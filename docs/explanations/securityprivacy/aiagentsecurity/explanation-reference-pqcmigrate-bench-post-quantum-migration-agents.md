@@ -3,14 +3,14 @@ title: 'PQCMigrate-Bench: Can LLM Agents perform Real-World Post-Quantum Cryptog
   Migrations?'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: PQCMigrate-Bench: Can LLM Agents perform Real-World Post-Quantum Cryptographic
   (arXiv:2612.06106)'
 source_url: https://arxiv.org/abs/2612.06106
 date: 2026-12-03
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

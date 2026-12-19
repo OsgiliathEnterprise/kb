@@ -14,8 +14,6 @@ keywords:
 - software-development
 - explanations
 ---
-# Useful but Unwieldy: Engineer Perceptions of CoT Explanations in Coding Agents
-
 **Authors:** Carlos Rafael Catalan, Lheane Marie Dizon, Patricia Nicole Monderin, Hyo Jin Do, Qiaosi Wang.
 
 

@@ -2,13 +2,13 @@
 title: Mini Shai-Hulud — The TanStack npm Worm That Spread Through a Dependabot Bump
 diataxis: Explanation
 domain: security-privacy
-topic: supplychain
+topic: supply-chain
 source: DEV.to Tech News
 source_url: https://dev.to/axrisi/tanstack-npm-supply-chain-attack-how-a-dependabot-bump-spread-a-worm-1h4l
 date: 2026-10-01
 keywords:
 - knowledge-base
-- supplychain
+- supply-chain
 - security-privacy
 - explanations
 ---

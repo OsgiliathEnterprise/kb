@@ -14,8 +14,6 @@ keywords:
 - software-development
 - explanations
 ---
-# Git History Is a Pangenome: Repetition in Code Training Corpora and What Deduplication Removes, Keeps and Misses
-
 **Authors:** Saurabh Chopra
 
 

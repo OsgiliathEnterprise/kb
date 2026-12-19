@@ -2,13 +2,13 @@
 title: 'Libtt: A Compiler and Runtime for Tenstorrent Processors'
 diataxis: Explanation
 domain: ai-infrastructure
-topic: hardwareacceleration
+topic: hardware-acceleration
 source: 'arXiv: Libtt: A Compiler and Runtime for Tenstorrent Processors (arXiv:2611.34273)'
 source_url: https://arxiv.org/abs/2611.34273
 date: 2026-11-28
 keywords:
 - knowledge-base
-- hardwareacceleration
+- hardware-acceleration
 - ai-infrastructure
 - explanations
 ---

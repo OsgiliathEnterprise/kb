@@ -12,8 +12,6 @@ keywords:
 - programming
 - explanations
 ---
-# ZGC: A Decade of Redefining Java Performance
-
 ZGC (the "Z" Garbage Collector) has evolved over the past decade from an experimental feature in JDK 11 into a production-ready concurrent collector powering latency-critical services worldwide. This note summarizes the retrospective talk by Stefan Johansson (Oracle, Java Platform Group) at JavaOne 2026, covering ZGC's history, internal mechanisms, performance in recent JDKs, and future plans.
 
 ## Why ZGC exists

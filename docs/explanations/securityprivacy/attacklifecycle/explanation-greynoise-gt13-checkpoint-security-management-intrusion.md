@@ -3,13 +3,13 @@ title: 'GreyNoise GT13: Check Point Security Management Server Intrusion Campaig
   (24 Servers, 22 Orgs)'
 diataxis: Explanation
 domain: security-privacy
-topic: attacklifecycle
+topic: attack-lifecycle
 source: HackerNews
 source_url: https://www.greynoise.io/blog/check-point-security-management-servers-intrusion-campaign
 date: 2026-11-24
 keywords:
 - knowledge-base
-- attacklifecycle
+- attack-lifecycle
 - security-privacy
 - explanations
 ---

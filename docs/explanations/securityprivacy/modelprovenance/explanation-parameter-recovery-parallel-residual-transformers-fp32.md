@@ -3,14 +3,14 @@ title: 'Parameter Recovery of Parallel-Residual Transformers under Finite Precis
   Attack on Pythia-14M'
 diataxis: Explanation
 domain: security-privacy
-topic: modelprovenance
+topic: model-provenance
 source: 'arXiv: Parameter Recovery of Parallel-Residual Transformers under Finite
   Precision: (arXiv:2612.13092)'
 source_url: https://arxiv.org/abs/2612.13092
 date: 2026-12-09
 keywords:
 - knowledge-base
-- modelprovenance
+- model-provenance
 - security-privacy
 - explanations
 ---

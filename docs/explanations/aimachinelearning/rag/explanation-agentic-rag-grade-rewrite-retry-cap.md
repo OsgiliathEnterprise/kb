@@ -12,8 +12,6 @@ keywords:
 - ai-machine-learning
 - explanations
 ---
-# Agentic RAG: Grade, Rewrite, Retry with a Cost Cap
-
 Agentic RAG lets an agent decide **when and how** to retrieve while preparing an answer. This article tests one specific design — **grade → rewrite → retry with a cap** — and quantifies the returns. The headline: a single BM25 search found 20/40 questions; cap 2 got 32/40; cap 4 got 38/40 — but **round 4 rescued nothing** while spending 593 tokens.
 
 ## Why one search misses

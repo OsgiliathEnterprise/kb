@@ -3,13 +3,13 @@ title: Cloudflare Becomes a Public Certificate Authority — GlobalSign Root, AC
   and Merkle Tree Certificates
 diataxis: Explanation
 domain: security-privacy
-topic: tlsssl
+topic: tls-ssl
 source: HackerNews
 source_url: https://blog.cloudflare.com/cloudflare-certificate-authority/
 date: 2026-11-30
 keywords:
 - knowledge-base
-- tlsssl
+- tls-ssl
 - security-privacy
 - explanations
 ---

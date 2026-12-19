@@ -12,8 +12,6 @@ keywords:
 - programming
 - explanations
 ---
-# Stream-Source: Virtual-Thread-Friendly Data Streaming for the Loom Era
-
 ## Why Blocking Came Back (and What Was Missing)
 
 Project Loom and virtual threads ([JEP 444](https://openjdk.org/jeps/444)) changed the calculus on blocking: Java applications no longer need to be async and non-blocking to scale — simply block, and the JDK handles platform-thread sharing transparently. Spring's current generation has a JDK 17 baseline but recommends JDK 25 (latest LTS), which takes full advantage of Loom, crucially with [JEP 491](https://openjdk.org/jeps/491) on Java 24+ resolving thread pinning in `synchronized` blocks. [JEP 543](https://openjdk.org/jeps/543), Structured Concurrency in Java 28, removes async complexity from source code and stack traces.

@@ -2,13 +2,13 @@
 title: 'NeuronSoup: Evolving Asynchronous, Shared-Neuron Temporal Graphs without Backpropagation'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: mlops
+topic: ml-ops
 source: arXiv
 source_url: https://arxiv.org/abs/2607.15217
 date: 2026-07-16
 keywords:
 - knowledge-base
-- mlops
+- ml-ops
 - ai-machine-learning
 - explanations
 ---

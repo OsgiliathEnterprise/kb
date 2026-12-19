@@ -14,8 +14,6 @@ keywords:
 - ai-machine-learning
 - explanations
 ---
-# OpenGNS: An Open Dataset of the Gradient Noise Scale across Vision, Language, and Diffusion Models
-
 ## Overview
 OpenGNS is the first open dataset of Gradient Noise Scale (GNS) measurements across modern architectures: 400+ GNS trajectories spanning ResNet image classification, GPT autoregressive language modeling, and Diffusion Transformer image synthesis. GNS measures the signal-to-noise ratio of SGD gradients and approximates the Critical Batch Size (CBS), but until now had only appeared in closed frontier-model technical reports.
 

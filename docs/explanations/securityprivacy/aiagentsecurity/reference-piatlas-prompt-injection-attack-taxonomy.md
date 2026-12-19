@@ -3,14 +3,14 @@ title: 'PIAtlas: A SoK Taxonomy of Prompt Injection Attacks and the PICorpus Ben
   Collection'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: SoK: PIAtlas: Decomposing the Unbounded Prompt Injection Attack Space
   (arXiv:2610.24999)'
 source_url: https://arxiv.org/abs/2610.24999
 date: 2026-10-25
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

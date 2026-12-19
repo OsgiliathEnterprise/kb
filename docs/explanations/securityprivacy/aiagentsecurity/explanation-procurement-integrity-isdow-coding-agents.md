@@ -3,14 +3,14 @@ title: 'From Vendor-Neutral Request to Paid Backend: Procurement Integrity at th
   Commitment Boundary of AI Coding Agents'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: From Vendor-Neutral Request to Paid Backend: Procurement Integrity
   at the (arXiv:2612.02980)'
 source_url: https://arxiv.org/abs/2612.02980
 date: 2026-12-03
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

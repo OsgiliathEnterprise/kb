@@ -14,8 +14,6 @@ keywords:
 - software-development
 - explanations
 ---
-# VeilPRBench: Can Code Review Agents Catch Vulnerabilities in Pull Requests That Resolve Real Issues?
-
 ## Overview
 Song, Yin, Xiao, He, Li, Teng, Liu, Zhu & Li (arXiv:2612.05271, submitted 2026-12-03; 54 pages, 16 figures, 41 tables) introduce **VeilPRBench**, an executable benchmark for a specific and under-tested failure mode of automated code review: a pull request that genuinely resolves its reported issue *while* introducing a logic vulnerability. The core result: across 16 deployed review workflows, attack blocking averages only **25.0%**, with the best workflow at **55.2%** — a substantial security gap in the tooling that increasingly gates merges.
 

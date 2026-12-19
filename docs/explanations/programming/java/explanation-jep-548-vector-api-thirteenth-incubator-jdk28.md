@@ -13,8 +13,6 @@ keywords:
 - programming
 - explanations
 ---
-# JEP 548 — Vector API (Thirteenth Incubator) Targeted to JDK 28: Float16 Lanes and SVE Shapes
-
 [JEP 548](https://openjdk.org/jeps/548) re-incubates the Vector API in **JDK 28** — its thirteenth round of incubation, following JEP 338 (JDK 16), 414, 417, 426, 438, 448, 460, 469, 489, 508, 529, and [537](https://openjdk.org/jeps/537). Owner: Paul Sandoz; reviewed by Vladimir Ivanov. The API's purpose is unchanged: express SIMD vector computations in Java that **reliably compile at run time to optimal vector instructions** on supported CPUs, instead of gambling on HotSpot's auto-vectorizer.
 
 ## What actually changed in this round

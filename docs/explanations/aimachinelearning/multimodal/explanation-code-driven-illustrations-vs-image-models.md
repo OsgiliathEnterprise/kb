@@ -13,8 +13,6 @@ keywords:
 - ai-machine-learning
 - explanations
 ---
-# Code-Driven AI Illustrations vs Bitmap Image Models: Why LLMs Write Code Instead of Pixels
-
 ## Overview
 
 A trend in frontier LLMs released in the second half of 2026 (Claude Opus 5.5, GPT-6 Astra, Gemini 4 Neon): they are substantially better at visual reasoning and creative design than their predecessors. The practical consequence — highlighted by Simon Willison on November 28, 2026 — is that **asking a text-output model to produce an image as code (SVG, HTML/CSS, canvas, Blender scripts, WebGPU shaders, PDF) now beats asking a bitmap image model for pixels** for most non-photorealistic work.

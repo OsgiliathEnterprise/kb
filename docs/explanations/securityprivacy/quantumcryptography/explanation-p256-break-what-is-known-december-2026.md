@@ -3,13 +3,13 @@ title: 'The P-256 Break Rumors of December 2026: What Is Actually Known, What Is
   and How to Think About Uncertainty'
 diataxis: Explanation
 domain: security-privacy
-topic: quantumcryptography
+topic: quantum-cryptography
 source: HackerNews
 source_url: https://www.int08h.com/post/how-cooked-are-your-keys/
 date: 2026-12-06
 keywords:
 - knowledge-base
-- quantumcryptography
+- quantum-cryptography
 - security-privacy
 - explanations
 ---

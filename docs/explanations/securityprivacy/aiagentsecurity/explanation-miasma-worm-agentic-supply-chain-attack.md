@@ -2,13 +2,13 @@
 title: 'The Miasma Worm: How AI Coding Agents Became a Supply Chain Attack Surface'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: DEV.to Tech News
 source_url: https://dev.to/coridev/the-miasma-worm-how-ai-coding-agents-became-a-supply-chain-attack-surface-5af
 date: 2026-10-19
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

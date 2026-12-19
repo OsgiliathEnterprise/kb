@@ -12,8 +12,6 @@ keywords:
 - programming
 - explanations
 ---
-# gopgext: Building PostgreSQL Extensions in Go with TinyGo
-
 **gopgext** builds PostgreSQL extensions from plain Go code using **TinyGo**. The core idea: mark a Go function with a `//gopgext:function` comment and it becomes a SQL function — gopgext generates the **C glue, the install script, and the `.control` file** for you. It is explicitly **experimental**: a bug in the generated code or the Go runtime runs *inside the server process*, where it can crash PostgreSQL or corrupt data, and the API may change without notice.
 
 ## The minimal extension

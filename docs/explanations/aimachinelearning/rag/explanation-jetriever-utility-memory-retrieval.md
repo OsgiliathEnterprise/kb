@@ -13,8 +13,6 @@ keywords:
 - ai-machine-learning
 - explanations
 ---
-# Jetriever: Shifting Agent Memory Retrieval from Similarity to Utility
-
 ## Overview
 
 A useful memory need not resemble the question it helps answer. Jetriever replaces embedding-similarity search over an agent's memory store with **full-pool utility scoring**: every stored memory is ranked by an LLM's (Jev's) decision score for how useful it is to the current question. The result is a large jump on indirect queries where the gold memory shares little surface text with the question.

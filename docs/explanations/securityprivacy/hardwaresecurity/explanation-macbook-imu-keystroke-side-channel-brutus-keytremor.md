@@ -2,13 +2,13 @@
 title: 'MacBook IMU Keystroke Side Channel: BRUTUS Attack and the keytremor Open Implementation'
 diataxis: Explanation
 domain: security-privacy
-topic: hardwaresecurity
+topic: hardware-security
 source: HackerNews
 source_url: https://github.com/ds-kimi/keytremor
 date: 2026-12-15
 keywords:
 - knowledge-base
-- hardwaresecurity
+- hardware-security
 - security-privacy
 - explanations
 ---

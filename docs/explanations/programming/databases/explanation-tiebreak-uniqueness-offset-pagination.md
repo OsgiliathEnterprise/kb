@@ -12,8 +12,6 @@ keywords:
 - programming
 - explanations
 ---
-# Offset Paging Tiebreaks: Table-Level Uniqueness Is Not Result-Level Uniqueness
-
 PostgreSQL's `LIMIT` documentation recommends ordering results uniquely so page boundaries are predictable, suggesting you append a unique key to break ties ([postgresql.org/docs/18/queries-limit.html](https://www.postgresql.org/docs/18/queries-limit.html)). The trap: that advice is about the **ordered result**, not the base table. When a query joins a one-to-many child table, the driving table's primary key can be unique in its table and still **repeat in every returned row of a parent with multiple children** — leaving the page boundary undetermined even after the full `ORDER BY` list is applied.
 
 ## The two positions

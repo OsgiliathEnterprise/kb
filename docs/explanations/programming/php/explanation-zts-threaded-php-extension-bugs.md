@@ -13,8 +13,6 @@ keywords:
 - programming
 - explanations
 ---
-# Why ZTS Breaks PHP Extensions Written for php-fpm: Shared State, Thread Lifecycle, and the memory_limit Trap
-
 Most PHP extensions are written and tested under **php-fpm**, where a worker serves one request at
 a time — so anything "process-wide" behaves as if it were private to the request. Threaded SAPIs
 (**FrankenPHP**, embed SAPI) run many requests concurrently in **one process**, and every

@@ -13,8 +13,6 @@ keywords:
 - programming
 - explanations
 ---
-# JEP 547: Lazy Constants (Fourth Preview) Targeted to JDK 28
-
 JEP 547 re-previews the **lazy constants** API in JDK 28 **with no changes** from the JDK 27 preview (JEP 531). Authors Per Minborg & Maurizio Cimadamore; component `core-libs/java.lang`; status Targeted; effort/duration S. A lazy constant (`java.lang.LazyConstant`) holds unmodifiable data that the JVM treats as a **true constant** — it gets the same constant-folding optimizations as a `final` field — while allowing the initialization to be deferred to first use.
 
 ## The gap it fills: between `final` and mutable

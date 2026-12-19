@@ -12,8 +12,6 @@ keywords:
 - programming
 - explanations
 ---
-# Java's Project Roadmap in 2026: Valhalla, Leyden, Babylon, Panama, Amber, Loom, Detroit
-
 Oracle's Java team (Nicolai Parlog) presented "Java Next" at Devoxx Belgium 2026, framing the state and direction of Java's big projects. The core claim: **Amber and Leyden, Panama and Loom have already delivered major improvements to the language, APIs, and runtime — but none of them are done**, while Valhalla and Babylon are "just getting started."
 
 This note maps each project to the problem it solves, so the roadmap reads as a coherent program rather than seven parallel efforts.

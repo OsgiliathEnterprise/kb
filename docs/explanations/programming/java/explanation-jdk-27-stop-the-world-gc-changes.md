@@ -12,8 +12,6 @@ keywords:
 - programming
 - explanations
 ---
-# JDK 27: Stop-The-World GC Changes — G1 Becomes the Default Everywhere
-
 Thomas Schatzl (OpenJDK GC team) walked through the ~350 resolved changes in the GC subcomponent for JDK 27. Rough split: **~50% refactoring/cleanups, ~35% bug fixes and robustness, the remainder new or materially revised behavior**. The last part is what this note covers.
 
 ## The headline: JEP 523 — G1 is the default collector in ALL environments

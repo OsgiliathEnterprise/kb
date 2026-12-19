@@ -3,13 +3,13 @@ title: ScaleShift — NVFP4 Decode-Attention Kernel Reference (Block-Scale Shift
   on Blackwell)
 diataxis: Explanation
 domain: ai-machine-learning
-topic: resourceoptimization
+topic: resource-optimization
 source: arXiv
 source_url: https://arxiv.org/abs/2612.20134
 date: 2026-12-15
 keywords:
 - knowledge-base
-- resourceoptimization
+- resource-optimization
 - ai-machine-learning
 - explanations
 ---

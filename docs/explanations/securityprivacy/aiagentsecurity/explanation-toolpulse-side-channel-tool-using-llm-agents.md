@@ -2,13 +2,13 @@
 title: 'ToolPulse: Side-Channel Eavesdropping on Tool-Using LLM Agents'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: ToolPulse: Side-Channel Eavesdropping on Tool-Using LLM Agents (arXiv:2611.25470)'
 source_url: https://arxiv.org/abs/2611.25470
 date: 2026-11-20
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

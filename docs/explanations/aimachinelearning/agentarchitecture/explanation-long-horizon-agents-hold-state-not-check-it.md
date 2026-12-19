@@ -3,14 +3,14 @@ title: 'Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do No
   Check It'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: 'arXiv: Remembering Is Not Being Right: Long-Horizon Agents Hold State but
   Do Not (arXiv:2612.11030)'
 source_url: https://arxiv.org/abs/2612.11030
 date: 2026-12-08
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

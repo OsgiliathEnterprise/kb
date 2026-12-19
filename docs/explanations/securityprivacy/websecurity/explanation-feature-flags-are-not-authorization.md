@@ -3,13 +3,13 @@ title: Feature Flags Are Not Authorization — Keeping Rollout and Access Contro
   Separate Layers
 diataxis: Explanation
 domain: security-privacy
-topic: websecurity
+topic: web-security
 source: DEV.to Tech News
 source_url: https://dev.to/authbyexample1/feature-flags-are-not-authorization-3ld1
 date: 2026-12-08
 keywords:
 - knowledge-base
-- websecurity
+- web-security
 - security-privacy
 - explanations
 ---

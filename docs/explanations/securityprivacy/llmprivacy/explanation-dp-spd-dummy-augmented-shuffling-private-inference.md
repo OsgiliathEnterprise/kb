@@ -3,14 +3,14 @@ title: 'Ask in the Crowd: Differentially Private LLM Inference via Dummy-Augment
   Shuffling'
 diataxis: Explanation
 domain: security-privacy
-topic: llmprivacy
+topic: llm-privacy
 source: 'arXiv: Ask in the Crowd: Differentially Private LLM Inference via Dummy-Augmented
   (arXiv:2611.25669)'
 source_url: https://arxiv.org/abs/2611.25669
 date: 2026-11-21
 keywords:
 - knowledge-base
-- llmprivacy
+- llm-privacy
 - security-privacy
 - explanations
 ---

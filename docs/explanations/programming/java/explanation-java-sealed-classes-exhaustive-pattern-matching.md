@@ -12,8 +12,6 @@ keywords:
 - programming
 - explanations
 ---
-# Java Sealed Classes and Exhaustive Pattern Matching: The Breaking-Change Trap
-
 Java 17 ([JEP 409](https://openjdk.org/jeps/409)) introduced **sealed types**, which let you explicitly list the allowed subtypes of an interface or base class. If you know functional programming languages with algebraic datatypes, view a sealed interface as the Java equivalent of a datatype declaration:
 
 ```java

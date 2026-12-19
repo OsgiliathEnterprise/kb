@@ -3,13 +3,13 @@ title: 'What a Dependency Audit Actually Costs: Cold vs Warm Timings, Cache TTLs
   and Honest Exit Codes in Dep-Vet'
 diataxis: Explanation
 domain: security-privacy
-topic: supplychain
+topic: supply-chain
 source: DEV.to Tech News
 source_url: https://dev.to/nassihyassine/a-real-dependency-audit-1090-packages-118-seconds-cold-15-seconds-warm-3oao
 date: 2026-11-25
 keywords:
 - knowledge-base
-- supplychain
+- supply-chain
 - security-privacy
 - explanations
 ---

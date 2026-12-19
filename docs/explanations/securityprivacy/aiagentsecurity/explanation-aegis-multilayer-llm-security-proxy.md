@@ -3,14 +3,14 @@ title: 'AEGIS: A Multi-Layer Security Proxy for LLM Endpoints (PII Scrubbing, Do
   OCR, and a Gemma 3 Injection Classifier)'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'DEV.to Tech News: Building a Secure LLM Proxy with Fine-Tuned Gemma 3 for
   Production Applications'
 source_url: https://dev.to/prathamanvekar/building-a-secure-llm-proxy-with-fine-tuned-gemma-3-for-production-applications-2fdj
 date: 2026-10-18
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

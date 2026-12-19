@@ -14,8 +14,6 @@ keywords:
 - ai-machine-learning
 - explanations
 ---
-# FutureBench: A Renewable Framework for Evaluating Knowledge-Context Conflict in LLMs
-
 ## Overview
 Asking a model to "check the retrieved text" quietly tells it *which source to trust*. FutureBench (arXiv:2611.23601) is a **renewable evaluation framework for knowledge-context conflict** — the tension between a model's parametric knowledge and retrieved passages — built on timestamped questions, controlled passage triplets, and no-context probes. Its headline finding: a "Verify" prompt that combines checking instructions with passage priority makes models adopt *false* answers more often, mainly by overwriting answers that were already correct.
 

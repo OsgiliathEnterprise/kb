@@ -2,13 +2,13 @@
 title: 'The Intel 8087 Logarithm: Briggs'''' Radix Method to CORDIC Pseudo-Division'
 diataxis: Explanation
 domain: programming
-topic: x86architecture
+topic: x86-architecture
 source: HackerNews (Ken Shirriff's blog)
 source_url: http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html
 date: 2026-12-09
 keywords:
 - knowledge-base
-- x86architecture
+- x86-architecture
 - programming
 - explanations
 ---

@@ -2,13 +2,13 @@
 title: RouteLeak — Contention Leakage Behind Cache-Aware LLM Routers
 diataxis: Explanation
 domain: security-privacy
-topic: llmprivacy
+topic: llm-privacy
 source: 'arXiv: RouteLeak — Contention Leakage Behind Cache-Aware LLM Routers (arXiv:2612.23842)'
 source_url: https://arxiv.org/abs/2612.23842
 date: 2026-12-16
 keywords:
 - knowledge-base
-- llmprivacy
+- llm-privacy
 - security-privacy
 - explanations
 ---

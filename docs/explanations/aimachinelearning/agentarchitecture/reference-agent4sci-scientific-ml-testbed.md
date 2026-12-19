@@ -3,14 +3,14 @@ title: 'Agent4Sci: A Long-Horizon Testbed for Frontier Agents on Scientific ML B
   (NeurIPS 2026)'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: 'arXiv: Automating ML for Science: Can Frontier Agents Climb Scientific Hills
   in the Wild? (arXiv:2610.28763)'
 source_url: https://arxiv.org/abs/2610.28763
 date: 2026-10-25
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

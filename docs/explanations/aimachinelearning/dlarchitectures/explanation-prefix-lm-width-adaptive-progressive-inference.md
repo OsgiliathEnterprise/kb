@@ -2,14 +2,14 @@
 title: 'Prefix-LM: Prefix-Invariant Transformers for Width-Adaptive Progressive Inference'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: dlarchitectures
+topic: dl-architectures
 source: 'arXiv: Prefix-LM: Prefix-Invariant Transformers for Width-Adaptive Progressive
   Inference (arXiv:2611.41819)'
 source_url: https://arxiv.org/abs/2611.41819
 date: 2026-11-30
 keywords:
 - knowledge-base
-- dlarchitectures
+- dl-architectures
 - ai-machine-learning
 - explanations
 ---

@@ -2,14 +2,14 @@
 title: 'PolicySniff: Inferring Agent Policy States through Shared-GPU Execution'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: PolicySniff: Inferring Agent Policy States through Shared-GPU Execution
   (arXiv:2611.16158)'
 source_url: https://arxiv.org/abs/2611.16158
 date: 2026-11-14
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

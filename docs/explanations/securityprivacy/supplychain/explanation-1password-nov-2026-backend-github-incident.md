@@ -3,13 +3,13 @@ title: 'The 1Password November 2026 Backend Incident: Fraudulent Interview to Pr
   Deployment, and Why the Vault Survived'
 diataxis: Explanation
 domain: security-privacy
-topic: supplychain
+topic: supply-chain
 source: HackerNews
 source_url: https://1password.com/blog/security-incident-technical-analysis-nov-2026
 date: 2026-12-17
 keywords:
 - knowledge-base
-- supplychain
+- supply-chain
 - security-privacy
 - explanations
 ---

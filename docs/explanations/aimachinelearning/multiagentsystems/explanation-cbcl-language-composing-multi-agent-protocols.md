@@ -2,13 +2,13 @@
 title: A Language for Composing Multi-Agent Protocols
 diataxis: Explanation
 domain: ai-machine-learning
-topic: multiagentsystems
+topic: multi-agent-systems
 source: 'arXiv: A Language for Composing Multi-Agent Protocols (arXiv:2612.00741)'
 source_url: https://arxiv.org/abs/2612.00741
 date: 2026-12-02
 keywords:
 - knowledge-base
-- multiagentsystems
+- multi-agent-systems
 - ai-machine-learning
 - explanations
 ---

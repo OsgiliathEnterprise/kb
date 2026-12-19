@@ -2,13 +2,13 @@
 title: Break It Down, Pass It On — Cross-Task Skill Transfer in LLM Agents
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llmsagents
+topic: llms-agents
 source: arXiv
 source_url: https://arxiv.org/abs/2608.20274
 date: 2026-08-20
 keywords:
 - knowledge-base
-- llmsagents
+- llms-agents
 - ai-machine-learning
 - explanations
 ---

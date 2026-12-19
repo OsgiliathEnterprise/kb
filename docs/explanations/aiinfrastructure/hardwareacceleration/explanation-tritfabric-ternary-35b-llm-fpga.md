@@ -2,13 +2,13 @@
 title: 'TritFabric: A 35B Ternary MoE at 20+ tok/s on a $50 FPGA and a 2014 PC'
 diataxis: Explanation
 domain: ai-infrastructure
-topic: hardwareacceleration
+topic: hardware-acceleration
 source: DEV.to Tech News
 source_url: https://dev.to/flufy3d/a-35b-llm-with-no-gpu-20-toks-on-a-50-fpga-and-a-2014-pc-3pnl
 date: 2026-12-10
 keywords:
 - knowledge-base
-- hardwareacceleration
+- hardware-acceleration
 - ai-infrastructure
 - explanations
 ---

@@ -3,14 +3,14 @@ title: 'Autonomous Parameter Surgery: How LLMs Implant Selective Backdoors into 
   Models'
 diataxis: Explanation
 domain: security-privacy
-topic: modelprovenance
+topic: model-provenance
 source: 'arXiv: Autonomous Parameter Surgery: How LLMs Implant Selective Backdoors
   into Language (arXiv:2611.27920)'
 source_url: https://arxiv.org/abs/2611.27920
 date: 2026-11-23
 keywords:
 - knowledge-base
-- modelprovenance
+- model-provenance
 - security-privacy
 - explanations
 ---

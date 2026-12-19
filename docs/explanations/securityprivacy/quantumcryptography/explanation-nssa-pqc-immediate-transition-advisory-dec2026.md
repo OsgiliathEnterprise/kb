@@ -3,13 +3,13 @@ title: NSA Advises Immediate Transition to Post-Quantum Cryptography — CNSA 2.
   Roots of Trust, and the New Classical Threat
 diataxis: Explanation
 domain: security-privacy
-topic: quantumcryptography
+topic: quantum-cryptography
 source: HackerNews
 source_url: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
 date: 2026-12-03
 keywords:
 - knowledge-base
-- quantumcryptography
+- quantum-cryptography
 - security-privacy
 - explanations
 ---

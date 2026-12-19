@@ -14,8 +14,6 @@ keywords:
 - software-development
 - explanations
 ---
-# Measuring an Autonomous Issue-to-Merge Pipeline in Production: Cost, Autonomy, and What the Instrumentation Missed
-
 ## Overview
 
 Most published cost figures for agentic software engineering come from benchmarks — tasks with a known-good patch, no reviewer, and no users. This paper is one of the few *production* measurements: an autonomous issue-to-merge pipeline running against a live research data management application over five months, triggered by a human applying a single issue label.

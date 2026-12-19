@@ -13,8 +13,6 @@ keywords:
 - ai-machine-learning
 - explanations
 ---
-# Jeveration: One-Forward-Pass Image Generation from a Frozen VLM via Joint Decisions
-
 **Paper:** Liu, Li, Zhang, Wang — *Jeveration: System One Models Now Generate*, arXiv:2611.24738 (v2, 2026-11-20).
 
 ## The core idea in one paragraph

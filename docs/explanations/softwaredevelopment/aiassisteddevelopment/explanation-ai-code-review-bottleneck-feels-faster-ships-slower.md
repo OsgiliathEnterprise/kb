@@ -12,8 +12,6 @@ keywords:
 - software-development
 - explanations
 ---
-# The AI Code Review Bottleneck: Why Teams Feel Faster but Ship Slower
-
 **Core observation:** after rolling out AI coding tools in earnest, a team can see merged PRs up, commits up, and every activity metric improving — while the time from "code complete" to "in production" gets *worse*. The widely cited analysis of millions of pull requests puts it plainly: developers feel about 20% faster with AI, and measure about 19% slower. That gap — feels faster, ships slower — is the tell that the bottleneck has moved, not disappeared.
 
 ![The review bottleneck shift](diagram-ai-code-review-bottleneck-shift.svg)

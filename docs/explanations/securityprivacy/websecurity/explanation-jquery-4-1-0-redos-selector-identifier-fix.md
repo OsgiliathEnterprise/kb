@@ -2,13 +2,13 @@
 title: 'jQuery 4.1.0 / 3.8.0: ReDoS in Selector Identifier Matching and the 3.x Endgame'
 diataxis: Explanation
 domain: security-privacy
-topic: websecurity
+topic: web-security
 source: Developpez
 source_url: https://blog.jquery.com/2026-11-17/jquery-4-1-0-and-3-8-0-released-passing-the-torch/
 date: 2026-11-19
 keywords:
 - knowledge-base
-- websecurity
+- web-security
 - security-privacy
 - explanations
 ---

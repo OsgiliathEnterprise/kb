@@ -12,8 +12,6 @@ keywords:
 - programming
 - explanations
 ---
-# Zero-Downtime Migrations: The Expand/Contract Discipline
-
 ## Overview
 
 Zero-downtime migration is a **discipline, not a tool**. The schema change itself is rarely the hard part — the hard part is running it while writes are still coming in, replicas are catching up, long-running transactions hold locks you didn't know about, and the deployment pipeline rolls out code that assumes the new schema already exists. A classic failure: an `ALTER TABLE ... ADD COLUMN` that runs in 11 seconds on staging takes 38 minutes on an 80M-row production table because a long transaction holds a shared lock, queuing every `INSERT` until the connection pool exhausts and the API returns 503s.

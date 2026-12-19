@@ -3,13 +3,13 @@ title: Reconciling AI Decisions With Completed Temporal Activities — Plan Is I
   History Is Fact
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: DZone AI/ML
 source_url: https://dzone.com/articles/agent-plan-temporal-activities
 date: 2026-12-05
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

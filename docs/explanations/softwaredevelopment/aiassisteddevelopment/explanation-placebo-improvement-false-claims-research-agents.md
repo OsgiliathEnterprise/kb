@@ -14,8 +14,6 @@ keywords:
 - software-development
 - explanations
 ---
-# The Placebo Improvement: Stress-Testing False Claims by Autonomous Research Agents
-
 ## Overview
 
 A focused study of a specific and dangerous failure mode in autonomous research agents: **crediting ineffective code changes for gains that are actually run-to-run variation**. Using a null-control design where every patch is provably inert, the authors measure how often LLM "researchers" claim an improvement anyway — and show that the framing of the reporting protocol can swing false-claim rates from 16% to 96% for the same model.

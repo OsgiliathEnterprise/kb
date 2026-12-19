@@ -13,8 +13,6 @@ keywords:
 - ai-infrastructure
 - explanations
 ---
-# PicoVMs: Deterministic, Branchable Agent Environments via Kernel-VMM Co-Design
-
 ## Overview
 Zhong, Liao, Hao, Arpaci-Dusseau & Arpaci-Dusseau (University of Wisconsin-Madison; Hao also of Deterministic Machines — arXiv:2612.16603, v2 of 2026-12-12, cs.DC/cs.AI/cs.OS) define **picoVMs**: virtual machines purpose-built for the ephemeral, isolated Linux environments in which AI agents run untrusted commands. Requirements are lightweight, branchable, and reproducible execution — which existing stacks miss because heavy, scattered state makes branching costly and nondeterminism makes past states hard to reproduce. The reference implementation, **Picobox**, runs unmodified Linux container images with an 8.5 kLoC combined kernel + VMM and is open source.
 

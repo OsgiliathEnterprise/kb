@@ -2,14 +2,14 @@
 title: Forensic Localization in LLM Multi-Agent Systems (MATracer + MAFL-Bench)
 diataxis: Explanation
 domain: ai-machine-learning
-topic: multiagentsystems
+topic: multi-agent-systems
 source: 'arXiv: Forensic Localization in LLM Multi-Agent Systems (MATracer + MAFL-Bench)
   (arXiv:2612.09438)'
 source_url: https://arxiv.org/abs/2612.09438
 date: 2026-12-09
 keywords:
 - knowledge-base
-- multiagentsystems
+- multi-agent-systems
 - ai-machine-learning
 - explanations
 ---

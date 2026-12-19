@@ -3,13 +3,13 @@ title: 'RFC 8693 Token Exchange: Letting AI Agents Act For Users Without Borrowi
   Their Identity'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: DEV.to Tech News
 source_url: https://dev.to/darkedges/letting-ai-agents-act-for-users-the-rfc-8693-token-exchange-2jg0
 date: 2026-11-03
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

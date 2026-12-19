@@ -14,8 +14,6 @@ keywords:
 - ai-machine-learning
 - explanations
 ---
-# Represented but misread: Post-training changes how language models read out what they represent
-
 ## Overview
 This paper disentangles two things post-training is usually blamed or credited for together: changing *what* a language model internally represents, versus changing *how* that representation is converted into an answer. Comparing linear probes against the models' own verbal answers across six open-weight base models and their post-trained counterparts, it finds that the internal representation can stay intact while the readout degrades — and vice versa — with SFT identified as the stage responsible.
 

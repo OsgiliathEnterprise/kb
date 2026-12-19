@@ -2,13 +2,13 @@
 title: Designing Human-in-the-Loop Approval Gates for Enterprise AI Agents
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: DZone AI/ML
 source_url: https://feeds.dzone.com/link/23558/17466284/human-in-the-loop-approval-enterprise-ai-agents
 date: 2026-09-19
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

@@ -3,14 +3,14 @@ title: 'Controlled Autonomy for Agentic AI: A Layer-by-Layer Evaluation of Polic
   Enforcement, Cryptographic Identity and Isolation'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: Controlled Autonomy for Agentic AI: A Layer-by-Layer Evaluation of
   Policy (arXiv:2611.41714)'
 source_url: https://arxiv.org/abs/2611.41714
 date: 2026-12-01
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

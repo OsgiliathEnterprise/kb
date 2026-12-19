@@ -3,13 +3,13 @@ title: AgentOrdeal — Reproducible Specification-First Benchmark for Autonomous
   Security
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: arXiv
 source_url: https://arxiv.org/abs/2612.25601
 date: 2026-12-17
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

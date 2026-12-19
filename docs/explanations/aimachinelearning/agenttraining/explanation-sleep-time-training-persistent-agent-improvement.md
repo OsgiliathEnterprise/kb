@@ -2,14 +2,14 @@
 title: 'Sleep-Time Training: From Deployment Experience to Persistent Agent Improvement'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agenttraining
+topic: agent-training
 source: 'arXiv: Sleep-Time Training: From Deployment Experience to Persistent Agent
   Improvement (arXiv:2611.39784)'
 source_url: https://arxiv.org/abs/2611.39784
 date: 2026-12-01
 keywords:
 - knowledge-base
-- agenttraining
+- agent-training
 - ai-machine-learning
 - explanations
 ---

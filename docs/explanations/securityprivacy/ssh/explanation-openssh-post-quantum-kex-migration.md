@@ -13,8 +13,6 @@ keywords:
 - security-privacy
 - explanations
 ---
-# OpenSSH Post-Quantum Key Exchange: Hybrid KEX Defaults, the 10.1 Warning, and WarnWeakCrypto
-
 OpenSSH's official [Post-Quantum Cryptography page](https://www.openssh.org/pq.html) documents where SSH stands on quantum-resistant key agreement — and why a new warning in OpenSSH 10.1 matters operationally even though cryptographically-relevant quantum computers (CRQCs) don't exist yet.
 
 ## Version timeline for PQ key agreement (KexAlgorithms)

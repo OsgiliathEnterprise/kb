@@ -3,14 +3,14 @@ title: 'From Denial to Detour: How Recovery Hints Enable Authorization Bypass in
   Agents'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: From Denial to Detour: How Recovery Hints Enable Authorization Bypass
   in LLM (arXiv:2611.37500)'
 source_url: https://arxiv.org/abs/2611.37500
 date: 2026-11-30
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

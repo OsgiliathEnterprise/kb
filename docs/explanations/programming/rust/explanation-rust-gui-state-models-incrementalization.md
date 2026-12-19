@@ -12,8 +12,6 @@ keywords:
 - programming
 - explanations
 ---
-# Rust GUI State Models and the Incrementalization Question: Why GPUI's notify and Elm's Update Don't Scale
-
 A critique of the Rust-native GUI trend (GPUI — chosen for Discord's rewrite — and egui) from someone with skin in the game: the author ported GPUI's Linux renderer to wgpu, built the benchmark harness, and works on `zgui`, a signal-based framework. Strip the bias and there's a rigorous architectural thesis worth understanding.
 
 ## The one question that matters

@@ -3,14 +3,14 @@ title: AgentSSL & ProgramSelectBench — MLE Agents as Semi-Supervised Learning 
   Searchers
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: 'arXiv: AgentSSL & ProgramSelectBench — MLE Agents as Semi-Supervised Learning
   Program (arXiv:2611.17323)'
 source_url: https://arxiv.org/abs/2611.17323
 date: 2026-11-13
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

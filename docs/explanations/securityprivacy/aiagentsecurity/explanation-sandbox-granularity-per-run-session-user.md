@@ -2,13 +2,13 @@
 title: 'Sandbox Granularity: Per-Run vs Per-Session vs Per-User Isolation for AI Agents'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: DEV.to Tech News (Sandscale blog)
 source_url: https://dev.to/sandscale/one-sandbox-per-run-per-session-or-per-user-isolation-cost-and-state-trade-offs-1i8f
 date: 2026-11-26
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

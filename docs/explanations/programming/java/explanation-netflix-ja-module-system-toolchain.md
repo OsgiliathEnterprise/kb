@@ -12,8 +12,6 @@ keywords:
 - programming
 - explanations
 ---
-# Netflix ja: Module-System-Native CLI Toolchain for Modern Java
-
 Netflix's JVM Ecosystem Team (Danny Thomas) previewed **`ja`** — a family of composable, module-system-native command-line tools that make the JPMS `module-info.java` descriptor into a *complete project description*, replacing the classpath-centric workflow with a module-first one. The toolchain is explicitly designed to be agent-friendly: coding agents can locate dependencies, symbols, and sources without LSPs or MCP indexing.
 
 ## Core Design Philosophy

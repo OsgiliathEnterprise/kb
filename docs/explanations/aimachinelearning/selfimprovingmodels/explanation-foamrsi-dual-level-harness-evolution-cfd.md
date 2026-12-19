@@ -2,14 +2,14 @@
 title: FoamRSI — Dual-Level Harness Evolution for Agentic CFD in OpenFOAM
 diataxis: Explanation
 domain: ai-machine-learning
-topic: selfimprovingmodels
+topic: self-improving-models
 source: 'arXiv: FoamRSI — Dual-Level Harness Evolution for Agentic CFD in OpenFOAM
   (arXiv:2612.23954)'
 source_url: https://arxiv.org/abs/2612.23954
 date: 2026-12-16
 keywords:
 - knowledge-base
-- selfimprovingmodels
+- self-improving-models
 - ai-machine-learning
 - explanations
 ---

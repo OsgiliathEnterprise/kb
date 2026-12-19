@@ -3,14 +3,14 @@ title: Are They Really Multi-Agent? Architectures, Claims, and Containers in Lan
   Systems
 diataxis: Explanation
 domain: ai-machine-learning
-topic: multiagentsystems
+topic: multi-agent-systems
 source: 'arXiv: Are They Really Multi-Agent? Architectures, Claims, and Containers
   in LangGraph (arXiv:2612.05071)'
 source_url: https://arxiv.org/abs/2612.05071
 date: 2026-12-03
 keywords:
 - knowledge-base
-- multiagentsystems
+- multi-agent-systems
 - ai-machine-learning
 - explanations
 ---

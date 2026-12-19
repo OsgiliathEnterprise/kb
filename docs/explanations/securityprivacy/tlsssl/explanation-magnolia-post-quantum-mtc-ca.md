@@ -2,13 +2,13 @@
 title: 'Magnolia: A Free European Post-Quantum CA Based on Merkle Tree Certificates'
 diataxis: Explanation
 domain: security-privacy
-topic: tlsssl
+topic: tls-ssl
 source: HackerNews
 source_url: https://blog.magnolia-ca.eu/hello/
 date: 2026-12-18
 keywords:
 - knowledge-base
-- tlsssl
+- tls-ssl
 - security-privacy
 - explanations
 ---

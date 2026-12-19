@@ -2,13 +2,13 @@
 title: Attack Policy Selection can Mislead Monitor Evaluators
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llmevaluation
+topic: llm-evaluation
 source: 'arXiv: Attack Policy Selection can Mislead Monitor Evaluators (arXiv:2611.34934)'
 source_url: https://arxiv.org/abs/2611.34934
 date: 2026-11-25
 keywords:
 - knowledge-base
-- llmevaluation
+- llm-evaluation
 - ai-machine-learning
 - explanations
 ---

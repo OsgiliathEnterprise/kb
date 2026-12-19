@@ -12,8 +12,6 @@ keywords:
 - ai-machine-learning
 - explanations
 ---
-# Vega: A Foundation Model for Physical AI
-
 On 2026-12-08, Niantic Spatial introduced **Vega**, a 3D vision foundation model for "physical AI": instead of generating plausible worlds, it reconstructs, localizes within, and answers questions about the *real* one. GA is planned for January 2027; today it ships via custom integrations. The core bet: replace per-scene pipelines (SfM, per-scene Gaussian splat optimization, hand-labeled 3D assets) with **one set of feed-forward weights** that turns any imagery — phone video, 360° camera, drone, LiDAR, satellite, even 100-year-old photographs — into a metric-scale 3D representation plus a compact **neural map** that machines can query.
 
 ## Why it matters architecturally

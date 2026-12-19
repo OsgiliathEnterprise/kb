@@ -3,13 +3,13 @@ title: 'KCert: Verified GPU Kernel Compilation for Agentic Kernel Optimization â
   It Changes'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: resourceoptimization
+topic: resource-optimization
 source: 'arXiv: KCert: A Verified Optimizing Compiler for GPU Kernels (arXiv:2612.18795)'
 source_url: https://arxiv.org/abs/2612.18795
 date: 2026-12-11
 keywords:
 - knowledge-base
-- resourceoptimization
+- resource-optimization
 - ai-machine-learning
 - explanations
 ---

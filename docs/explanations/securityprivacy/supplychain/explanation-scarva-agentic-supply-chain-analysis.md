@@ -2,14 +2,14 @@
 title: 'SCARVA: Interpretable Agentic Reasoning in Software Supply-Chain Analysis'
 diataxis: Explanation
 domain: security-privacy
-topic: supplychain
+topic: supply-chain
 source: 'arXiv: SCARVA: Interpretable Agentic Reasoning in Software Supply-Chain Analysis
   (arXiv:2611.26131)'
 source_url: https://arxiv.org/abs/2611.26131
 date: 2026-11-19
 keywords:
 - knowledge-base
-- supplychain
+- supply-chain
 - security-privacy
 - explanations
 ---

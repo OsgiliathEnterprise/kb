@@ -14,8 +14,6 @@ keywords:
 - software-development
 - explanations
 ---
-# Where LLM Agents Get Stuck Debugging Databases: Access More Than Reasoning
-
 ## Overview
 
 As coding agents are asked to debug *running systems* from live runtime data — not just write code — a natural question is whether they fail because they reason poorly or because they can't see enough. Pinto's field study follows one agent (Claude Code) diagnosing **eight real database incidents** in a production message-dispatch engine. The striking pattern: in every incident whose root cause depended on runtime concurrency, the agent announced a cause, shipped a fix, and later walked it back — each wrong guess burning a full deploy-and-observe cycle. Mapping failures to what the agent *lacked*, the study finds the dominant bottleneck is **access to production state**, not reasoning ability.

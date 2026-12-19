@@ -2,13 +2,13 @@
 title: 'Fully Homomorphic Encrypted LLM Inference: Belfort''''s Bel-0 and the E2E-AI'
 diataxis: Explanation
 domain: security-privacy
-topic: llmprivacy
+topic: llm-privacy
 source: Wired Security
 source_url: https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/
 date: 2026-12-01
 keywords:
 - knowledge-base
-- llmprivacy
+- llm-privacy
 - security-privacy
 - explanations
 ---

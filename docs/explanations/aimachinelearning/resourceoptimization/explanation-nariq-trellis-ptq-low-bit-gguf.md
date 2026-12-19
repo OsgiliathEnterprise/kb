@@ -2,13 +2,13 @@
 title: 'NariQ: Trellis-Coded Post-Training Quantization Down to 2.5 Bits per Weight'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: resourceoptimization
+topic: resource-optimization
 source: HackerNews
 source_url: https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF
 date: 2026-11-24
 keywords:
 - knowledge-base
-- resourceoptimization
+- resource-optimization
 - ai-machine-learning
 - explanations
 ---

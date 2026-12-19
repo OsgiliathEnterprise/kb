@@ -2,13 +2,13 @@
 title: 'SMS of Death: Zero-Click WAP Push DoS of Android Telephony (com.android.phone)'
 diataxis: Explanation
 domain: security-privacy
-topic: mobilesecurity
+topic: mobile-security
 source: HackerNews
 source_url: https://smsofdeath.com/
 date: 2026-10-29
 keywords:
 - knowledge-base
-- mobilesecurity
+- mobile-security
 - security-privacy
 - explanations
 ---

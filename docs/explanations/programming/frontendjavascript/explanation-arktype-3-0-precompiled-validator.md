@@ -3,13 +3,13 @@ title: ArkType 3.0 — Precompiled Set-Theoretic TypeScript Validators, and the 
   Migration Path
 diataxis: Explanation
 domain: programming
-topic: frontendjavascript
+topic: frontend-javascript
 source: HackerNews
 source_url: https://arktype.io/docs/blog/3.0
 date: 2026-12-04
 keywords:
 - knowledge-base
-- frontendjavascript
+- frontend-javascript
 - programming
 - explanations
 ---

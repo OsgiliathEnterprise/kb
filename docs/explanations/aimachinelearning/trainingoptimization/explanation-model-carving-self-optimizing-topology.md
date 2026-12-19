@@ -13,8 +13,6 @@ keywords:
 - ai-machine-learning
 - explanations
 ---
-# Model Carving: Training Transformers That Optimize Their Own Topology
-
 **Authors:** Kaden Zheng, Pratyusha Sharma — arXiv:2611.27962 (November 2026)
 
 ## Overview

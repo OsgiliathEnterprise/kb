@@ -3,14 +3,14 @@ title: TAME — Typed Agent Governance via Contract-Bounded Execution and Lean-C
   Monitors
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: 'arXiv: How Humans Could Tame AI Agents: Contract-Based, Ontology-Grounded
   and Verifiable Governance of LLM Agents (arXiv:2612.18321)'
 source_url: https://arxiv.org/abs/2612.18321
 date: 2026-12-16
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

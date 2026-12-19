@@ -2,13 +2,13 @@
 title: AI4AI-Bench — Benchmarking LLM Agents at Algorithmic Design for Recursive Self-Improvement
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llmsagents
+topic: llms-agents
 source: arXiv
 source_url: https://arxiv.org/abs/2608.20318
 date: 2026-08-20
 keywords:
 - knowledge-base
-- llmsagents
+- llms-agents
 - ai-machine-learning
 - explanations
 ---

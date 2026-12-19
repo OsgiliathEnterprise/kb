@@ -3,13 +3,13 @@ title: 'The JavaScript Runtime as Five Pieces: Call Stack, Web APIs, Task Queue,
   Queue, Event Loop'
 diataxis: Explanation
 domain: programming
-topic: frontendjavascript
+topic: frontend-javascript
 source: DEV.to Tech News
 source_url: https://dev.to/elite_dev/understanding-the-javascript-runtime-call-stack-event-loop-and-queues-4n7k
 date: 2026-12-13
 keywords:
 - knowledge-base
-- frontendjavascript
+- frontend-javascript
 - programming
 - explanations
 ---

@@ -13,8 +13,6 @@ keywords:
 - software-development
 - explanations
 ---
-# Vibe-Coding → Verified-Coding: Agentic Generation of Formally Verified Rust for a Sparse-MoE Inference Path
-
 ## Overview
 
 This paper is a worked demonstration that an LLM coding agent, placed inside a *formal-methods feedback loop*, can produce **machine-checked proofs of functional correctness** for a performance-critical kernel — something previously assumed to require senior formal-methods engineers. The subject is the expert-dispatch path of **nano-vLLM**, a sparse Mixture-of-Experts LLM serving kernel, written in Rust and verified with **Verus**. The loop is: the agent reads Verus's verifier errors, repairs the code, and iterates until proofs pass, under only minimal human prompting.

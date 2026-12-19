@@ -2,14 +2,14 @@
 title: 'MCP-FSD: Detecting Filesystem Capability Laundering in MCP Servers at Scale'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: MCP-FSD: Detecting Filesystem Capability Laundering in MCP Servers
   at Scale (arXiv:2610.22301)'
 source_url: https://arxiv.org/abs/2610.22301
 date: 2026-10-18
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

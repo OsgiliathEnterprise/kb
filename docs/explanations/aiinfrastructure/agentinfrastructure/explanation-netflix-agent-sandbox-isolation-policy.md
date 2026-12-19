@@ -13,8 +13,6 @@ keywords:
 - ai-infrastructure
 - explanations
 ---
-# Netflix's Agent Isolation Wrapper: bubblewrap/seatbelt Sandboxing with an MITM Proxy and Platform-Owned Policy
-
 Netflix lets developers choose their own agentic harnesses and models (no corporate mandate), which makes the attack surface "effectively unbounded" — per-harness security integration would never scale. When an agent acts on a developer's behalf it inherits the developer's trusted identity *without the developer's judgment*. Netflix's answer is an isolation wrapper that guarantees three properties **in whatever runtime agents already run in** (laptops, VMs, pods), rather than forcing migration to a special agent platform. See diagram: [netflix-agent-sandbox-wrapper.excalidraw](netflix-agent-sandbox-wrapper.svg)
 
 ## The three security properties

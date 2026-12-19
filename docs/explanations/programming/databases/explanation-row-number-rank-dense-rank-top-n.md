@@ -12,8 +12,6 @@ keywords:
 - programming
 - explanations
 ---
-# ROW_NUMBER vs RANK vs DENSE_RANK: Choosing the Right Window Function for Top-N
-
 A "top 3 products per category" report that showed four rows in one category and duplicated a product in another traced back to a single choice: the query used `RANK()` where it should have used `ROW_NUMBER()`. The three ranking window functions look interchangeable in a tutorial and behave completely differently the moment your data has ties.
 
 ## What each function actually returns

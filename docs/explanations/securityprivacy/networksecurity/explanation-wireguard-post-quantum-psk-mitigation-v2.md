@@ -3,13 +3,13 @@ title: 'WireGuard''s Post-Quantum Response: the 256-bit PSK Mitigation and WireG
   v2'
 diataxis: Explanation
 domain: security-privacy
-topic: networksecurity
+topic: network-security
 source: HackerNews
 source_url: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html
 date: 2026-12-03
 keywords:
 - knowledge-base
-- networksecurity
+- network-security
 - security-privacy
 - explanations
 ---

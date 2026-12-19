@@ -2,13 +2,13 @@
 title: 'Android 17 QPR2 December 2026 Bulletin: Zero-Click Video Decoder and IMS RCEs'
 diataxis: Explanation
 domain: security-privacy
-topic: mobilesecurity
+topic: mobile-security
 source: DEV.to Tech News
 source_url: https://dev.to/indirectb/your-phones-video-decoder-has-a-98-and-it-needs-no-tap-from-you-1cl9
 date: 2026-12-06
 keywords:
 - knowledge-base
-- mobilesecurity
+- mobile-security
 - security-privacy
 - explanations
 ---

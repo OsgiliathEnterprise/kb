@@ -3,14 +3,14 @@ title: 'Text-Aware, Vision-Blind: How Multimodal Image Editing Systems Handle Un
   Inputs'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: Text-Aware, Vision-Blind: How Multimodal Image Editing Systems Handle
   Unsafe (arXiv:2611.26569)'
 source_url: https://arxiv.org/abs/2611.26569
 date: 2026-11-19
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

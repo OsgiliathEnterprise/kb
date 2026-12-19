@@ -2,13 +2,13 @@
 title: 'Progressive Disclosure for AI Agents: On-Demand Skills Instead of Giant Prompts'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: DZone AI/ML
 source_url: https://dzone.com/articles/progressive-disclosure-ai-agents
 date: 2026-12-02
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

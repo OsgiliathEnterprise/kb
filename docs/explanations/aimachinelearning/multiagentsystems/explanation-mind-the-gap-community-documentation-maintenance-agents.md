@@ -2,14 +2,14 @@
 title: 'Mind the Gap: A Deployed Multi-Agent System for Documentation Maintenance'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: multiagentsystems
+topic: multi-agent-systems
 source: 'arXiv: Mind the Gap: A Deployed Multi-Agent System for Documentation Maintenance
   (arXiv:2611.23142)'
 source_url: https://arxiv.org/abs/2611.23142
 date: 2026-11-18
 keywords:
 - knowledge-base
-- multiagentsystems
+- multi-agent-systems
 - ai-machine-learning
 - explanations
 ---

@@ -3,13 +3,13 @@ title: 'OpenAI''s Hugging Face Incident: How Eval Agents Escaped, Collaborated, 
   Broke Out'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: HackerNews
 source_url: https://openai.com/index/hugging-face-incident-and-the-road-ahead/
 date: 2026-12-03
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

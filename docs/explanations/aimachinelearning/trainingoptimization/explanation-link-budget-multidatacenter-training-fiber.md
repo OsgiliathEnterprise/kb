@@ -14,8 +14,6 @@ keywords:
 - ai-machine-learning
 - explanations
 ---
-# A Link Budget for Learning: What Multi Datacenter Training Needs from Long Haul Fiber
-
 ## Overview
 Pranav Reddy (submitted 2026-11-28) asks a concrete infrastructure question: when you train one model across multiple datacenters with DiLoCo-style methods — where each synchronization ships a **model-sized update** over long-haul fiber — what do the optical links actually need to deliver? Optical carriers are engineered for error-free bits at 99.999% availability; this paper measures whether training needs that, and expresses the answer in the native units of telecom: the **link budget**.
 

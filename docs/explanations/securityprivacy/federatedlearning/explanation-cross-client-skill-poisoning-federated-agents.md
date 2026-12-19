@@ -2,13 +2,13 @@
 title: Cross-Client Skill Poisoning in Federated Agent Systems
 diataxis: Explanation
 domain: security-privacy
-topic: federatedlearning
+topic: federated-learning
 source: arXiv
 source_url: https://arxiv.org/abs/2612.26296
 date: 2026-12-17
 keywords:
 - knowledge-base
-- federatedlearning
+- federated-learning
 - security-privacy
 - explanations
 ---

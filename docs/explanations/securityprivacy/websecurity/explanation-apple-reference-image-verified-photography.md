@@ -2,13 +2,13 @@
 title: Apple Reference Image — Hardware-Signed, Post-Quantum-Signed Verified Photography
 diataxis: Explanation
 domain: security-privacy
-topic: websecurity
+topic: web-security
 source: HackerNews
 source_url: https://security.apple.com/blog/apple-reference-image/
 date: 2026-09-16
 keywords:
 - knowledge-base
-- websecurity
+- web-security
 - security-privacy
 - explanations
 ---

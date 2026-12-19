@@ -2,13 +2,13 @@
 title: 'Bash-Only Agent Harness: Token Economics of Deleting 90% of Your Tools'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: TheNewStack / AI Engineer CODE 2026
 source_url: https://thenewstack.io/bash-only-agent-harness/
 date: 2026-12-09
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

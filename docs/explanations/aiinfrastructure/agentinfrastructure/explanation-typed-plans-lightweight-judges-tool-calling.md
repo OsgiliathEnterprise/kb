@@ -14,8 +14,6 @@ keywords:
 - ai-infrastructure
 - explanations
 ---
-# Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents
-
 ## Overview
 A counterpoint to "add a big reviewer model to check every tool call." The paper argues that the two dominant ways of hardening tool planning — **a heavyweight LLM reviewer on every provisional call**, or **graph/search-structured planning** — are both expensive and, worse, **non-deterministic** (an LLM reviewer can hallucinate: approve a wrong plan, break a correct one, unpredictably). It proposes a JEV-based architecture that buys certainty at a fraction of the cost using a **small planner + a decision-only verifier + escalation**.
 

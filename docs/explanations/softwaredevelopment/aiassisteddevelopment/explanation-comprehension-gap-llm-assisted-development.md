@@ -13,8 +13,6 @@ keywords:
 - software-development
 - explanations
 ---
-# The Comprehension Gap in LLM-Assisted Software Development: An Experiment
-
 ## Overview
 A crossover experiment with 35 participants (students, academics, professional developers) quantifies the "comprehension gap": developers understand code they wrote themselves better than code the LLM generated for them, even though the LLM made the original task faster. The paper frames the difference as *cognitive debt* that must be repaid before future work is efficient again.
 

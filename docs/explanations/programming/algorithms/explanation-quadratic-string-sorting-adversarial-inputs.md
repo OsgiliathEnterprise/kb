@@ -13,8 +13,6 @@ keywords:
 - programming
 - explanations
 ---
-# Quadratic String Sorting: Adversarial Inputs for libstdc++, libc++ and Rust `sort_unstable`
-
 Sorting 100 MB of short strings lexicographically should take seconds. The `slow-sort` repository constructs input files that *look utterly ordinary* yet make the standard in-memory sorters of GCC, Clang and Rust degrade to **hours** — while GNU `sort` (a different algorithm family, external merge sort) still finishes in seconds.
 
 ## Measured results (single CPU, 100 MB input)

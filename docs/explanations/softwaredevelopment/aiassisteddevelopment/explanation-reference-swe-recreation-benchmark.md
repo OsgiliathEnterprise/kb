@@ -13,8 +13,6 @@ keywords:
 - software-development
 - explanations
 ---
-# SWE-Recreation: Benchmarking Coding Agents for Software Recreation
-
 ## Overview
 SWE-Recreation tests a capability most coding-agent benchmarks ignore: can an agent **understand an unfamiliar product by using it, then rebuild it** — given nothing but rendered pixels and pointer/keyboard control? Unlike goal-given benchmarks (spec, mock-up, demo), the agent must explore the original app itself, generate a replica, and self-check before evaluation.
 

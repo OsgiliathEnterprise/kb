@@ -3,13 +3,13 @@ title: CapProof — Proof-Carrying Authorization against Authority Laundering in
   Agents
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: arXiv
 source_url: https://arxiv.org/abs/2612.28569
 date: 2026-12-19
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

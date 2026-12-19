@@ -2,13 +2,13 @@
 title: 'Narrative Captivity: How One-Sided Multi-Turn Narration Shifts LLM Moral Judgments'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llmsagents
+topic: llms-agents
 source: arXiv
 source_url: https://arxiv.org/abs/2609.03407
 date: 2026-09-03
 keywords:
 - knowledge-base
-- llmsagents
+- llms-agents
 - ai-machine-learning
 - explanations
 ---

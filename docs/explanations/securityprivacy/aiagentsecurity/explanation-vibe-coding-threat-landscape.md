@@ -2,13 +2,13 @@
 title: Threat Landscape of Vibe Coding and the Road to Secure Autonomy
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: Threat Landscape of Vibe Coding and the Road to Secure Autonomy (arXiv:2611.21822)'
 source_url: https://arxiv.org/abs/2611.21822
 date: 2026-11-20
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

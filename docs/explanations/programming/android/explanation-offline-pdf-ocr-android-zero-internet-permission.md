@@ -13,8 +13,6 @@ keywords:
 - programming
 - explanations
 ---
-# Offline PDF OCR on Android with Zero INTERNET Permission: Structural Offline Guarantees, Asset Delivery, and PDF Text Layers
-
 Architecture deep-dive from the VaultPDF team (`com.securepdfeditor.pro` v2.0.1): an Android PDF editor where scanned PDFs become searchable and rebuildable into editable documents, **entirely on device, with no INTERNET permission at all**.
 
 ## "No INTERNET permission" is an artifact property, not a promise

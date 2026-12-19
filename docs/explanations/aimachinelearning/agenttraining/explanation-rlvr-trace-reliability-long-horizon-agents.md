@@ -2,14 +2,14 @@
 title: RLVR Makes Agents Win More, but Not Necessarily Reason More Reliably
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agenttraining
+topic: agent-training
 source: 'arXiv: RLVR Makes Agents Win More, but Not Necessarily Reason More Reliably
   (arXiv:2612.06002)'
 source_url: https://arxiv.org/abs/2612.06002
 date: 2026-12-03
 keywords:
 - knowledge-base
-- agenttraining
+- agent-training
 - ai-machine-learning
 - explanations
 ---

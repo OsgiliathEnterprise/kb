@@ -2,14 +2,14 @@
 title: 'MemOnce: A Scalable Memory Architecture for Large Language Models'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: dlarchitectures
+topic: dl-architectures
 source: 'arXiv: MemOnce: A Scalable Memory Architecture for Large Language Models
   (arXiv:2611.27973)'
 source_url: https://arxiv.org/abs/2611.27973
 date: 2026-11-23
 keywords:
 - knowledge-base
-- dlarchitectures
+- dl-architectures
 - ai-machine-learning
 - explanations
 ---

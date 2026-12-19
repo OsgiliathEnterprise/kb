@@ -3,13 +3,13 @@ title: 'France Supermarket Fridge Attack: Danfoss StoreView Dashboards Exposed t
   the Internet for Months'
 diataxis: Explanation
 domain: security-privacy
-topic: iotfirmwaresecurity
+topic: iot-firmware-security
 source: ipinfo.io
 source_url: https://ipinfo.io/blog/france-fridges-hack
 date: 2026-10-20
 keywords:
 - knowledge-base
-- iotfirmwaresecurity
+- iot-firmware-security
 - security-privacy
 - explanations
 ---

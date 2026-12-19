@@ -12,8 +12,6 @@ keywords:
 - ai-machine-learning
 - explanations
 ---
-# DeepSeek's Vision Lineage: From DeepSeek-VL to Vision-Exp
-
 When `deepseek-v4-flash-vision-exp` arrived, the headline was "a text model
 gained native image input." The more useful story is the years of visual
 research behind it. (Independent analysis; not an official DeepSeek statement.)

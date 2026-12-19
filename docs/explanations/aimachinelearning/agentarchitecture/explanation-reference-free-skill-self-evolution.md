@@ -2,13 +2,13 @@
 title: Reference-Free Skill-Based Self-Evolution for Professional Work
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: 'arXiv: Reference-Free Skill-Based Self-Evolution for Professional Work (arXiv:2612.13587)'
 source_url: https://arxiv.org/abs/2612.13587
 date: 2026-12-09
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

@@ -2,13 +2,13 @@
 title: AliceAI-Foundation-80B-A3B-Base
 diataxis: Explanation
 domain: ai-machine-learning
-topic: dlarchitectures
+topic: dl-architectures
 source: 'arXiv: AliceAI-Foundation-80B-A3B-Base (arXiv:2611.34529)'
 source_url: https://arxiv.org/abs/2611.34529
 date: 2026-11-25
 keywords:
 - knowledge-base
-- dlarchitectures
+- dl-architectures
 - ai-machine-learning
 - explanations
 ---

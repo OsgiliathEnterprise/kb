@@ -13,8 +13,6 @@ keywords:
 - programming
 - explanations
 ---
-# NFS Durability, Availability and Coherence: What exports(5) and nfs(5) Actually Decide
-
 A completed `cp` to an NFS mount with exit status 0 does **not** mean the bytes survived a server power loss. Nothing was buggy: an `async` line in `/etc/exports` plus an application that never called `fsync()` is enough. NFS is not "a local filesystem with a longer cable" — it is a protocol with an explicit, often-skipped `COMMIT` step. Durability, availability and coherence are **three separate decisions made in three separate places** (see `nfs-durability-planes.excalidraw`):
 
 | Concern | Decided by | Options |

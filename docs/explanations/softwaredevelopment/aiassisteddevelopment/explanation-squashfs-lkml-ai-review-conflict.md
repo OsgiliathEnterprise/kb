@@ -12,8 +12,6 @@ keywords:
 - software-development
 - explanations
 ---
-# When AI Review Meets Kernel Maintenance: The Squashfs Patch-Series Conflict
-
 ## What Happened
 
 Squashfs author Phillip Lougher sent a 23-patch series to the Linux kernel titled *"Squashfs: fix a lot of AI issues and AI style issues"* — changes inspired by "the recent spate of AI generated code reports" about the kernel. The maintainer of mm, Andrew Morton, fed the series into **Claude Fable** (which can build kernels and run them in VMs inside its sandbox) and queued a `-fix` for one finding: patch 08/23 broke `squashfs_lookup()` when `pr_debug` was enabled.

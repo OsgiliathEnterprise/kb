@@ -2,14 +2,14 @@
 title: Benchmarking Membership Privacy Risks in Preference-Based LLM Post-Training
 diataxis: Explanation
 domain: security-privacy
-topic: llmprivacy
+topic: llm-privacy
 source: 'arXiv: Benchmarking Membership Privacy Risks in Preference-Based LLM Post-Training
   (arXiv:2612.02551)'
 source_url: https://arxiv.org/abs/2612.02551
 date: 2026-12-06
 keywords:
 - knowledge-base
-- llmprivacy
+- llm-privacy
 - security-privacy
 - explanations
 ---

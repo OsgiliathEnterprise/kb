@@ -3,14 +3,14 @@ title: 'Different Parallelism, Same Bits: Bitwise-Consistent LLM Reinforcement L
   with Unimatch'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: mlreproducibility
+topic: ml-reproducibility
 source: 'arXiv: Different Parallelism, Same Bits: Bitwise-Consistent LLM Reinforcement
   Learning (arXiv:2611.37869)'
 source_url: https://arxiv.org/abs/2611.37869
 date: 2026-11-30
 keywords:
 - knowledge-base
-- mlreproducibility
+- ml-reproducibility
 - ai-machine-learning
 - explanations
 ---

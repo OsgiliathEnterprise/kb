@@ -2,14 +2,14 @@
 title: 'Oops!... I Parsed It Again: Tool-Call Smuggling Against LLM Agents'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: 'arXiv: Oops!... I Parsed It Again: Tool-Call Smuggling Against LLM Agents
   (arXiv:2611.30624)'
 source_url: https://arxiv.org/abs/2611.30624
 date: 2026-11-24
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

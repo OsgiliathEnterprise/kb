@@ -12,8 +12,6 @@ keywords:
 - programming
 - explanations
 ---
-# Advice for the Next 100 Rust GUIs: What Changed Since 2022 (Linebender)
-
 Raph Levien's November 2026 follow-up to *Advice for the next dozen Rust GUIs* (2022). Since then **~20 new Rust GUI toolkits** have been announced, with interest accelerating because of AI. The note captures the architecture-relevant claims for anyone choosing or building a Rust UI stack.
 
 ## Is Rust still the right bet for UI?

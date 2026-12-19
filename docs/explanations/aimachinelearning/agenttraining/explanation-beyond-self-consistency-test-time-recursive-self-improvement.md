@@ -2,13 +2,13 @@
 title: 'Beyond Self-Consistency: Recursive Self-Improvement at Test Time'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agenttraining
+topic: agent-training
 source: 'arXiv: Beyond Self-Consistency: Recursive Self-Improvement at Test Time (arXiv:2611.30965)'
 source_url: https://arxiv.org/abs/2611.30965
 date: 2026-11-25
 keywords:
 - knowledge-base
-- agenttraining
+- agent-training
 - ai-machine-learning
 - explanations
 ---

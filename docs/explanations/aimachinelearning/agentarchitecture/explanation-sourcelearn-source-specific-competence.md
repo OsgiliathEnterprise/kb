@@ -2,13 +2,13 @@
 title: SourceLearn — Developing Source-Specific Competence in LLM Agents
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: arXiv
 source_url: https://arxiv.org/abs/2610.02150
 date: 2026-12-06
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

@@ -12,8 +12,6 @@ keywords:
 - programming
 - explanations
 ---
-# Embedding LibreOffice WASM in Electron: Eight Production Pitfalls, with Measurements
-
 AI WorkDeck's field report on building a `.docx` IDE: **LibreOffice 24.2.8 compiled to WebAssembly** (Allotropia / `zetaoffice` build) embedded in an Electron workbench, topped with a character-level redline engine and a local MCP server. The motivation is concrete — chat-sidebar + Markdown or server-side `.docx` XML rewrites both fail the moment counterparties open the file in Word and expect intact numbering, tables, styles, and individually accept/reject-able margin redlines.
 
 The note below distills the eight hardest problems they hit, with the exact measurements that make each one reusable knowledge for anyone embedding a large Emscripten/Embind module. See [libreoffice-wasm-electron-architecture.excalidraw](libreoffice-wasm-electron-architecture.svg) for the component layout.

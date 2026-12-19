@@ -2,13 +2,13 @@
 title: MolmoWeb2 — Open Family of Visual Web Agents at Scale
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: 'arXiv: MolmoWeb2 (arXiv:2612.27067)'
 source_url: https://arxiv.org/abs/2612.27067
 date: 2026-12-18
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

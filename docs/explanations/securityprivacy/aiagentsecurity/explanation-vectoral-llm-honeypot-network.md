@@ -3,13 +3,13 @@ title: 'LLM Honeypot Telemetry: What 426,832 Requests Against Decoy liteLLM/Olla
   Servers Reveal'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: HackerNews
 source_url: https://vectoral.com/blog/llm-honeypot-network
 date: 2026-12-07
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

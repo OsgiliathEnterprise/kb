@@ -2,14 +2,14 @@
 title: 'GEOHunter: Mapping a Generative Engine Optimization Network in the Wild'
 diataxis: Explanation
 domain: security-privacy
-topic: websecurity
+topic: web-security
 source: 'arXiv: GEOHunter: Mapping a Generative Engine Optimization Network in the
   Wild (arXiv:2611.26564)'
 source_url: https://arxiv.org/abs/2611.26564
 date: 2026-11-20
 keywords:
 - knowledge-base
-- websecurity
+- web-security
 - security-privacy
 - explanations
 ---

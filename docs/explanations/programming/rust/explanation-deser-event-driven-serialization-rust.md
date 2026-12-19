@@ -12,8 +12,6 @@ keywords:
 - programming
 - explanations
 ---
-# Deser: Rethinking Rust Serialization with an Event-Driven Sink Architecture
-
 Armin Ronacher (Sentry) revived his 2022 experiment **Deser** — a serialization
 library that keeps Serde's derive-based user experience but replaces its
 architecture with an event-driven design inspired by dtolnay's miniserde and

@@ -2,14 +2,14 @@
 title: A Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM Key Exchange
 diataxis: Explanation
 domain: security-privacy
-topic: networksecurity
+topic: network-security
 source: 'arXiv: A Ground-Truth Lab Dataset for Testing How TLS Scanners Report ML-KEM
   Key Exchange (arXiv:2612.05462)'
 source_url: https://arxiv.org/abs/2612.05462
 date: 2026-12-05
 keywords:
 - knowledge-base
-- networksecurity
+- network-security
 - security-privacy
 - explanations
 ---

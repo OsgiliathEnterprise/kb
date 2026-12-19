@@ -13,8 +13,6 @@ keywords:
 - software-development
 - explanations
 ---
-# Software Engineering 3.0: A Specification-Driven Agentic Engineering Paradigm for Scalable Software Development
-
 ## Overview
 
 This vision paper proposes a periodization of software engineering into three eras and argues we are entering the third. SE 1.0: humans write code. SE 2.0: humans and AI co-produce code (today's AI-assisted development, from autocomplete to agentic coding loops). SE 3.0: **humans specify and validate; AI produces**. The defining move is making the *software specification* — not the code — the authoritative artifact of the engineering process.

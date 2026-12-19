@@ -2,13 +2,13 @@
 title: Training Language Models to Orchestrate Their Own Exploration
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agenttraining
+topic: agent-training
 source: 'arXiv: Training Language Models to Orchestrate Their Own Exploration (arXiv:2612.13552)'
 source_url: https://arxiv.org/abs/2612.13552
 date: 2026-12-09
 keywords:
 - knowledge-base
-- agenttraining
+- agent-training
 - ai-machine-learning
 - explanations
 ---

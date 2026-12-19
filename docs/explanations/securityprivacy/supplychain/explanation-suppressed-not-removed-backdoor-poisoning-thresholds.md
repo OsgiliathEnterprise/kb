@@ -2,14 +2,14 @@
 title: Suppressed, Not Removed — Trigger Backdoor Poisoning Thresholds in Pretraining
 diataxis: Explanation
 domain: security-privacy
-topic: supplychain
+topic: supply-chain
 source: 'arXiv: Suppressed, Not Removed: Trigger Backdoor Poisoning Thresholds in
   Pretraining (arXiv:2612.29300)'
 source_url: https://arxiv.org/abs/2612.29300
 date: 2026-12-18
 keywords:
 - knowledge-base
-- supplychain
+- supply-chain
 - security-privacy
 - explanations
 ---

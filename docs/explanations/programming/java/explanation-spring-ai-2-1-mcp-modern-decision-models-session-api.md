@@ -13,8 +13,6 @@ keywords:
 - programming
 - explanations
 ---
-# Spring AI 2.1.0 GA: MCP "Modern" Protocol, Decision Models, Session API
-
 Spring AI 2.1.0 shipped 2026-11-20 (5 months after 2.0.0 GA, built on **Spring Boot 4.2**, 430+ commits from 86 contributors). It is less a version bump than a reshaping of the agent-harness layer. The headline changes:
 
 ## 1. MCP 2026-07-28 ("modern", stateless) on both sides

@@ -2,13 +2,13 @@
 title: Pinyin Escape Channel — Homophonic Re-encoding That Blinds VLM Moderators
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: arXiv
 source_url: https://arxiv.org/abs/2612.18866
 date: 2026-12-14
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

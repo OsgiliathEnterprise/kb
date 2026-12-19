@@ -2,14 +2,14 @@
 title: 'Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: 'arXiv: Agent Control as Code: A Declarative Specification for Cross-Plane
   Agent Governance (arXiv:2612.03493)'
 source_url: https://arxiv.org/abs/2612.03493
 date: 2026-12-03
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

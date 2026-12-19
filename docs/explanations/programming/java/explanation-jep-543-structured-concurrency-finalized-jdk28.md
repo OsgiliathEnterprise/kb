@@ -13,8 +13,6 @@ keywords:
 - programming
 - explanations
 ---
-# JEP 543: Structured Concurrency Finalized in JDK 28 — StructuredTaskScope After Seven Previews
-
 **JEP 543** (authors Alan Bateman, Viktor Klang, Ron Pressler; type: Feature; scope: SE; component: core-libs) **finalizes the Structured Concurrency API in JDK 28, without further change** from the JDK 27 preview. Status: Integrated.
 
 ## The journey (seven previews in four years)

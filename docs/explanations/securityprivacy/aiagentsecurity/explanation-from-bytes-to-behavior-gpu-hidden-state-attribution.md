@@ -2,14 +2,14 @@
 title: 'From Bytes to Behavior: Request-Level Attribution from Live GPU Hidden States'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: From Bytes to Behavior: Request-Level Attribution from Live GPU Hidden
   States (arXiv:2611.18272)'
 source_url: https://arxiv.org/abs/2611.18272
 date: 2026-11-16
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

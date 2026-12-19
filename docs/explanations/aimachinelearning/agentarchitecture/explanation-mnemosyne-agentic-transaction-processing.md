@@ -3,14 +3,14 @@ title: Mnemosyne — Agentic Transaction Processing for Validating and Repairing
   Workflows
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: 'arXiv: Mnemosyne — Agentic Transaction Processing for Validating and Repairing
   AI-generated (arXiv:2607.00269)'
 source_url: https://arxiv.org/abs/2607.00269
 date: 2026-11-15
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

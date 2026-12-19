@@ -13,8 +13,6 @@ keywords:
 - ai-machine-learning
 - explanations
 ---
-# PipeTempo: Stagewise Accumulation Breaks the Synchronous-Step Bottleneck in Pipeline Parallelism
-
 ## Overview
 
 Pipeline parallelism (PP) keeps a cluster busy by overlapping forward and backward passes across microbatches — but synchronous gradient updates at microbatch boundaries still cap throughput. PipeTempo is the first system to apply **stagewise accumulation** to *async* PP: each pipeline stage buffers microbatches independently, so the in-flight batch stays large while the batch actually used for each parameter update stays small. The result is roughly 1.3× over PipeDream-2BW and up to 1.9× over the synchronous baseline, with 3.8× shorter time-to-accuracy on the 7.4B model.

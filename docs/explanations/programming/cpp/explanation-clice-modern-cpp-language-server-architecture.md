@@ -12,8 +12,6 @@ keywords:
 - programming
 - explanations
 ---
-# clice: Rethinking the C++ Language Server with Modern C++ and a Process Pool
-
 **[clice](https://github.com/clice-io/clice)** hit its first stable release (v1.0) after ~4 months of nightly-driven alpha testing and 1,000 commits. Like clangd and ccls it is built on LLVM/Clang, but it was redesigned from the ground up to fix architectural problems those servers have carried for years — and it doubles as a production-scale demonstration that modern C++ (C++20 modules, `import std`, coroutines, static reflection via concepts) is usable at hundreds of thousands of lines.
 
 ![clangd single process vs clice worker pool](explanation-clice-modern-cpp-language-server-architecture.svg)

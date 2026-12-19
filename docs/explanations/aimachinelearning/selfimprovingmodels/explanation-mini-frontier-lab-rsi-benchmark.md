@@ -2,14 +2,14 @@
 title: Mini-Frontier-Lab — Benchmark for Recursive Self-Improvement Agents
 diataxis: Explanation
 domain: ai-machine-learning
-topic: selfimprovingmodels
+topic: self-improving-models
 source: 'arXiv: Mini-Frontier-Lab — Benchmark for Recursive Self-Improvement Agents
   (arXiv:2612.17333)'
 source_url: https://arxiv.org/abs/2612.17333
 date: 2026-12-13
 keywords:
 - knowledge-base
-- selfimprovingmodels
+- self-improving-models
 - ai-machine-learning
 - explanations
 ---

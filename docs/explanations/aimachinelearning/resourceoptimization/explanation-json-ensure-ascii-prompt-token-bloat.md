@@ -2,13 +2,13 @@
 title: Why json.dumps ensure_ascii Inflates LLM Prompt Tokens (and When It Doesn't)
 diataxis: Explanation
 domain: ai-machine-learning
-topic: resourceoptimization
+topic: resource-optimization
 source: DEV.to Tech News
 source_url: https://dev.to/ji_ai/python-jsondumps-ensureascii-made-my-claude-prompts-23x-bigger-4k45
 date: 2026-11-28
 keywords:
 - knowledge-base
-- resourceoptimization
+- resource-optimization
 - ai-machine-learning
 - explanations
 ---

@@ -2,14 +2,14 @@
 title: 'Experience-Handoff RL: Recursive Self-Improvement in Structured Environments'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agenttraining
+topic: agent-training
 source: 'arXiv: Experience-Handoff RL: Recursive Self-Improvement in Structured Environments
   (arXiv:2611.16409)'
 source_url: https://arxiv.org/abs/2611.16409
 date: 2026-11-14
 keywords:
 - knowledge-base
-- agenttraining
+- agent-training
 - ai-machine-learning
 - explanations
 ---

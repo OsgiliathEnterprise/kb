@@ -3,13 +3,13 @@ title: 'Harness, Not Model: The MiniMax 8-Harness Token Benchmark (Same Checkpoi
   ~3x Cost Spread)'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: resourceoptimization
+topic: resource-optimization
 source: TheNewStack
 source_url: https://thenewstack.io/minimax-harness-token-benchmark/
 date: 2026-12-10
 keywords:
 - knowledge-base
-- resourceoptimization
+- resource-optimization
 - ai-machine-learning
 - explanations
 ---

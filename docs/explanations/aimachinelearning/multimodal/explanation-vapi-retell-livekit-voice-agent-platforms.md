@@ -13,8 +13,6 @@ keywords:
 - ai-machine-learning
 - explanations
 ---
-# Vapi vs Retell AI vs LiveKit Agents: Managed Orchestration vs Code-First Voice Agent Platforms
-
 ## Overview
 All three power production voice agents, but they hand developers very different quantities of infrastructure: **Vapi and Retell AI are managed orchestration platforms** (vendor runs media + orchestration; you own prompts, tools, business rules), while **LiveKit Agents is an open-source, code-first framework** (Python/TypeScript `AgentSession`, you pick STT/LLM/TTS or a real-time speech model; run on LiveKit Cloud or your own infra). The distinction drives customization, deployment boundaries, integration design, and total cost — not just dashboard preference.
 

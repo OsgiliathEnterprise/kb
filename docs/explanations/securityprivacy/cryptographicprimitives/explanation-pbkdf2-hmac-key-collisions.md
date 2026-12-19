@@ -2,13 +2,13 @@
 title: PBKDF2 Inherits HMAC Key Collisions
 diataxis: Explanation
 domain: security-privacy
-topic: cryptographicprimitives
+topic: cryptographic-primitives
 source: 'arXiv: PBKDF2 Inherits HMAC Key Collisions (arXiv:2612.13554)'
 source_url: https://arxiv.org/abs/2612.13554
 date: 2026-12-09
 keywords:
 - knowledge-base
-- cryptographicprimitives
+- cryptographic-primitives
 - security-privacy
 - explanations
 ---

@@ -2,13 +2,13 @@
 title: 'The Erasure Index: Your Model Still Remembers What It Unlearned'
 diataxis: Explanation
 domain: security-privacy
-topic: llmprivacy
+topic: llm-privacy
 source: 'arXiv: The Erasure Index: Your Model Still Remembers What It Unlearned (arXiv:2612.05870)'
 source_url: https://arxiv.org/abs/2612.05870
 date: 2026-12-06
 keywords:
 - knowledge-base
-- llmprivacy
+- llm-privacy
 - security-privacy
 - explanations
 ---

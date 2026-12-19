@@ -13,8 +13,6 @@ keywords:
 - programming
 - explanations
 ---
-# The Classification of Finite Simple Groups Formalized in Lean: 43.1M Lines, 715 Papers, and a Bug in Published Math
-
 Axiom Math's project page presents what is currently the largest machine-checked body of mathematics: a **complete formalization of the Classification of Finite Simple Groups (CFSG)** in Lean, following the first-generation proof with **every logical step checked by Lean's kernel**. The numbers on the project page:
 
 | Metric | Value |

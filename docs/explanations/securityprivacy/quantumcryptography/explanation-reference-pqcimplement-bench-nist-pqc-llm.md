@@ -3,14 +3,14 @@ title: 'PQCImplement-Bench: Evaluating LLMs on Implementing NIST Post-Quantum St
   in Production Cryptographic Libraries'
 diataxis: Explanation
 domain: security-privacy
-topic: quantumcryptography
+topic: quantum-cryptography
 source: 'arXiv: PQCImplement-Bench: Evaluating LLMs on Implementing NIST Post-Quantum
   Standards (arXiv:2612.03088)'
 source_url: https://arxiv.org/abs/2612.03088
 date: 2026-12-03
 keywords:
 - knowledge-base
-- quantumcryptography
+- quantum-cryptography
 - security-privacy
 - explanations
 ---

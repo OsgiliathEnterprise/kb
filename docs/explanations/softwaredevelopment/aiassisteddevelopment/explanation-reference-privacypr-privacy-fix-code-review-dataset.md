@@ -14,8 +14,6 @@ keywords:
 - software-development
 - explanations
 ---
-# PrivacyPR: A Dataset of Real Privacy-Fix Pull Requests for Privacy-Aware Code Review with AI
-
 ## Overview
 General-purpose code review misses security defects, and privacy defects — violations of the obligations laws like GDPR impose (e.g. purpose limitation, data minimisation, storage limitation) — have received little attention. **PrivacyPR** is a dataset of real-world merged GitHub pull requests that fix privacy defects, curated to evaluate and improve the privacy awareness of AI code reviewers.
 

@@ -3,13 +3,13 @@ title: 'Decoding the NSA PQC Advisory: What Breaks, What Survives, and the Migra
   Order'
 diataxis: Explanation
 domain: security-privacy
-topic: quantumcryptography
+topic: quantum-cryptography
 source: HackerNews
 source_url: https://words.filippo.io/nsa-advisory/
 date: 2026-12-03
 keywords:
 - knowledge-base
-- quantumcryptography
+- quantum-cryptography
 - security-privacy
 - explanations
 ---

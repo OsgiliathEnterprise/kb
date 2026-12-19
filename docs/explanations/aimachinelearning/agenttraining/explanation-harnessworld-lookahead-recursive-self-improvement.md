@@ -3,14 +3,14 @@ title: 'HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improv
   of Agent Harnesses'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agenttraining
+topic: agent-training
 source: 'arXiv: HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement
   (arXiv:2612.15249)'
 source_url: https://arxiv.org/abs/2612.15249
 date: 2026-12-16
 keywords:
 - knowledge-base
-- agenttraining
+- agent-training
 - ai-machine-learning
 - explanations
 ---

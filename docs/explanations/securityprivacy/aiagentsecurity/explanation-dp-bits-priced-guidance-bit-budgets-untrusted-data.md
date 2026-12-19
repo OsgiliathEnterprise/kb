@@ -3,14 +3,14 @@ title: 'DP-Bits: Bounding the Influence of Untrusted Data on AI Agent Planners w
   Priced Guidance'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: DP-Bits: Bounding the Influence of Untrusted Data on AI Agent Planners
   with (arXiv:2612.05556)'
 source_url: https://arxiv.org/abs/2612.05556
 date: 2026-12-05
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

@@ -13,8 +13,6 @@ keywords:
 - programming
 - explanations
 ---
-# Why tiket.com Replaced Postgres with ScyllaDB: Dead-Tuple Meltdowns, Upsert Semantics, and a Dual-Write Migration
-
 > **Disclosure**: this article is sponsored content from ScyllaDB (written by ScyllaDB's senior director of content strategy). The engineering narrative comes from tiket.com's Engineering Manager (Abdurohman), Monster Scale Summit talk. Numbers are vendor-reported, but the failure-mode analysis and migration procedure are transferable regardless of the database you pick.
 
 Indonesia's largest online travel agency ran its supplier-update pipeline (room availability/pricing streamed from partners — one hotel configures per-room, per-rate-plan, per-day, up to 365+ days ahead) on Postgres until it hit: **millions of rows/min ingested, 2.7B+ rows, periodic 4-hour write delays, and two full outages in one week (15+ hours total downtime)**. See diagram: [tiket-postgres-scylladb-migration.excalidraw](tiket-postgres-scylladb-migration.svg)

@@ -3,13 +3,13 @@ title: 'Eufy HomeBase 2 Firmware Teardown: Predictable Wi-Fi Credential Algorith
   and UART Lockdown Bypass'
 diataxis: Explanation
 domain: security-privacy
-topic: iotfirmwaresecurity
+topic: iot-firmware-security
 source: HackerNews
 source_url: https://adepts.of0x.cc/eufy-homestation2-firmware/
 date: 2026-10-17
 keywords:
 - knowledge-base
-- iotfirmwaresecurity
+- iot-firmware-security
 - security-privacy
 - explanations
 ---

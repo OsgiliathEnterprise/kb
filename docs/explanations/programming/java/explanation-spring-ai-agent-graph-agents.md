@@ -13,8 +13,6 @@ keywords:
 - programming
 - explanations
 ---
-# Spring AI Agent: Type-Safe Graph Agents for the JVM
-
 ## Overview
 **Spring AI Agent** (announced 3 Dec 2026, promoted via JetBrains on 9–10 Dec) is an incubating project in `spring-projects-experimental/spring-ai-agent` that adds agentic foundations to **Spring AI 2.1**, co-developed by the Spring team and JetBrains (extending their Kotlin-for-Spring partnership; Koog design principles: type safety, fault tolerance, predictable execution). Planned: merge into **Spring AI 3.0 in May 2027**. Dependency:
 

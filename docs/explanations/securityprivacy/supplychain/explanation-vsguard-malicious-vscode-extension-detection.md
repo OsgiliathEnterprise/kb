@@ -3,14 +3,14 @@ title: 'VSGuard: Detecting Malicious IDE Extensions with Agentic Code Analysis a
   Permission-Flow Verification'
 diataxis: Explanation
 domain: security-privacy
-topic: supplychain
+topic: supply-chain
 source: 'arXiv: VSGuard: Detecting Malicious Visual Studio Code Extensions via Agentic
   Code Analysis and Permission-Flow Verification (arXiv:2612.22547)'
 source_url: https://arxiv.org/abs/2612.22547
 date: 2026-12-16
 keywords:
 - knowledge-base
-- supplychain
+- supply-chain
 - security-privacy
 - explanations
 ---

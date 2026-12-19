@@ -14,8 +14,6 @@ keywords:
 - software-development
 - explanations
 ---
-# From Correctness to Consistency: Redefining Reliability for the Agentware Era
-
 **Authors:** Xue Qin, Maurício Gruppi
 
 

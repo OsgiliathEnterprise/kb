@@ -3,13 +3,13 @@ title: Sampling a Language Model by Perturbing Its Weights — Weight-Space Samp
   as an Alternative to Token-Space Decoding
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llmsagents
+topic: llms-agents
 source: 'arXiv: Sampling a Language Model by Perturbing Its Weights (arXiv:2612.27227)'
 source_url: https://arxiv.org/abs/2612.27227
 date: 2026-12-17
 keywords:
 - knowledge-base
-- llmsagents
+- llms-agents
 - ai-machine-learning
 - explanations
 ---

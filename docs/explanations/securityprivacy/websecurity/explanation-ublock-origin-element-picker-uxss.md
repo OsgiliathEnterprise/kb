@@ -2,13 +2,13 @@
 title: Universal XSS in uBlock Origin via Website-Driven Element Picker
 diataxis: Explanation
 domain: security-privacy
-topic: websecurity
+topic: web-security
 source: HackerNews
 source_url: https://iter.ca/post/ubo-uxss/
 date: 2026-11-16
 keywords:
 - knowledge-base
-- websecurity
+- web-security
 - security-privacy
 - explanations
 ---

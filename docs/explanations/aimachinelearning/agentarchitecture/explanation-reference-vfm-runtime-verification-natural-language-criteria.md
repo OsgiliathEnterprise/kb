@@ -2,14 +2,14 @@
 title: Runtime Verification of Multiple Natural Language Criteria for Agent Governance
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: 'arXiv: Runtime Verification of Multiple Natural Language Criteria for Agent
   Governance (arXiv:2611.23074)'
 source_url: https://arxiv.org/abs/2611.23074
 date: 2026-11-18
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

@@ -2,13 +2,13 @@
 title: Data Security Patterns for Enterprise AI Integrations
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: DZone AI/ML
 source_url: https://dzone.com/articles/enterprise-ai-data-security
 date: 2026-12-02
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

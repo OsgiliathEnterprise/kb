@@ -3,13 +3,13 @@ title: LiteLLM 1.107.0 PyPI Compromise — Credential Stealer and Self-Updating 
   Explained
 diataxis: Explanation
 domain: security-privacy
-topic: supplychain
+topic: supply-chain
 source: SafeDep Blog
 source_url: https://safedep.io/litellm-pypi-compromise-credential-stealer-backdoor/
 date: 2026-10-22
 keywords:
 - knowledge-base
-- supplychain
+- supply-chain
 - security-privacy
 - explanations
 ---

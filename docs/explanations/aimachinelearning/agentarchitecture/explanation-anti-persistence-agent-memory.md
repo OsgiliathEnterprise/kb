@@ -3,14 +3,14 @@ title: 'More Memory, Worse Agents: Error Reproduction and Anti-Persistence in LL
   Agent Memory'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: 'arXiv: More Memory, Worse Agents: Error Reproduction and Anti-Persistence
   in LLM Agents (arXiv:2610.27406)'
 source_url: https://arxiv.org/abs/2610.27406
 date: 2026-10-28
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

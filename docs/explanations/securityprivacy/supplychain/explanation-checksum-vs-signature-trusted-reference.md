@@ -2,13 +2,13 @@
 title: A Matching SHA-256 Checksum Proves Nothing Without a Trustworthy Reference
 diataxis: Explanation
 domain: security-privacy
-topic: supplychain
+topic: supply-chain
 source: DEV.to Tech News
 source_url: https://dev.to/pki-channnel/a-matching-sha-256-checksum-is-useful-only-with-a-trustworthy-reference-43od
 date: 2026-11-23
 keywords:
 - knowledge-base
-- supplychain
+- supply-chain
 - security-privacy
 - explanations
 ---

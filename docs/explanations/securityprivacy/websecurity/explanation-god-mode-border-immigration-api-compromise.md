@@ -3,13 +3,13 @@ title: 'God Mode at the Border: How Client-Side Trust and Unauthenticated APIs E
   Six National Immigration Systems'
 diataxis: Explanation
 domain: security-privacy
-topic: websecurity
+topic: web-security
 source: HackerNews
 source_url: https://eaton-works.com/2026/12/10/god-mode-at-the-border/
 date: 2026-12-11
 keywords:
 - knowledge-base
-- websecurity
+- web-security
 - security-privacy
 - explanations
 ---

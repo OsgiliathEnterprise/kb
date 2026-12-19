@@ -3,13 +3,13 @@ title: Aggregate Calibration Hides Oversight-Signal Forging in Confidence-Gated 
   Permission Systems
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: arXiv
 source_url: https://arxiv.org/abs/2612.26080
 date: 2026-12-17
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

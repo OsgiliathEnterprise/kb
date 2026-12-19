@@ -2,14 +2,14 @@
 title: Belief-State Management Meets Rubric Rewards for Agentic Forecasting
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: 'arXiv: Belief-State Management Meets Rubric Rewards for Agentic Forecasting
   (arXiv:2611.27286)'
 source_url: https://arxiv.org/abs/2611.27286
 date: 2026-11-24
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

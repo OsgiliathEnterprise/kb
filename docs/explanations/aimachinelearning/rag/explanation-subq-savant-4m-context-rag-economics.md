@@ -12,8 +12,6 @@ keywords:
 - ai-machine-learning
 - explanations
 ---
-# SubQ Savant: 4M-Token Context at $0.40 per Fill — What It Means for RAG Economics
-
 Subquadratic announced general availability of **SubQ Savant** (model id `subq-savant-1.4`, via an OpenAI-compatible API with function calling and structured outputs): a reasoning model with a **4-million-token context window** that costs roughly **$0.40 to fill with uncached input**. Pricing is flat regardless of prompt length: **$0.10/M input tokens, $0.50/M output tokens, $0.01/M cached input tokens**. The claim worth taking seriously: when your corpus fits in 4M tokens, "give the model everything" can be *cheaper* than running retrieval infrastructure.
 
 ## The architecture that makes it affordable: Subquadratic Sparse Attention (SSA)

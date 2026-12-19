@@ -2,14 +2,14 @@
 title: Uncovering Device-Effect Authorization Inconsistencies in MCP-Based IoT Systems
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: Uncovering Device-Effect Authorization Inconsistencies in MCP-Based
   IoT Systems (arXiv:2612.05686)'
 source_url: https://arxiv.org/abs/2612.05686
 date: 2026-12-04
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

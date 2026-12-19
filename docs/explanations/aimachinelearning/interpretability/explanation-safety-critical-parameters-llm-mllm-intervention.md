@@ -14,8 +14,6 @@ keywords:
 - ai-machine-learning
 - explanations
 ---
-# Safety-Critical Parameters in LLMs and MLLMs: Identification, Characterization, and Intervention
-
 ## Overview
 
 Where does "safety" live inside a large model? This paper (Wu et al.) attacks the question at parameter granularity for both LLMs and multimodal LLMs. It argues that the standard tool — gradient-based importance attribution on generic training objectives — measures the wrong thing in four ways, then introduces the Multimodal Safety Index (MSI) and its neighborhood-consensus extension (NC-MSI), and shows two practical interventions: cheaply aligning unsafe models by touching ~1% of parameters, and fine-tuning aligned models while freezing the safety-critical subset to keep safety intact.

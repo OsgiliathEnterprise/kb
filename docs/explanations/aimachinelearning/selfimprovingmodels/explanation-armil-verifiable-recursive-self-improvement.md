@@ -2,14 +2,14 @@
 title: 'Armil: Verifiable Recursive Self-Improvement of AI Infrastructure'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: selfimprovingmodels
+topic: self-improving-models
 source: 'arXiv: Armil: Verifiable Recursive Self-Improvement of AI Infrastructure
   (arXiv:2612.11567)'
 source_url: https://arxiv.org/abs/2612.11567
 date: 2026-12-07
 keywords:
 - knowledge-base
-- selfimprovingmodels
+- self-improving-models
 - ai-machine-learning
 - explanations
 ---

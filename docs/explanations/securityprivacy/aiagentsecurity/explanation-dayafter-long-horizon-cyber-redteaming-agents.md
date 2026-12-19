@@ -2,14 +2,14 @@
 title: Scaling Long-Horizon Cyber Red-Teaming Capabilities for Frontier LLMs
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: Scaling Long-Horizon Cyber Red-Teaming Capabilities for Frontier LLMs
   (arXiv:2612.11046)'
 source_url: https://arxiv.org/abs/2612.11046
 date: 2026-12-08
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

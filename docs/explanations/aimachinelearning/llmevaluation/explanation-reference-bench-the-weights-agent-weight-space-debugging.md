@@ -2,13 +2,13 @@
 title: 'Bench the Weights: Can AI Agents Debug Neural Networks?'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llmevaluation
+topic: llm-evaluation
 source: 'arXiv: Bench the Weights: Can AI Agents Debug Neural Networks? (arXiv:2611.37936)'
 source_url: https://arxiv.org/abs/2611.37936
 date: 2026-12-01
 keywords:
 - knowledge-base
-- llmevaluation
+- llm-evaluation
 - ai-machine-learning
 - explanations
 ---

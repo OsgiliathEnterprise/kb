@@ -3,13 +3,13 @@ title: 'Beyond 200 OK: Inline NLI Judges, Poka-Yoke Gates, and Andon for Silent 
   Failures'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: TheNewStack
 source_url: https://thenewstack.io/silent-ai-agent-failures/
 date: 2026-11-19
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

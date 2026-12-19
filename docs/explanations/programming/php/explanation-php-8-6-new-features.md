@@ -13,8 +13,6 @@ keywords:
 - programming
 - explanations
 ---
-# PHP 8.6: Partial Function Application, Duration, Polling API and the Big Deprecation List
-
 PHP 8.6.0 released **2026-11-19** ("Faster, Safer, More Powerful"). The release clusters into three themes: **more expressive code** (Partial Function Application, `clamp()`, `SortDirection`), **stronger types and time handling** (`\Time\Duration`, readonly property defaults), and **scalable I/O** (the new `Io\Poll` polling API, structured stream error handling) — plus one of the largest deprecation lists in a PHP minor release.
 
 ![PHP 8.6 feature clusters](explanation-php-8-6-new-features.svg)

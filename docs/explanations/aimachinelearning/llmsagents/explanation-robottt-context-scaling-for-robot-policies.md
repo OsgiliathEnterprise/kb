@@ -2,13 +2,13 @@
 title: 'RoboTTT: Context Scaling for Robot Policies'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llmsagents
+topic: llms-agents
 source: arXiv
 source_url: https://arxiv.org/abs/2607.15275
 date: 2026-07-16
 keywords:
 - knowledge-base
-- llmsagents
+- llms-agents
 - ai-machine-learning
 - explanations
 ---

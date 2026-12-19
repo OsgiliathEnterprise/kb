@@ -3,14 +3,14 @@ title: 'Measuring the Belief-Claim Gap: Disentangling Autonomous-Agent Beliefs f
   Security Certification — Limits of Charter Adherence Assurance'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: Measuring the Belief-Claim Gap: Disentangling Autonomous-Agent Beliefs
   from (arXiv:2612.02340)'
 source_url: https://arxiv.org/abs/2612.02340
 date: 2026-12-02
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

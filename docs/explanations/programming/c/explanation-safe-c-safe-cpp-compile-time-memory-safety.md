@@ -12,8 +12,6 @@ keywords:
 - programming
 - explanations
 ---
-# Safe C / Safe C++: A Compiler-Checked Subset That Keeps Your Build Intact
-
 The **Safe C Project** ships two static checkers — `safec++` and `safecc` — that accept a **subset of ISO C/C++ whose memory safety can be proven at compile time**. The tagline is Stroustrup's: *"Within C++, there is a much smaller and cleaner language struggling to get out."* Safe C++ is that smaller language: the part a compiler can actually check.
 
 This matters because it is a **different design point** from both Rust and the abandoned Safe C++ *extensions* proposal: it changes nothing about your toolchain and keeps ISO syntax, but enforces a subset instead of warning on the whole language.

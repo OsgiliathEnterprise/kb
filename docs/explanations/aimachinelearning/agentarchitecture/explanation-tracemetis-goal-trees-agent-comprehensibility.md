@@ -2,13 +2,13 @@
 title: 'TraceMetis: Towards Agent Comprehensibility'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: 'arXiv: TraceMetis: Towards Agent Comprehensibility (arXiv:2612.05953)'
 source_url: https://arxiv.org/abs/2612.05953
 date: 2026-12-03
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

@@ -13,8 +13,6 @@ keywords:
 - ai-machine-learning
 - explanations
 ---
-# AutoRAGBench: A Benchmark for LLM Agents Automating RAG System Development
-
 ## Overview
 
 AutoRAGBench is, to the authors' knowledge, the **first benchmark that evaluates LLM agents developing RAG systems from scratch in an open code space**: no starter code, no prescribed strategy — the agent analyzes task data, implements retrieval pipelines, and iteratively refines them from experimental feedback. Building effective RAG takes substantial expert engineering that varies by task and domain; AutoRAGBench measures how much of that loop today's agents can genuinely automate.

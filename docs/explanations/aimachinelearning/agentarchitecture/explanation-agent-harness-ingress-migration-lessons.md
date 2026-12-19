@@ -2,13 +2,13 @@
 title: The Harness, Not the Model, Made a 7,200-Ingress AI-Agent Migration Safe
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: DEV.to Tech News
 source_url: https://blog.danielhfong.com/posts/2026-12-06-we-let-ai-agents-run-our-ingress-nginx-migration
 date: 2026-12-07
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

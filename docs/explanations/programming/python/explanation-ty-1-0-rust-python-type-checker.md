@@ -12,8 +12,6 @@ keywords:
 - programming
 - explanations
 ---
-# ty 1.0: Astral's Rust Python Type Checker — Architecture, Benchmarks, and New Capabilities
-
 Astral (makers of uv and Ruff) shipped **ty 1.0** on 2026-12-01: a Rust-based Python type checker and language server positioned as an alternative to mypy, Pyright, and Pyrefly. It is now the default type checker at OpenAI, covering "many millions of lines" of production Python; their internal migration measured a **median 24× speedup** and a **73% reduction in peak memory**.
 
 ## Why it is fast

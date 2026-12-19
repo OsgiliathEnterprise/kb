@@ -3,13 +3,13 @@ title: 'Dangling DNS and Elastic IPs: How $3 Subdomain Takeovers of US Treasury 
   Work'
 diataxis: Explanation
 domain: security-privacy
-topic: dnssecurity
+topic: dns-security
 source: HackerNews
 source_url: https://www.intruder.io/research/taking-over-us-treasury-subdomains-for-3-each
 date: 2026-11-25
 keywords:
 - knowledge-base
-- dnssecurity
+- dns-security
 - security-privacy
 - explanations
 ---

@@ -3,14 +3,14 @@ title: 'When Every Rollout Fails: Splicing Learner-Conditioned Options into Long
   Agent RL'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agenttraining
+topic: agent-training
 source: 'arXiv: When Every Rollout Fails: Splicing Learner-Conditioned Options into
   Long-Horizon (arXiv:2611.34777)'
 source_url: https://arxiv.org/abs/2611.34777
 date: 2026-11-25
 keywords:
 - knowledge-base
-- agenttraining
+- agent-training
 - ai-machine-learning
 - explanations
 ---

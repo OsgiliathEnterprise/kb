@@ -3,13 +3,13 @@ title: Why Black Boxes Over PDF Text Are Not Redaction — and How Flat-Raster P
   Burn-In Fixes It
 diataxis: Explanation
 domain: security-privacy
-topic: documentsecurity
+topic: document-security
 source: DEV.to Tech News
 source_url: https://dev.to/solcrafttools/why-drawing-a-black-box-over-a-pdf-doesnt-redact-it-and-how-to-burn-pixels-locally-in-js-32
 date: 2026-12-14
 keywords:
 - knowledge-base
-- documentsecurity
+- document-security
 - security-privacy
 - explanations
 ---

@@ -2,14 +2,14 @@
 title: 'The Agent Runs in Ring 3: An Operating System Kernel for LLM Agents (AaOS)'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: The Agent Runs in Ring 3: An Operating System Kernel for LLM Agents
   (AaOS) (arXiv:2612.14107)'
 source_url: https://arxiv.org/abs/2612.14107
 date: 2026-12-10
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

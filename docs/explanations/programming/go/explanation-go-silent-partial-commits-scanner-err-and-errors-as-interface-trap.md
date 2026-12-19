@@ -13,8 +13,6 @@ keywords:
 - programming
 - explanations
 ---
-# Silent Partial Commits in Go: Unchecked bufio.Scanner Errors and the errors.As Named-Interface Trap (Gitaly Case Study)
-
 A real production bug in GitLab's Gitaly (issue #7637, fix in MR !9777) that bundles two classic Go error-handling anti-patterns. The affected RPC, `CleanupService.ApplyBfgObjectMapStream`, consumes a streamed object map of `<old-oid> <new-oid>` lines and deletes internal refs (`refs/keep-around/`, `refs/merge-requests/`, `refs/environments/`, `refs/pipelines/`) that still point to rewritten commits after a `git filter-repo`/BFG history rewrite — otherwise leaked secrets or large blobs stay reachable and un-GC-able.
 
 ## Bug 1 — `Scan()` returning `false` is not `io.EOF`

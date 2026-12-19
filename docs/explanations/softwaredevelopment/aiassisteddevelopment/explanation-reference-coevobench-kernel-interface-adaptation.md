@@ -13,8 +13,6 @@ keywords:
 - software-development
 - explanations
 ---
-# Keeping Up with the Kernel: Can LLMs Adapt Linux Drivers to Interface Changes?
-
 ## Overview
 This paper studies **collateral evolution** in Linux — the coordinated updates drivers need when the kernel interfaces they depend on change — 20 years after it was first studied, and introduces **CoEvoBench**, a benchmark asking LLMs to adapt an old driver module to a target kernel, evaluated against the developer's reference patch.
 

@@ -3,13 +3,13 @@ title: Attack Surface Reduction at Scale — AI-Driven Reachability Analysis Acr
   25 Projects (Anthropic)
 diataxis: Explanation
 domain: security-privacy
-topic: attacklifecycle
+topic: attack-lifecycle
 source: Anthropic Research
 source_url: https://www.anthropic.com/research/attack-surface-reduction
 date: 2026-10-23
 keywords:
 - knowledge-base
-- attacklifecycle
+- attack-lifecycle
 - security-privacy
 - explanations
 ---

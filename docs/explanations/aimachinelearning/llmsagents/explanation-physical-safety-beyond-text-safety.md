@@ -3,13 +3,13 @@ title: 'When Words Are Safe But Actions Kill: Probing Physical Danger Beyond Tex
   Safety'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llmsagents
+topic: llms-agents
 source: arXiv
 source_url: https://arxiv.org/abs/2607.15218
 date: 2026-07-16
 keywords:
 - knowledge-base
-- llmsagents
+- llms-agents
 - ai-machine-learning
 - explanations
 ---

@@ -2,13 +2,13 @@
 title: 'Spring AI Agent: ModelGraphAgent as a Typed Graph Harness Around a Model'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: Spring Blog
 source_url: https://spring.io/blog/2026/12/09/spring-ai-modelgraphagent
 date: 2026-12-09
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

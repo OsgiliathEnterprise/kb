@@ -3,14 +3,14 @@ title: Instruction Competition — Behavior-Guided Attention Signals for Prompt-
   Detection
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: Instruction Competition: Behavior-Guided Attention Signals for Hierarchy-Aware
   Prompt-Injection Detection (arXiv:2612.29076)'
 source_url: https://arxiv.org/abs/2612.29076
 date: 2026-12-18
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

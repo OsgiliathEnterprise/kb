@@ -2,14 +2,14 @@
 title: 'Seer: Guiding Small Deep-Research Agents with Shared Decision Models'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: 'arXiv: Seer: Guiding Small Deep-Research Agents with Shared Decision Models
   (arXiv:2611.26423)'
 source_url: https://arxiv.org/abs/2611.26423
 date: 2026-11-19
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

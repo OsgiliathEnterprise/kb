@@ -14,8 +14,6 @@ keywords:
 - software-development
 - explanations
 ---
-# From Code Review Comments to Reuse in Production: An Industrial Study of Extracted Rules
-
 ## Overview
 Code review comments are a large, under-used source of project-specific programming guidance. This study asks whether LLMs can turn them into structured, inspectable rule artifacts automatically — and whether those rules can be *evaluated* rather than just generated. The authors build and assess a pipeline that turns historical review comments into rule representations in an established semantic-verification language, tested on 107 projects across C and Python.
 

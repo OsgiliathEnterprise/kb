@@ -3,14 +3,14 @@ title: 'MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at 
   Scale'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: dlarchitectures
+topic: dl-architectures
 source: 'arXiv: MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling
   at Frontier (arXiv:2612.07395)'
 source_url: https://arxiv.org/abs/2612.07395
 date: 2026-12-07
 keywords:
 - knowledge-base
-- dlarchitectures
+- dl-architectures
 - ai-machine-learning
 - explanations
 ---

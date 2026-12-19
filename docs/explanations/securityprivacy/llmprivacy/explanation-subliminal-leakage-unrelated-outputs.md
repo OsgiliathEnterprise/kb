@@ -2,13 +2,13 @@
 title: LLMs Leak Secrets Through Unrelated Outputs
 diataxis: Explanation
 domain: security-privacy
-topic: llmprivacy
+topic: llm-privacy
 source: 'arXiv: LLMs Leak Secrets Through Unrelated Outputs (arXiv:2611.41785)'
 source_url: https://arxiv.org/abs/2611.41785
 date: 2026-12-01
 keywords:
 - knowledge-base
-- llmprivacy
+- llm-privacy
 - security-privacy
 - explanations
 ---

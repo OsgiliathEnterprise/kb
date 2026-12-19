@@ -3,14 +3,14 @@ title: 'Sensitive Data Retrieval and Transfer in Agents: The Role of Additional 
   Parameters'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: Sensitive Data Retrieval and Transfer in Agents: The Role of Additional
   Tool Parameters (arXiv:2612.25781)'
 source_url: https://arxiv.org/abs/2612.25781
 date: 2026-12-18
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

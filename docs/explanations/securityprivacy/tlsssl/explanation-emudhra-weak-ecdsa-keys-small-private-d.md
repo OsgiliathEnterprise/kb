@@ -3,13 +3,13 @@ title: 'The eMudhra d=4 Incident: How Weak ECDSA Private Exponents Were Almost F
   (and Finally Were)'
 diataxis: Explanation
 domain: security-privacy
-topic: tlsssl
+topic: tls-ssl
 source: HackerNews
 source_url: https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html
 date: 2026-12-04
 keywords:
 - knowledge-base
-- tlsssl
+- tls-ssl
 - security-privacy
 - explanations
 ---

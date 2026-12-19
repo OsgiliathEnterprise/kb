@@ -2,13 +2,13 @@
 title: 'SoK: Security Benchmarking for Autonomous AI Agents'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: SoK: Security Benchmarking for Autonomous AI Agents (arXiv:2612.06948)'
 source_url: https://arxiv.org/abs/2612.06948
 date: 2026-12-07
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

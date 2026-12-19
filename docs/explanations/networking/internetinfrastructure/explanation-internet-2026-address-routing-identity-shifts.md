@@ -2,13 +2,13 @@
 title: 'The Internet in 2026: Address Concentration, RPKI Gains, and Identity Erosion'
 diataxis: Explanation
 domain: networking
-topic: internetinfrastructure
+topic: internet-infrastructure
 source: HackerNews
 source_url: https://ipinfo.io/blog/state-of-the-internet-2026
 date: 2026-12-09
 keywords:
 - knowledge-base
-- internetinfrastructure
+- internet-infrastructure
 - networking
 - explanations
 ---

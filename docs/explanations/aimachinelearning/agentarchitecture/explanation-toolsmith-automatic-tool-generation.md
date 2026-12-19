@@ -2,14 +2,14 @@
 title: 'ToolSmith: An Automatic Tool-Generation Framework for Multimodal Search Agents'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: 'arXiv: ToolSmith: An Automatic Tool-Generation Framework for Multimodal Search
   Agents (arXiv:2611.31198)'
 source_url: https://arxiv.org/abs/2611.31198
 date: 2026-11-24
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

@@ -13,8 +13,6 @@ keywords:
 - ai-machine-learning
 - explanations
 ---
-# TAILROLL: Tail-Aware Rollout Acceleration for RL-Based LLM Post-Training
-
 ## Overview
 
 RL post-training of LLMs is bottlenecked by **rollout**: responses follow a heavy-tailed length distribution, so each training step waits for the longest response while engines sit idle. Asynchronous training masks — but does not eliminate — that idle time. TAILROLL is an **online scheduler integrated into an open-source RL framework** that attacks the tail directly with two mechanisms, stateless in-flight migration and sufficiency-gated termination, cutting the rollout bubble ratio by **21–74%** and full step time by **21–22%** on long-CoT RL.

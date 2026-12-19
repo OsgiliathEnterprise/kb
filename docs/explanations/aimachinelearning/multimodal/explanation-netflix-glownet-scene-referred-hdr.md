@@ -12,8 +12,6 @@ keywords:
 - ai-machine-learning
 - explanations
 ---
-# Netflix GlowNet: Reconstructing Scene-Referred HDR from Low-Fidelity SDR Media
-
 ## Overview
 GlowNet is Netflix's image and video enhancement model that takes compressed, low-fidelity, display-referred 8-bit SDR media and reconstructs an uncompressed, high-fidelity, **scene-referred** representation: it removes compression artifacts, upsamples bit depth from 8-bit to 16-bit, expands dynamic range and color gamut, and upscales resolution to 4K — all in a single workflow. According to Netflix, GlowNet was the first video model ever to produce production-grade scene-referred HDR (first working version late 2024, iteratively improved with artist feedback).
 

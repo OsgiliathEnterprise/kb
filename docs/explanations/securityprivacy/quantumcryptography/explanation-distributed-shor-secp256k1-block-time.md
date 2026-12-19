@@ -2,13 +2,13 @@
 title: 'Distributed Shor: ECC Key Recovery Inside Crypto Block Times'
 diataxis: Explanation
 domain: security-privacy
-topic: quantumcryptography
+topic: quantum-cryptography
 source: 'arXiv: Distributed Shor: ECC Key Recovery Inside Crypto Block Times (arXiv:2612.13694)'
 source_url: https://arxiv.org/abs/2612.13694
 date: 2026-12-09
 keywords:
 - knowledge-base
-- quantumcryptography
+- quantum-cryptography
 - security-privacy
 - explanations
 ---

@@ -2,14 +2,14 @@
 title: Stealing Exact Training Data from Other Clients during Federated Learning
 diataxis: Explanation
 domain: security-privacy
-topic: llmprivacy
+topic: llm-privacy
 source: 'arXiv: Stealing Exact Training Data from Other Clients during Federated Learning
   (arXiv:2611.24689)'
 source_url: https://arxiv.org/abs/2611.24689
 date: 2026-11-19
 keywords:
 - knowledge-base
-- llmprivacy
+- llm-privacy
 - security-privacy
 - explanations
 ---

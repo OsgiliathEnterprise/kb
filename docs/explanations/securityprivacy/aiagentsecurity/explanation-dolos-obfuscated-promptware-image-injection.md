@@ -2,13 +2,13 @@
 title: Obfuscation as the Next Stage of Prompt Injections
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: Obfuscation as the Next Stage of Prompt Injections (arXiv:2612.11588)'
 source_url: https://arxiv.org/abs/2612.11588
 date: 2026-12-08
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

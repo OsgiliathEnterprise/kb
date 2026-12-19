@@ -3,13 +3,13 @@ title: Unbounded LLM Calls in the Wild — Auditing 14 Public AI SDK Repos for M
   Token Ceilings, Timeouts, and Abort Signals
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: DEV.to Tech News
 source_url: https://dev.to/ofri-peretz/i-linted-14-public-ai-sdk-repos-12-ship-a-call-with-no-token-ceiling-2349
 date: 2026-12-07
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

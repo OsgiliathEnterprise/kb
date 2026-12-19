@@ -2,14 +2,14 @@
 title: 'Tether: Verified Stateful Policy Engine for System-Level Monitoring of Agents'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: Tether: Verified Stateful Policy Engine for System-Level Monitoring
   of Agents (arXiv:2611.25599)'
 source_url: https://arxiv.org/abs/2611.25599
 date: 2026-11-21
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

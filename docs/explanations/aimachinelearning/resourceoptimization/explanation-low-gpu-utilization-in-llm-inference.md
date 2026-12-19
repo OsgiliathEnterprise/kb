@@ -2,13 +2,13 @@
 title: Why GPUs Run at ~40% During LLM Inference and How Serving Engines Fix It
 diataxis: Explanation
 domain: ai-machine-learning
-topic: resourceoptimization
+topic: resource-optimization
 source: DZone AI/ML
 source_url: https://dzone.com/articles/fix-gpus-running-40-percent
 date: 2026-12-02
 keywords:
 - knowledge-base
-- resourceoptimization
+- resource-optimization
 - ai-machine-learning
 - explanations
 ---

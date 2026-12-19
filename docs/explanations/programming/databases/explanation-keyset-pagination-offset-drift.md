@@ -12,8 +12,6 @@ keywords:
 - programming
 - explanations
 ---
-# OFFSET vs Keyset Cursors: What a Cursor Fixes — and What It Doesn't
-
 `OFFSET n` skips n rows in the result **as it exists now**, not "continuing after the n rows you already saw". With any concurrent insert/delete, pages repeat or drop rows even with a perfectly valid `ORDER BY`. Keyset (cursor) pagination fixes the *position* problem — but still reads changing data, so it cannot provide a frozen-snapshot guarantee. Reproduced below with a 6-row SQLite demo.
 
 ## The two OFFSET failure modes

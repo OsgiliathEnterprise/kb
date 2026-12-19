@@ -12,8 +12,6 @@ keywords:
 - programming
 - explanations
 ---
-# JIT-Compiled Bitmap Text Rendering on Microcontrollers: Raph Levien's RP2350 Technique
-
 For `vic-2350` (an 80s home-computer re-envisioning on an RP2350 Cortex-M33 board), Raph Levien needed proportional, kerned bitmap text fast enough to **race the beam** — filling the video buffer one scanline at a time under a ~**6 cycles/pixel** budget. Rust can't meet the budget; the renderer is written in `symbolasm`, his own high-performance Cortex-M33 assembly language, and the trick that makes text cheap is a **JIT that generates purpose-built machine code per string**.
 
 ## Why bitmap fonts, why JIT

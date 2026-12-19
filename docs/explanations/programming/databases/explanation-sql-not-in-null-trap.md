@@ -13,8 +13,6 @@ keywords:
 - programming
 - explanations
 ---
-# The NOT IN Trap: Why a NULL in the Subquery Collapses Your Result to Zero Rows
-
 A query that returns an empty result is usually a wrong `WHERE` clause. But there is one class of empty result that confuses even experienced people because every row it filters on looks correct: **`NOT IN` with a `NULL` in the subquery**. It does not return "the rows that don't match" — it returns *nothing*, for every input, always.
 
 ## The failure

@@ -2,13 +2,13 @@
 title: Client-Side Office-to-PDF and PDF Table Extraction with On-Demand WASM
 diataxis: Explanation
 domain: programming
-topic: frontendjavascript
+topic: frontend-javascript
 source: DEV.to Tech News
 source_url: https://dev.to/ethan11/running-office-to-pdf-and-coordinate-pdf-table-extraction-locally-in-webassembly-4edb
 date: 2026-12-01
 keywords:
 - knowledge-base
-- frontendjavascript
+- frontend-javascript
 - programming
 - explanations
 ---

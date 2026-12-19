@@ -3,13 +3,13 @@ title: 'The December 2026 Redis CI/CD Compromise: Malicious GitHub Actions Workf
   Signing-Key Rotation, and 26 Exposed Backups'
 diataxis: Explanation
 domain: security-privacy
-topic: supplychain
+topic: supply-chain
 source: HackerNews
 source_url: https://redis.io/blog/security-incident-redis-development-systems-122026/
 date: 2026-12-17
 keywords:
 - knowledge-base
-- supplychain
+- supply-chain
 - security-privacy
 - explanations
 ---

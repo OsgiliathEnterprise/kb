@@ -3,13 +3,13 @@ title: Lemmalog — Maintaining LLM Agent State with a Datalog Engine (Facts, Re
   Provenance)
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: HackerNews
 source_url: https://pwning.systems/posts/llm-memory-program-analysis/
 date: 2026-11-14
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

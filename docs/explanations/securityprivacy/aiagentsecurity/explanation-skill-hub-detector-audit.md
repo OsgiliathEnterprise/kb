@@ -2,13 +2,13 @@
 title: Demystifying Detectors Guarding Agent Skill Hubs
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: Demystifying Detectors Guarding Agent Skill Hubs (arXiv:2611.30913)'
 source_url: https://arxiv.org/abs/2611.30913
 date: 2026-11-25
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

@@ -2,13 +2,13 @@
 title: 'Threat Model: An AI Agent That Holds a Payment Card'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: DEV.to Tech News
 source_url: https://dev.to/airocards/threat-modeling-an-ai-agent-that-holds-a-payment-card-4l3i
 date: 2026-11-17
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

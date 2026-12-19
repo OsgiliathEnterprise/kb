@@ -14,8 +14,6 @@ keywords:
 - software-development
 - explanations
 ---
-# Locally Correct, Globally Wrong: The Defects Humans Had to Catch in an Agent-Built System
-
 ## Overview
 Coding agents can produce code that passes every automated test and still ships defects that humans later find. This study (Lee, Dai, Wijaya, Li — APSEC 2026 poster) measures exactly that gap on a *deployed* system: it traces agent-written code forward to the human-directed corrections that followed, using a blame-linkage procedure, and classifies what the tests missed. The headline: **95 defects across 57 agent commits**, many of which fall *outside* the established function-level error taxonomy — dominated by inconsistent sources of truth and incomplete change propagation — and only a minority were caught by automated tests at all.
 

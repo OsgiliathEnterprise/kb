@@ -3,14 +3,14 @@ title: A Traceable, Machine-Checkable RACI Matrix for the Lifecycle of Predictiv
   Generative and Agentic AI Systems
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: 'arXiv: A Traceable, Machine-Checkable RACI Matrix for the Lifecycle of Predictive,
   (arXiv:2612.05774)'
 source_url: https://arxiv.org/abs/2612.05774
 date: 2026-12-03
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

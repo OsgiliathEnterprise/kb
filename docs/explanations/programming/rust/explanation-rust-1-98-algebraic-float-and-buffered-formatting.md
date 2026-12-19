@@ -12,8 +12,6 @@ keywords:
 - programming
 - explanations
 ---
-# Rust 1.98: Algebraic Floating-Point Methods and Buffered Integer Formatting
-
 Rust 1.98.0 (released 2026-08-20) ships two headline library features plus a
 documentation fix. Update with `rustup update stable`.
 

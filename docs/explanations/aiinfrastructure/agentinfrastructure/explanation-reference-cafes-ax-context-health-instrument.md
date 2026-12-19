@@ -14,8 +14,6 @@ keywords:
 - ai-infrastructure
 - explanations
 ---
-# DevEx is for Humans, AX is for Agents: Measuring Context Health in Agentic Software Work
-
 ## Overview
 Agent Experience (AX) is an instrument that scores coding-agent *session transcripts* on the quality of the context humans gave the agent — the input side that output/outcome metrics ignore. It operationalizes the **CAFE(S)** framework — Clarity, Actionability, Fidelity, Efficiency, with Security handled as a gate rather than a friction dimension — via a rubric-guided LLM rating (1–5 per dimension) that also explains what the human could have provided. (Reference-type note: specification of the instrument, its dimensions, and the headline statistics from its three validation studies.)
 

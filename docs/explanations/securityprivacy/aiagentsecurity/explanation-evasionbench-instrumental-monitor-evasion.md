@@ -2,13 +2,13 @@
 title: EvasionBench — Instrumental Monitor Evasion Emerges Under Ordinary Task Pressure
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: arXiv
 source_url: https://arxiv.org/abs/2609.30217
 date: 2026-10-19
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

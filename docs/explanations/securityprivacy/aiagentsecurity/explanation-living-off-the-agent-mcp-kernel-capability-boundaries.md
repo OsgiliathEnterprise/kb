@@ -2,14 +2,14 @@
 title: 'Living-off-the-Agent: Enforcing MCP-to-Kernel Capability Boundaries'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: Living-off-the-Agent: Enforcing MCP-to-Kernel Capability Boundaries
   (arXiv:2612.03557)'
 source_url: https://arxiv.org/abs/2612.03557
 date: 2026-12-03
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

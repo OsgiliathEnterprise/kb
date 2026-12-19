@@ -12,8 +12,6 @@ keywords:
 - software-development
 - explanations
 ---
-# Where the Tokens Go: Heat, Entropy and Error in Agentic Coding
-
 ## Overview
 Aspuru-Guzik & Bernales propose a **theory of software thermodynamics** for coding agents: tokens are the currency, and they split into **work** (tokens that move the code toward the requested change) and **heat** (tokens burned by calls that leave the change exactly where it was). The test suite plays the role of a **software Maxwell's daemon**, judging every coding change — and, like a real daemon, it is imperfect and that imperfection has a token cost.
 

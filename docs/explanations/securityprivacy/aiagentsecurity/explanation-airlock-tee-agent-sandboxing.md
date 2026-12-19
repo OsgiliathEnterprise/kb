@@ -2,13 +2,13 @@
 title: 'Airlock: Robust Sandboxing and Governance of Rogue Agents'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: Airlock: Robust Sandboxing and Governance of Rogue Agents (arXiv:2611.31010)'
 source_url: https://arxiv.org/abs/2611.31010
 date: 2026-11-24
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

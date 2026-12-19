@@ -2,13 +2,13 @@
 title: 'HiSA: Sparsifying the Hidden Dimension of RoPE Attention in LLMs'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: dlarchitectures
+topic: dl-architectures
 source: 'arXiv: HiSA: Sparsifying the Hidden Dimension of RoPE Attention in LLMs (arXiv:2611.26363)'
 source_url: https://arxiv.org/abs/2611.26363
 date: 2026-11-20
 keywords:
 - knowledge-base
-- dlarchitectures
+- dl-architectures
 - ai-machine-learning
 - explanations
 ---

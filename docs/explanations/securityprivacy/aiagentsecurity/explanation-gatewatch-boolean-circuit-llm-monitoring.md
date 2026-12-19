@@ -2,13 +2,13 @@
 title: 'GateWatch: Low-Overhead LLM Monitoring with Boolean Circuits'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: GateWatch: Low-Overhead LLM Monitoring with Boolean Circuits (arXiv:2611.24619)'
 source_url: https://arxiv.org/abs/2611.24619
 date: 2026-11-19
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

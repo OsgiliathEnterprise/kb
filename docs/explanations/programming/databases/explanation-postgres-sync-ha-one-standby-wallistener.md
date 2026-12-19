@@ -12,8 +12,6 @@ keywords:
 - programming
 - explanations
 ---
-# Zero-RPO Postgres HA with One Standby: The WalListener Pattern
-
 Cross-AZ, zero-data-loss (RPO = 0) PostgreSQL normally means **three full servers**: a primary plus two standbys, so a commit is durable once a quorum (2 of 3) has fsynced the WAL. ClickHouse Managed Postgres (public beta Dec 2026, AWS + GCP) shows the second standby is overkill: you can replace it with a **WalListener** — a lightweight container (~1/16 of the primary's vCPUs, capped at 2 vCPUs) that only receives the WAL stream and fsyncs it before acknowledging a commit. Result: the same durability and availability guarantees at roughly two-thirds the compute cost, while keeping sub-millisecond commits on locally attached NVMe.
 
 ## Why two standbys became the default

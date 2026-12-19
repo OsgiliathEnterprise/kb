@@ -2,13 +2,13 @@
 title: 'Redemption Period vs Pending Delete: What Happens to a Domain After It Expires'
 diataxis: Explanation
 domain: security-privacy
-topic: dnssecurity
+topic: dns-security
 source: DEV.to Tech News
 source_url: https://dev.to/namedaemon/redemption-period-vs-pending-delete-3mhb
 date: 2026-10-30
 keywords:
 - knowledge-base
-- dnssecurity
+- dns-security
 - security-privacy
 - explanations
 ---

@@ -2,14 +2,14 @@
 title: RL Can Only Reinforce What It Sees Succeed — Outcome-Reward RL Discovery Threshold
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agenttraining
+topic: agent-training
 source: 'arXiv: RL Can Only Reinforce What It Sees Succeed — Outcome-Reward RL Discovery
   Threshold (arXiv:2611.26084)'
 source_url: https://arxiv.org/abs/2611.26084
 date: 2026-11-21
 keywords:
 - knowledge-base
-- agenttraining
+- agent-training
 - ai-machine-learning
 - explanations
 ---

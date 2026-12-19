@@ -13,8 +13,6 @@ keywords:
 - ai-infrastructure
 - explanations
 ---
-# SandWeaver: A Workload-aware Sandbox Service for Post-training Coding Agents
-
 ## Overview
 SandWeaver (Yao, Banka, Windesheim, Renggli, Venkataraman, Klimovic — ETH Zurich / Wisconsin) is a **workload-aware sandbox service for RLVR post-training of coding agents**. When you train coding agents with reinforcement learning with verifiable rewards, every rollout needs a CPU sandbox to execute agent commands and verify solutions — and sandbox provisioning becomes a first-order training-efficiency problem: **under-provisioned CPU/memory stalls expensive GPU model execution; over-provisioning wastes money**. Existing sandbox platforms use manual configuration or generic resource management blind to RLVR workload structure.
 

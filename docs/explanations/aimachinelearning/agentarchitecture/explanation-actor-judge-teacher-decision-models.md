@@ -2,14 +2,14 @@
 title: Actor, Judge, or Teacher? — Decision Models in Long-Horizon Agents
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: 'arXiv: Actor, Judge, or Teacher? — Decision Models in Long-Horizon Agents
   (arXiv:2611.17167)'
 source_url: https://arxiv.org/abs/2611.17167
 date: 2026-11-13
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

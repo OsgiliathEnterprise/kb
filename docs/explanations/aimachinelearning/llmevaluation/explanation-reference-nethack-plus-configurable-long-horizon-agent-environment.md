@@ -2,14 +2,14 @@
 title: 'NetHack+: A Configurable Environment for Long-Horizon Agent Research'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llmevaluation
+topic: llm-evaluation
 source: 'arXiv: NetHack+: A Configurable Environment for Long-Horizon Agent Research
   (arXiv:2612.06161)'
 source_url: https://arxiv.org/abs/2612.06161
 date: 2026-12-06
 keywords:
 - knowledge-base
-- llmevaluation
+- llm-evaluation
 - ai-machine-learning
 - explanations
 ---

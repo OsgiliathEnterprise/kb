@@ -2,13 +2,13 @@
 title: Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation
 diataxis: Explanation
 domain: security-privacy
-topic: llmprivacy
+topic: llm-privacy
 source: arXiv
 source_url: https://arxiv.org/abs/2612.18837
 date: 2026-12-14
 keywords:
 - knowledge-base
-- llmprivacy
+- llm-privacy
 - security-privacy
 - explanations
 ---

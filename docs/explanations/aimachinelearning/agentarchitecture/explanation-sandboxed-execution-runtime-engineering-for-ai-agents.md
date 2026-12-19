@@ -3,13 +3,13 @@ title: 'Sandboxed Execution and Runtime Engineering: What BoxAgnts Teaches About
   Infrastructure'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: DEV.to Tech News
 source_url: https://dev.to/guyoung/boxagnts-runtime-7-sandboxed-execution-rebuilding-agent-infrastructure-4kj3
 date: 2026-11-17
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

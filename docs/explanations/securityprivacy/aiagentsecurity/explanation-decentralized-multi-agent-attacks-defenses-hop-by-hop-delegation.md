@@ -3,14 +3,14 @@ title: Attacks and Defenses in Decentralized Multi-Agent Systems with Hop-by-Hop
   Decomposition and Delegation
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: Attacks and Defenses in Decentralized Multi-Agent Systems with Hop-by-Hop
   Task (arXiv:2611.25056)'
 source_url: https://arxiv.org/abs/2611.25056
 date: 2026-11-21
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

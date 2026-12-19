@@ -14,8 +14,6 @@ keywords:
 - software-development
 - explanations
 ---
-# SmartLens: AI-Attributed Pending Changes as Learning, Review, and Risk Signals in the IDE
-
 ## Overview
 Etemadi & Robles (arXiv:2611.34377, submitted 2026-11-25) reframe the developer's role: developers increasingly **manage AI coding agents**, then must understand, verify, ship, and *learn from* what the agents produce. Existing tooling can show which *committed* lines were AI-written, but does **not attribute pending (uncommitted) changes from external agents**, and does not use attribution to support review, learning, or risk judgement. **SmartLens** is an **IntelliJ IDEA plugin** that fills both gaps.
 

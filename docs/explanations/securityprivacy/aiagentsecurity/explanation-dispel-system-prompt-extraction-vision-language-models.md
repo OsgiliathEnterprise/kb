@@ -2,13 +2,13 @@
 title: System Prompt Extraction against Vision-Language Models
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: System Prompt Extraction against Vision-Language Models (arXiv:2612.05070)'
 source_url: https://arxiv.org/abs/2612.05070
 date: 2026-12-06
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

@@ -3,13 +3,13 @@ title: Why Server-Set Cookies Escape Safari's ITP 7-Day Cap — and What It Mean
   Analytics
 diataxis: Explanation
 domain: security-privacy
-topic: websecurity
+topic: web-security
 source: DEV.to Tech News
 source_url: https://dev.to/unfoldcro/why-server-set-cookies-survive-safaris-itp-and-what-that-means-for-your-analytics-4jpf
 date: 2026-11-24
 keywords:
 - knowledge-base
-- websecurity
+- web-security
 - security-privacy
 - explanations
 ---

@@ -3,14 +3,14 @@ title: End-to-End Hardware Acceleration of GKR-Based Zero-Knowledge Proofs for V
   Inference
 diataxis: Explanation
 domain: security-privacy
-topic: modelprovenance
+topic: model-provenance
 source: 'arXiv: End-to-End Hardware Acceleration of GKR-Based Zero-Knowledge Proofs
   for Verifiable (arXiv:2612.11503)'
 source_url: https://arxiv.org/abs/2612.11503
 date: 2026-12-07
 keywords:
 - knowledge-base
-- modelprovenance
+- model-provenance
 - security-privacy
 - explanations
 ---

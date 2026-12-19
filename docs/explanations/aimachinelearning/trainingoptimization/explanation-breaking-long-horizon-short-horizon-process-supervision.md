@@ -14,8 +14,6 @@ keywords:
 - ai-machine-learning
 - explanations
 ---
-# Breaking the Long Horizon: Short-Horizon Process Supervision for Long-Form Generation in LLMs
-
 **Authors:** Heyang Xu, HanWen Hao, Qianren Mao, Zhuo Liu, Qili Zhang, Sheng Yang, Jianxin Li
 
 

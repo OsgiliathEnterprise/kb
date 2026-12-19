@@ -2,13 +2,13 @@
 title: Recurva — Audit Infrastructure for Recursive Self-Improvement Experiments
 diataxis: Explanation
 domain: ai-machine-learning
-topic: selfimprovingmodels
+topic: self-improving-models
 source: 'arXiv: Recurva (arXiv:2612.29132)'
 source_url: https://arxiv.org/abs/2612.29132
 date: 2026-12-18
 keywords:
 - knowledge-base
-- selfimprovingmodels
+- self-improving-models
 - ai-machine-learning
 - explanations
 ---

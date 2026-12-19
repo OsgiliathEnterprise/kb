@@ -14,8 +14,6 @@ keywords:
 - ai-machine-learning
 - explanations
 ---
-# The Economics of LLM-Driven Program Search: What Model, Method, and Budget Achieve — Technical Reference
-
 **Authors:** Tuyen Harry Tran, Raffay Hamid. (cs.AI / cs.CL / cs.SE, December 2026)
 
 ## Overview

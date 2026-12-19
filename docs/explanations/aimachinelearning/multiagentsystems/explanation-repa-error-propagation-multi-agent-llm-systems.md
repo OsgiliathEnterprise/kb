@@ -3,14 +3,14 @@ title: 'From Local Errors to System Failures: Modeling and Benchmarking Error Pr
   in Multi-Agent LLM Systems'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: multiagentsystems
+topic: multi-agent-systems
 source: 'arXiv: From Local Errors to System Failures: Modeling and Benchmarking Error
   Propagation (arXiv:2611.31063)'
 source_url: https://arxiv.org/abs/2611.31063
 date: 2026-11-24
 keywords:
 - knowledge-base
-- multiagentsystems
+- multi-agent-systems
 - ai-machine-learning
 - explanations
 ---

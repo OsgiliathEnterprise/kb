@@ -3,14 +3,14 @@ title: 'DailySafe: Benchmarking Dynamic Safety Awareness in Everyday Multi-Turn 
   Interactions'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: DailySafe: Benchmarking Dynamic Safety Awareness in Everyday Multi-Turn
   Multimodal (arXiv:2611.26298)'
 source_url: https://arxiv.org/abs/2611.26298
 date: 2026-11-19
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

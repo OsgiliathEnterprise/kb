@@ -2,13 +2,13 @@
 title: Beyond Single-Turn Safety — Multi-Turn Privacy Boundaries in Clinical AI Workflows
 diataxis: Explanation
 domain: security-privacy
-topic: llmprivacy
+topic: llm-privacy
 source: arXiv
 source_url: https://arxiv.org/abs/2612.18852
 date: 2026-12-14
 keywords:
 - knowledge-base
-- llmprivacy
+- llm-privacy
 - security-privacy
 - explanations
 ---

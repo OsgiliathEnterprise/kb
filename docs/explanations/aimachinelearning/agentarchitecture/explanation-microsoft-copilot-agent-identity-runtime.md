@@ -3,13 +3,13 @@ title: Microsoft's Copilot Agent Infrastructure — Entra Agent ID, Autopilot, a
   Managed Runtime
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: TheNewStack
 source_url: https://thenewstack.io/copilot-agents-identity-runtime/
 date: 2026-11-26
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

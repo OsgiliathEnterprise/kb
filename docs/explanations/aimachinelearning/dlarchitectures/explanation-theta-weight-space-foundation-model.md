@@ -2,13 +2,13 @@
 title: 'Theta: A Foundation Model Trained Directly on Neural Network Weights'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: dlarchitectures
+topic: dl-architectures
 source: HackerNews / Weight Space Labs
 source_url: https://weightspacelabs.ai/theta/
 date: 2026-12-09
 keywords:
 - knowledge-base
-- dlarchitectures
+- dl-architectures
 - ai-machine-learning
 - explanations
 ---

@@ -2,13 +2,13 @@
 title: O-MoE — Oblivious Mixture-of-Experts in Confidential LLM Inference
 diataxis: Explanation
 domain: security-privacy
-topic: hardwaresecurity
+topic: hardware-security
 source: arXiv
 source_url: https://arxiv.org/abs/2612.25731
 date: 2026-12-17
 keywords:
 - knowledge-base
-- hardwaresecurity
+- hardware-security
 - security-privacy
 - explanations
 ---

@@ -2,14 +2,14 @@
 title: 'What the DOM Forgets: Provenance, Relevance, and Browser-Agent Security'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: What the DOM Forgets: Provenance, Relevance, and Browser-Agent Security
   (arXiv:2612.15715)'
 source_url: https://arxiv.org/abs/2612.15715
 date: 2026-12-11
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

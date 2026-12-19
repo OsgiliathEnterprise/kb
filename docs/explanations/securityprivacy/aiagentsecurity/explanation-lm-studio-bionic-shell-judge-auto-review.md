@@ -3,13 +3,13 @@ title: LM Studio Bionic Shell Judge and Auto Review — Structural Safety for AI
   Commands
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: TheNewStack
 source_url: https://thenewstack.io/bionic-shell-command-safety/
 date: 2026-11-10
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

@@ -14,8 +14,6 @@ keywords:
 - ai-machine-learning
 - explanations
 ---
-# The Geometry of Lies: Knowledge and Persona Directions for Detecting Deception in Large Language Models
-
 ## Overview
 This negative-results-leaning study stress-tests the popular idea that activation-space "persona directions" can serve as cheap, label-free lie detectors. Extending a published persona bank with roles that deny knowledge they actually possess (plus honest counterparts), the authors evaluate on Liars' Bench and the Gender-Secret fine-tune across four models including Llama-3.3-70B-Instruct. The headline: persona directions partially work for blatant lies, largely *track wording rather than deception* for lies about knowledge, and only a combined persona+knowledge direction reliably beats a same-depth supervised probe.
 

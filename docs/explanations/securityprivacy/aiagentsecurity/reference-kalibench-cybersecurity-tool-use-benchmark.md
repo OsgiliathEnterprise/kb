@@ -2,13 +2,13 @@
 title: KaliBench — Fine-Grained Benchmark for LLM Cybersecurity Tool Use on Kali Linux
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: arXiv
 source_url: https://arxiv.org/abs/2610.02206
 date: 2026-12-17
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

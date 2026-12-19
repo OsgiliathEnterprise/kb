@@ -3,13 +3,13 @@ title: 'contradiction-judge: A Memory Auditor for AI Agents — Detecting and Ar
   Conflicting Memories'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: DEV.to Tech News
 source_url: https://dev.to/haoli/contradiction-judge-the-memory-auditor-your-ai-agents-are-missing-4288
 date: 2026-11-07
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

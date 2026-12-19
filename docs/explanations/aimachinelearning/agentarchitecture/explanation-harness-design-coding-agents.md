@@ -2,13 +2,13 @@
 title: An Empirical Study of Harness Design for Coding Agents
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: arXiv
 source_url: https://arxiv.org/abs/2609.20804
 date: 2026-11-27
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

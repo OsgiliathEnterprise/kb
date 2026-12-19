@@ -12,8 +12,6 @@ keywords:
 - programming
 - explanations
 ---
-# Anneal: Formal Verification of Rust (Including Unsafe) in Lean 4
-
 **Anneal** (google/anneal, announced on the HackerNews front page 2026-12-09; split out of `google/zerocopy` in Nov 2026 by the zerocopy team — joshlf et al.) is a formal verifier that extends Rust's "if it compiles, it works" promise from safe Rust to **`unsafe` Rust**, and from memory safety to developer-defined correctness properties. It is alpha-quality: *"not yet a trustworthy oracle for program correctness, but a useful oracle for program bugginess."*
 
 ## The problem: the type system is too permissive for unsafe

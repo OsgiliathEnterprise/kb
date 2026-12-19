@@ -2,13 +2,13 @@
 title: Authorizing Agent Tool Calls on Clean Model State
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: Authorizing Agent Tool Calls on Clean Model State (arXiv:2612.15274)'
 source_url: https://arxiv.org/abs/2612.15274
 date: 2026-12-10
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

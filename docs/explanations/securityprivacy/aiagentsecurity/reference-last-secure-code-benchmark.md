@@ -2,13 +2,13 @@
 title: 'Last Secure Code Benchmark: Is the Code You Vibe Secure?'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: Last Secure Code Benchmark: Is the Code You Vibe Secure? (arXiv:2610.14766)'
 source_url: https://arxiv.org/abs/2610.14766
 date: 2026-10-19
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

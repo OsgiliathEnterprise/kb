@@ -12,8 +12,6 @@ keywords:
 - security-privacy
 - explanations
 ---
-# QSB-118: Dom0 Arbitrary Code Execution via qvm-copy-to-vm Error Reporting
-
 Qubes Security Bulletin 118 (2026-08-28) discloses a vulnerability where a **compromised qube can inject an arbitrary command into dom0** when the user copies a file *to* that qube with `qvm-copy-to-vm`. Because dom0 is the trusted control domain, this is effectively full Qubes OS takeover.
 
 ## Attack flow

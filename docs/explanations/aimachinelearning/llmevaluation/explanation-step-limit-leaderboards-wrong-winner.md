@@ -3,14 +3,14 @@ title: 'Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong 
   Agent'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llmevaluation
+topic: llm-evaluation
 source: 'arXiv: Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the
   Wrong Coding (arXiv:2612.06816)'
 source_url: https://arxiv.org/abs/2612.06816
 date: 2026-12-07
 keywords:
 - knowledge-base
-- llmevaluation
+- llm-evaluation
 - ai-machine-learning
 - explanations
 ---

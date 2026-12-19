@@ -3,14 +3,14 @@ title: 'AgentRoboCritic: Understanding the Capability of Frontier Agents on Dire
   Robot Control'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llmevaluation
+topic: llm-evaluation
 source: 'arXiv: AgentRoboCritic: Understanding the Capability of Frontier Agents on
   Direct (arXiv:2611.26613)'
 source_url: https://arxiv.org/abs/2611.26613
 date: 2026-11-20
 keywords:
 - knowledge-base
-- llmevaluation
+- llm-evaluation
 - ai-machine-learning
 - explanations
 ---

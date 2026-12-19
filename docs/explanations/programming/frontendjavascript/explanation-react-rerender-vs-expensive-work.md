@@ -2,13 +2,13 @@
 title: Why Your React App Re-renders So Much — and Why That's Usually Fine
 diataxis: Explanation
 domain: programming
-topic: frontendjavascript
+topic: frontend-javascript
 source: DEV.to Tech News
 source_url: https://dev.to/tanu_priya/why-does-your-react-app-re-render-so-much-45co
 date: 2026-11-16
 keywords:
 - knowledge-base
-- frontendjavascript
+- frontend-javascript
 - programming
 - explanations
 ---

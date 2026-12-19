@@ -12,8 +12,6 @@ keywords:
 - ai-infrastructure
 - explanations
 ---
-# KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents
-
 ## Overview
 
 Long-running tool-using agents accumulate enormous key-value (KV) caches: exploratory reasoning chains and tool observations routinely make up more than two-thirds of the resident context, exhausting GPU memory and thrashing the prefix cache when several agent sessions share one local serving stack. KV-Cheese (Sun, Zhao & Lu, Dec 2026) attacks this from both sides at once — a learned eviction policy that predicts *which* cached tokens will still be needed, and a sparse serving runtime that turns evicted KV bytes immediately back into usable capacity without paying a re-prefill.

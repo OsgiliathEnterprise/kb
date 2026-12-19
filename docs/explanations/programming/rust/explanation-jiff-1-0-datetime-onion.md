@@ -12,8 +12,6 @@ keywords:
 - programming
 - explanations
 ---
-# Jiff 1.0 Explained: The DateTime Onion, DST Ambiguity, and Span vs SignedDuration
-
 Andrew Gallant (BurntSushi, author of ripgrep) released **Jiff 1.0** on 2026-11-15 — a Rust datetime library whose central design goal is pushing users into the *pit of success* for daylight-saving-time (DST) handling by putting time zones front and center in the API. Announced with an API tour on his blog.
 
 ![The Jiff datetime onion — layers from civil types to ZonedDateTime](jiff-datetime-onion.svg)

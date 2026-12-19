@@ -3,13 +3,13 @@ title: 'Solid 2.0: Async Reactivity Graph, Core Server Functions, and Agent-Read
   Diagnostics'
 diataxis: Explanation
 domain: programming
-topic: frontendjavascript
+topic: frontend-javascript
 source: HackerNews (Solid blog)
 source_url: https://www.solidjs.com/blog/solid-2-0-the-long-hold/
 date: 2026-11-18
 keywords:
 - knowledge-base
-- frontendjavascript
+- frontend-javascript
 - programming
 - explanations
 ---

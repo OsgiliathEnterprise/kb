@@ -3,14 +3,14 @@ title: Classical Oracle Separation of QMA from the QCMA Hierarchy and Quantum Cr
   Even When P = QCMA
 diataxis: Explanation
 domain: security-privacy
-topic: quantumcryptography
+topic: quantum-cryptography
 source: 'arXiv: Classical Oracle Separation of QMA from the QCMA Hierarchy and Quantum
   Cryptography (arXiv:2611.26574)'
 source_url: https://arxiv.org/abs/2611.26574
 date: 2026-11-20
 keywords:
 - knowledge-base
-- quantumcryptography
+- quantum-cryptography
 - security-privacy
 - explanations
 ---

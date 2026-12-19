@@ -3,14 +3,14 @@ title: Poisoning Attacks and Collaborative Defense Framework for LightRAG-Based 
   Regulation Knowledge
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: Poisoning Attacks and Collaborative Defense Framework for LightRAG-Based
   Construction (arXiv:2611.27460)'
 source_url: https://arxiv.org/abs/2611.27460
 date: 2026-11-23
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

@@ -3,14 +3,14 @@ title: 'Held While Waiting: What LLM Agent Sessions Reserve on Serverless and Ag
   Runtimes'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: resourceoptimization
+topic: resource-optimization
 source: 'arXiv: Held While Waiting: What LLM Agent Sessions Reserve on Serverless
   and Agent (arXiv:2611.26480)'
 source_url: https://arxiv.org/abs/2611.26480
 date: 2026-11-19
 keywords:
 - knowledge-base
-- resourceoptimization
+- resource-optimization
 - ai-machine-learning
 - explanations
 ---

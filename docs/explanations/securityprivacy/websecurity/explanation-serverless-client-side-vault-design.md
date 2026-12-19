@@ -3,13 +3,13 @@ title: Serverless Client-Side Encryption Vault Design — Web Crypto, Weak Key M
   and the Drive appdata Scope
 diataxis: Explanation
 domain: security-privacy
-topic: websecurity
+topic: web-security
 source: DEV.to Tech News
 source_url: https://dev.to/codewithfigo/a-vault-with-no-backend-web-crypto-a-6-digit-pin-and-google-drives-appdata-folder-4jn1
 date: 2026-12-11
 keywords:
 - knowledge-base
-- websecurity
+- web-security
 - security-privacy
 - explanations
 ---

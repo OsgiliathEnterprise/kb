@@ -14,8 +14,6 @@ keywords:
 - security-privacy
 - explanations
 ---
-# Dynamic Reasoning in Next-Gen Detection and Response: An Empirical Study of LLM Triage, Reinforcement Tuning, and Adversarial Evasion
-
 **Author:** Jeremy Canale (arXiv 2611.33470, submitted 2026-11-24, primary cs.AI)
 
 ## Overview

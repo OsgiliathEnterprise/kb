@@ -3,14 +3,14 @@ title: '"I Know Better Than You" : Evaluating Silent Instruction Overrides Acros
   15 Frontier and Open-Source Language Models in Enterprise Workflows'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: "I Know Better Than You" : Evaluating Silent Instruction Overrides
   Across (arXiv:2612.03914)'
 source_url: https://arxiv.org/abs/2612.03914
 date: 2026-12-03
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

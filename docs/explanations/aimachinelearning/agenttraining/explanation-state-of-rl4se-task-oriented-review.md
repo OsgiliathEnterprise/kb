@@ -3,14 +3,14 @@ title: 'The State of RL4SE: A Task-Oriented Review of Research on Reinforcement 
   for Software Engineering'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agenttraining
+topic: agent-training
 source: 'arXiv: The State of RL4SE: A Task-Oriented Review of Research on Reinforcement
   Learning (arXiv:2612.05832)'
 source_url: https://arxiv.org/abs/2612.05832
 date: 2026-12-03
 keywords:
 - knowledge-base
-- agenttraining
+- agent-training
 - ai-machine-learning
 - explanations
 ---

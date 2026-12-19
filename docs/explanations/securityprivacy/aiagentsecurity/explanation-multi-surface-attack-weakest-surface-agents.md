@@ -2,14 +2,14 @@
 title: 'Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface
   (arXiv:2612.04309)'
 source_url: https://arxiv.org/abs/2612.04309
 date: 2026-12-03
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

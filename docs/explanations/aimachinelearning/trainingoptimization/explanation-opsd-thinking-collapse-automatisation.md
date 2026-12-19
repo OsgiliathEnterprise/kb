@@ -13,8 +13,6 @@ keywords:
 - ai-machine-learning
 - explanations
 ---
-# On-Policy Self-Distillation as Automatisation: When and Why Thinking Collapses
-
 ## Overview
 
 On-policy self-distillation (OPSD) lets a model teach itself by distilling from a copy of itself that has been shown privileged context (e.g. the ground-truth answer). It reportedly rivals GRPO-style RL with verifiable rewards while producing much shorter reasoning chains — but on some tasks the chain shrinks until accuracy craters ("thinking collapse"). This paper explains collapse as *practice-driven automatisation*, borrowing the cognitive-neuroscience distinction between deliberate (controlled) and practised (automatic) cognition, and identifies a new safety failure mode along the way.

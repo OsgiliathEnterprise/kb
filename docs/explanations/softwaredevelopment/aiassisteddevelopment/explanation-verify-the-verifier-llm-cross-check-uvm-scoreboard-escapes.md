@@ -14,8 +14,6 @@ keywords:
 - software-development
 - explanations
 ---
-# Verify the Verifier: Specification-Grounded LLM Cross-Checking for Bugs That Escape UVM Scoreboards
-
 ## Overview
 A passing UVM regression proves only that the design agrees with the reference model *on the checks the scoreboard performs* — not that the design meets the specification. Bugs that pass every test while violating the spec ("scoreboard escapes") routinely survive mature testbenches. Verify the Verifier introduces, to the authors' knowledge, the first LLM-based **Anomaly Cross-Checker** that audits a *passing* regression's traces against the specification itself, catching exactly this blind spot.
 

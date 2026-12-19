@@ -3,13 +3,13 @@ title: 'Live Frontier Model Benchmark (Nov 2026): Pricing Inversions, Thinking-T
   Traps and the Harness Gap'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llmevaluation
+topic: llm-evaluation
 source: DEV.to Tech News
 source_url: https://dev.to/m1kulya/9-frontier-ai-models-tested-live-nov-2026-pricing-inversions-thinking-token-traps--1k2h
 date: 2026-11-19
 keywords:
 - knowledge-base
-- llmevaluation
+- llm-evaluation
 - ai-machine-learning
 - explanations
 ---

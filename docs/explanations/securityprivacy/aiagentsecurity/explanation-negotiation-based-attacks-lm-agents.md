@@ -2,13 +2,13 @@
 title: Negotiation-Based Attacks on Language Model Agents — Multi-Turn Data Exfiltration
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: Negotiation-Based Attacks on Language Model Agents (arXiv:2612.29325)'
 source_url: https://arxiv.org/abs/2612.29325
 date: 2026-12-18
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

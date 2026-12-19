@@ -12,8 +12,6 @@ keywords:
 - programming
 - explanations
 ---
-# Traits in Zig: Compile-Time Type Contracts via Structs of Functions
-
 Zig has no built-in type classes (Rust traits, Haskell typeclasses), and its two conventional polymorphism mechanisms each carry tradeoffs:
 
 1. **Dynamic interfaces** — opaque pointer + vtable + dynamic dispatch. Gives you familiar type contracts, but the runtime vtable is a hard barrier for the compiler, so it can't apply the optimizations it would on monomorphic code.

@@ -3,14 +3,14 @@ title: 'When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowled
   in GUI Agents under Environment Drift'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: 'arXiv: When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge
   (arXiv:2612.11614)'
 source_url: https://arxiv.org/abs/2612.11614
 date: 2026-12-07
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

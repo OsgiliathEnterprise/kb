@@ -3,14 +3,14 @@ title: Client-Side Backdoor Defenses in Federated Learning Can All Be Broken at 
   Time
 diataxis: Explanation
 domain: security-privacy
-topic: federatedlearning
+topic: federated-learning
 source: 'arXiv: Limitations of Client-Side Backdoor Defenses in Federated Learning:
   A Test-Time Attack Perspective (arXiv:2612.22543)'
 source_url: https://arxiv.org/abs/2612.22543
 date: 2026-12-15
 keywords:
 - knowledge-base
-- federatedlearning
+- federated-learning
 - security-privacy
 - explanations
 ---

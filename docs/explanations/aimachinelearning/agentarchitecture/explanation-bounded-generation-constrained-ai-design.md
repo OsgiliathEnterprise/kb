@@ -2,13 +2,13 @@
 title: 'Bounded Generation: A Reference Architecture for Constrained AI-Assisted Design'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: DZone AI/ML
 source_url: https://dzone.com/articles/constrained-ai-design
 date: 2026-10-20
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

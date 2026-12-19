@@ -13,8 +13,6 @@ keywords:
 - security-privacy
 - explanations
 ---
-# CAST: A Composable, Regenerable Provenance-IDS Benchmark
-
 ## Overview
 
 CAST (Composable Attack Scenarios with Traceable Labels) is a containerized Linux benchmark for training and evaluating **provenance-based intrusion detection systems** (PIDS). Its differentiator is *regenerability*: environment configuration, activity scenarios, telemetry generation and labels are separated, so the same attack can be re-materialized under corrected conditions — something released datasets (the paper names **ADAMGRAPH**, **CARDS**, **StreamSpot**) cannot do once flawed ground truth is baked in.

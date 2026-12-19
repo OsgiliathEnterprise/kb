@@ -2,13 +2,13 @@
 title: PluribusBench — Do LLM Agents Negotiate in Multi-Party Settings?
 diataxis: Explanation
 domain: ai-machine-learning
-topic: multiagentsystems
+topic: multi-agent-systems
 source: 'arXiv: PluribusBench (arXiv:2612.29306)'
 source_url: https://arxiv.org/abs/2612.29306
 date: 2026-12-18
 keywords:
 - knowledge-base
-- multiagentsystems
+- multi-agent-systems
 - ai-machine-learning
 - explanations
 ---

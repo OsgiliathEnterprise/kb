@@ -3,14 +3,14 @@ title: 'Characterizing Malicious MCP Server Packages: Observable Signals and Sec
   Scanner'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: Characterizing Malicious MCP Server Packages: Observable Signals and
   Security (arXiv:2612.16868)'
 source_url: https://arxiv.org/abs/2612.16868
 date: 2026-12-14
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

@@ -14,8 +14,6 @@ keywords:
 - ai-machine-learning
 - explanations
 ---
-# One Prior, Two Dynamics: Repurposing Video Diffusion Transformers for Self-Supervised Latent Action Learning
-
 ## Overview
 O²LaF (One prior, Two dynamics, Latent Action from video) asks whether a pretrained video generator can serve as the shared prior for *both* inverse and forward dynamics, instead of learning dynamics from scratch on unlabeled video. Both a transition encoder (inverse dynamics) and an action-conditioned video generator (forward dynamics) are initialized from the same pretrained video diffusion transformer and specialized for their roles.
 

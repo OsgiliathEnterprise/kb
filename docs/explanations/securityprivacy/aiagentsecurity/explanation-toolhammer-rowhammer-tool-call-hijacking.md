@@ -2,13 +2,13 @@
 title: ToolHammer — Hijacking Agentic AI Tool-Calls via Rowhammer
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: arXiv
 source_url: https://arxiv.org/abs/2612.19419
 date: 2026-12-15
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

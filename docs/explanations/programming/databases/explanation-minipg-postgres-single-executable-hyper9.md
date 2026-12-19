@@ -12,8 +12,6 @@ keywords:
 - programming
 - explanations
 ---
-# Minipg: PostgreSQL as a Single Executable on a Plan 9 Hypervisor Kernel
-
 [minipg](https://github.com/progrium/minipg) is PostgreSQL as one executable — ready to use,
 with no server to configure. A **`.pgdb` directory *is* the database**: its data, config,
 credentials, and Postgres version all live inside it, and `minipg app.pgdb` opens a `psql`

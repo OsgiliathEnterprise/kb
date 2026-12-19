@@ -2,13 +2,13 @@
 title: 'What, Where, and How: Universality of Concept Circuits in Code Language Models'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llmsagents
+topic: llms-agents
 source: arXiv
 source_url: https://arxiv.org/abs/2607.21491
 date: 2026-07-23
 keywords:
 - knowledge-base
-- llmsagents
+- llms-agents
 - ai-machine-learning
 - explanations
 ---

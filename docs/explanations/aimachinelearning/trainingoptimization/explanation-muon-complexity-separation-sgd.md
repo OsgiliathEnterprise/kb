@@ -13,8 +13,6 @@ keywords:
 - ai-machine-learning
 - explanations
 ---
-# When and Why Muon Wins: A Complexity-Theoretic Separation from SGD
-
 ## Overview
 Muon (MomentUm Orthogonalized by Newton-Schulz), the matrix-sign optimizer that has become a default choice for LLM pretraining since its October 2024 introduction, had strong empirical gains but no rigorous theoretical explanation — under classical assumptions SGD is already minimax optimal, so no worst-case improvement should be possible. This paper closes that gap: it identifies the exact regime in which Muon provably beats SGD and quantifies the speedup as a function of a single measurable property of the gradient noise.
 

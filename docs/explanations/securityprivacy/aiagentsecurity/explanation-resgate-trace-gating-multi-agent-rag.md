@@ -3,13 +3,13 @@ title: ResGate — Trace Gating to Stop Cross-Context Propagation in Multi-Tenan
   RAG
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: arXiv
 source_url: https://arxiv.org/abs/2612.18498
 date: 2026-12-14
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

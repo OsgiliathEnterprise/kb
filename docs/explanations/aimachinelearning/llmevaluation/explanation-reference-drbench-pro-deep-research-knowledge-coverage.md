@@ -3,14 +3,14 @@ title: 'DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Researc
   Agents'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llmevaluation
+topic: llm-evaluation
 source: 'arXiv: DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research
   (arXiv:2611.34852)'
 source_url: https://arxiv.org/abs/2611.34852
 date: 2026-11-26
 keywords:
 - knowledge-base
-- llmevaluation
+- llm-evaluation
 - ai-machine-learning
 - explanations
 ---

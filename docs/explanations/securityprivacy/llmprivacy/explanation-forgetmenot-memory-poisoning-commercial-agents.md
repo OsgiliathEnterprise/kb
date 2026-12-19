@@ -2,14 +2,14 @@
 title: 'FORGETMENOT: Auditing Memory Driven Privacy Risks in Commercial AI Agents'
 diataxis: Explanation
 domain: security-privacy
-topic: llmprivacy
+topic: llm-privacy
 source: 'arXiv: FORGETMENOT: Auditing Memory Driven Privacy Risks in Commercial AI
   Agents (arXiv:2611.29804)'
 source_url: https://arxiv.org/abs/2611.29804
 date: 2026-11-24
 keywords:
 - knowledge-base
-- llmprivacy
+- llm-privacy
 - security-privacy
 - explanations
 ---

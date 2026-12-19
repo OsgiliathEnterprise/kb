@@ -2,13 +2,13 @@
 title: Agents, Think Only When it Helps
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: 'arXiv: Agents, Think Only When it Helps (arXiv:2611.05709)'
 source_url: https://arxiv.org/abs/2611.05709
 date: 2026-11-18
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

@@ -3,14 +3,14 @@ title: 'Agent Trust Infrastructure (ATI): A Federated Identity, Trust, Attestati
   and Accountability Architecture for Cross-Organization Autonomous AI Agents'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: multiagentsystems
+topic: multi-agent-systems
 source: 'arXiv: Agent Trust Infrastructure (ATI): A Federated Identity, Trust, Attestation,
   (arXiv:2611.23202)'
 source_url: https://arxiv.org/abs/2611.23202
 date: 2026-11-18
 keywords:
 - knowledge-base
-- multiagentsystems
+- multi-agent-systems
 - ai-machine-learning
 - explanations
 ---

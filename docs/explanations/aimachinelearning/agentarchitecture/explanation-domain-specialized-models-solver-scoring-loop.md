@@ -3,13 +3,13 @@ title: 'Cadence Maestro: Domain-Specialized Models and a Solver-Scoring RL Loop 
   Chip Design'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: DEV.to Tech News
 source_url: https://dev.to/echakiri/cadence-maestro-makes-chip-design-models-a-portfolio-you-post-train-3747
 date: 2026-10-30
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

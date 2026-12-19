@@ -13,8 +13,6 @@ keywords:
 - ai-machine-learning
 - explanations
 ---
-# Cited but Unused: Parametric Provenance in Retrieval-Augmented Generation
-
 ## Overview
 
 This paper exposes a quiet failure of RAG citations: a model will cite a retrieved passage for a claim it actually produced from its own parametric memory. The citations "look right" — the passage really does contain a matching statement — so standard citation verification passes, yet the source did not cause the claim. The authors measure this **parametric provenance** problem with counterfactual value substitution and find that a non-trivial, size-dependent share of citable claims comes from memory rather than the retrieved context.

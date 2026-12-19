@@ -2,14 +2,14 @@
 title: 'STARK: Moving towards Personalized Agents That Truly Learn and Remember'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: 'arXiv: STARK: Moving towards Personalized Agents That Truly Learn and Remember
   (arXiv:2611.25705)'
 source_url: https://arxiv.org/abs/2611.25705
 date: 2026-11-22
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

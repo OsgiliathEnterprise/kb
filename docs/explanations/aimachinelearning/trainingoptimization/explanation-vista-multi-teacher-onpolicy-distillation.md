@@ -14,8 +14,6 @@ keywords:
 - ai-machine-learning
 - explanations
 ---
-# VISTA: Efficient Multi-Teacher On-Policy Distillation for Large Language Models via Routing-Preserving Importance Sampling
-
 ## Overview
 Multi-teacher on-policy distillation (OPD) transfers complementary capabilities from domain-specialized teachers into one student. But current options are a bad trade: **hard routing** supervises each student trajectory with only the one routed teacher (discarding the rest of the pool), while **exact teacher-pool aggregation** costs inference that grows linearly with pool size. VISTA is a routing-preserving importance-sampling framework that sits between them — near-exact aggregation at near-routed cost.
 

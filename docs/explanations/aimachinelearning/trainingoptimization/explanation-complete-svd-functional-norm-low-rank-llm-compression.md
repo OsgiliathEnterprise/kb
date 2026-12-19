@@ -13,8 +13,6 @@ keywords:
 - ai-machine-learning
 - explanations
 ---
-# Complete-SVD: A Functional Norm Approach to Low-Rank LLM Compression
-
 ## Overview
 Post-training low-rank compression of LLMs faces a fundamental tension: approximating the weight matrices well (a weight-space objective) does not guarantee that the compressed model still behaves like the original (an output-space objective). Complete-SVD, from Kalle, Rudkiewicz, Ouerfelli and Tamaazousti (arXiv:2611.26059, submitted 2026-11-19), belongs to the output-aware family of compression methods but changes *how* output error is measured: instead of weighting logit changes by the observed next token or the model's predicted probabilities, it minimizes the plain **L₂ distance between the full logit vectors** of the original and compressed models — treating every logit change equally, a "functional norm" view of compression error.
 

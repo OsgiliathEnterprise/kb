@@ -2,14 +2,14 @@
 title: LiveGeo — Benchmarking Geographic Agents in Continuously Evolving Worlds
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llmevaluation
+topic: llm-evaluation
 source: 'arXiv: LiveGeo — Benchmarking Geographic Agents in Continuously Evolving
   Worlds (arXiv:2611.17267)'
 source_url: https://arxiv.org/abs/2611.17267
 date: 2026-11-15
 keywords:
 - knowledge-base
-- llmevaluation
+- llm-evaluation
 - ai-machine-learning
 - explanations
 ---

@@ -3,13 +3,13 @@ title: 'Secure Boot Certificate Expiration: The June 2026 Deadline for Windows a
   Linux'
 diataxis: Explanation
 domain: security-privacy
-topic: bootsecurity
+topic: boot-security
 source: Wired Backchannel
 source_url: https://www.wired.com/story/a-critical-deadline-is-approaching-for-windows-and-linux-security/
 date: 2026-10-19
 keywords:
 - knowledge-base
-- bootsecurity
+- boot-security
 - security-privacy
 - explanations
 ---

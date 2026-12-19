@@ -3,13 +3,13 @@ title: Same-Model Debate Was More Self-Critical Than Weakly Diverse Pairs — Ad
   Field Results
 diataxis: Explanation
 domain: ai-machine-learning
-topic: multiagentsystems
+topic: multi-agent-systems
 source: DEV.to Tech News
 source_url: https://dev.to/debashish_ghosal/the-same-model-debating-itself-was-more-self-critical-than-two-different-models-2569
 date: 2026-12-06
 keywords:
 - knowledge-base
-- multiagentsystems
+- multi-agent-systems
 - ai-machine-learning
 - explanations
 ---

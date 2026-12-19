@@ -2,13 +2,13 @@
 title: 'CoVeR: Correlation-Aware Layer Pruning with a Weighted Copula Veto'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: resourceoptimization
+topic: resource-optimization
 source: arXiv
 source_url: https://arxiv.org/abs/2612.17189
 date: 2026-12-14
 keywords:
 - knowledge-base
-- resourceoptimization
+- resource-optimization
 - ai-machine-learning
 - explanations
 ---

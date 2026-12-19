@@ -13,8 +13,6 @@ keywords:
 - programming
 - explanations
 ---
-# Why Anthropic/OpenAI Go SDKs Add 75 MB to Your Binary: reflect.MethodByName Kills DCE
-
 Joseph Liu found a small Go project that makes basic LLM API calls compiling to a **100+ MB binary, ~75 MB of it from the Anthropic + OpenAI Go SDKs** — despite calling exactly one endpoint. Two independent causes compound: a known Go linker limitation and SDK design choices.
 
 ## Cause 1: runtime reflection globally disables DCE for exported methods

@@ -13,8 +13,6 @@ keywords:
 - programming
 - explanations
 ---
-# PostgreSQL 19: REPACK CONCURRENTLY, TLS SNI via pg_hosts.conf, and Planner Controls
-
 PostgreSQL 19 is the November 2026 stable release of the Postgres Global Development
 Group, positioned around simplifying administration for large-scale, critical
 workloads. The headline changes below matter for operations, security posture, and

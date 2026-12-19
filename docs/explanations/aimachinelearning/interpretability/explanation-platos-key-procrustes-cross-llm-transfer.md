@@ -12,8 +12,6 @@ keywords:
 - ai-machine-learning
 - explanations
 ---
-# Plato's Key: Closed-Form Procrustes Rotations Make One LLM Use Another's Representations
-
 Hazy Research (Stanford, Cheng/Liu/Yau/Ré, 25 Nov 2026) asks whether the **Platonic
 Representation Hypothesis** (PRH) holds in its strongest form: not just that separately trained
 models learn *geometrically similar* representations, but that **one LLM can use another's

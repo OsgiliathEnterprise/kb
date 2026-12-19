@@ -12,8 +12,6 @@ keywords:
 - ai-machine-learning
 - explanations
 ---
-# MAI Transcribe 2.5: The Accuracy-vs-Speed Frontier in Production ASR
-
 Microsoft's **MAI Transcribe 2.5** (released December 2026) is interesting less as a product
 announcement than as a **data point on the ASR accuracy/speed Pareto frontier**: it is currently
 the only model in Artificial Analysis' "attractive quadrant" (speed factor > 250 **and** AA-WER

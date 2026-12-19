@@ -12,8 +12,6 @@ keywords:
 - programming
 - explanations
 ---
-# Formalizing CPython in Lean: AI-Written Machine-Checked Model, 418 Bug Reports
-
 David Andrews & Chao Zhang pointed AI agents (Claude Opus 5.5, with GPT-6.1 Sol in Codex for final report review) at CPython 3.15.2 and produced a **line-by-line Lean 4 model of the interpreter**: 613,318 lines of Lean across 1,539 files, 18,898 theorems — all machine-checked on every build — and **418 bug reports against CPython**, ~55 of which can crash the interpreter or corrupt memory from ordinary Python code.
 
 ![Per-function pipeline diagram](explanation-cpython-lean-formalization.svg)

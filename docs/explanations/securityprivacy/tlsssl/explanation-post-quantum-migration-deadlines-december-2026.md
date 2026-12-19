@@ -3,13 +3,13 @@ title: The Post-Quantum Migration Deadlines of December 2026 — What Actually B
   What Moved, and Why Key Exchange Is Urgent
 diataxis: Explanation
 domain: security-privacy
-topic: tlsssl
+topic: tls-ssl
 source: DEV.to Tech News
 source_url: https://dev.to/u11d/december-2026-pqc-news-accelerating-your-migration-strategy-jp8
 date: 2026-12-14
 keywords:
 - knowledge-base
-- tlsssl
+- tls-ssl
 - security-privacy
 - explanations
 ---

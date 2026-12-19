@@ -2,13 +2,13 @@
 title: 'Uncertainty in Machine Learning: Where It Comes From and When It Is Faithful'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: uncertaintyquantification
+topic: uncertainty-quantification
 source: HackerNews
 source_url: https://chrhenning.com/blog/2026/introduction-to-uncertainty/
 date: 2026-11-27
 keywords:
 - knowledge-base
-- uncertaintyquantification
+- uncertainty-quantification
 - ai-machine-learning
 - explanations
 ---

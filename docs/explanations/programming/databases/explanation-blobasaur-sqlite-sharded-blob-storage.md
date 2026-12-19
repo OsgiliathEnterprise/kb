@@ -12,8 +12,6 @@ keywords:
 - programming
 - explanations
 ---
-# Blobasaur: Distributed, High-Performance Blob Storage on SQLite
-
 Zerodha replaced an aging SSDB cluster with **Blobasaur**, an open-source (AGPLv3, Rust) sharded blob server that speaks the **Redis protocol** and uses **SQLite** as the per-shard storage engine. It serves multi-KB to multi-MB JSON blobs at thousands of requests/second on commodity hardware with single-digit millisecond latency.
 
 ## Why they moved off SSDB

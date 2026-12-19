@@ -13,8 +13,6 @@ keywords:
 - software-development
 - explanations
 ---
-# Spec-Driven Delegation: Governing Uneven AI Coding Capacity with a Markdown Contract
-
 AI coding capacity rarely lands evenly across a team. Copilot typically arrives as per-user credits or per-user budgets set on top of the organization pool — some developers burn through theirs in week one, others end the period with leftovers, and nobody's leftover helps the colleague who ran out: paid-for capacity sitting idle next to people who could use it. The usual workaround (a chat favor: "can you run this through Copilot for me?") breaks down as a habit — half context transferred, the helper spends their own allowance on clarifying questions, and the decisions live in a conversation nobody else will ever read.
 
 The pattern described by Wallace Espindola (DZone, Dec 2026) is **spec-driven development applied to a staffing problem**: only a *specification* moves between people; no tokens, credits, licenses, or accounts ever transfer.

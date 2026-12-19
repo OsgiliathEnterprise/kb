@@ -12,8 +12,6 @@ keywords:
 - ai-machine-learning
 - explanations
 ---
-# Two-Stage RAG: Semantic Discovery Followed by Entity Validation
-
 ## The core problem: relevance is not correctness
 
 Standard RAG retrieves the *most semantically similar* passages and hands them to the LLM. But in enterprise settings the closest document is often the wrong one: policies evolve (revisions with effective dates), contracts expire, permissions differ per customer. A technically correct answer built from the *wrong revision* is still an inappropriate answer. Semantic similarity carries no notion of **policy authority or business applicability**.

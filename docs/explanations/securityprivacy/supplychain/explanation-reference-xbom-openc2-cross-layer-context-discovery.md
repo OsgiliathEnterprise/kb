@@ -2,14 +2,14 @@
 title: XBOM-based Cross-Layer Context Discovery for Cloud Continuum Security
 diataxis: Explanation
 domain: security-privacy
-topic: supplychain
+topic: supply-chain
 source: 'arXiv: XBOM-based Cross-Layer Context Discovery for Cloud Continuum Security
   (arXiv:2612.05880)'
 source_url: https://arxiv.org/abs/2612.05880
 date: 2026-12-04
 keywords:
 - knowledge-base
-- supplychain
+- supply-chain
 - security-privacy
 - explanations
 ---

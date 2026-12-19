@@ -3,13 +3,13 @@ title: 'Third-Party JavaScript Supply Chain: The Optimizely A/B-Test Malware Cam
   and Why CSP Is the Missing Control'
 diataxis: Explanation
 domain: security-privacy
-topic: websecurity
+topic: web-security
 source: HackerNews
 source_url: https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/
 date: 2026-11-18
 keywords:
 - knowledge-base
-- websecurity
+- web-security
 - security-privacy
 - explanations
 ---

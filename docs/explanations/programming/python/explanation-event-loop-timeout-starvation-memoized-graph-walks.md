@@ -13,8 +13,6 @@ keywords:
 - programming
 - explanations
 ---
-# The Timeout That Never Fired: Event-Loop Starvation, Exponential Name Walks, and Watchdog Timers
-
 A production postmortem with two transferable lessons. One request froze an entire API for **26.5 minutes (1,593,543 ms)** — no errors, no crash, no other request logged; the health check failed and the proxy refused everything until the single request finished. Two independent bugs stacked: an **exponential algorithm** made the work slow, and a **timeout that structurally could not fire** made it fatal.
 
 ## Bug 1: the tree that wasn't a tree

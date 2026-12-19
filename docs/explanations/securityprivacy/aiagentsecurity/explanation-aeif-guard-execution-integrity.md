@@ -3,13 +3,13 @@ title: Who Guards the Guard? AEIF — Measuring Whether Agent Guardrails Are Act
   Enforced
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: arXiv
 source_url: https://arxiv.org/abs/2612.22175
 date: 2026-12-15
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

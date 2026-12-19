@@ -14,8 +14,6 @@ keywords:
 - ai-infrastructure
 - explanations
 ---
-# AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems
-
 ## Overview
 AgentOpt is a **framework-agnostic software package for evaluating and selecting LLM agent configurations**. When an LLM workflow has several roles (planner, coder, reviewer, ...) and several candidate models, you must compare *complete assignments* (which model fills which role) on both task quality and deployment cost — and evaluating every assignment exhaustively becomes prohibitively expensive as roles × candidates grow. v0.1 searched a single objective; **v0.2 adds Pareto recommendations over task quality and deployment cost**.
 

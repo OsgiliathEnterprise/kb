@@ -3,13 +3,13 @@ title: 'One-Hash Bloom Filters: Single Hash, k Coprime Partitions, Cache-Aligned
   (gloom)'
 diataxis: Explanation
 domain: programming
-topic: datastructures
+topic: data-structures
 source: Jim Calabro's Blog (Bluesky)
 source_url: https://calabro.io/ohbf
 date: 2026-10-20
 keywords:
 - knowledge-base
-- datastructures
+- data-structures
 - programming
 - explanations
 ---

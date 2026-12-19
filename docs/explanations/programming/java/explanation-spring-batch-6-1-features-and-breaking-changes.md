@@ -13,8 +13,6 @@ keywords:
 - programming
 - explanations
 ---
-# Spring Batch 6.1: What Changed and How to Migrate
-
 Spring Batch 6.1 is GA on Maven Central (2026-11-19), on top of 6.0, with new features **and several source/binary breaking changes**. This note distills the release into what matters when upgrading. Baseline dependency upgrades: Spring Framework 7.1.0, Spring Integration 7.2.0, Spring Data 2026.1.0, Spring LDAP 4.2.0, Spring AMQP 4.2.0, Spring Kafka 4.2.0, Micrometer 1.18.0.
 
 ## API ergonomics

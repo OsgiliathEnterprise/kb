@@ -3,13 +3,13 @@ title: Orchestrating 15+ Coding Agents for Months — Byte-Matching as the Verif
   Harness (Game Decompilation Post-Mortem)
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agentarchitecture
+topic: agent-architecture
 source: HackerNews
 source_url: https://momo5502.com/posts/2026-10-09-game-decompilation/
 date: 2026-10-11
 keywords:
 - knowledge-base
-- agentarchitecture
+- agent-architecture
 - ai-machine-learning
 - explanations
 ---

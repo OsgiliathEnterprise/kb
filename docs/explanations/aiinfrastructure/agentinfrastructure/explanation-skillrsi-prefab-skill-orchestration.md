@@ -14,8 +14,6 @@ keywords:
 - ai-infrastructure
 - explanations
 ---
-# Rethinking Agent Skill Orchestration: Do we Need to Compile Skills Before Each Execution?
-
 ## Overview
 The standard recipe for agent-skill systems is: retrieve relevant skills per task, orchestrate them on the fly. This paper (SkillRSI) challenges the "on the fly" half. Observing that successful executions of the *same task type* follow a highly consistent skill composition, the authors compile that composition **once, at induction time**, into a reusable "prefab" — collapsing per-execution orchestration into a cheap select-and-fill operation, and turning the compile step itself into a self-improvement loop.
 

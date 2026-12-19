@@ -2,13 +2,13 @@
 title: Scaling Adaptive Prompt Injection Attacks with Agent Swarms
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: Scaling Adaptive Prompt Injection Attacks with Agent Swarms (arXiv:2611.11861)'
 source_url: https://arxiv.org/abs/2611.11861
 date: 2026-11-18
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

@@ -3,14 +3,14 @@ title: Beyond KV Isolation — Cross-Tenant Leakage from Shared Speculative Deco
   Corpora
 diataxis: Explanation
 domain: security-privacy
-topic: llmprivacy
+topic: llm-privacy
 source: 'arXiv: Beyond KV Isolation: Cross-Tenant Leakage from Shared Speculative
   Corpora in LLM Serving (arXiv:2612.26615)'
 source_url: https://arxiv.org/abs/2612.26615
 date: 2026-12-17
 keywords:
 - knowledge-base
-- llmprivacy
+- llm-privacy
 - security-privacy
 - explanations
 ---

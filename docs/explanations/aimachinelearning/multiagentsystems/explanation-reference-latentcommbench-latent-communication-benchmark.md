@@ -3,14 +3,14 @@ title: 'LatentCommBench: Benchmarking and Diagnosing Latent Communication in Mul
   LLM Systems'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: multiagentsystems
+topic: multi-agent-systems
 source: 'arXiv: LatentCommBench: Benchmarking and Diagnosing Latent Communication
   in Multi-Agent (arXiv:2612.03355)'
 source_url: https://arxiv.org/abs/2612.03355
 date: 2026-12-04
 keywords:
 - knowledge-base
-- multiagentsystems
+- multi-agent-systems
 - ai-machine-learning
 - explanations
 ---

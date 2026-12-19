@@ -3,14 +3,14 @@ title: 'AETHON: Deterministic Pre-Inference Defense for LLM Prompt Injection —
   Evaluation Limits Under Distribution Shift'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: AETHON: Deterministic Pre-Inference Defense for LLM Prompt Injection
   — Guardrail (arXiv:2612.02318)'
 source_url: https://arxiv.org/abs/2612.02318
 date: 2026-12-02
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---

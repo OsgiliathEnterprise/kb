@@ -3,14 +3,14 @@ title: 'What You Sign Is Not What You Run: The Verifiability Gap in Quantized LL
   Supply Chains'
 diataxis: Explanation
 domain: security-privacy
-topic: supplychain
+topic: supply-chain
 source: 'arXiv: What You Sign Is Not What You Run: The Verifiability Gap in Quantized
   LLM Supply Chains (arXiv:2610.19498)'
 source_url: https://arxiv.org/abs/2610.19498
 date: 2026-10-18
 keywords:
 - knowledge-base
-- supplychain
+- supply-chain
 - security-privacy
 - explanations
 ---

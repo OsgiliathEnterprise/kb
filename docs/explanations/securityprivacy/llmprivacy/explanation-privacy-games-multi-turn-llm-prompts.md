@@ -3,14 +3,14 @@ title: 'Private in Isolation, Revealing in Sequence: Privacy Games for Multi-Tur
   LLM Prompts'
 diataxis: Explanation
 domain: security-privacy
-topic: llmprivacy
+topic: llm-privacy
 source: 'arXiv: Private in Isolation, Revealing in Sequence: Privacy Games for Multi-Turn
   (arXiv:2612.07555)'
 source_url: https://arxiv.org/abs/2612.07555
 date: 2026-12-07
 keywords:
 - knowledge-base
-- llmprivacy
+- llm-privacy
 - security-privacy
 - explanations
 ---

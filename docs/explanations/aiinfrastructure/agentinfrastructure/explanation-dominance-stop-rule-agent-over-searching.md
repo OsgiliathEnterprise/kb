@@ -13,8 +13,6 @@ keywords:
 - ai-infrastructure
 - explanations
 ---
-# The Dominance Stop Rule: Killing Agent Over-Searching at Inference Time
-
 Researchers tracking confidence in the gold answer along an agent trajectory found a
 counter-intuitive shape: confidence **climbs for a few tool calls, peaks, then falls** while
 the agent keeps searching. A correct answer already in context gets **diluted by weaker

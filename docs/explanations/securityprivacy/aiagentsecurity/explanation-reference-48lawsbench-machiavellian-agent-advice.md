@@ -3,14 +3,14 @@ title: 'The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agen
   Advice'
 diataxis: Explanation
 domain: security-privacy
-topic: aiagentsecurity
+topic: ai-agent-security
 source: 'arXiv: The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian
   Agent (arXiv:2612.02409)'
 source_url: https://arxiv.org/abs/2612.02409
 date: 2026-12-02
 keywords:
 - knowledge-base
-- aiagentsecurity
+- ai-agent-security
 - security-privacy
 - explanations
 ---
