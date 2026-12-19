@@ -3,9 +3,9 @@ title: 'Anneal: Formal Verification of Rust (Including Unsafe) in Lean 4'
 diataxis: Explanation
 domain: programming
 topic: rust
-source: HackerNews
+source: HackerNews / Developpez
 source_url: https://github.com/google/anneal
-date: 2026-12-09
+date: 2026-12-19
 keywords:
 - knowledge-base
 - rust
@@ -48,7 +48,18 @@ You supply three artifacts — **program, specification, proof** — and Anneal 
 
 ## What the alpha actually verifies today
 
-Per `docs/alpha.md`, Stage 0 (`0.2.0-alpha`, published on crates.io as `cargo-anneal` 0.2.0-alpha.16, updated 2026-12-04): a **pointer-free scalar subset of Rust without returning calls** on `x86_64-unknown-linux-gnu` (Profile v1), plus an experimental slice/raw-pointer profile (v2). Scope is either selected functions/monomorphizations (`UnitTheorem`) or a single library/binary crate with **no required normal or build dependencies** (`CrateTheorem`). Specs live out-of-line in Lean modules (an untrusted lowering tool in `tools/anneal-spec/`; first-class inline Rust spec syntax is roadmap). A successful run emits a **Receipt Schema v3** JSON (scope, compilation config, input digests, containment backend, assumptions); card output distinguishes `[SCOPED]` (selected function) from `[OK]` (untainted whole-crate). Caveat: `rustc` (and any `build.rs`/proc-macro) runs **outside** the Lean sandbox — process untrusted crates in a separate isolated environment.
+Per `docs/alpha.md`, Stage 0 (`0.2.0-alpha`, published on crates.io as `cargo-anneal` 0.2.0-alpha.16, updated 2026-12-04): a **pointer-free scalar subset of Rust without returning calls** on `x86_64-unknown-linux-gnu` (Profile v1), plus an experimental slice/raw-pointer profile (v2, no aliasing model) and an opt-in Profile v3 adding Tree Borrows. Unsupported constructs are **refused, not approximated**. Scope is either selected functions/monomorphizations (`UnitTheorem`) or a single library/binary crate with **no required normal or build dependencies** (`CrateTheorem`). Specs live out-of-line in Lean modules (an untrusted lowering tool in `tools/anneal-spec/`; first-class inline Rust spec syntax is roadmap). A successful run emits a **Receipt Schema v3** JSON (scope, compilation config, input digests, containment backend, assumptions); card output distinguishes `[SCOPED]` (selected function) from `[OK]` (untainted whole-crate). Caveat: `rustc` (and any `build.rs`/proc-macro) runs **outside** the Lean sandbox — process untrusted crates in a separate isolated environment.
+
+## Install
+
+Published prereleases on crates.io; `setup` fetches the pinned Lean toolchain:
+
+```bash
+cargo install --locked cargo-anneal@<version>
+cargo anneal setup
+```
+
+Alternative: build from source with Nix, following the repo's [alpha guide](https://github.com/google/anneal/blob/main/docs/alpha.md). Verification runs alongside standard compilation — unsatisfied proof obligations surface as Rust-oriented diagnostics explaining why the program fails the stated property.
 
 ## Positioning
 
@@ -61,7 +72,7 @@ Per `docs/alpha.md`, Stage 0 (`0.2.0-alpha`, published on crates.io as `cargo-an
 
 ## When to reach for it today
 
-Audit-critical `unsafe` crates (zerocopy-style byte manipulation, parsers, memory allocators) where a false sense of safety is expensive — run `cargo anneal verify` to hunt for bugs even before trusting full proofs; treat any "verified" claim as bounded by the receipt's assumed/not-proven sections.
+Audit-critical `unsafe` crates (zerocopy-style byte manipulation, parsers, memory allocators) where a false sense of safety is expensive — run `cargo anneal verify` to hunt for bugs even before trusting full proofs; treat any "verified" claim as bounded by the receipt's assumed/not-proven sections. The fenced-kernel model also makes formal verification a natural guard for **AI coding agents** (a small TCB means untrusted agents cannot reward-hack verification), which is how Google pitches it; note there is **no independent audit yet** of the TCB.
 
 ## References
 
@@ -69,4 +80,5 @@ Audit-critical `unsafe` crates (zerocopy-style byte manipulation, parsers, memor
 - **Anneal site**: [https://anneal.rs/](https://anneal.rs/)
 - **docs/alpha.md & docs/design.md** (current alpha scope, receipt schema, TCB auditing): [https://github.com/google/anneal/blob/main/docs/alpha.md](https://github.com/google/anneal/blob/main/docs/alpha.md)
 - **cargo-anneal on crates.io** (0.2.0-alpha.16): [https://crates.io/crates/cargo-anneal](https://crates.io/crates/cargo-anneal)
+- Coverage (fr): [Developpez — Anneal, un vérificateur formel pour Rust](https://rust.developpez.com/actu/389994/Anneal-un-verificateur-formel-pour-Rust-a-ete-concu-pour-etendre-l-aphorisme-Si-ca-compile-ca-marche-au-dela-du-Rust-sur-au-Rust-non-sur-et-au-dela-de-la-securite-memoire/)
 - Related in this KB: `explanation-cpython-lean-formalization.md` (programming/python), `explanation-cfsg-lean-formalization-axiommath.md` (programming/lean), `explanation-tether-verified-policy-engine.md` (security-privacy/ai-agent-security)
