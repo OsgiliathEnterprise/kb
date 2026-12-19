@@ -2,14 +2,14 @@
 title: Predicting End-to-End Fine-Tuning Time for Generative Language Models
 diataxis: Explanation
 domain: ai-machine-learning
-topic: ml-ops
+topic: mlops
 source: 'arXiv: Predicting End-to-End Fine-Tuning Time for Generative Language Models
   (arXiv:2612.02766)'
 source_url: https://arxiv.org/abs/2612.02766
 date: 2026-12-04
 keywords:
 - knowledge-base
-- ml-ops
+- mlops
 - ai-machine-learning
 - explanations
 ---

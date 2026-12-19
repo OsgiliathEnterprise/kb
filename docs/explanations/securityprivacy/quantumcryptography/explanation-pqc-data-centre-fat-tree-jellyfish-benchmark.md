@@ -2,14 +2,14 @@
 title: 'Post-Quantum Cryptography in Data Centres: Fat-tree and Jellyfish Case Studies'
 diataxis: Explanation
 domain: security-privacy
-topic: quantum-cryptography
+topic: quantumcryptography
 source: 'arXiv: Post-Quantum Cryptography in Data Centres: Fat-tree and Jellyfish
   Case Studies (arXiv:2611.41023)'
 source_url: https://arxiv.org/abs/2611.41023
 date: 2026-11-30
 keywords:
 - knowledge-base
-- quantum-cryptography
+- quantumcryptography
 - security-privacy
 - explanations
 ---

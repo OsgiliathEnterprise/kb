@@ -2,13 +2,13 @@
 title: Five Primitives for Governing Autonomous AI Agents at Runtime
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llms-agents
+topic: llmsagents
 source: arXiv
 source_url: https://arxiv.org/abs/2608.26696
 date: 2026-08-27
 keywords:
 - knowledge-base
-- llms-agents
+- llmsagents
 - ai-machine-learning
 - explanations
 ---

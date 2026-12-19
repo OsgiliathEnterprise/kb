@@ -3,13 +3,13 @@ title: 'Weekly Security Advisories: Node2Shell, PHP2Shell, Pillow 13.0.0, CISA K
   Additions'
 diataxis: Explanation
 domain: security-privacy
-topic: web-security
+topic: websecurity
 source: DEV.to Tech News
 source_url: https://dev.to/deepak_kumar_44eb8741f4b2/i-read-every-security-advisory-this-week-so-you-dont-have-to-this-is-the-most-personal-and-54jc
 date: 2026-10-27
 keywords:
 - knowledge-base
-- web-security
+- websecurity
 - security-privacy
 - explanations
 ---

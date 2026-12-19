@@ -3,14 +3,14 @@ title: 'What the Judge Sees Decides What It Measures: Checking Training Labels w
   LLM Judges on Verifiable Financial QA'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llm-evaluation
+topic: llmevaluation
 source: 'arXiv: What the Judge Sees Decides What It Measures: Checking Training Labels
   with (arXiv:2612.04322)'
 source_url: https://arxiv.org/abs/2612.04322
 date: 2026-12-03
 keywords:
 - knowledge-base
-- llm-evaluation
+- llmevaluation
 - ai-machine-learning
 - explanations
 ---

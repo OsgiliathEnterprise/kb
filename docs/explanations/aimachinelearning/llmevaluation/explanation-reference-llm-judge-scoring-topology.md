@@ -3,14 +3,14 @@ title: 'Same Judgement, Different Scores: Numerical Scoring Topology in LLM-as-a
   Evaluation'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llm-evaluation
+topic: llmevaluation
 source: 'arXiv: Same Judgement, Different Scores: Numerical Scoring Topology in LLM-as-a-Judge
   (arXiv:2611.26077)'
 source_url: https://arxiv.org/abs/2611.26077
 date: 2026-11-21
 keywords:
 - knowledge-base
-- llm-evaluation
+- llmevaluation
 - ai-machine-learning
 - explanations
 ---

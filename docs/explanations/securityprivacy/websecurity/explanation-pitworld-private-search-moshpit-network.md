@@ -2,13 +2,13 @@
 title: 'pit.world: Privacy-by-Construction Search Proxy and the Moshpit DNS Namespace'
 diataxis: Explanation
 domain: security-privacy
-topic: web-security
+topic: websecurity
 source: DEV.to Tech News
 source_url: https://dev.to/chovy/pitworld-private-search-and-a-doorway-to-the-moshpit-network-1d4b
 date: 2026-10-17
 keywords:
 - knowledge-base
-- web-security
+- websecurity
 - security-privacy
 - explanations
 ---

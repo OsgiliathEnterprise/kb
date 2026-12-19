@@ -3,13 +3,13 @@ title: 'Claude Code''''s ''''Don''''t Ask Again'''' Allowlist: How Approved Comm
   Leak'
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: HackerNews
 source_url: https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again
 date: 2026-12-10
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

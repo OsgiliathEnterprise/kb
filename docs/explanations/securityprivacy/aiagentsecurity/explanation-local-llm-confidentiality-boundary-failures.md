@@ -3,13 +3,13 @@ title: 'The Illusion of Local Privacy: Confidentiality Boundary Failures in Cons
   LLM Serving Systems'
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: arXiv
 source_url: https://arxiv.org/abs/2609.18526
 date: 2026-11-27
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

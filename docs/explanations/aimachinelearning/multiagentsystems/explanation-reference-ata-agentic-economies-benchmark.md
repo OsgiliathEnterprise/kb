@@ -2,13 +2,13 @@
 title: AτA — Benchmarking Multi-Agent Interaction in Agentic Economies
 diataxis: Explanation
 domain: ai-machine-learning
-topic: multi-agent-systems
+topic: multiagentsystems
 source: arXiv
 source_url: https://arxiv.org/abs/2612.19026
 date: 2026-12-14
 keywords:
 - knowledge-base
-- multi-agent-systems
+- multiagentsystems
 - ai-machine-learning
 - explanations
 ---

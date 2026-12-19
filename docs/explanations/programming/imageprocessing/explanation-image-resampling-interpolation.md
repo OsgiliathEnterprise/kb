@@ -2,13 +2,13 @@
 title: 'Image Resizing Under the Hood: Resampling, Interpolation and Aspect Ratio'
 diataxis: Explanation
 domain: programming
-topic: image-processing
+topic: imageprocessing
 source: DEV.to Tech News
 source_url: https://dev.to/usamafarooq/how-image-resizing-works-under-the-hood-10pe
 date: 2026-11-04
 keywords:
 - knowledge-base
-- image-processing
+- imageprocessing
 - programming
 - explanations
 ---

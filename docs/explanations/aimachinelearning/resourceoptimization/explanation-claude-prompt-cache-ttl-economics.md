@@ -3,13 +3,13 @@ title: 'Claude Prompt-Cache TTL Economics: The Five-Minute Trap, 1-Hour Writes, 
   Keep-Alive Requests'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: resource-optimization
+topic: resourceoptimization
 source: TheNewStack
 source_url: https://thenewstack.io/claude-prompt-cache-costs/
 date: 2026-12-06
 keywords:
 - knowledge-base
-- resource-optimization
+- resourceoptimization
 - ai-machine-learning
 - explanations
 ---

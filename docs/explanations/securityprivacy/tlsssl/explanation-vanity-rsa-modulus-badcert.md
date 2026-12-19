@@ -2,13 +2,13 @@
 title: 'Horrible Public Key Tricks: Vanity RSA Moduli in CA-Signed Certificates'
 diataxis: Explanation
 domain: security-privacy
-topic: tls-ssl
+topic: tlsssl
 source: HackerNews (maurycyz.com)
 source_url: https://maurycyz.com/projects/badcert/
 date: 2026-11-10
 keywords:
 - knowledge-base
-- tls-ssl
+- tlsssl
 - security-privacy
 - explanations
 ---

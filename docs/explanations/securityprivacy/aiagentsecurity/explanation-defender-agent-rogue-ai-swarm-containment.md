@@ -3,13 +3,13 @@ title: Containing a Rogue AI Swarm with a Defender Agent — Offense-vs-Defense 
   Persistent Cyber Range
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: 'arXiv: Containing a Rogue AI Swarm with a Defender Agent (arXiv:2612.18956)'
 source_url: https://arxiv.org/abs/2612.18956
 date: 2026-12-11
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

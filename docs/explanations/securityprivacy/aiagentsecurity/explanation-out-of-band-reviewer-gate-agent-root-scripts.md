@@ -2,13 +2,13 @@
 title: Out-of-Band Reviewer Gates for Agent-Executed Privileged Scripts
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: DEV.to Tech News
 source_url: https://dev.to/airbone42/my-ai-reviewer-rejected-two-of-my-agents-root-scripts-in-two-days-both-times-it-was-right-1j0m
 date: 2026-12-01
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

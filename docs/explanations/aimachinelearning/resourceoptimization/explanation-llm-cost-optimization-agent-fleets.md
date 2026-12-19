@@ -2,13 +2,13 @@
 title: 'Token Governance: Cost Optimization Architecture for Production Agent Fleets'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: resource-optimization
+topic: resourceoptimization
 source: DEV.to Tech News
 source_url: https://dev.to/rausal_bahtiarfadhli_d94/llm-cost-optimization-for-production-agent-fleets-909
 date: 2026-11-21
 keywords:
 - knowledge-base
-- resource-optimization
+- resourceoptimization
 - ai-machine-learning
 - explanations
 ---

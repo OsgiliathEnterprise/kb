@@ -2,14 +2,14 @@
 title: Akvan — An Autonomous LLM Worm With No Kill Switch
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: 'arXiv: Akvan: An AI Worm with no Off Switch — and No Clear Way to Find One
   (arXiv:2612.24445)'
 source_url: https://arxiv.org/abs/2612.24445
 date: 2026-12-16
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

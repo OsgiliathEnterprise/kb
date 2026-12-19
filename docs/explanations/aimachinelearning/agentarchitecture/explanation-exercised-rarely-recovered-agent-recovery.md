@@ -3,14 +3,14 @@ title: 'Exercised, Rarely Recovered: What Public Reports Say About Recovery in 5
   AI Agent Harnesses and Runtimes'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agent-architecture
+topic: agentarchitecture
 source: 'arXiv: Exercised, Rarely Recovered: What Public Reports Say About Recovery
   in 50 (arXiv:2611.27090)'
 source_url: https://arxiv.org/abs/2611.27090
 date: 2026-11-23
 keywords:
 - knowledge-base
-- agent-architecture
+- agentarchitecture
 - ai-machine-learning
 - explanations
 ---

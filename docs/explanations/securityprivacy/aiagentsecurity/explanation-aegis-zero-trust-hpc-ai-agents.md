@@ -2,14 +2,14 @@
 title: 'Attestation is All You Need: Toward a Zero-Trust Architecture for HPC AI Agents'
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: 'arXiv: Attestation is All You Need: Toward a Zero-Trust Architecture for
   HPC AI Agents (arXiv:2611.32958)'
 source_url: https://arxiv.org/abs/2611.32958
 date: 2026-11-25
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

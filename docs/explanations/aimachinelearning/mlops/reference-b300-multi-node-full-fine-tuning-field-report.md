@@ -2,13 +2,13 @@
 title: 'Multi-Node Full Fine-Tuning on NVIDIA B300: A Telemetry-Based Field Report'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: ml-ops
+topic: mlops
 source: arXiv
 source_url: https://arxiv.org/abs/2608.05944
 date: 2026-08-06
 keywords:
 - knowledge-base
-- ml-ops
+- mlops
 - ai-machine-learning
 - explanations
 ---

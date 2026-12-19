@@ -2,13 +2,13 @@
 title: 'Kaer: Security-Aware Replanning for Multi-Agent Systems'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: multi-agent-systems
+topic: multiagentsystems
 source: 'arXiv: Kaer: Security-Aware Replanning for Multi-Agent Systems (arXiv:2611.24839)'
 source_url: https://arxiv.org/abs/2611.24839
 date: 2026-11-19
 keywords:
 - knowledge-base
-- multi-agent-systems
+- multiagentsystems
 - ai-machine-learning
 - explanations
 ---

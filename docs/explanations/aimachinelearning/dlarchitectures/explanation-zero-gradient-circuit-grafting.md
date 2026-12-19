@@ -3,14 +3,14 @@ title: 'Zero-Gradient Circuit Grafting: Compiling Exact Arithmetic into Pretrain
   LM Weights'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: dl-architectures
+topic: dlarchitectures
 source: 'arXiv: Zero-Gradient Circuit Grafting: Compiling Exact Arithmetic into Pretrained
   (arXiv:2611.26450)'
 source_url: https://arxiv.org/abs/2611.26450
 date: 2026-11-21
 keywords:
 - knowledge-base
-- dl-architectures
+- dlarchitectures
 - ai-machine-learning
 - explanations
 ---

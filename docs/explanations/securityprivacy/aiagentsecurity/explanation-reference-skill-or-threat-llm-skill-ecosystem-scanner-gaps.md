@@ -2,14 +2,14 @@
 title: Skill or Threat? Risks and Scanner Gaps in the Large Language Model Skill Ecosystem
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: 'arXiv: Skill or Threat? Risks and Scanner Gaps in the Large Language Model
   Skill Ecosystem (arXiv:2611.36948)'
 source_url: https://arxiv.org/abs/2611.36948
 date: 2026-11-30
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

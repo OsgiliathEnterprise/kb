@@ -3,13 +3,13 @@ title: Distinguishing Next.js 16 Cache Layers with Response Headers and Origin R
   Counts
 diataxis: Explanation
 domain: programming
-topic: frontend-javascript
+topic: frontendjavascript
 source: DEV.to Tech News
 source_url: https://dev.to/hirodeath/distinguishing-nextjs-16-caches-with-responses-and-origin-request-counts-33nf
 date: 2026-12-05
 keywords:
 - knowledge-base
-- frontend-javascript
+- frontendjavascript
 - programming
 - explanations
 ---

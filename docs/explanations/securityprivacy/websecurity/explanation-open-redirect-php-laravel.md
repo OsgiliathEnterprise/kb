@@ -3,13 +3,13 @@ title: Open Redirect Vulnerabilities in PHP and Laravel — When Your Own Domain
   the Attack
 diataxis: Explanation
 domain: security-privacy
-topic: web-security
+topic: websecurity
 source: DEV.to Tech News
 source_url: https://dev.to/kriosa/open-redirect-vulnerabilities-in-php-and-laravel-when-your-own-domain-becomes-the-attack-43cf
 date: 2026-11-10
 keywords:
 - knowledge-base
-- web-security
+- websecurity
 - security-privacy
 - explanations
 ---

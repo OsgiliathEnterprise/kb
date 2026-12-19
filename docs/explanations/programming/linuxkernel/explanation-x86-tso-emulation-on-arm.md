@@ -2,13 +2,13 @@
 title: The Scourge of x86 Emulation — Emulating the x86-TSO Memory Model on ARM
 diataxis: Explanation
 domain: programming
-topic: linux-kernel
+topic: linuxkernel
 source: HackerNews
 source_url: https://fex-emu.com/Scourge-of-emulation/
 date: 2026-09-19
 keywords:
 - knowledge-base
-- linux-kernel
+- linuxkernel
 - programming
 - explanations
 ---

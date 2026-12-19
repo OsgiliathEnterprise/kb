@@ -3,14 +3,14 @@ title: 'Fast but Forgetful: Cross-Agent KV Reuse Breaks Decision Fidelity in LLM
   Review'
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: 'arXiv: Fast but Forgetful: Cross-Agent KV Reuse Breaks Decision Fidelity
   in LLM Security (arXiv:2612.03697)'
 source_url: https://arxiv.org/abs/2612.03697
 date: 2026-12-03
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

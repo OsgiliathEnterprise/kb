@@ -2,13 +2,13 @@
 title: Tor 0.4.9.17 — Rapid-Response Relay DoS Defense Under Circuit-Flood Attack
 diataxis: Explanation
 domain: security-privacy
-topic: network-security
+topic: networksecurity
 source: HackerNews
 source_url: https://forum.torproject.org/t/security-release-0-4-9-17/22454
 date: 2026-11-16
 keywords:
 - knowledge-base
-- network-security
+- networksecurity
 - security-privacy
 - explanations
 ---

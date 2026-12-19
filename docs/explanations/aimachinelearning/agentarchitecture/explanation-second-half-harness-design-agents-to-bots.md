@@ -2,13 +2,13 @@
 title: 'The second half of harness design: from agents to Bots'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agent-architecture
+topic: agentarchitecture
 source: 'arXiv: The second half of harness design: from agents to Bots (arXiv:2611.41723)'
 source_url: https://arxiv.org/abs/2611.41723
 date: 2026-12-01
 keywords:
 - knowledge-base
-- agent-architecture
+- agentarchitecture
 - ai-machine-learning
 - explanations
 ---

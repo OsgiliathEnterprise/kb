@@ -2,13 +2,13 @@
 title: 'Together AI Prompt Leakage: When an AI Coding Agent Commits the Keys'
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: HackerNews
 source_url: https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026
 date: 2026-11-22
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

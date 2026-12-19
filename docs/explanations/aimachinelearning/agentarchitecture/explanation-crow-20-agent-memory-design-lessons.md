@@ -3,13 +3,13 @@ title: 'CROW 2.0 Design Lessons: Classifier-Routed Filing, Durable Journaling, a
   Update Arcs for Agent Memory'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agent-architecture
+topic: agentarchitecture
 source: DEV.to Tech News
 source_url: https://dev.to/marco_sassarini_cf3a2d643/notes-from-building-crow-20-a-memory-for-documents-and-agents-2046
 date: 2026-12-09
 keywords:
 - knowledge-base
-- agent-architecture
+- agentarchitecture
 - ai-machine-learning
 - explanations
 ---

@@ -3,13 +3,13 @@ title: 'Beyond the Transcript: Monitoring Covert Coordination in Latent Multi-Ag
   Communication'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llms-agents
+topic: llmsagents
 source: arXiv
 source_url: https://arxiv.org/abs/2608.19161
 date: 2026-08-19
 keywords:
 - knowledge-base
-- llms-agents
+- llmsagents
 - ai-machine-learning
 - explanations
 ---

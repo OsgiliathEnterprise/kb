@@ -3,14 +3,14 @@ title: What Is a Theory Worth to an LLM Solver? Measuring, Inducing, and Merging
   in Context
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agent-architecture
+topic: agentarchitecture
 source: 'arXiv: What Is a Theory Worth to an LLM Solver? Measuring, Inducing, and
   Merging Theories (arXiv:2611.34751)'
 source_url: https://arxiv.org/abs/2611.34751
 date: 2026-11-28
 keywords:
 - knowledge-base
-- agent-architecture
+- agentarchitecture
 - ai-machine-learning
 - explanations
 ---

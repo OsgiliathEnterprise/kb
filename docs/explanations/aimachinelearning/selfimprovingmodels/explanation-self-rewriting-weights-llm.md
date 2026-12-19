@@ -3,14 +3,14 @@ title: 'Language Models Can Rewrite Their Own Weights: Gradient-Free Self-Modifi
   with Forward Passes Only'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: self-improving-models
+topic: selfimprovingmodels
 source: 'arXiv: Language Models Can Rewrite Their Own Weights: Gradient-Free Self-Modification
   (arXiv:2611.21885)'
 source_url: https://arxiv.org/abs/2611.21885
 date: 2026-11-20
 keywords:
 - knowledge-base
-- self-improving-models
+- selfimprovingmodels
 - ai-machine-learning
 - explanations
 ---

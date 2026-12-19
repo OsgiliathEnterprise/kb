@@ -3,13 +3,13 @@ title: Rubric-as-a-Variable — Reference on LLM-Judge Rubric Sensitivity and Be
   Reliability
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llm-evaluation
+topic: llmevaluation
 source: arXiv
 source_url: https://arxiv.org/abs/2612.22475
 date: 2026-12-16
 keywords:
 - knowledge-base
-- llm-evaluation
+- llmevaluation
 - ai-machine-learning
 - explanations
 ---

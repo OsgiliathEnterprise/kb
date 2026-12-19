@@ -2,13 +2,13 @@
 title: 'Online Learning for LLMs: A Systems Study'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: ml-ops
+topic: mlops
 source: 'arXiv: Online Learning for LLMs: A Systems Study (arXiv:2611.41091)'
 source_url: https://arxiv.org/abs/2611.41091
 date: 2026-12-02
 keywords:
 - knowledge-base
-- ml-ops
+- mlops
 - ai-machine-learning
 - explanations
 ---

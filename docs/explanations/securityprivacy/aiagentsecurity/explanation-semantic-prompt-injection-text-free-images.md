@@ -2,13 +2,13 @@
 title: No Words Needed — Semantic Prompt Injection via Text-Free Images
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: arXiv
 source_url: https://arxiv.org/abs/2612.18611
 date: 2026-12-14
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

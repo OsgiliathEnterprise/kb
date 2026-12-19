@@ -2,13 +2,13 @@
 title: Who Is vfmaddrnd231pd? The Phantom FMA Rounding Instruction in Intel's Manual
 diataxis: Explanation
 domain: programming
-topic: x86-architecture
+topic: x86architecture
 source: HackerNews
 source_url: https://purplesyringa.moe/blog/who-is-vfmaddrnd231pd/
 date: 2026-10-13
 keywords:
 - knowledge-base
-- x86-architecture
+- x86architecture
 - programming
 - explanations
 ---

@@ -2,14 +2,14 @@
 title: Who Grades the Agent? Privilege Separation for Coding-Agent Benchmarks
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: 'arXiv: Who Grades the Agent? Privilege Separation for Coding-Agent Benchmarks
   (arXiv:2611.27860)'
 source_url: https://arxiv.org/abs/2611.27860
 date: 2026-11-23
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

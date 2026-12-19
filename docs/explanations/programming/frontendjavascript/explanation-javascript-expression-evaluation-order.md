@@ -3,13 +3,13 @@ title: 'JavaScript Expression Evaluation: Precedence, Associativity, and Short-C
   Stage by Stage'
 diataxis: Explanation
 domain: programming
-topic: frontend-javascript
+topic: frontendjavascript
 source: DEV.to Tech News
 source_url: https://dev.to/tntetsu/in-what-order-does-a-javascript-expression-run-watching-it-turn-into-a-value-3b9b
 date: 2026-11-20
 keywords:
 - knowledge-base
-- frontend-javascript
+- frontendjavascript
 - programming
 - explanations
 ---

@@ -3,13 +3,13 @@ title: 'Governed Agent Memory: Write-Manage-Read Loop, Admission Control, and Bu
   Retrieval'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agent-architecture
+topic: agentarchitecture
 source: DZone AI/ML
 source_url: https://dzone.com/articles/context-aware-memory-architectures
 date: 2026-12-19
 keywords:
 - knowledge-base
-- agent-architecture
+- agentarchitecture
 - ai-machine-learning
 - explanations
 ---

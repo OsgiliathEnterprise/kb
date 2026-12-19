@@ -2,13 +2,13 @@
 title: Forging a Microsoft Edge Full Chain with Logic Bugs Only (Pwn2Own Berlin 2026)
 diataxis: Explanation
 domain: security-privacy
-topic: web-security
+topic: websecurity
 source: HackerNews
 source_url: https://blog.orange.tw/posts/2026-10-the-last-proof-of-human-craft-browser-full-chain/
 date: 2026-10-29
 keywords:
 - knowledge-base
-- web-security
+- websecurity
 - security-privacy
 - explanations
 ---

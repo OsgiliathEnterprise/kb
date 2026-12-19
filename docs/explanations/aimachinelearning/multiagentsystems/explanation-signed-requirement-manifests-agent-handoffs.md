@@ -2,14 +2,14 @@
 title: 'Signed but Not Safe: Requirement Integrity in Multi-Agent LLM Handoffs'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: multi-agent-systems
+topic: multiagentsystems
 source: 'arXiv: Signed but Not Safe: Requirement Integrity in Multi-Agent LLM Handoffs
   (arXiv:2611.07483)'
 source_url: https://arxiv.org/abs/2611.07483
 date: 2026-12-10
 keywords:
 - knowledge-base
-- multi-agent-systems
+- multiagentsystems
 - ai-machine-learning
 - explanations
 ---

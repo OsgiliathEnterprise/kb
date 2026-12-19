@@ -3,14 +3,14 @@ title: Visual Attribution Limits and Graded Provenance Auditing in Commercial Vi
   APIs
 diataxis: Explanation
 domain: security-privacy
-topic: model-provenance
+topic: modelprovenance
 source: 'arXiv: Visual Attribution Limits and Graded Provenance Auditing in Commercial
   Video-Generation (arXiv:2611.26508)'
 source_url: https://arxiv.org/abs/2611.26508
 date: 2026-11-22
 keywords:
 - knowledge-base
-- model-provenance
+- modelprovenance
 - security-privacy
 - explanations
 ---

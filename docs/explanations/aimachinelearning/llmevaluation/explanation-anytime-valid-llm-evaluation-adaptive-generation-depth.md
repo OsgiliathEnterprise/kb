@@ -2,14 +2,14 @@
 title: Anytime-Valid LLM Evaluation — Cost-Aware Adaptive Generation Depth
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llm-evaluation
+topic: llmevaluation
 source: 'arXiv: Anytime-Valid LLM Evaluation — Cost-Aware Adaptive Generation Depth
   (arXiv:2612.17256)'
 source_url: https://arxiv.org/abs/2612.17256
 date: 2026-12-18
 keywords:
 - knowledge-base
-- llm-evaluation
+- llmevaluation
 - ai-machine-learning
 - explanations
 ---

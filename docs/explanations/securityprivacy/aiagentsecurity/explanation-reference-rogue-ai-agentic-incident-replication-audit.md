@@ -2,14 +2,14 @@
 title: 'Replication of Agentic Security Events: Audit and Investigation (ROGUE-AI)'
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: 'arXiv: Replication of Agentic Security Events: Audit and Investigation (ROGUE-AI)
   (arXiv:2611.26553)'
 source_url: https://arxiv.org/abs/2611.26553
 date: 2026-11-20
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

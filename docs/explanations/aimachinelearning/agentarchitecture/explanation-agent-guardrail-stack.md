@@ -2,13 +2,13 @@
 title: 'Rate Limits Are Not Quality Gates: The Guardrail Stack Behind an AI Agent'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agent-architecture
+topic: agentarchitecture
 source: DEV.to Tech News
 source_url: https://dev.to/rulestack/rate-limits-are-not-quality-gates-the-guardrail-stack-behind-an-ai-agent-that-posts-publicly-every-2b6k
 date: 2026-11-13
 keywords:
 - knowledge-base
-- agent-architecture
+- agentarchitecture
 - ai-machine-learning
 - explanations
 ---

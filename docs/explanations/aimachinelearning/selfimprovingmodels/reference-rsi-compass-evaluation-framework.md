@@ -2,13 +2,13 @@
 title: RSI-Compass — A Two-Axis Framework for Evaluating Recursive Self-Improvement
 diataxis: Explanation
 domain: ai-machine-learning
-topic: self-improving-models
+topic: selfimprovingmodels
 source: arXiv
 source_url: https://arxiv.org/abs/2612.18769
 date: 2026-12-14
 keywords:
 - knowledge-base
-- self-improving-models
+- selfimprovingmodels
 - ai-machine-learning
 - explanations
 ---

@@ -2,13 +2,13 @@
 title: 'PlayCraft: Designing Engaging Games from Agent Play Experience'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agent-architecture
+topic: agentarchitecture
 source: 'arXiv: PlayCraft: Designing Engaging Games from Agent Play Experience (arXiv:2611.26624)'
 source_url: https://arxiv.org/abs/2611.26624
 date: 2026-11-20
 keywords:
 - knowledge-base
-- agent-architecture
+- agentarchitecture
 - ai-machine-learning
 - explanations
 ---

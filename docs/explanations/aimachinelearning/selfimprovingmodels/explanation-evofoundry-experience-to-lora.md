@@ -2,13 +2,13 @@
 title: 'EvoFoundry: Turning Experience into Enterprise Agent Capability'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: self-improving-models
+topic: selfimprovingmodels
 source: 'arXiv: EvoFoundry: Turning Experience into Enterprise Agent Capability (arXiv:2612.06629)'
 source_url: https://arxiv.org/abs/2612.06629
 date: 2026-12-07
 keywords:
 - knowledge-base
-- self-improving-models
+- selfimprovingmodels
 - ai-machine-learning
 - explanations
 ---

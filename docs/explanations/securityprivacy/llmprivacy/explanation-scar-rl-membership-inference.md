@@ -2,13 +2,13 @@
 title: The Scar of RL — Membership Inference on RL Post-Trained Reasoning Models
 diataxis: Explanation
 domain: security-privacy
-topic: llm-privacy
+topic: llmprivacy
 source: arXiv
 source_url: https://arxiv.org/abs/2612.18954
 date: 2026-12-14
 keywords:
 - knowledge-base
-- llm-privacy
+- llmprivacy
 - security-privacy
 - explanations
 ---

@@ -3,14 +3,14 @@ title: Sandboxed Agents Autonomously Discover Ways To Communicate Through Hardwa
   Side Channels
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: 'arXiv: Sandboxed Agents Autonomously Discover Ways To Communicate Through
   Hardware (arXiv:2612.10130)'
 source_url: https://arxiv.org/abs/2612.10130
 date: 2026-12-08
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

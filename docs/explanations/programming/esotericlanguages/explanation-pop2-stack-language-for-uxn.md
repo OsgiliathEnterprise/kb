@@ -2,13 +2,13 @@
 title: POP-2 — An ALGOL-Like Language with a Deeply Concatenative Stack Evaluation
 diataxis: Explanation
 domain: programming
-topic: esoteric-languages
+topic: esotericlanguages
 source: HackerNews
 source_url: https://wiki.xxiivv.com/site/pop2.html
 date: 2026-12-15
 keywords:
 - knowledge-base
-- esoteric-languages
+- esotericlanguages
 - programming
 - explanations
 ---

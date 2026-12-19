@@ -3,14 +3,14 @@ title: Infrastructure for Verifiable AI — Where ZK Proof Costs Go and How Hard
   Can Help
 diataxis: Explanation
 domain: security-privacy
-topic: model-provenance
+topic: modelprovenance
 source: 'arXiv: Infrastructure for Verifiable AI — Where ZK Proof Costs Go and How
   Hardware (arXiv:2611.17042)'
 source_url: https://arxiv.org/abs/2611.17042
 date: 2026-11-13
 keywords:
 - knowledge-base
-- model-provenance
+- modelprovenance
 - security-privacy
 - explanations
 ---

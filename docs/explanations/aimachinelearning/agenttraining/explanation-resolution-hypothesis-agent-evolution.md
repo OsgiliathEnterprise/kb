@@ -2,14 +2,14 @@
 title: 'The Resolution Hypothesis: Agent Evolution''''s Key Is Identifying Improvements'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agent-training
+topic: agenttraining
 source: 'arXiv: The Resolution Hypothesis: Agent Evolution''''s Key Is Identifying
   Improvements (arXiv:2611.23068)'
 source_url: https://arxiv.org/abs/2611.23068
 date: 2026-11-19
 keywords:
 - knowledge-base
-- agent-training
+- agenttraining
 - ai-machine-learning
 - explanations
 ---

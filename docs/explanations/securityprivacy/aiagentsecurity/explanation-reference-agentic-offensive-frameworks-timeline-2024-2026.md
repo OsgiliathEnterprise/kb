@@ -3,14 +3,14 @@ title: 'Cyber Security in the Age of Attack Agents: A Timeline and Analysis of A
   Offensive Frameworks, 2024 to 2026'
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: 'arXiv: Cyber Security in the Age of Attack Agents: A Timeline and Analysis
   of Agentic (arXiv:2612.11607)'
 source_url: https://arxiv.org/abs/2612.11607
 date: 2026-12-08
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

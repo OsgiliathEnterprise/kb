@@ -3,14 +3,14 @@ title: 'Memory Matters, but Retrieval Is Not Enough: An Empirical Study of Memor
   Systems'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agent-architecture
+topic: agentarchitecture
 source: 'arXiv: Memory Matters, but Retrieval Is Not Enough: An Empirical Study of
   Memory (arXiv:2611.35997)'
 source_url: https://arxiv.org/abs/2611.35997
 date: 2026-11-30
 keywords:
 - knowledge-base
-- agent-architecture
+- agentarchitecture
 - ai-machine-learning
 - explanations
 ---

@@ -2,13 +2,13 @@
 title: Repository Access as Shared Infrastructure for AI Agents (GitFarm Pattern)
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agent-architecture
+topic: agentarchitecture
 source: DZone AI/ML
 source_url: https://dzone.com/articles/repository-access-agent-workspaces
 date: 2026-11-20
 keywords:
 - knowledge-base
-- agent-architecture
+- agentarchitecture
 - ai-machine-learning
 - explanations
 ---

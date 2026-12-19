@@ -3,13 +3,13 @@ title: Jev Ultrafast (browser-use) — A Browser Agent with a Dynamic, Indexed A
   Space
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agent-architecture
+topic: agentarchitecture
 source: HackerNews
 source_url: https://github.com/browser-use/jev-ultrafast
 date: 2026-09-17
 keywords:
 - knowledge-base
-- agent-architecture
+- agentarchitecture
 - ai-machine-learning
 - explanations
 ---

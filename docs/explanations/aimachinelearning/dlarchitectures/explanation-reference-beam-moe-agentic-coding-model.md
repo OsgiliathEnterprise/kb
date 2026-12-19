@@ -2,13 +2,13 @@
 title: Beam Model Technical Report
 diataxis: Explanation
 domain: ai-machine-learning
-topic: dl-architectures
+topic: dlarchitectures
 source: 'arXiv: Beam Model Technical Report (arXiv:2611.26358)'
 source_url: https://arxiv.org/abs/2611.26358
 date: 2026-11-21
 keywords:
 - knowledge-base
-- dl-architectures
+- dlarchitectures
 - ai-machine-learning
 - explanations
 ---

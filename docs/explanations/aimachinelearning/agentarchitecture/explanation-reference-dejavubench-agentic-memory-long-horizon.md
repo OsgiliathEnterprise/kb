@@ -2,14 +2,14 @@
 title: 'DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agent-architecture
+topic: agentarchitecture
 source: 'arXiv: DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?
   (arXiv:2612.10884)'
 source_url: https://arxiv.org/abs/2612.10884
 date: 2026-12-08
 keywords:
 - knowledge-base
-- agent-architecture
+- agentarchitecture
 - ai-machine-learning
 - explanations
 ---

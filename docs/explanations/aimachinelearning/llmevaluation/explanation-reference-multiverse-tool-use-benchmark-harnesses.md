@@ -3,14 +3,14 @@ title: 'MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegat
   under Harnesses'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llm-evaluation
+topic: llmevaluation
 source: 'arXiv: MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation
   (arXiv:2611.37957)'
 source_url: https://arxiv.org/abs/2611.37957
 date: 2026-11-30
 keywords:
 - knowledge-base
-- llm-evaluation
+- llmevaluation
 - ai-machine-learning
 - explanations
 ---

@@ -3,13 +3,13 @@ title: Delegation Is the Attack Surface — Indirect Prompt Injection as Forgery
   Coding Agents
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: arXiv
 source_url: https://arxiv.org/abs/2612.26127
 date: 2026-12-17
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

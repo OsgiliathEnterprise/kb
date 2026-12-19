@@ -2,13 +2,13 @@
 title: 'SPiDER: A Hop-by-Hop Secure and Privacy-Preserving DNS Extension'
 diataxis: Explanation
 domain: security-privacy
-topic: dns-security
+topic: dnssecurity
 source: 'arXiv: SPiDER: A Hop-by-Hop Secure and Privacy-Preserving DNS Extension (arXiv:2612.03940)'
 source_url: https://arxiv.org/abs/2612.03940
 date: 2026-12-04
 keywords:
 - knowledge-base
-- dns-security
+- dnssecurity
 - security-privacy
 - explanations
 ---

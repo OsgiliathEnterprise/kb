@@ -2,13 +2,13 @@
 title: 'RSI-Prime: Training Models to Train Models'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agent-training
+topic: agenttraining
 source: 'arXiv: RSI-Prime: Training Models to Train Models (arXiv:2611.23138)'
 source_url: https://arxiv.org/abs/2611.23138
 date: 2026-11-19
 keywords:
 - knowledge-base
-- agent-training
+- agenttraining
 - ai-machine-learning
 - explanations
 ---

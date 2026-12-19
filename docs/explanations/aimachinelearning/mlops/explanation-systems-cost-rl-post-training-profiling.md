@@ -2,13 +2,13 @@
 title: Beyond the Reward Curve — Profiling and Predicting the Systems Cost of RL Post-Training
 diataxis: Explanation
 domain: ai-machine-learning
-topic: ml-ops
+topic: mlops
 source: arXiv
 source_url: https://arxiv.org/abs/2612.19411
 date: 2026-12-15
 keywords:
 - knowledge-base
-- ml-ops
+- mlops
 - ai-machine-learning
 - explanations
 ---

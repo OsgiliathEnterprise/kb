@@ -3,14 +3,14 @@ title: What Does Skill Lift Actually Measure? A Source-Code-Level Audit and Nois
   Reanalysis of SkillsBench
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llm-evaluation
+topic: llmevaluation
 source: 'arXiv: What Does Skill Lift Actually Measure? A Source-Code-Level Audit and
   Noise-Aware (arXiv:2611.33943)'
 source_url: https://arxiv.org/abs/2611.33943
 date: 2026-12-06
 keywords:
 - knowledge-base
-- llm-evaluation
+- llmevaluation
 - ai-machine-learning
 - explanations
 ---

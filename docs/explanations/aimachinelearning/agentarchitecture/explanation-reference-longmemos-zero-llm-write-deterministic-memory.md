@@ -3,14 +3,14 @@ title: 'LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise 
   Agents'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agent-architecture
+topic: agentarchitecture
 source: 'arXiv: LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise
   AI (arXiv:2612.04831)'
 source_url: https://arxiv.org/abs/2612.04831
 date: 2026-12-04
 keywords:
 - knowledge-base
-- agent-architecture
+- agentarchitecture
 - ai-machine-learning
 - explanations
 ---

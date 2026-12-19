@@ -3,13 +3,13 @@ title: 'Oxlint and Oxfmt vs ESLint and Prettier: a Real-Codebase Benchmark and M
   Reality Check'
 diataxis: Explanation
 domain: programming
-topic: frontend-javascript
+topic: frontendjavascript
 source: DEV.to Tech News
 source_url: https://dev.to/thereleasedesk/we-let-oxlint-loose-on-a-real-react-codebase-the-speed-wasnt-the-surprise-1gl9
 date: 2026-10-21
 keywords:
 - knowledge-base
-- frontend-javascript
+- frontendjavascript
 - programming
 - explanations
 ---

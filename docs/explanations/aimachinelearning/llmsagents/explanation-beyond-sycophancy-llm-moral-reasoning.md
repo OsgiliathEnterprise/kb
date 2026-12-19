@@ -2,13 +2,13 @@
 title: 'Beyond Sycophancy: How LLMs Update Beliefs Under Social Influence'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llms-agents
+topic: llmsagents
 source: arXiv
 source_url: https://arxiv.org/abs/2607.21558
 date: 2026-07-23
 keywords:
 - knowledge-base
-- llms-agents
+- llmsagents
 - ai-machine-learning
 - explanations
 ---

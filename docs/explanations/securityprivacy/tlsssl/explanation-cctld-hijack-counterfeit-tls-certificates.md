@@ -3,13 +3,13 @@ title: ccTLD Registry Hijacks Yield Counterfeit TLS Certificates for Google and 
   Large Services
 diataxis: Explanation
 domain: security-privacy
-topic: tls-ssl
+topic: tlsssl
 source: HackerNews
 source_url: https://arstechnica.com/security/2026/10/hackers-obtain-counterfeit-tls-certificates-for-google-and-other-large-services/
 date: 2026-12-07
 keywords:
 - knowledge-base
-- tls-ssl
+- tlsssl
 - security-privacy
 - explanations
 ---

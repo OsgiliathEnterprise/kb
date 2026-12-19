@@ -2,13 +2,13 @@
 title: Data-Only Attacks Are Easier Than You Think — The Einstein Exploitation Pipeline
 diataxis: Explanation
 domain: security-privacy
-topic: web-security
+topic: websecurity
 source: HackerNews
 source_url: https://www.usenix.org/publications/loginonline/data-only-attacks-are-easier-you-think
 date: 2026-09-23
 keywords:
 - knowledge-base
-- web-security
+- websecurity
 - security-privacy
 - explanations
 ---

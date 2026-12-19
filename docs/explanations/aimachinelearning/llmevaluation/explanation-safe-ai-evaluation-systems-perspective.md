@@ -2,13 +2,13 @@
 title: 'Safe AI Evaluation: A Systems Perspective'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llm-evaluation
+topic: llmevaluation
 source: 'arXiv: Safe AI Evaluation: A Systems Perspective (arXiv:2611.24987)'
 source_url: https://arxiv.org/abs/2611.24987
 date: 2026-11-22
 keywords:
 - knowledge-base
-- llm-evaluation
+- llmevaluation
 - ai-machine-learning
 - explanations
 ---

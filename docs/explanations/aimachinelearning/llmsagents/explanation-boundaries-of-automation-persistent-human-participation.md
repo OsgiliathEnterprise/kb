@@ -2,13 +2,13 @@
 title: 'The Boundaries of Automation: Why Humans Will Always Be in the Loop'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llms-agents
+topic: llmsagents
 source: arXiv
 source_url: https://arxiv.org/abs/2607.21547
 date: 2026-07-23
 keywords:
 - knowledge-base
-- llms-agents
+- llmsagents
 - ai-machine-learning
 - explanations
 ---

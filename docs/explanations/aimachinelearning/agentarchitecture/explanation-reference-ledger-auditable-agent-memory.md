@@ -2,13 +2,13 @@
 title: 'LEDGER: Auditable Agent Memory Under Change'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agent-architecture
+topic: agentarchitecture
 source: 'arXiv: LEDGER: Auditable Agent Memory Under Change (arXiv:2611.20927)'
 source_url: https://arxiv.org/abs/2611.20927
 date: 2026-12-16
 keywords:
 - knowledge-base
-- agent-architecture
+- agentarchitecture
 - ai-machine-learning
 - explanations
 ---

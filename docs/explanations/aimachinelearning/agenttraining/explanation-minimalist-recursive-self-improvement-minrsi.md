@@ -3,14 +3,14 @@ title: 'Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and
   Stability Limits'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agent-training
+topic: agenttraining
 source: 'arXiv: Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution
   and Its (arXiv:2612.07676)'
 source_url: https://arxiv.org/abs/2612.07676
 date: 2026-12-04
 keywords:
 - knowledge-base
-- agent-training
+- agenttraining
 - ai-machine-learning
 - explanations
 ---

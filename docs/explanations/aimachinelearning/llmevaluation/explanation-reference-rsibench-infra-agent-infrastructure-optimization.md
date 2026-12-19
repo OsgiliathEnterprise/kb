@@ -3,14 +3,14 @@ title: 'RSIBench-Infra: Can Agents Optimize Their Own Training and Inference Inf
   at Production Scale?'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llm-evaluation
+topic: llmevaluation
 source: 'arXiv: RSIBench-Infra: Can Agents Optimize Their Own Training and Inference
   Infrastructure (arXiv:2611.24395)'
 source_url: https://arxiv.org/abs/2611.24395
 date: 2026-11-19
 keywords:
 - knowledge-base
-- llm-evaluation
+- llmevaluation
 - ai-machine-learning
 - explanations
 ---

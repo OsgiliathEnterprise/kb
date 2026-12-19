@@ -2,13 +2,13 @@
 title: Intent-Aware Protection of AI Agents from Harmful Outcomes
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: 'arXiv: Intent-Aware Protection of AI Agents from Harmful Outcomes (arXiv:2611.16122)'
 source_url: https://arxiv.org/abs/2611.16122
 date: 2026-11-14
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

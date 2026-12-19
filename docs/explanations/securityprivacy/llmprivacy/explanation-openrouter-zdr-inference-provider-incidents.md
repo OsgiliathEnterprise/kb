@@ -3,13 +3,13 @@ title: 'OpenRouter ZDR Incidents: Verifying Inference-Provider Data Policies wit
   Canary Tokens'
 diataxis: Explanation
 domain: security-privacy
-topic: llm-privacy
+topic: llmprivacy
 source: HackerNews
 source_url: https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/
 date: 2026-11-23
 keywords:
 - knowledge-base
-- llm-privacy
+- llmprivacy
 - security-privacy
 - explanations
 ---

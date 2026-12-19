@@ -3,14 +3,14 @@ title: 'Safe Resemblance, Silent Propagation: Limits of Text-Similarity Guardrai
   for AI Agent Safety'
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: 'arXiv: Safe Resemblance, Silent Propagation: Limits of Text-Similarity Guardrails
   (arXiv:2611.21520)'
 source_url: https://arxiv.org/abs/2611.21520
 date: 2026-11-17
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

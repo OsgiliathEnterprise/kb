@@ -2,13 +2,13 @@
 title: 'When Shuffling Fails: Token Recovery from Obfuscated KV Caches'
 diataxis: Explanation
 domain: security-privacy
-topic: llm-privacy
+topic: llmprivacy
 source: 'arXiv: When Shuffling Fails: Token Recovery from Obfuscated KV Caches (arXiv:2611.24276)'
 source_url: https://arxiv.org/abs/2611.24276
 date: 2026-11-19
 keywords:
 - knowledge-base
-- llm-privacy
+- llmprivacy
 - security-privacy
 - explanations
 ---

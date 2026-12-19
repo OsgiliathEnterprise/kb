@@ -2,14 +2,14 @@
 title: 'TwinLab-Bench: Evaluating AI Scientists in Agentic Twins of Real Labs'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llm-evaluation
+topic: llmevaluation
 source: 'arXiv: TwinLab-Bench: Evaluating AI Scientists in Agentic Twins of Real Labs
   (arXiv:2611.26248)'
 source_url: https://arxiv.org/abs/2611.26248
 date: 2026-11-21
 keywords:
 - knowledge-base
-- llm-evaluation
+- llmevaluation
 - ai-machine-learning
 - explanations
 ---

@@ -2,13 +2,13 @@
 title: SPIFFE vs OAuth for AI Agents — Attested Workload Identity Meets Scoped Delegation
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: DEV.to Tech News
 source_url: https://dev.to/webofmike/do-ai-agents-need-spiffe-or-oauth-5gfl
 date: 2026-11-16
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

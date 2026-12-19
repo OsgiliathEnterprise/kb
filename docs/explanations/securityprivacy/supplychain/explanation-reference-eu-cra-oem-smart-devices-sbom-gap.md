@@ -3,14 +3,14 @@ title: The EU Cyber Resilience Act and OEM-Based Smart Devices - Why Top-Level S
   Are Not Enough
 diataxis: Explanation
 domain: security-privacy
-topic: supply-chain
+topic: supplychain
 source: 'arXiv: The EU Cyber Resilience Act and OEM-Based Smart Devices - Why Top-Level
   SBOMs (arXiv:2612.14705)'
 source_url: https://arxiv.org/abs/2612.14705
 date: 2026-12-14
 keywords:
 - knowledge-base
-- supply-chain
+- supplychain
 - security-privacy
 - explanations
 ---

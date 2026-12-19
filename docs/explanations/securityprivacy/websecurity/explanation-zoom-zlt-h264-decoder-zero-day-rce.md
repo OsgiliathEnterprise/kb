@@ -3,13 +3,13 @@ title: 'Zoom Zero-Day RCE in the Custom zlt H.264 Decoder: SPS/SEI Buffer Overfl
   Anatomy'
 diataxis: Explanation
 domain: security-privacy
-topic: web-security
+topic: websecurity
 source: HackerNews
 source_url: https://mrbruh.com/zoom/
 date: 2026-12-08
 keywords:
 - knowledge-base
-- web-security
+- websecurity
 - security-privacy
 - explanations
 ---

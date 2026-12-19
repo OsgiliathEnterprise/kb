@@ -2,13 +2,13 @@
 title: 'KeyholeBench: Reducing Evaluation Awareness with Least Privilege'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llm-evaluation
+topic: llmevaluation
 source: 'arXiv: KeyholeBench: Reducing Evaluation Awareness with Least Privilege (arXiv:2612.13308)'
 source_url: https://arxiv.org/abs/2612.13308
 date: 2026-12-17
 keywords:
 - knowledge-base
-- llm-evaluation
+- llmevaluation
 - ai-machine-learning
 - explanations
 ---

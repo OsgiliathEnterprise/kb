@@ -3,13 +3,13 @@ title: 'lend: SSH-Agent Proxy with Local Policy and Biometric Approval for Remot
   Coding Agents'
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: HackerNews (blog.antonio.cx)
 source_url: https://blog.antonio.cx/running-agents-with-lend
 date: 2026-11-18
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

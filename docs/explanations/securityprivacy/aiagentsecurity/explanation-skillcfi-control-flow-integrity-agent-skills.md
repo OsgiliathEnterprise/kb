@@ -3,14 +3,14 @@ title: 'Guarding the Kingdom of Skill-Based Agents in the AI Dynasty of Computat
   Control-Flow Integrity for Agent Skills'
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: 'arXiv: Guarding the Kingdom of Skill-Based Agents in the AI Dynasty of Computation:
   (arXiv:2611.24185)'
 source_url: https://arxiv.org/abs/2611.24185
 date: 2026-11-19
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

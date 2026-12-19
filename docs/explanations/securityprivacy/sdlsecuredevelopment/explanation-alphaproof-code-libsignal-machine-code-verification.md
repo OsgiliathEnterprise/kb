@@ -3,13 +3,13 @@ title: 'AlphaProof Code: Machine-Code-Level Security Proofs for libsignal (Signa
   in Lean'
 diataxis: Explanation
 domain: security-privacy
-topic: sdl-secure-development
+topic: sdlsecuredevelopment
 source: HackerNews
 source_url: https://arxiv.org/abs/2612.26424
 date: 2026-12-18
 keywords:
 - knowledge-base
-- sdl-secure-development
+- sdlsecuredevelopment
 - security-privacy
 - explanations
 ---

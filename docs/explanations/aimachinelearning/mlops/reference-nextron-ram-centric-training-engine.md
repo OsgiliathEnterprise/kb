@@ -2,13 +2,13 @@
 title: NexTron — RAM-Centric Training Engine for Frontier Models (Spec Sheet)
 diataxis: Explanation
 domain: ai-machine-learning
-topic: ml-ops
+topic: mlops
 source: arXiv
 source_url: https://arxiv.org/abs/2612.20313
 date: 2026-12-15
 keywords:
 - knowledge-base
-- ml-ops
+- mlops
 - ai-machine-learning
 - explanations
 ---

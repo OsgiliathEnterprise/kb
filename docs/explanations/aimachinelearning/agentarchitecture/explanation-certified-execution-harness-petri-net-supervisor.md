@@ -3,14 +3,14 @@ title: 'Certified Execution Harness: Petri-Net Supervisory Control Between LLM R
   and Tool Action'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agent-architecture
+topic: agentarchitecture
 source: 'arXiv: Certified Execution Harness for Agentic AI: Safe and Least-Intrusive
   Petri-Net Supervisory Control Between Reasoning and Action (arXiv:2610.31376)'
 source_url: https://arxiv.org/abs/2610.31376
 date: 2026-10-28
 keywords:
 - knowledge-base
-- agent-architecture
+- agentarchitecture
 - ai-machine-learning
 - explanations
 ---

@@ -3,14 +3,14 @@ title: 'Routeability Before Routing: Routeability Audit Protocol (RAP) and Route
   for Audited LLM Model Selection'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llm-evaluation
+topic: llmevaluation
 source: 'arXiv: Routeability Before Routing: Routeability Audit Protocol (RAP) and
   RouteabilityBench (arXiv:2611.34825)'
 source_url: https://arxiv.org/abs/2611.34825
 date: 2026-11-27
 keywords:
 - knowledge-base
-- llm-evaluation
+- llmevaluation
 - ai-machine-learning
 - explanations
 ---

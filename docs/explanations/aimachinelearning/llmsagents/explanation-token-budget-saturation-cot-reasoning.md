@@ -3,13 +3,13 @@ title: Token Budget Saturation and Early Detection of Non-Convergent Chain-of-Th
   Reasoning
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llms-agents
+topic: llmsagents
 source: arXiv
 source_url: https://arxiv.org/abs/2607.21433
 date: 2026-07-23
 keywords:
 - knowledge-base
-- llms-agents
+- llmsagents
 - ai-machine-learning
 - explanations
 ---

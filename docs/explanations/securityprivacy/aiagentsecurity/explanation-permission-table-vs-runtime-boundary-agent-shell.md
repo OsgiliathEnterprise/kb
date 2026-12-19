@@ -2,13 +2,13 @@
 title: Auto-Approve Permission Tables vs Real Runtime Boundaries in Desktop AI Agents
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: DEV.to Tech News
 source_url: https://dev.to/krish_verma_77e28d3fd63ca/how-i-built-auto-mode-for-my-desktop-ai-companion-5-tools-run-free-2-always-ask-and-a-regex-434h
 date: 2026-12-09
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

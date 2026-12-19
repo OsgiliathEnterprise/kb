@@ -3,13 +3,13 @@ title: 'WebRTC Card Skimming: The Black Friday 2026 Retail Campaign and Why CSP 
   It'
 diataxis: Explanation
 domain: security-privacy
-topic: web-security
+topic: websecurity
 source: HackerNews
 source_url: https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer
 date: 2026-11-27
 keywords:
 - knowledge-base
-- web-security
+- websecurity
 - security-privacy
 - explanations
 ---

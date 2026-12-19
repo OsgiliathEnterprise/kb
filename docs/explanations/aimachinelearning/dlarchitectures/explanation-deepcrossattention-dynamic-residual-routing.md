@@ -2,13 +2,13 @@
 title: 'DeepCrossAttention: Rethinking Residual Connections as Learned Layer Routing'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: dl-architectures
+topic: dlarchitectures
 source: HackerNews (Google Research Blog)
 source_url: https://research.google/blog/supercharging-transformer-residual-connections/
 date: 2026-11-28
 keywords:
 - knowledge-base
-- dl-architectures
+- dlarchitectures
 - ai-machine-learning
 - explanations
 ---

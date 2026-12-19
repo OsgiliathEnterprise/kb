@@ -2,13 +2,13 @@
 title: 'Anthropic''''s Siren: 1,700 Sandbox-Escape Traps, and Why Writing the Isolation'
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: TheNewStack
 source_url: https://thenewstack.io/anthropic-siren-sandbox-escape/
 date: 2026-11-25
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

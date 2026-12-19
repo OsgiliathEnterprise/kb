@@ -2,13 +2,13 @@
 title: A Write-Path Reconciliation Leak in Shared Agent Memory
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: 'arXiv: A Write-Path Reconciliation Leak in Shared Agent Memory (arXiv:2612.12108)'
 source_url: https://arxiv.org/abs/2612.12108
 date: 2026-12-09
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

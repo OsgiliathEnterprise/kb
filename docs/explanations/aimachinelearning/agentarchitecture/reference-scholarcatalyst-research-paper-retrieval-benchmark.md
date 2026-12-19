@@ -2,13 +2,13 @@
 title: ScholarCatalyst — Benchmark for Retrieving the Papers That Inspire New Research
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agent-architecture
+topic: agentarchitecture
 source: arXiv
 source_url: https://arxiv.org/abs/2610.02202
 date: 2026-12-11
 keywords:
 - knowledge-base
-- agent-architecture
+- agentarchitecture
 - ai-machine-learning
 - explanations
 ---

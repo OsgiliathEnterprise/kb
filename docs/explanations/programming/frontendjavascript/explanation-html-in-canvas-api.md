@@ -2,13 +2,13 @@
 title: 'HTML-in-Canvas API: Drawing Live DOM into 2D, WebGL, and WebGPU Canvases'
 diataxis: Explanation
 domain: programming
-topic: frontend-javascript
+topic: frontendjavascript
 source: HackerNews
 source_url: https://developer.chrome.com/blog/html-in-canvas-origin-trial
 date: 2026-10-23
 keywords:
 - knowledge-base
-- frontend-javascript
+- frontendjavascript
 - programming
 - explanations
 ---

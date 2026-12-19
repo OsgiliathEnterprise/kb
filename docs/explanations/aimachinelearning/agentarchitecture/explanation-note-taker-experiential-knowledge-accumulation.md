@@ -2,13 +2,13 @@
 title: Learning to Learn Experiential Knowledge
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agent-architecture
+topic: agentarchitecture
 source: 'arXiv: Learning to Learn Experiential Knowledge (arXiv:2612.06319)'
 source_url: https://arxiv.org/abs/2612.06319
 date: 2026-12-05
 keywords:
 - knowledge-base
-- agent-architecture
+- agentarchitecture
 - ai-machine-learning
 - explanations
 ---

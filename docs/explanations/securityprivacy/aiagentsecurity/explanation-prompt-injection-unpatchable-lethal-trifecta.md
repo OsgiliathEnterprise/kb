@@ -3,13 +3,13 @@ title: 'Why Prompt Injection Cannot Be Patched: One Channel, Lethal Trifecta, an
   the Defences That Hold'
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: DEV.to Tech News
 source_url: https://dev.to/konradwright/what-is-prompt-injection-and-why-cant-we-patch-it-lnp
 date: 2026-12-18
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

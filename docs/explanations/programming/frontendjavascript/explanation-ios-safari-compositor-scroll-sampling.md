@@ -3,13 +3,13 @@ title: 'Bypassing iOS Safari''''s 60 Hz Cap: Compositor-Scroll Sampling for 120 
   Web'
 diataxis: Explanation
 domain: programming
-topic: frontend-javascript
+topic: frontendjavascript
 source: HackerNews
 source_url: https://rida.dev/blog/bypassing-ios-safari-60-fps-limit
 date: 2026-11-25
 keywords:
 - knowledge-base
-- frontend-javascript
+- frontendjavascript
 - programming
 - explanations
 ---

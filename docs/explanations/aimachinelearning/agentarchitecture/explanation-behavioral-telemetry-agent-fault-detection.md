@@ -3,13 +3,13 @@ title: Behavioral Telemetry Beats Task Success Rate for Detecting Production Age
   Failures
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agent-architecture
+topic: agentarchitecture
 source: TheNewStack
 source_url: https://thenewstack.io/monitoring-production-ai-agents/
 date: 2026-11-06
 keywords:
 - knowledge-base
-- agent-architecture
+- agentarchitecture
 - ai-machine-learning
 - explanations
 ---

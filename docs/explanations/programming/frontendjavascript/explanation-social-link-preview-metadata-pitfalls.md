@@ -2,13 +2,13 @@
 title: 'Why Social Link Previews Break: Open Graph and Twitter Card Pitfalls'
 diataxis: Explanation
 domain: programming
-topic: frontend-javascript
+topic: frontendjavascript
 source: DEV.to Tech News
 source_url: https://dev.to/mog/i-built-a-free-tool-to-check-open-graph-tags-across-a-whole-site-nnp
 date: 2026-10-29
 keywords:
 - knowledge-base
-- frontend-javascript
+- frontendjavascript
 - programming
 - explanations
 ---

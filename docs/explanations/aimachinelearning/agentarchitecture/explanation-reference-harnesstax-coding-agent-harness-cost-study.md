@@ -2,13 +2,13 @@
 title: 'HarnessTax: How Much Does the Harness Matter for Coding Agents?'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agent-architecture
+topic: agentarchitecture
 source: 'arXiv: HarnessTax: How Much Does the Harness Matter for Coding Agents? (arXiv:2612.05657)'
 source_url: https://arxiv.org/abs/2612.05657
 date: 2026-12-04
 keywords:
 - knowledge-base
-- agent-architecture
+- agentarchitecture
 - ai-machine-learning
 - explanations
 ---

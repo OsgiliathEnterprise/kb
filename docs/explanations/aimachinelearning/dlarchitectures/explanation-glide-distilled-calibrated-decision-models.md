@@ -2,14 +2,14 @@
 title: 'GLiDE: A Fast, Calibrated Decision Model Distilled from Reasoning Teachers'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: dl-architectures
+topic: dlarchitectures
 source: 'arXiv: GLiDE: A Fast, Calibrated Decision Model Distilled from Reasoning
   Teachers (arXiv:2611.26509)'
 source_url: https://arxiv.org/abs/2611.26509
 date: 2026-11-21
 keywords:
 - knowledge-base
-- dl-architectures
+- dlarchitectures
 - ai-machine-learning
 - explanations
 ---

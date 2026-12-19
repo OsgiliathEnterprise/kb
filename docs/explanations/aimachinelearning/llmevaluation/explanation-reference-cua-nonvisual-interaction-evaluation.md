@@ -2,14 +2,14 @@
 title: 'When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llm-evaluation
+topic: llmevaluation
 source: 'arXiv: When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual
   Interaction (arXiv:2612.07780)'
 source_url: https://arxiv.org/abs/2612.07780
 date: 2026-12-09
 keywords:
 - knowledge-base
-- llm-evaluation
+- llmevaluation
 - ai-machine-learning
 - explanations
 ---

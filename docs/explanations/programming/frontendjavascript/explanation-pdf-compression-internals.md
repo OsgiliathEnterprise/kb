@@ -3,13 +3,13 @@ title: 'PDF Compression Under the Hood: Flate Streams, CCITT Group 4, Object Str
   and Why Some Files Won''t Shrink'
 diataxis: Explanation
 domain: programming
-topic: frontend-javascript
+topic: frontendjavascript
 source: DEV.to Tech News
 source_url: https://dev.to/usamafarooq/how-pdf-compression-works-under-the-hood-517j
 date: 2026-11-08
 keywords:
 - knowledge-base
-- frontend-javascript
+- frontendjavascript
 - programming
 - explanations
 ---

@@ -3,13 +3,13 @@ title: 'Pre-Consent Tracker Leaks: Why Cookie Banners Miss GTM-Injected Scripts 
   sendBeacon'
 diataxis: Explanation
 domain: security-privacy
-topic: web-security
+topic: websecurity
 source: DEV.to Tech News
 source_url: https://dev.to/rabig3015ai/why-most-cookie-banners-still-leak-gtm-meta-pixel-before-consent-and-a-12kb-open-source-fix-2835
 date: 2026-11-23
 keywords:
 - knowledge-base
-- web-security
+- websecurity
 - security-privacy
 - explanations
 ---

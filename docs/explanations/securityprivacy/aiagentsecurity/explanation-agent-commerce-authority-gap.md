@@ -3,14 +3,14 @@ title: 'Signed but Unbound: The Authority Gap Between Agent Commerce Mandates an
   Crypto Wallet Signatures'
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: 'arXiv: Signed but Unbound: The Authority Gap Between Agent Commerce Mandates
   and (arXiv:2611.25821)'
 source_url: https://arxiv.org/abs/2611.25821
 date: 2026-11-21
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

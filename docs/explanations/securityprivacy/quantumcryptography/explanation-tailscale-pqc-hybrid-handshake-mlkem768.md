@@ -3,13 +3,13 @@ title: Post-Quantum Key Exchange in Tailscale v1.106 — Hybrid WireGuard + ML-K
   Handshake
 diataxis: Explanation
 domain: security-privacy
-topic: quantum-cryptography
+topic: quantumcryptography
 source: HackerNews
 source_url: https://tailscale.com/blog/pqc-key-exchange
 date: 2026-12-04
 keywords:
 - knowledge-base
-- quantum-cryptography
+- quantumcryptography
 - security-privacy
 - explanations
 ---

@@ -3,14 +3,14 @@ title: StatValidBench — Benchmark Spec for Statistical Conclusion Support in D
   Agents
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llm-evaluation
+topic: llmevaluation
 source: 'arXiv: StatValidBench: Benchmarking Statistical Conclusion Support in Data
   Analysis Agents (arXiv:2612.26972)'
 source_url: https://arxiv.org/abs/2612.26972
 date: 2026-12-18
 keywords:
 - knowledge-base
-- llm-evaluation
+- llmevaluation
 - ai-machine-learning
 - explanations
 ---

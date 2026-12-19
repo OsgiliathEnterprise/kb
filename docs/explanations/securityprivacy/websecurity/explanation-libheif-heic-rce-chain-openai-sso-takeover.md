@@ -2,13 +2,13 @@
 title: libheif HEIC RCE + OpenAI SSO Flaw — The 'HEIF Heist' Exploit Chain
 diataxis: Explanation
 domain: security-privacy
-topic: web-security
+topic: websecurity
 source: HackerNews
 source_url: https://www.hacktron.ai/blog/hacking-openai
 date: 2026-09-19
 keywords:
 - knowledge-base
-- web-security
+- websecurity
 - security-privacy
 - explanations
 ---

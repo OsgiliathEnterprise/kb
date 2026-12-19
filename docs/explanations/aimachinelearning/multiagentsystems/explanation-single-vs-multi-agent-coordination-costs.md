@@ -3,13 +3,13 @@ title: 'Single-Agent vs Multi-Agent: 11 Agents, 50%, and Zero Lines of Code — 
   Cost Explained'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: multi-agent-systems
+topic: multiagentsystems
 source: DEV.to Tech News
 source_url: https://dev.to/ohugonnot/single-agent-vs-multi-agent-11-ai-agents-50-and-zero-lines-of-code-5b1d
 date: 2026-10-30
 keywords:
 - knowledge-base
-- multi-agent-systems
+- multiagentsystems
 - ai-machine-learning
 - explanations
 ---

@@ -2,14 +2,14 @@
 title: 'ArguShield: Enforcing Minimum-Necessary Disclosure in Tool-Calling LLM Agents'
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: 'arXiv: ArguShield: Enforcing Minimum-Necessary Disclosure in Tool-Calling
   LLM Agents (arXiv:2611.30360)'
 source_url: https://arxiv.org/abs/2611.30360
 date: 2026-11-25
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

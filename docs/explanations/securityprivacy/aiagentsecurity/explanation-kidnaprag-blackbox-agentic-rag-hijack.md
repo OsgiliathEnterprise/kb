@@ -3,14 +3,14 @@ title: KidnapRAG — Black-Box Reasoning Hijack of Agentic RAG via a Three-Docum
   Poison Chain
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: 'arXiv: KidnapRAG — Black-Box Reasoning Hijack of Agentic RAG via a Three-Document
   (arXiv:2607.00422)'
 source_url: https://arxiv.org/abs/2607.00422
 date: 2026-11-15
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

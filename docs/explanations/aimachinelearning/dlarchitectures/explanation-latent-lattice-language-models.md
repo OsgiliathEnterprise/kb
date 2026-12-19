@@ -2,13 +2,13 @@
 title: Latent Lattice Language Models
 diataxis: Explanation
 domain: ai-machine-learning
-topic: dl-architectures
+topic: dlarchitectures
 source: 'arXiv: Latent Lattice Language Models (arXiv:2611.21608)'
 source_url: https://arxiv.org/abs/2611.21608
 date: 2026-11-17
 keywords:
 - knowledge-base
-- dl-architectures
+- dlarchitectures
 - ai-machine-learning
 - explanations
 ---

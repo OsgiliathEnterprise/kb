@@ -2,13 +2,13 @@
 title: Principles of Loop Engineering for Autonomous AI Agent Loops
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agent-architecture
+topic: agentarchitecture
 source: HackerNews
 source_url: https://jonathannen.com/principles-of-loop-engineering/
 date: 2026-12-15
 keywords:
 - knowledge-base
-- agent-architecture
+- agentarchitecture
 - ai-machine-learning
 - explanations
 ---

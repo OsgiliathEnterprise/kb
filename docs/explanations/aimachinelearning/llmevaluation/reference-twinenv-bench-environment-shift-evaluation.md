@@ -2,14 +2,14 @@
 title: TwinEnv-Bench — Counterfactual Environment Shifts for Tool-Using LLM Agents
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llm-evaluation
+topic: llmevaluation
 source: 'arXiv: TwinEnv-Bench: Do LLM Agents Survive Environment Shifts in Operational
   Sandboxes? (arXiv:2612.28863)'
 source_url: https://arxiv.org/abs/2612.28863
 date: 2026-12-18
 keywords:
 - knowledge-base
-- llm-evaluation
+- llmevaluation
 - ai-machine-learning
 - explanations
 ---

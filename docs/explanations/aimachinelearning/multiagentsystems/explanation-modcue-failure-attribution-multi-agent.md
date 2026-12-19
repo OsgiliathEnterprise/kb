@@ -2,13 +2,13 @@
 title: ModCue — Model-Based Failure Attribution for LLM Multi-Agent Systems
 diataxis: Explanation
 domain: ai-machine-learning
-topic: multi-agent-systems
+topic: multiagentsystems
 source: arXiv
 source_url: https://arxiv.org/abs/2612.26013
 date: 2026-12-17
 keywords:
 - knowledge-base
-- multi-agent-systems
+- multiagentsystems
 - ai-machine-learning
 - explanations
 ---

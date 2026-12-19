@@ -3,14 +3,14 @@ title: 'PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Pa
   Window?'
 diataxis: Explanation
 domain: security-privacy
-topic: supply-chain
+topic: supplychain
 source: 'arXiv: PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside
   the Patchless (arXiv:2612.13924)'
 source_url: https://arxiv.org/abs/2612.13924
 date: 2026-12-10
 keywords:
 - knowledge-base
-- supply-chain
+- supplychain
 - security-privacy
 - explanations
 ---

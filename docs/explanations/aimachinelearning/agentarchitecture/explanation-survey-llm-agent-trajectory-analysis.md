@@ -2,14 +2,14 @@
 title: 'A Survey for LLM Agent Trajectory Analysis: From Failure Attribution to Enhancement'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agent-architecture
+topic: agentarchitecture
 source: 'arXiv: A Survey for LLM Agent Trajectory Analysis: From Failure Attribution
   to Enhancement (arXiv:2612.05702)'
 source_url: https://arxiv.org/abs/2612.05702
 date: 2026-12-03
 keywords:
 - knowledge-base
-- agent-architecture
+- agentarchitecture
 - ai-machine-learning
 - explanations
 ---

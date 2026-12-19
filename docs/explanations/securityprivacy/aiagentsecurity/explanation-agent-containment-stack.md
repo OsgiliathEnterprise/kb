@@ -3,13 +3,13 @@ title: 'The Agent Containment Stack: Isolation, Default-Deny Egress, Provenance,
   Audit'
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: DZone AI/ML
 source_url: https://dzone.com/articles/autonomous-agent-containment
 date: 2026-11-27
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

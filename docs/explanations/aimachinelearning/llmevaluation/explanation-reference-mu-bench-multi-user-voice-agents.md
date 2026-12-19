@@ -3,14 +3,14 @@ title: '$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interactio
   Agents'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llm-evaluation
+topic: llmevaluation
 source: 'arXiv: $μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction
   Voice (arXiv:2611.34920)'
 source_url: https://arxiv.org/abs/2611.34920
 date: 2026-11-28
 keywords:
 - knowledge-base
-- llm-evaluation
+- llmevaluation
 - ai-machine-learning
 - explanations
 ---

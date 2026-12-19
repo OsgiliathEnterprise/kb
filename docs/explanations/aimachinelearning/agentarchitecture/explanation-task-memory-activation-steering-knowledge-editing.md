@@ -3,14 +3,14 @@ title: 'TASK Memory: Beyond Text-Only Memory with Activation Steering and Knowle
   Editing against Memory Hallucination'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agent-architecture
+topic: agentarchitecture
 source: 'arXiv: TASK Memory: Beyond Text-Only Memory with Activation Steering and
   Knowledge (arXiv:2611.34762)'
 source_url: https://arxiv.org/abs/2611.34762
 date: 2026-11-26
 keywords:
 - knowledge-base
-- agent-architecture
+- agentarchitecture
 - ai-machine-learning
 - explanations
 ---

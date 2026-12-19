@@ -3,14 +3,14 @@ title: 'The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, 
   or Validated'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llm-evaluation
+topic: llmevaluation
 source: 'arXiv: The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified,
   Reproduced, (arXiv:2612.13623)'
 source_url: https://arxiv.org/abs/2612.13623
 date: 2026-12-10
 keywords:
 - knowledge-base
-- llm-evaluation
+- llmevaluation
 - ai-machine-learning
 - explanations
 ---

@@ -2,13 +2,13 @@
 title: CodeVerifier — Generative Verification as RL Reward for Coding Agents
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agent-training
+topic: agenttraining
 source: 'arXiv: CodeVerifier: Generative Verification of Evolving Code States (arXiv:2612.29253)'
 source_url: https://arxiv.org/abs/2612.29253
 date: 2026-12-18
 keywords:
 - knowledge-base
-- agent-training
+- agenttraining
 - ai-machine-learning
 - explanations
 ---

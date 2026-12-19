@@ -3,13 +3,13 @@ title: Passkeys Are Not a Trap — What Attestation Actually Does, Domain Bindin
   Why TOTP Is the Regression
 diataxis: Explanation
 domain: security-privacy
-topic: web-security
+topic: websecurity
 source: DEV.to Tech News
 source_url: https://scotthelme.co.uk/passkeys-are-not-a-trap/
 date: 2026-10-15
 keywords:
 - knowledge-base
-- web-security
+- websecurity
 - security-privacy
 - explanations
 ---

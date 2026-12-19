@@ -2,13 +2,13 @@
 title: 'MoE-Context: Show the Model Only What It Needs'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agent-architecture
+topic: agentarchitecture
 source: 'arXiv: MoE-Context: Show the Model Only What It Needs (arXiv:2611.24379)'
 source_url: https://arxiv.org/abs/2611.24379
 date: 2026-11-19
 keywords:
 - knowledge-base
-- agent-architecture
+- agentarchitecture
 - ai-machine-learning
 - explanations
 ---

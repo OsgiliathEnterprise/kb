@@ -2,13 +2,13 @@
 title: 'Third-Party Script Authority: A Trusted Origin Can Deliver Untrusted Code'
 diataxis: Explanation
 domain: security-privacy
-topic: web-security
+topic: websecurity
 source: DEV.to Tech News
 source_url: https://dev.to/ntctech/third-party-script-authority-a-trusted-origin-can-deliver-untrusted-code-nkj
 date: 2026-11-23
 keywords:
 - knowledge-base
-- web-security
+- websecurity
 - security-privacy
 - explanations
 ---

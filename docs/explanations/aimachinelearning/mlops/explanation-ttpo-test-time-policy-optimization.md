@@ -2,13 +2,13 @@
 title: TTPO — Test-Time Policy Optimization for Label-Free LLM Reasoning
 diataxis: Explanation
 domain: ai-machine-learning
-topic: ml-ops
+topic: mlops
 source: arXiv
 source_url: https://arxiv.org/abs/2608.27448
 date: 2026-08-27
 keywords:
 - knowledge-base
-- ml-ops
+- mlops
 - ai-machine-learning
 - explanations
 ---

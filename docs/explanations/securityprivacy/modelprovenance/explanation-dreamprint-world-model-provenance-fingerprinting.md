@@ -2,13 +2,13 @@
 title: 'DreamPrint: Fingerprinting World Models for Provenance Tracing Across Fine-Tuning'
 diataxis: Explanation
 domain: security-privacy
-topic: model-provenance
+topic: modelprovenance
 source: 'arXiv: Provenance Tracing for World Models (arXiv:2612.22953)'
 source_url: https://arxiv.org/abs/2612.22953
 date: 2026-12-15
 keywords:
 - knowledge-base
-- model-provenance
+- modelprovenance
 - security-privacy
 - explanations
 ---

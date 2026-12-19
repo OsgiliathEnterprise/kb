@@ -2,13 +2,13 @@
 title: Five Identity Patterns Production AI Agents Need
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: DZone AI/ML
 source_url: https://dzone.com/articles/ai-agent-identity-patterns
 date: 2026-10-20
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

@@ -3,13 +3,13 @@ title: How a Raw List in an @InvocableMethod Silently Kills Apex Completion (jor
   Language Server)
 diataxis: Explanation
 domain: programming
-topic: salesforce-apex
+topic: salesforceapex
 source: DEV.to Tech News
 source_url: https://dev.to/wiktormalyska/how-a-raw-list-in-an-invocablemethod-breaks-apex-completion-measured-on-274-signatures-1df7
 date: 2026-10-30
 keywords:
 - knowledge-base
-- salesforce-apex
+- salesforceapex
 - programming
 - explanations
 ---

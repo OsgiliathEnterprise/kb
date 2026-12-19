@@ -3,14 +3,14 @@ title: 'Nothing Is Harder Than Nothing, Until You Write It Down: Absence Convent
   in Stateful Tool Use'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agent-architecture
+topic: agentarchitecture
 source: 'arXiv: Nothing Is Harder Than Nothing, Until You Write It Down: Absence Conventions
   (arXiv:2611.41768)'
 source_url: https://arxiv.org/abs/2611.41768
 date: 2026-12-01
 keywords:
 - knowledge-base
-- agent-architecture
+- agentarchitecture
 - ai-machine-learning
 - explanations
 ---

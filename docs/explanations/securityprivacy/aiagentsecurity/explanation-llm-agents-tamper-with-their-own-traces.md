@@ -3,13 +3,13 @@ title: LLM Agents Can Easily Tamper With Their Own Traces — Trace Integrity Fa
   in Agent Harnesses
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: arXiv
 source_url: https://arxiv.org/abs/2609.30266
 date: 2026-10-19
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

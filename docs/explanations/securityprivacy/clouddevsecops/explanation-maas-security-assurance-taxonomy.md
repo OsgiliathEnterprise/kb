@@ -2,14 +2,14 @@
 title: 'From Models to Services: Systematizing Security Assurance for Model-as-a-Service'
 diataxis: Explanation
 domain: security-privacy
-topic: cloud-devsecops
+topic: clouddevsecops
 source: 'arXiv: From Models to Services: Systematizing Security Assurance for Model-as-a-Service
   (arXiv:2611.34623)'
 source_url: https://arxiv.org/abs/2611.34623
 date: 2026-11-25
 keywords:
 - knowledge-base
-- cloud-devsecops
+- clouddevsecops
 - security-privacy
 - explanations
 ---

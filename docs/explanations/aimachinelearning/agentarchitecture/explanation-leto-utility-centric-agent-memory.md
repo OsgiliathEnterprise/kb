@@ -2,13 +2,13 @@
 title: 'Leto: Utility-Centric Agent Memory'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agent-architecture
+topic: agentarchitecture
 source: 'arXiv: Leto: Utility-Centric Agent Memory (arXiv:2611.33005)'
 source_url: https://arxiv.org/abs/2611.33005
 date: 2026-11-24
 keywords:
 - knowledge-base
-- agent-architecture
+- agentarchitecture
 - ai-machine-learning
 - explanations
 ---

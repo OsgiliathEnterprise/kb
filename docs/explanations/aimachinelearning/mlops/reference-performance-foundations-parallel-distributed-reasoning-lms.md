@@ -3,13 +3,13 @@ title: Performance Foundations of Parallel & Distributed Reasoning Language Mode
   — RL-for-LLM Systems Taxonomy
 diataxis: Explanation
 domain: ai-machine-learning
-topic: ml-ops
+topic: mlops
 source: arXiv
 source_url: https://arxiv.org/abs/2608.27046
 date: 2026-08-27
 keywords:
 - knowledge-base
-- ml-ops
+- mlops
 - ai-machine-learning
 - explanations
 ---

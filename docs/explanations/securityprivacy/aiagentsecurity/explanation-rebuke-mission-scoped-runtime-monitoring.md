@@ -2,14 +2,14 @@
 title: 'Hercules'' Rebuke: Mission-Scoped Runtime Monitoring for LLM Agents'
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: 'arXiv: Hercules'' Rebuke: Mission-Scoped Runtime Monitoring for LLM Agents
   (arXiv:2612.28020)'
 source_url: https://arxiv.org/abs/2612.28020
 date: 2026-12-18
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

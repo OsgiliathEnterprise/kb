@@ -3,13 +3,13 @@ title: 'Live Pass Updates: Apple Wallet Push-and-Fetch vs Google Wallet Server-S
   Sync'
 diataxis: Explanation
 domain: programming
-topic: web-realtime
+topic: webrealtime
 source: DEV.to Tech News
 source_url: https://dev.to/stowcards/how-live-pass-updates-work-in-apple-wallet-and-google-wallet-15ip
 date: 2026-12-09
 keywords:
 - knowledge-base
-- web-realtime
+- webrealtime
 - programming
 - explanations
 ---

@@ -3,14 +3,14 @@ title: 'What You Scan Is Not What You Consume: Charset-Induced Smuggling in LLM 
   Pipelines (Extended Version)'
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: 'arXiv: What You Scan Is Not What You Consume: Charset-Induced Smuggling in
   LLM Application (arXiv:2612.10582)'
 source_url: https://arxiv.org/abs/2612.10582
 date: 2026-12-08
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

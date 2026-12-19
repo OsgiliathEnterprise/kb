@@ -3,13 +3,13 @@ title: 'PRINCE (Bayer): Context and Harness Engineering in a Production Agentic 
   System'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agent-architecture
+topic: agentarchitecture
 source: MartinFowler
 source_url: https://martinfowler.com/articles/reliable-llm-bayer.html
 date: 2026-11-17
 keywords:
 - knowledge-base
-- agent-architecture
+- agentarchitecture
 - ai-machine-learning
 - explanations
 ---

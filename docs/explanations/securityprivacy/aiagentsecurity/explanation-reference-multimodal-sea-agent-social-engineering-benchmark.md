@@ -2,14 +2,14 @@
 title: Multimodal-SEA — Benchmark Specification for Agent Social-Engineering Attacks
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: 'arXiv: Multimodal-SEA — Benchmark Specification for Agent Social-Engineering
   Attacks (arXiv:2611.08281)'
 source_url: https://arxiv.org/abs/2611.08281
 date: 2026-11-21
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

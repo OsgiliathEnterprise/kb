@@ -3,14 +3,14 @@ title: 'Model Weights, Airlocks and Sandboxes: A Call for Technical Validation o
   Re-identification Tests under the EDPB Anonymisation Guidelines'
 diataxis: Explanation
 domain: security-privacy
-topic: llm-privacy
+topic: llmprivacy
 source: 'arXiv: Model Weights, Airlocks and Sandboxes: A Call for Technical Validation
   of (arXiv:2611.34859)'
 source_url: https://arxiv.org/abs/2611.34859
 date: 2026-11-28
 keywords:
 - knowledge-base
-- llm-privacy
+- llmprivacy
 - security-privacy
 - explanations
 ---

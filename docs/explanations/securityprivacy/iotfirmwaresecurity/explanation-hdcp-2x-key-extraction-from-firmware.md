@@ -3,13 +3,13 @@ title: 'Breaking HDCP 2.x Part 1: Receiver Keys Extracted from Public Firmware a
   Rebuilt on an FPGA'
 diataxis: Explanation
 domain: security-privacy
-topic: iot-firmware-security
+topic: iotfirmwaresecurity
 source: Binary Ninja Blog
 source_url: https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html
 date: 2026-12-11
 keywords:
 - knowledge-base
-- iot-firmware-security
+- iotfirmwaresecurity
 - security-privacy
 - explanations
 ---

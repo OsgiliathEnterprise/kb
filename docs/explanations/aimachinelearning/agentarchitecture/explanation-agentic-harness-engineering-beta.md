@@ -3,14 +3,14 @@ title: 'Agentic Harness Engineering Beta: Requirement-Centered Evolution of Agen
   Harnesses'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agent-architecture
+topic: agentarchitecture
 source: 'arXiv: Agentic Harness Engineering Beta: Requirement-Centered Evolution of
   Agent (arXiv:2611.24924)'
 source_url: https://arxiv.org/abs/2611.24924
 date: 2026-11-19
 keywords:
 - knowledge-base
-- agent-architecture
+- agentarchitecture
 - ai-machine-learning
 - explanations
 ---

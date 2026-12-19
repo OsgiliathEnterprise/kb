@@ -2,13 +2,13 @@
 title: The Same File Has Four Different Hashes, and None of Them Is Wrong
 diataxis: Explanation
 domain: security-privacy
-topic: cryptographic-primitives
+topic: cryptographicprimitives
 source: DEV.to Tech News
 source_url: https://dev.to/zhihu_wu_dea1d82af01a04d7/the-same-file-has-four-different-hashes-and-none-of-them-is-wrong-1ac1
 date: 2026-12-02
 keywords:
 - knowledge-base
-- cryptographic-primitives
+- cryptographicprimitives
 - security-privacy
 - explanations
 ---

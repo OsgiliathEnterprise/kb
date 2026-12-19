@@ -3,13 +3,13 @@ title: Measuring AI Abilities to Conceal and Detect Off-Task Actions — METR Mo
   Frontier Study
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: 'arXiv: Measuring AI Abilities to Conceal and Detect Off Task Actions (arXiv:2612.25063)'
 source_url: https://arxiv.org/abs/2612.25063
 date: 2026-12-16
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

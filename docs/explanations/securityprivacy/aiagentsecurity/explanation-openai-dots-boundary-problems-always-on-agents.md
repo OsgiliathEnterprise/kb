@@ -3,13 +3,13 @@ title: OpenAI Dots — Always-On Agents and the Boundary Problem That Doubles Wi
   Length
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: TheNewStack
 source_url: https://thenewstack.io/openai-dots-agent-permissions/
 date: 2026-10-01
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

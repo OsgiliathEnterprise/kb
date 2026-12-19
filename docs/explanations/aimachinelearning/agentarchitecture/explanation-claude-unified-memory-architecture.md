@@ -3,13 +3,13 @@ title: 'Claude''s Unified Memory Across Chat and Cowork: Architecture and Sensit
   Exclusions'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agent-architecture
+topic: agentarchitecture
 source: TheNewStack
 source_url: https://thenewstack.io/claude-memory-chat-cowork/
 date: 2026-12-01
 keywords:
 - knowledge-base
-- agent-architecture
+- agentarchitecture
 - ai-machine-learning
 - explanations
 ---

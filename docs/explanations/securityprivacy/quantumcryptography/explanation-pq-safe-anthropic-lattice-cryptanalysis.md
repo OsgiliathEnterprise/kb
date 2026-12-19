@@ -2,13 +2,13 @@
 title: 'Post-Quantum Cryptography Is Still Safe: Anthropic''''s Lattice Cryptanalysis'
 diataxis: Explanation
 domain: security-privacy
-topic: quantum-cryptography
+topic: quantumcryptography
 source: HackerNews (Cloudflare Blog)
 source_url: https://blog.cloudflare.com/pq-is-still-safe/
 date: 2026-12-01
 keywords:
 - knowledge-base
-- quantum-cryptography
+- quantumcryptography
 - security-privacy
 - explanations
 ---

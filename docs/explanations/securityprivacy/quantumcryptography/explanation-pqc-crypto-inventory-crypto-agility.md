@@ -3,13 +3,13 @@ title: Post-Quantum Migration Is an Inventory and Crypto-Agility Project, Not a 
   Swap
 diataxis: Explanation
 domain: security-privacy
-topic: quantum-cryptography
+topic: quantumcryptography
 source: DEV.to Tech News
 source_url: https://dev.to/kjrose/post-quantum-migration-starts-with-an-inventory-not-a-library-swap-2cd6
 date: 2026-12-14
 keywords:
 - knowledge-base
-- quantum-cryptography
+- quantumcryptography
 - security-privacy
 - explanations
 ---

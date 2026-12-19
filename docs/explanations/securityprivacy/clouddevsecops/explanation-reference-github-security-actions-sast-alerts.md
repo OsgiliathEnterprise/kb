@@ -2,14 +2,14 @@
 title: Characterizing GitHub Security Actions Alerts For Web Application Tutorials
 diataxis: Explanation
 domain: security-privacy
-topic: cloud-devsecops
+topic: clouddevsecops
 source: 'arXiv: Characterizing GitHub Security Actions Alerts For Web Application
   Tutorials (arXiv:2611.23967)'
 source_url: https://arxiv.org/abs/2611.23967
 date: 2026-11-23
 keywords:
 - knowledge-base
-- cloud-devsecops
+- clouddevsecops
 - security-privacy
 - explanations
 ---

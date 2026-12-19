@@ -3,13 +3,13 @@ title: Xray-core's pinnedPeerCertSha256 Certificate Verification Bypass — How 
   a CA Can Enable MITM
 diataxis: Explanation
 domain: security-privacy
-topic: tls-ssl
+topic: tlsssl
 source: HackerNews
 source_url: https://github.com/net4people/bbs/issues/672
 date: 2026-10-19
 keywords:
 - knowledge-base
-- tls-ssl
+- tlsssl
 - security-privacy
 - explanations
 ---

@@ -2,14 +2,14 @@
 title: 'More Than Just a Model: Evaluating the Effect of Agent Harnesses on Safety'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agent-architecture
+topic: agentarchitecture
 source: 'arXiv: More Than Just a Model: Evaluating the Effect of Agent Harnesses on
   Safety (arXiv:2612.09954)'
 source_url: https://arxiv.org/abs/2612.09954
 date: 2026-12-08
 keywords:
 - knowledge-base
-- agent-architecture
+- agentarchitecture
 - ai-machine-learning
 - explanations
 ---

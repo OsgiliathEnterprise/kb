@@ -2,13 +2,13 @@
 title: 'SoK: Mapping LLM Agent Guardrails Against Real-World Incidents'
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: 'arXiv: SoK: Mapping LLM Agent Guardrails Against Real-World Incidents (arXiv:2612.06023)'
 source_url: https://arxiv.org/abs/2612.06023
 date: 2026-12-04
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

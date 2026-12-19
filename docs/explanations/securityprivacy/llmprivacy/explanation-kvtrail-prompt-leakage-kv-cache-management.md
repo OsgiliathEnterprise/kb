@@ -2,14 +2,14 @@
 title: 'Your Cache Leaves a Trail: Prompt Leakage through CPU-GPU KV-Cache Management'
 diataxis: Explanation
 domain: security-privacy
-topic: llm-privacy
+topic: llmprivacy
 source: 'arXiv: Your Cache Leaves a Trail: Prompt Leakage through CPU-GPU KV-Cache
   Management (arXiv:2612.27785)'
 source_url: https://arxiv.org/abs/2612.27785
 date: 2026-12-18
 keywords:
 - knowledge-base
-- llm-privacy
+- llmprivacy
 - security-privacy
 - explanations
 ---

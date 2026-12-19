@@ -3,14 +3,14 @@ title: 'INFUSE: A Unified Surface Benchmark for Indirect Prompt Injection in Age
   Systems'
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: 'arXiv: INFUSE: A Unified Surface Benchmark for Indirect Prompt Injection
   in Agentic Systems (arXiv:2610.20776)'
 source_url: https://arxiv.org/abs/2610.20776
 date: 2026-10-18
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

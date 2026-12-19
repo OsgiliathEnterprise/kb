@@ -3,14 +3,14 @@ title: 'Weighing the Envelope: Component Weight and Arbitration in Envelope-Laye
   Defenses for a Single LLM Agent'
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: 'arXiv: Weighing the Envelope: Component Weight and Arbitration in Envelope-Layer
   (arXiv:2611.23844)'
 source_url: https://arxiv.org/abs/2611.23844
 date: 2026-11-19
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

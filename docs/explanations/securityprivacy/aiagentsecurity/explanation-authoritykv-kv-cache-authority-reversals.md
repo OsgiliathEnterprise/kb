@@ -2,14 +2,14 @@
 title: 'AuthorityKV: Preventing Authority Reversals in KV-Cache Compression'
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: 'arXiv: AuthorityKV: Preventing Authority Reversals in KV-Cache Compression
   (arXiv:2612.14376)'
 source_url: https://arxiv.org/abs/2612.14376
 date: 2026-12-10
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

@@ -2,14 +2,14 @@
 title: 'Fewer Guesses, Expensive Guesses: The Practical Impact of Grover''''s Algorithm'
 diataxis: Explanation
 domain: security-privacy
-topic: quantum-cryptography
+topic: quantumcryptography
 source: 'arXiv: Fewer Guesses, Expensive Guesses: The Practical Impact of Grover''''s
   Algorithm (arXiv:2612.06234)'
 source_url: https://arxiv.org/abs/2612.06234
 date: 2026-12-03
 keywords:
 - knowledge-base
-- quantum-cryptography
+- quantumcryptography
 - security-privacy
 - explanations
 ---

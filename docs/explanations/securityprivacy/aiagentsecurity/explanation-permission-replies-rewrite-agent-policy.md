@@ -3,14 +3,14 @@ title: 'When Answering Is Administering: Permission Replies That Rewrite Coding-
   Policy'
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: 'arXiv: When Answering Is Administering: Permission Replies That Rewrite Coding-Agent
   (arXiv:2611.32195)'
 source_url: https://arxiv.org/abs/2611.32195
 date: 2026-11-26
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

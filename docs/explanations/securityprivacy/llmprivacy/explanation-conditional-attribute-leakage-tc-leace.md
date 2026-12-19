@@ -3,14 +3,14 @@ title: 'Erasing the Wrong Thing: Conditional Attribute Leakage and Concept Erasu
   in Shared Foundation-Model Embeddings'
 diataxis: Explanation
 domain: security-privacy
-topic: llm-privacy
+topic: llmprivacy
 source: 'arXiv: Erasing the Wrong Thing: Conditional Attribute Leakage and Concept
   Erasure (arXiv:2611.25640)'
 source_url: https://arxiv.org/abs/2611.25640
 date: 2026-11-22
 keywords:
 - knowledge-base
-- llm-privacy
+- llmprivacy
 - security-privacy
 - explanations
 ---

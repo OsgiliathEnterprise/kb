@@ -2,14 +2,14 @@
 title: 'SwarmLeak: Does Coordination Improve Privacy Attacks on LLM Agents?'
 diataxis: Explanation
 domain: security-privacy
-topic: llm-privacy
+topic: llmprivacy
 source: 'arXiv: SwarmLeak: Does Coordination Improve Privacy Attacks on LLM Agents?
   (arXiv:2611.31791)'
 source_url: https://arxiv.org/abs/2611.31791
 date: 2026-11-24
 keywords:
 - knowledge-base
-- llm-privacy
+- llmprivacy
 - security-privacy
 - explanations
 ---

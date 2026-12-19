@@ -2,14 +2,14 @@
 title: Cost-Aware Agentic Feature Optimization for Ranking Model Fleets (CAFO)
 diataxis: Explanation
 domain: ai-machine-learning
-topic: ml-ops
+topic: mlops
 source: 'arXiv: Cost-Aware Agentic Feature Optimization for Ranking Model Fleets (CAFO)
   (arXiv:2611.26531)'
 source_url: https://arxiv.org/abs/2611.26531
 date: 2026-11-21
 keywords:
 - knowledge-base
-- ml-ops
+- mlops
 - ai-machine-learning
 - explanations
 ---

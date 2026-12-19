@@ -3,14 +3,14 @@ title: 'Make the Adversary Spend More: Stateful Deception as a Cost-Exchange Pri
   for AI-Era Cyber Defense'
 diataxis: Explanation
 domain: security-privacy
-topic: security-principles
+topic: securityprinciples
 source: 'arXiv: Make the Adversary Spend More: Stateful Deception as a Cost-Exchange
   Primitive (arXiv:2611.34770)'
 source_url: https://arxiv.org/abs/2611.34770
 date: 2026-11-25
 keywords:
 - knowledge-base
-- security-principles
+- securityprinciples
 - security-privacy
 - explanations
 ---

@@ -2,13 +2,13 @@
 title: 'Abliterated Models Can Carry Backdoors: ProjectDiscovery''s Poisoned Qwen2.5-7B'
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: ProjectDiscovery
 source_url: https://projectdiscovery.io/research/how-abliterated-models-can-get-you-pwned
 date: 2026-10-20
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

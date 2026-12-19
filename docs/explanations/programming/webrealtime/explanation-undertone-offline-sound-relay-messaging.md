@@ -3,13 +3,13 @@ title: 'Undertone: Offline Peer-to-Peer Encrypted Messaging Over Near-Ultrasonic
   in the Browser'
 diataxis: Explanation
 domain: programming
-topic: web-realtime
+topic: webrealtime
 source: HackerNews
 source_url: https://github.com/sparkyniner/undertone
 date: 2026-12-16
 keywords:
 - knowledge-base
-- web-realtime
+- webrealtime
 - programming
 - explanations
 ---

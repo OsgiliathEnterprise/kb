@@ -3,13 +3,13 @@ title: 'Agentic Quantum Circuit Discovery: Agent Teams + Lean Formal Verificatio
   (DeepMind)'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: multi-agent-systems
+topic: multiagentsystems
 source: HackerNews
 source_url: https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/
 date: 2026-12-03
 keywords:
 - knowledge-base
-- multi-agent-systems
+- multiagentsystems
 - ai-machine-learning
 - explanations
 ---

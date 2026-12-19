@@ -2,14 +2,14 @@
 title: RoboRSIBench — Benchmarking Recursive Self-Improvement in Embodied Agents
 diataxis: Explanation
 domain: ai-machine-learning
-topic: self-improving-models
+topic: selfimprovingmodels
 source: 'arXiv: RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied
   Agents (arXiv:2612.25122)'
 source_url: https://arxiv.org/abs/2612.25122
 date: 2026-12-16
 keywords:
 - knowledge-base
-- self-improving-models
+- selfimprovingmodels
 - ai-machine-learning
 - explanations
 ---

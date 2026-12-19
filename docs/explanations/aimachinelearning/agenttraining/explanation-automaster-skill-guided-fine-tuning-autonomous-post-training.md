@@ -2,14 +2,14 @@
 title: 'AutoMaster: Autonomous Post-Training by Making the Same Model a Better Teacher'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agent-training
+topic: agenttraining
 source: 'arXiv: AutoMaster: Autonomous Post-Training by Making the Same Model a Better
   Teacher (arXiv:2611.26510)'
 source_url: https://arxiv.org/abs/2611.26510
 date: 2026-11-21
 keywords:
 - knowledge-base
-- agent-training
+- agenttraining
 - ai-machine-learning
 - explanations
 ---

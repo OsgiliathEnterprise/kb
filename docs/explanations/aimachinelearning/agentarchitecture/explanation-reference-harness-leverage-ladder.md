@@ -3,14 +3,14 @@ title: 'Harness Leverage Across Model Size: A Ladder of Five Local Agent Harness
   from 0.75B to 4.7B'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agent-architecture
+topic: agentarchitecture
 source: 'arXiv: Harness Leverage Across Model Size: A Ladder of Five Local Agent Harnesses
   (arXiv:2611.21407)'
 source_url: https://arxiv.org/abs/2611.21407
 date: 2026-11-17
 keywords:
 - knowledge-base
-- agent-architecture
+- agentarchitecture
 - ai-machine-learning
 - explanations
 ---

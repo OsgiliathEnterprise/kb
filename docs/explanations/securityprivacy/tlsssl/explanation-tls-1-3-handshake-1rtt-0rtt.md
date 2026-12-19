@@ -2,13 +2,13 @@
 title: 'TLS 1.3 Handshake Explained: 1-RTT, 0-RTT, and Why HTTPS Got Faster'
 diataxis: Explanation
 domain: security-privacy
-topic: tls-ssl
+topic: tlsssl
 source: HackerNews
 source_url: https://dev.to/syed_anzar/what-actually-happens-during-a-tls-13-handshake-1-rtt-0-rtt-and-why-your-https-is-faster-than-4ahc
 date: 2026-10-27
 keywords:
 - knowledge-base
-- tls-ssl
+- tlsssl
 - security-privacy
 - explanations
 ---

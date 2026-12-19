@@ -2,13 +2,13 @@
 title: 'Zero-Share Rounding Bugs: TTSwap investGood and Rounding as a Security Boundary'
 diataxis: Explanation
 domain: security-privacy
-topic: sdl-secure-development
+topic: sdlsecuredevelopment
 source: DEV.to Tech News
 source_url: https://dev.to/nexusfoundry/the-invest-that-minted-nothing-ttswaps-zero-share-dust-bug-55g5
 date: 2026-11-22
 keywords:
 - knowledge-base
-- sdl-secure-development
+- sdlsecuredevelopment
 - security-privacy
 - explanations
 ---

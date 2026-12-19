@@ -3,13 +3,13 @@ title: 'FlashProve: Cryptographic Model Attribution via Provable Inference (and 
   Cost)'
 diataxis: Explanation
 domain: security-privacy
-topic: model-provenance
+topic: modelprovenance
 source: The New Stack / Anthropic research
 source_url: https://thenewstack.io/anthropic-flashprove-model-verification/
 date: 2026-11-05
 keywords:
 - knowledge-base
-- model-provenance
+- modelprovenance
 - security-privacy
 - explanations
 ---

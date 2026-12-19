@@ -3,13 +3,13 @@ title: 'Stalwart 1.2.0 as a Drop-in Microsoft Exchange Replacement: MAPI, EWS, A
   and the Sovereignty Case'
 diataxis: Explanation
 domain: security-privacy
-topic: email-security
+topic: emailsecurity
 source: HackerNews
 source_url: https://stalw.art/blog/microsoft-exchange-replacement/
 date: 2026-11-24
 keywords:
 - knowledge-base
-- email-security
+- emailsecurity
 - security-privacy
 - explanations
 ---

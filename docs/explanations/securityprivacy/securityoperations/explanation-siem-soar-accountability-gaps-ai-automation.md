@@ -2,14 +2,14 @@
 title: 'When Automation Acts: Accountability Gaps in AI-Enabled SIEM/SOAR'
 diataxis: Explanation
 domain: security-privacy
-topic: security-operations
+topic: securityoperations
 source: 'arXiv: When Automation Acts: Accountability Gaps in AI-Enabled SIEM/SOAR
   (arXiv:2612.01969)'
 source_url: https://arxiv.org/abs/2612.01969
 date: 2026-12-03
 keywords:
 - knowledge-base
-- security-operations
+- securityoperations
 - security-privacy
 - explanations
 ---

@@ -2,14 +2,14 @@
 title: 'Optimistic Verifiers Get Hacked: Reward Hacking Under an Exact Process Oracle'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agent-training
+topic: agenttraining
 source: 'arXiv: Optimistic Verifiers Get Hacked: Reward Hacking Under an Exact Process
   Oracle (arXiv:2611.21538)'
 source_url: https://arxiv.org/abs/2611.21538
 date: 2026-11-17
 keywords:
 - knowledge-base
-- agent-training
+- agenttraining
 - ai-machine-learning
 - explanations
 ---

@@ -3,13 +3,13 @@ title: Post-Quantum Right Answers for December 2026 — X25519MLKEM768, ML-DSA, 
   the Switch-Readiness Inventory
 diataxis: Explanation
 domain: security-privacy
-topic: quantum-cryptography
+topic: quantumcryptography
 source: HackerNews
 source_url: https://www.latacora.com/blog/post-quantum-right-answers-december-2026/
 date: 2026-12-04
 keywords:
 - knowledge-base
-- quantum-cryptography
+- quantumcryptography
 - security-privacy
 - explanations
 ---

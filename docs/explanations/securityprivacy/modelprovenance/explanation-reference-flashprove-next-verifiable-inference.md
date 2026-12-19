@@ -2,13 +2,13 @@
 title: 'FlashProve-Next: Verifiable Inference for Production LLM APIs'
 diataxis: Explanation
 domain: security-privacy
-topic: model-provenance
+topic: modelprovenance
 source: 'arXiv: FlashProve-Next: Verifiable Inference for Production LLM APIs (arXiv:2611.33741)'
 source_url: https://arxiv.org/abs/2611.33741
 date: 2026-11-26
 keywords:
 - knowledge-base
-- model-provenance
+- modelprovenance
 - security-privacy
 - explanations
 ---

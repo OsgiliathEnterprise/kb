@@ -3,13 +3,13 @@ title: TAME — Training-Free Approximate Multiplier Error Compensation for Tran
   Accelerators
 diataxis: Explanation
 domain: ai-infrastructure
-topic: hardware-acceleration
+topic: hardwareacceleration
 source: arXiv
 source_url: https://arxiv.org/abs/2612.18973
 date: 2026-12-14
 keywords:
 - knowledge-base
-- hardware-acceleration
+- hardwareacceleration
 - ai-infrastructure
 - explanations
 ---

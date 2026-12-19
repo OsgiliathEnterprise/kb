@@ -2,14 +2,14 @@
 title: 'GapLeak: When Privacy-Preserving LLM-based Web Agents Become a Privacy Risk'
 diataxis: Explanation
 domain: security-privacy
-topic: llm-privacy
+topic: llmprivacy
 source: 'arXiv: GapLeak: When Privacy-Preserving LLM-based Web Agents Become a Privacy
   Risk (arXiv:2611.22223)'
 source_url: https://arxiv.org/abs/2611.22223
 date: 2026-11-24
 keywords:
 - knowledge-base
-- llm-privacy
+- llmprivacy
 - security-privacy
 - explanations
 ---

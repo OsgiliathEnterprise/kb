@@ -2,13 +2,13 @@
 title: 'BenchCT: Certificate Transparency for ML Benchmarks'
 diataxis: Explanation
 domain: security-privacy
-topic: model-provenance
+topic: modelprovenance
 source: 'arXiv: BenchCT: Certificate Transparency for ML Benchmarks (arXiv:2612.10314)'
 source_url: https://arxiv.org/abs/2612.10314
 date: 2026-12-08
 keywords:
 - knowledge-base
-- model-provenance
+- modelprovenance
 - security-privacy
 - explanations
 ---

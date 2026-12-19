@@ -3,13 +3,13 @@ title: 'Bits-of-Security Arithmetic of the December 2026 ECC Rumor: N/2 to N/3, 
   P-384 Restores 128 Bits'
 diataxis: Explanation
 domain: security-privacy
-topic: quantum-cryptography
+topic: quantumcryptography
 source: HackerNews
 source_url: https://www.johndcook.com/blog/2026-12-05/dlp-attack/
 date: 2026-12-06
 keywords:
 - knowledge-base
-- quantum-cryptography
+- quantumcryptography
 - security-privacy
 - explanations
 ---

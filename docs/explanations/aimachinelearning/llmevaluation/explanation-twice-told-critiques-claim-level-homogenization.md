@@ -3,14 +3,14 @@ title: 'Twice-Told Critiques: Claim-Level Homogenization of Peer Review in the L
   Era'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llm-evaluation
+topic: llmevaluation
 source: 'arXiv: Twice-Told Critiques: Claim-Level Homogenization of Peer Review in
   the LLM (arXiv:2611.26286)'
 source_url: https://arxiv.org/abs/2611.26286
 date: 2026-12-18
 keywords:
 - knowledge-base
-- llm-evaluation
+- llmevaluation
 - ai-machine-learning
 - explanations
 ---

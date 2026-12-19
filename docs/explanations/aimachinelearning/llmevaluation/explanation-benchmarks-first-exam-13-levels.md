@@ -2,13 +2,13 @@
 title: 'Benchmarks'''' First Exam: 13 Levels of AI Benchmarks'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llm-evaluation
+topic: llmevaluation
 source: 'arXiv: Benchmarks'''' First Exam: 13 Levels of AI Benchmarks (arXiv:2612.02337)'
 source_url: https://arxiv.org/abs/2612.02337
 date: 2026-12-02
 keywords:
 - knowledge-base
-- llm-evaluation
+- llmevaluation
 - ai-machine-learning
 - explanations
 ---

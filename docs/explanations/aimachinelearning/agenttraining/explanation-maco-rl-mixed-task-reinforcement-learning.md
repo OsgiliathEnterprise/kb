@@ -2,14 +2,14 @@
 title: 'Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agent-training
+topic: agenttraining
 source: 'arXiv: Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement
   Learning (arXiv:2611.34703)'
 source_url: https://arxiv.org/abs/2611.34703
 date: 2026-11-27
 keywords:
 - knowledge-base
-- agent-training
+- agenttraining
 - ai-machine-learning
 - explanations
 ---

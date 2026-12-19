@@ -3,13 +3,13 @@ title: 'JIT vs AOT Compilation: When You Pay for Workload Knowledge, Not Which I
   Faster'
 diataxis: Explanation
 domain: programming
-topic: parsing-compilers
+topic: parsingcompilers
 source: DEV.to Tech News
 source_url: https://dev.to/gxqwb_ai/jit-vs-aot-compilation-startup-pain-versus-peak-speed-gol
 date: 2026-11-20
 keywords:
 - knowledge-base
-- parsing-compilers
+- parsingcompilers
 - programming
 - explanations
 ---

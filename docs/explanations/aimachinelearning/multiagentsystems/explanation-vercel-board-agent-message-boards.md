@@ -2,13 +2,13 @@
 title: 'Vercel Board: Message-Board Infrastructure Primitive for Agent Swarms'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: multi-agent-systems
+topic: multiagentsystems
 source: TheNewStack
 source_url: https://thenewstack.io/vercel-board-agent-swarms/
 date: 2026-11-20
 keywords:
 - knowledge-base
-- multi-agent-systems
+- multiagentsystems
 - ai-machine-learning
 - explanations
 ---

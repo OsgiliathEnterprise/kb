@@ -2,13 +2,13 @@
 title: 'DUNE: Keeping Derived Memories Consistent with Changing Facts'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agent-architecture
+topic: agentarchitecture
 source: 'arXiv: DUNE: Keeping Derived Memories Consistent with Changing Facts (arXiv:2612.03740)'
 source_url: https://arxiv.org/abs/2612.03740
 date: 2026-12-03
 keywords:
 - knowledge-base
-- agent-architecture
+- agentarchitecture
 - ai-machine-learning
 - explanations
 ---

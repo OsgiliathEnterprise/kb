@@ -2,14 +2,14 @@
 title: Towards a Zero-Trust Communication Plane for Networked LLM Agent Systems
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: 'arXiv: Towards a Zero-Trust Communication Plane for Networked LLM Agent Systems
   (arXiv:2612.17184)'
 source_url: https://arxiv.org/abs/2612.17184
 date: 2026-12-11
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

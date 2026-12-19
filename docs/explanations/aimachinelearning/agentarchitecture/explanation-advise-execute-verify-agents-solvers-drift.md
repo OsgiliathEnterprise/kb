@@ -3,14 +3,14 @@ title: Advise, Execute, Verify — Industrial Agents Paired with Exact Solvers U
   Drift
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agent-architecture
+topic: agentarchitecture
 source: 'arXiv: Advise, Execute, Verify: Pairing Industrial Agents with Exact Solvers
   Under Drift (arXiv:2612.23805)'
 source_url: https://arxiv.org/abs/2612.23805
 date: 2026-12-16
 keywords:
 - knowledge-base
-- agent-architecture
+- agentarchitecture
 - ai-machine-learning
 - explanations
 ---

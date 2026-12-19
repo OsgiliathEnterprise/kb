@@ -3,14 +3,14 @@ title: AI Sees What You Don't — Two New Attack Surfaces in Third-Party VLM Mob
   Agents
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: 'arXiv: AI Sees What You Don''t — Two New Attack Surfaces in Third-Party VLM
   Mobile (arXiv:2607.00333)'
 source_url: https://arxiv.org/abs/2607.00333
 date: 2026-11-15
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

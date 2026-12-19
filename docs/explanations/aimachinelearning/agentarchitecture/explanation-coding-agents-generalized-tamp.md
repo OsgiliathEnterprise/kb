@@ -3,13 +3,13 @@ title: Coding Agents for Generalized Task and Motion Planning — LLM-Synthesize
   Beat Hand-Engineered Ones
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agent-architecture
+topic: agentarchitecture
 source: arXiv
 source_url: https://arxiv.org/abs/2609.30233
 date: 2026-11-28
 keywords:
 - knowledge-base
-- agent-architecture
+- agentarchitecture
 - ai-machine-learning
 - explanations
 ---

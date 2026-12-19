@@ -3,13 +3,13 @@ title: 'Truss: A Programming Language Optimized for Agent-Written Software (Cont
   Providers, Proofs)'
 diataxis: Explanation
 domain: programming
-topic: agent-first-languages
+topic: agentfirstlanguages
 source: HackerNews
 source_url: https://github.com/finiteloop/truss
 date: 2026-12-03
 keywords:
 - knowledge-base
-- agent-first-languages
+- agentfirstlanguages
 - programming
 - explanations
 ---

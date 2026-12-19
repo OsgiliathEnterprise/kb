@@ -2,13 +2,13 @@
 title: 'JavaScript String Concatenation: `+` vs Template Literals vs `.join()`'
 diataxis: Explanation
 domain: programming
-topic: frontend-javascript
+topic: frontendjavascript
 source: DEV.to Tech News
 source_url: https://dev.to/kandz/javascript-string-concatenation-vs-template-literals-vs-join-47kg
 date: 2026-10-29
 keywords:
 - knowledge-base
-- frontend-javascript
+- frontendjavascript
 - programming
 - explanations
 ---

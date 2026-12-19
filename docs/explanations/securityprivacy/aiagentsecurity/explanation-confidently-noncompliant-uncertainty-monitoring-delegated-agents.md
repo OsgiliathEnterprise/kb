@@ -3,14 +3,14 @@ title: Confidently Noncompliant — Why Uncertainty Signals Fail to Catch Hijack
   Agents
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: 'arXiv: Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for
   Delegated LLM Agents (arXiv:2612.26947)'
 source_url: https://arxiv.org/abs/2612.26947
 date: 2026-12-17
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

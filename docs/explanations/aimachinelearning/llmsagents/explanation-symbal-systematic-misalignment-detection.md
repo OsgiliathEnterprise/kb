@@ -2,13 +2,13 @@
 title: 'Symbal: Detecting Systematic Misalignments in Model-Generated Captions'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: llms-agents
+topic: llmsagents
 source: arXiv
 source_url: https://arxiv.org/abs/2607.15216
 date: 2026-07-16
 keywords:
 - knowledge-base
-- llms-agents
+- llmsagents
 - ai-machine-learning
 - explanations
 ---

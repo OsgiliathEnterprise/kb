@@ -2,13 +2,13 @@
 title: 'Reservation Charts as Intervals: Finding Empty Berths with Seat Hopping'
 diataxis: Explanation
 domain: programming
-topic: data-structures
+topic: datastructures
 source: DEV.to Tech News
 source_url: https://dev.to/gapseat/finding-empty-berths-on-fully-booked-indian-trains-reservation-charts-as-intervals-1anf
 date: 2026-10-24
 keywords:
 - knowledge-base
-- data-structures
+- datastructures
 - programming
 - explanations
 ---

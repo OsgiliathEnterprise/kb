@@ -2,14 +2,14 @@
 title: 'Fresh Keys, Stale Secrets: Numeric Leakage across Linked LLM Prompts'
 diataxis: Explanation
 domain: security-privacy
-topic: llm-privacy
+topic: llmprivacy
 source: 'arXiv: Fresh Keys, Stale Secrets: Numeric Leakage across Linked LLM Prompts
   (arXiv:2611.32864)'
 source_url: https://arxiv.org/abs/2611.32864
 date: 2026-11-24
 keywords:
 - knowledge-base
-- llm-privacy
+- llmprivacy
 - security-privacy
 - explanations
 ---

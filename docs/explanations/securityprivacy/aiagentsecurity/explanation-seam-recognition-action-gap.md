@@ -3,14 +3,14 @@ title: 'SEAM: Computer-Use Agents Know the Harm Between Screens, and Commit It A
   — Explaining the Recognition–Action Gap'
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: 'arXiv: SEAM: Computer-Use Agents Know the Harm Between Screens, and Commit
   It Anyway (arXiv:2611.22971)'
 source_url: https://arxiv.org/abs/2611.22971
 date: 2026-11-18
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

@@ -2,13 +2,13 @@
 title: 'Plain-Data Indirect Prompt Injection: When the Payload Contains No Instructions'
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: DEV.to Tech News
 source_url: https://dev.to/edbrdi/can-a-plain-table-hijack-an-ai-agent-2pde
 date: 2026-11-19
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

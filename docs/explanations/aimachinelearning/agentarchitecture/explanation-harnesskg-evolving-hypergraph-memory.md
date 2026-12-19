@@ -3,14 +3,14 @@ title: 'HarnessKG: Evolving Hypergraph External Memory for Frozen LLMs — Conte
   as Search'
 diataxis: Explanation
 domain: ai-machine-learning
-topic: agent-architecture
+topic: agentarchitecture
 source: 'arXiv: HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering
   (arXiv:2612.19018)'
 source_url: https://arxiv.org/abs/2612.19018
 date: 2026-12-11
 keywords:
 - knowledge-base
-- agent-architecture
+- agentarchitecture
 - ai-machine-learning
 - explanations
 ---

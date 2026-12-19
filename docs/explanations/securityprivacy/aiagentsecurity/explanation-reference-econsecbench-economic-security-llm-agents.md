@@ -2,13 +2,13 @@
 title: 'EconSecBench: Benchmarking the Economic Security of LLM Agents'
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: 'arXiv: EconSecBench: Benchmarking the Economic Security of LLM Agents (arXiv:2612.12320)'
 source_url: https://arxiv.org/abs/2612.12320
 date: 2026-12-09
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

@@ -3,14 +3,14 @@ title: 'Mapping the AI Supply Chain: Dependencies, Vulnerabilities, and Market C
   in the AI Ecosystem'
 diataxis: Explanation
 domain: security-privacy
-topic: supply-chain
+topic: supplychain
 source: 'arXiv: Mapping the AI Supply Chain: Dependencies, Vulnerabilities, and Market
   Concentration (arXiv:2611.24927)'
 source_url: https://arxiv.org/abs/2611.24927
 date: 2026-11-19
 keywords:
 - knowledge-base
-- supply-chain
+- supplychain
 - security-privacy
 - explanations
 ---

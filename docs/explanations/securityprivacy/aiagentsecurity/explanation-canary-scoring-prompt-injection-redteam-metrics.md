@@ -2,13 +2,13 @@
 title: Canary-String Scoring Silently Breaks Prompt-Injection Red-Team Metrics
 diataxis: Explanation
 domain: security-privacy
-topic: ai-agent-security
+topic: aiagentsecurity
 source: DZone AI/ML
 source_url: https://dzone.com/articles/testing-context-aware-ai-defenses
 date: 2026-12-17
 keywords:
 - knowledge-base
-- ai-agent-security
+- aiagentsecurity
 - security-privacy
 - explanations
 ---

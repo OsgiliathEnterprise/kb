@@ -2,13 +2,13 @@
 title: Why NKaspa Speaks wRPC Instead of Hand-Rolled gRPC in C#/.NET
 diataxis: Explanation
 domain: programming
-topic: dotnet-csharp
+topic: dotnetcsharp
 source: DEV.to Tech News
 source_url: https://dev.to/lifeme2027/why-nkaspa-uses-wrpc-instead-of-hand-rolled-grpc-in-cnet-alpha-3kph
 date: 2026-11-30
 keywords:
 - knowledge-base
-- dotnet-csharp
+- dotnetcsharp
 - programming
 - explanations
 ---
