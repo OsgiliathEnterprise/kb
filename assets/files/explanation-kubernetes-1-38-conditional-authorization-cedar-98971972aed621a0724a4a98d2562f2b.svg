@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -14.0 1228.0 488.0" width="1228" height="488">
+<rect x="16.0" y="-14.0" width="1228.0" height="488.0" fill="#ffffff"/>
+<rect x="40.0" y="130.0" width="180.0" height="80.0" rx="8" fill="#d0bfff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="300.0" y="130.0" width="250.0" height="80.0" rx="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="640.0" y="90.0" width="260.0" height="70.0" rx="8" fill="#fff3bf" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="640.0" y="190.0" width="260.0" height="60.0" rx="8" fill="#b2f2bb" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="300.0" y="250.0" width="250.0" height="60.0" rx="8" fill="#ffe8cc" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="990.0" y="130.0" width="230.0" height="80.0" rx="8" fill="#ffd8a8" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="990.0" y="280.0" width="230.0" height="80.0" rx="8" fill="#b2f2bb" stroke="#1971c2" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 220.0 170.0 L 300.0 170.0"/><line x1="300.0" y1="170.0" x2="287.4" y2="163.9"/><line x1="300.0" y1="170.0" x2="287.4" y2="176.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 550.0 150.0 L 640.0 120.0"/><line x1="640.0" y1="120.0" x2="626.1" y2="118.2"/><line x1="640.0" y1="120.0" x2="630.0" y2="129.8"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 550.0 195.0 L 640.0 205.0"/><line x1="640.0" y1="205.0" x2="628.2" y2="197.5"/><line x1="640.0" y1="205.0" x2="626.8" y2="209.7"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 900.0 125.0 L 990.0 155.0"/><line x1="990.0" y1="155.0" x2="980.0" y2="145.2"/><line x1="990.0" y1="155.0" x2="976.1" y2="156.8"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 1105.0 210.0 L 1105.0 280.0"/><line x1="1105.0" y1="280.0" x2="1111.1" y2="267.4"/><line x1="1105.0" y1="280.0" x2="1098.9" y2="267.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 425.0 210.0 L 425.0 250.0"/><line x1="425.0" y1="250.0" x2="431.1" y2="237.4"/><line x1="425.0" y1="250.0" x2="418.9" y2="237.4"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="22" fill="#1e1e1e" text-anchor="start"><tspan x="280.0" y="27.6">Kubernetes 1.38 conditional authorization (KEP-5681, alpha)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="150.4">Request</tspan><tspan x="55.0" y="166.7">(create/update/patch/</tspan><tspan x="55.0" y="182.9">delete/connect)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="315.0" y="150.4">Authorization phase</tspan><tspan x="315.0" y="166.7">Authorizer sees metadata only:</tspan><tspan x="315.0" y="182.9">who / verb / resource / ns</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="655.0" y="110.4">Decision: Conditional</tspan><tspan x="655.0" y="126.7">+ ConditionSet (residual</tspan><tspan x="655.0" y="142.9">expressions, CEL/Cedar)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="655.0" y="215.4">Allow / Deny / NoOpinion</tspan><tspan x="655.0" y="231.7">(unconditional, as before)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="310.0" y="270.4">Partial evaluation: prune what</tspan><tspan x="310.0" y="286.6">metadata alone already decides</tspan><tspan x="310.0" y="302.9">(fail-closed on impossible)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="1005.0" y="150.4">Validating admission</tspan><tspan x="1005.0" y="166.7">(admission plugins may</tspan><tspan x="1005.0" y="182.9">mutate the object first)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="1000.0" y="302.4">AuthorizationConditionsEnforcer</tspan><tspan x="1000.0" y="318.6">evaluates ConditionSet vs final</tspan><tspan x="1000.0" y="334.9">object -&gt; Allow / Deny</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#495057" text-anchor="start"><tspan x="300.0" y="401.2">Example policy: deployment bot may update Deployments only if the</tspan><tspan x="300.0" y="418.7">admitted object contains no privileged containers. Discovery via</tspan><tspan x="300.0" y="436.2">kubectl auth can-i (SelfSubjectAccessReview returns conditions).</tspan></text>
+</svg>

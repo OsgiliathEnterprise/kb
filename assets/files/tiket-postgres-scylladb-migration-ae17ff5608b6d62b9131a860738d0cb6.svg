@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 1188.0 448.0" width="1188" height="448">
+<rect x="16.0" y="-4.0" width="1188.0" height="448.0" fill="#ffffff"/>
+<rect x="40.0" y="100.0" width="200.0" height="100.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="340.0" y="100.0" width="200.0" height="100.0" rx="8" fill="#d0bfff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="660.0" y="60.0" width="220.0" height="90.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="660.0" y="260.0" width="220.0" height="90.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="60.0" y="330.0" width="220.0" height="90.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="960.0" y="150.0" width="220.0" height="90.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 240.0 150.0 L 340.0 150.0"/><line x1="340.0" y1="150.0" x2="327.4" y2="143.9"/><line x1="340.0" y1="150.0" x2="327.4" y2="156.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 540.0 140.0 L 660.0 110.0"/><line x1="660.0" y1="110.0" x2="646.3" y2="107.1"/><line x1="660.0" y1="110.0" x2="649.3" y2="119.0"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 540.0 160.0 L 660.0 305.0"/><line x1="660.0" y1="305.0" x2="656.7" y2="291.4"/><line x1="660.0" y1="305.0" x2="647.2" y2="299.2"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 170.0 330.0 L 280.0 190.0"/><line x1="280.0" y1="190.0" x2="267.4" y2="196.1"/><line x1="280.0" y1="190.0" x2="277.1" y2="203.7"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 880.0 305.0 L 960.0 200.0"/><line x1="960.0" y1="200.0" x2="947.5" y2="206.3"/><line x1="960.0" y1="200.0" x2="957.3" y2="213.7"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="24" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="39.2">tiket.com: Postgres -&gt; ScyllaDB dual-write migration</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="50.0" y="122.8">Supplier updates</tspan><tspan x="50.0" y="142.8">(room price /</tspan><tspan x="50.0" y="162.8">availability, 2.7B rows)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="350.0" y="122.8">Integrator -&gt;</tspan><tspan x="350.0" y="142.8">core service</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="670.0" y="82.8">Postgres</tspan><tspan x="670.0" y="102.8">(dead tuples &gt;3B,</tspan><tspan x="670.0" y="122.8">autovacuum lost)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="670.0" y="282.8">ScyllaDB</tspan><tspan x="670.0" y="302.8">upsert + per-column LWW</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="70.0" y="352.8">Backfill script (~20h)</tspan><tspan x="70.0" y="372.8">+ comparison script</tspan><tspan x="70.0" y="392.8">(&gt;99% match gate)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="560.0" y="114.6">dual write</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="560.0" y="222.1">dual write</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="970.0" y="172.8">Read traffic shifted</tspan><tspan x="970.0" y="192.8">gradually: writes</tspan><tspan x="970.0" y="212.8">7-9 ms, reads ~20 ms</tspan></text>
+</svg>
