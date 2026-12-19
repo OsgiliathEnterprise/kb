@@ -762,7 +762,7 @@ const sidebars = {
           type: 'category',
           label: 'Testing',
           link: {type: 'generated-index', title: 'Testing', slug: 'how-to/softwaredevelopment/testing'},
-          items: ['how-to/softwaredevelopment/testing/howto-detect-and-surface-flaky-playwright-tests'],
+          items: ['how-to/softwaredevelopment/testing/howto-detect-and-surface-flaky-playwright-tests', 'how-to/softwaredevelopment/testing/howto-spring-cloud-contract-vs-pact'],
         },
         {
           type: 'category',
@@ -1142,13 +1142,13 @@ const sidebars = {
           type: 'category',
           label: 'Incidentresponse',
           link: {type: 'generated-index', title: 'Incidentresponse', slug: 'explanations/cloudinfrastructure/incidentresponse'},
-          items: ['explanations/cloudinfrastructure/incidentresponse/explanation-m365-nov2026-latent-lock-contention-outage', 'explanations/cloudinfrastructure/incidentresponse/explanation-telstra-ntp-timing-loop-outage', 'explanations/cloudinfrastructure/incidentresponse/reference-postscore-postmortem-quality-rubric'],
+          items: ['explanations/cloudinfrastructure/incidentresponse/explanation-contabo-nov2026-breach-communication-failures', 'explanations/cloudinfrastructure/incidentresponse/explanation-m365-nov2026-latent-lock-contention-outage', 'explanations/cloudinfrastructure/incidentresponse/explanation-telstra-ntp-timing-loop-outage', 'explanations/cloudinfrastructure/incidentresponse/reference-postscore-postmortem-quality-rubric'],
         },
         {
           type: 'category',
           label: 'Kubernetes',
           link: {type: 'generated-index', title: 'Kubernetes', slug: 'explanations/cloudinfrastructure/kubernetes'},
-          items: ['explanations/cloudinfrastructure/kubernetes/explanation-gvisor-cncf-donation-agent-sandbox', 'explanations/cloudinfrastructure/kubernetes/explanation-ineffective-occupancy-gpu-clusters', 'explanations/cloudinfrastructure/kubernetes/explanation-janus-permission-guided-intrusion-detection', 'explanations/cloudinfrastructure/kubernetes/explanation-k8s-control-plane-scale-failure-modes', 'explanations/cloudinfrastructure/kubernetes/explanation-k8s-device-management-dra', 'explanations/cloudinfrastructure/kubernetes/explanation-k8s-v1-37-pod-certificates-cluster-trust-bundles', 'explanations/cloudinfrastructure/kubernetes/explanation-k8s-v1-37-pvc-last-used-time', 'explanations/cloudinfrastructure/kubernetes/explanation-k8s-v1-38-sneak-peek-breaking-changes', 'explanations/cloudinfrastructure/kubernetes/explanation-kube-proxy-ipvs-removal-1-40-migration', 'explanations/cloudinfrastructure/kubernetes/explanation-kubernetes-1-38-conditional-authorization-cedar', 'explanations/cloudinfrastructure/kubernetes/explanation-kubernetes-1-38-workload-aware-scheduling', 'explanations/cloudinfrastructure/kubernetes/explanation-kuberoot-router-api-server-without-containers', 'explanations/cloudinfrastructure/kubernetes/explanation-kueue-karpenter-capacitybuffer-admission', 'explanations/cloudinfrastructure/kubernetes/explanation-reference-scalebench-kubernetes-autoscaling-platform', 'explanations/cloudinfrastructure/kubernetes/explanation-securing-kubernetes-ai-agent-workloads'],
+          items: ['explanations/cloudinfrastructure/kubernetes/explanation-gvisor-cncf-donation-agent-sandbox', 'explanations/cloudinfrastructure/kubernetes/explanation-ineffective-occupancy-gpu-clusters', 'explanations/cloudinfrastructure/kubernetes/explanation-janus-permission-guided-intrusion-detection', 'explanations/cloudinfrastructure/kubernetes/explanation-k8s-control-plane-scale-failure-modes', 'explanations/cloudinfrastructure/kubernetes/explanation-k8s-device-management-dra', 'explanations/cloudinfrastructure/kubernetes/explanation-k8s-v1-37-pod-certificates-cluster-trust-bundles', 'explanations/cloudinfrastructure/kubernetes/explanation-k8s-v1-37-pvc-last-used-time', 'explanations/cloudinfrastructure/kubernetes/explanation-k8s-v1-38-atomic-write-volume-user-fields', 'explanations/cloudinfrastructure/kubernetes/explanation-k8s-v1-38-sneak-peek-breaking-changes', 'explanations/cloudinfrastructure/kubernetes/explanation-kube-proxy-ipvs-removal-1-40-migration', 'explanations/cloudinfrastructure/kubernetes/explanation-kubernetes-1-38-conditional-authorization-cedar', 'explanations/cloudinfrastructure/kubernetes/explanation-kubernetes-1-38-workload-aware-scheduling', 'explanations/cloudinfrastructure/kubernetes/explanation-kuberoot-router-api-server-without-containers', 'explanations/cloudinfrastructure/kubernetes/explanation-kueue-karpenter-capacitybuffer-admission', 'explanations/cloudinfrastructure/kubernetes/explanation-reference-scalebench-kubernetes-autoscaling-platform', 'explanations/cloudinfrastructure/kubernetes/explanation-securing-kubernetes-ai-agent-workloads'],
         },
         {
           type: 'category',
@@ -1345,6 +1345,7 @@ const sidebars = {
         'explanations/general/explanation-2026-11-24',
         'explanations/general/explanation-2026-11-26',
         'explanations/general/explanation-2026-11-28',
+        'explanations/general/explanation-2026-12-19',
         {
           type: 'category',
           label: 'Authentication',
@@ -1487,7 +1488,7 @@ const sidebars = {
           type: 'category',
           label: 'Parsingcompilers',
           link: {type: 'generated-index', title: 'Parsingcompilers', slug: 'explanations/programming/parsingcompilers'},
-          items: ['explanations/programming/parsingcompilers/explanation-jit-vs-aot-compilation-tradeoffs', 'explanations/programming/parsingcompilers/explanation-pratt-parsing'],
+          items: ['explanations/programming/parsingcompilers/explanation-jit-vs-aot-compilation-tradeoffs', 'explanations/programming/parsingcompilers/explanation-pratt-parsing', 'explanations/programming/parsingcompilers/explanation-rattle-verified-parser-spec-bugs'],
         },
         {
           type: 'category',
