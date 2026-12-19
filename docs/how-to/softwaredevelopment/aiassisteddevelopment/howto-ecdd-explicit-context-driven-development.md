@@ -4,7 +4,8 @@ diataxis: How-to Guide
 domain: software-development
 topic: ai-assisted-development
 source: 'arXiv: Explicit Context-Driven Development: From Vibe Coding to Verifiable
-  Workflows in AI-Augmented Programming (arXiv:2612.24509)'
+  Workflows in AI-Augmented Software Engineering (arXiv:2612.24509, Murat Karakaya,
+  submitted 2026-12-15)'
 source_url: https://arxiv.org/abs/2612.24509
 date: 2026-12-16
 keywords:
@@ -45,6 +46,16 @@ A repository where prompts, project state, plans and task history are version-co
 
 ## Caveats
 No quantitative benchmark is claimed by the paper; SWE-bench appears only as related-work context. Treat ECDD as an auditability methodology, not a measured performance gain.
+
+## Ecosystem context (enriched 2026-12-19 by KB Zookeeper)
+ECDD lands in the fast-forming **spec-driven development (SDD)** space — the industry counter-move to vibe coding, with specs and structured artifacts as the agent interface:
+- **GitHub Spec Kit** (open-source, `uv tool install specify-cli --from git+https://github.com/github/spec-kit.git`) operationalizes the same instinct as ECDD's five-phase workflow: specify → plan → tasks → implement, with structured templates instead of ad-hoc prompts. Where ECDD emphasizes append-only audit logs and prompt governance files, Spec Kit emphasizes the agent-guided CLI workflow (`specify`) and reusable templates.
+- Key difference: ECDD is a **methodology paper** (no tooling, no benchmarks) while SDD toolkits ship executable scaffolding — combine them: use Spec-Kit-style scaffolding for the Define/Plan phases and ECDD-style versioned governance artifacts (`project_definition.md`, copilot-instructions, append-only logs) for the auditability layer the toolkits don't cover.
+
+## References
+- Paper: https://arxiv.org/abs/2612.24509 (Karakaya, 2026-12-15, cs.SE)
+- GitHub Spec Kit: https://github.com/github/spec-kit (link verified 2026-12-19)
+- Related: [[explanation-human-in-the-loop-is-dead-specification-bottleneck]], [[how-to-hybrid-agentic-low-code-besser]]
 
 ## Related
 - howto-ai-coding-agent-guardrails / KB `software-development/ai-assisted-development/` notes
