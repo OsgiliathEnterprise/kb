@@ -5,7 +5,7 @@ domain: developer-tools-practices
 topic: ai-coding-agents
 source: TheNewStack
 source_url: https://thenewstack.io/aws-strands-stash-context/
-date: 2026-12-05
+date: 2026-12-19
 keywords:
 - knowledge-base
 - ai-coding-agents
@@ -54,7 +54,7 @@ Because the context lives in a filesystem independent of the harness, an agent c
 
 - **Harnesses**: Claude Code, Codex, and Kiro connect via `stash attach`; Strands agents in Python and TypeScript use the `StrandsStash` memory manager. Each harness reads the mount through the `stash` MCP server or its shell.
 - **Sources**: first-party integrations for Amazon Bedrock AgentCore Memory, Bedrock Knowledge Bases, web search, and AWS Context (via Bedrock AgentCore Gateway); any MCP server by URL or command; additional stores via plugins.
-- **Install** (preview for Linux and Apple silicon Macs):
+- **Install** (v0.1 preview, **Apache 2.0**, no separate charge — you pay only for the services the agent uses; Linux and Apple silicon Macs):
 
 ```bash
 npm install -g @strands-agents/stash   # or: pipx install strands-stash
@@ -79,6 +79,10 @@ Stash is one piece of a coordinated effort to cut agent operating costs at every
 The pattern behind all of it: Stash moves context *out of the window*, harness optimization makes the prompts cheaper, Rust makes the runtime cheaper, and Decider routes cheap decisions to small models.
 
 ![Strands Stash architecture](./explanation-strands-stash-context-as-files-workspace.svg)
+
+## Related notes
+
+- [AWS Strands Harness — A Local-First, Model-Agnostic Agent Harness](../localaiagents/explanation-aws-strands-harness-local-first-agent.md) — the sibling harness Stash extends
 
 ## References
 

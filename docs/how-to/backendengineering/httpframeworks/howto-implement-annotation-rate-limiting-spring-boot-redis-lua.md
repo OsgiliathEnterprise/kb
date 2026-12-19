@@ -6,7 +6,7 @@ domain: backend-engineering
 topic: http-frameworks
 source: DEV.to Tech News
 source_url: https://dev.to/ketan_sbage_7a5db1655f20/building-a-rate-limiting-starter-for-spring-boot-with-redis-lua-and-testcontainers-401h
-date: 2026-12-07
+date: 2026-12-19
 keywords:
 - knowledge-base
 - http-frameworks
@@ -86,9 +86,27 @@ setup.
 ## 6. Known limitations (fixed-window design)
 
 - **Fixed window** → burst at window edges (limit × 2 across a boundary is
-  possible); a sliding window is an open issue.
+  possible); a sliding window is an open issue
+  ([issue #6](https://github.com/ketanbage282/ratelimit-spring-boot-starter/issues/6),
+  labelled good-first-issue — along with in-memory eviction and a global filter).
+  If you need sliding-window semantics today, see
+  [`jacidProgrammer/ratelimit-spring-boot-starter`](https://github.com/jacidProgrammer/ratelimit-spring-boot-starter),
+  which ships a `sliding-window-log` algorithm via YAML policy config.
 - In-memory limiter has no eviction (unbounded key map).
 - No global servlet filter — only method-level interception.
+
+## 7. Try it
+
+```bash
+docker compose up --build
+curl -i "http://localhost:8080/hello?userId=ketan"
+```
+
+## 8. Takeaways for your own starter
+
+- One atomic Lua script instead of `INCR`+`EXPIRE` pipelining removes the TTL race.
+- Make the failure mode a **configuration decision** (`fail-open`/`fail-closed`/`fallback`), never a hardcoded behavior.
+- Verify limiter semantics under concurrency with Testcontainers, not mocks.
 
 ## Related
 

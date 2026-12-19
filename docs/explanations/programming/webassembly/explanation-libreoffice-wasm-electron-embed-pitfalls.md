@@ -115,7 +115,7 @@ Key code pointers: worker redline diff & UNO primitives in `frontend/src/zetaoff
 ## Related notes
 
 - [MCP protocol era: the silent downgrade](../../developertoolspractices/mcp/explanation-mcp-protocol-era-silent-downgrade-2026-07-28.md)
-- [AWS Strands Stash: context as files](../../developertoolspractices/localaiagents/explanation-aws-strands-stash-context-filesystem.md)
+- [AWS Strands Stash: context as files](../../developertoolspractices/aicodingagents/explanation-strands-stash-context-as-files-workspace.md)
 
 ## References
 

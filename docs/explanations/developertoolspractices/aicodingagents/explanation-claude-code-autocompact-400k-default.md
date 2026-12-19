@@ -46,7 +46,7 @@ The stated goal is to avoid dragging the full weight of a long coding session in
 
 ## Related notes
 
-- [AWS Strands Stash: context as files in a workspace](../localaiagents/explanation-aws-strands-stash-context-filesystem.md)
+- [AWS Strands Stash: context as files in a workspace](explanation-strands-stash-context-as-files-workspace.md)
 - [Don't over-engineer it: minimal-change prompting for coding agents](explanation-dont-over-engineer-it-minimal-change-prompt.md)
 
 ## References

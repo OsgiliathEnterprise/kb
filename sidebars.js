@@ -570,7 +570,7 @@ const sidebars = {
           type: 'category',
           label: 'Java',
           link: {type: 'generated-index', title: 'Java', slug: 'how-to/programming/java'},
-          items: ['how-to/programming/java/howto-idempotency-key-replay-spring-boot-checkout', 'how-to/programming/java/howto-integrate-typesafe-jev-with-spring-ai', 'how-to/programming/java/howto-jlink-security-properties-plugin-jdk-28', 'how-to/programming/java/howto-migrate-chat-memory-to-session-api-spring-ai-2-1', 'how-to/programming/java/howto-migrate-spring-ai-vertex-gemini-google-genai', 'how-to/programming/java/howto-ratelimit-starter-redis-lua-testcontainers', 'how-to/programming/java/howto-spring-ai-decision-model-guardrail-judge', 'how-to/programming/java/howto-spring-ai-hosted-code-interpreter-responses-api', 'how-to/programming/java/howto-spring-ai-tool-call-confirmation-park-resume', 'how-to/programming/java/howto-spring-batch-mongodb-job-repository-spring-boot-4-1'],
+          items: ['how-to/programming/java/howto-idempotency-key-replay-spring-boot-checkout', 'how-to/programming/java/howto-integrate-typesafe-jev-with-spring-ai', 'how-to/programming/java/howto-jlink-security-properties-plugin-jdk-28', 'how-to/programming/java/howto-migrate-chat-memory-to-session-api-spring-ai-2-1', 'how-to/programming/java/howto-migrate-spring-ai-vertex-gemini-google-genai', 'how-to/programming/java/howto-spring-ai-decision-model-guardrail-judge', 'how-to/programming/java/howto-spring-ai-hosted-code-interpreter-responses-api', 'how-to/programming/java/howto-spring-ai-tool-call-confirmation-park-resume', 'how-to/programming/java/howto-spring-batch-mongodb-job-repository-spring-boot-4-1'],
         },
         {
           type: 'category',
@@ -1292,7 +1292,7 @@ const sidebars = {
           type: 'category',
           label: 'Localaiagents',
           link: {type: 'generated-index', title: 'Localaiagents', slug: 'explanations/developertoolspractices/localaiagents'},
-          items: ['explanations/developertoolspractices/localaiagents/explanation-aws-strands-harness-local-first-agent', 'explanations/developertoolspractices/localaiagents/explanation-aws-strands-stash-context-filesystem', 'explanations/developertoolspractices/localaiagents/explanation-jetbrains-junie-local-agent', 'explanations/developertoolspractices/localaiagents/explanation-perplexity-portable-computer-local-agent'],
+          items: ['explanations/developertoolspractices/localaiagents/explanation-aws-strands-harness-local-first-agent', 'explanations/developertoolspractices/localaiagents/explanation-jetbrains-junie-local-agent', 'explanations/developertoolspractices/localaiagents/explanation-perplexity-portable-computer-local-agent'],
         },
         {
           type: 'category',
@@ -1356,7 +1356,7 @@ const sidebars = {
           type: 'category',
           label: 'Authorization',
           link: {type: 'generated-index', title: 'Authorization', slug: 'explanations/identitysecurity/authorization'},
-          items: ['explanations/identitysecurity/authorization/explanation-oauth-refresh-token-rotation-provider-quirks', 'explanations/identitysecurity/authorization/explanation-opensearch-dashboards-tenancy-is-not-backend-authorization', 'explanations/identitysecurity/authorization/explanation-postgres-rls-database-enforced-authorization', 'explanations/identitysecurity/authorization/explanation-wag-workload-authorization-grant-agent-identity', 'explanations/identitysecurity/authorization/reference-agent-identity-fabric-distributed-trust-agentic-ai'],
+          items: ['explanations/identitysecurity/authorization/explanation-opensearch-dashboards-tenancy-is-not-backend-authorization', 'explanations/identitysecurity/authorization/explanation-postgres-rls-database-enforced-authorization', 'explanations/identitysecurity/authorization/explanation-wag-workload-authorization-grant-agent-identity', 'explanations/identitysecurity/authorization/reference-agent-identity-fabric-distributed-trust-agentic-ai'],
         },
         {
           type: 'category',

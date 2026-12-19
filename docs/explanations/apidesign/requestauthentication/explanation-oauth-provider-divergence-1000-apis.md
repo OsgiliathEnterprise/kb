@@ -6,7 +6,7 @@ domain: api-design
 topic: request-authentication
 source: HackerNews
 source_url: https://nango.dev/blog/lessons-from-operating-api-auth-for-900-apis/
-date: 2026-11-23
+date: 2026-12-19
 keywords:
 - knowledge-base
 - request-authentication
@@ -67,6 +67,15 @@ Return `expires_in` always, in seconds. If you rotate refresh tokens, offer a sh
 
 The full per-provider registry lives in one file: `packages/providers/providers.yaml` in the NangoHQ/nango repo.
 
+## Design checklist for any long-lived OAuth connection store
+
+- [ ] New refresh token is written durably **before** the old one is considered used.
+- [ ] Per-connection distributed lock around refresh (no concurrent rotations).
+- [ ] Per-provider config: expiration buffer, retry window for old refresh token, duplicate-refresh tolerance.
+- [ ] Do not assume `expires_in` exists — support an introspection-based path.
+- [ ] Alert on aggregate refresh-failure anomalies (a bug in the rotation path is irreversible data loss for rotating providers).
+- [ ] Test the *failure* paths: response lost in transit, saved-after-response crash, duplicate delivery. Success-path diagrams hide most of the interesting cases.
+
 ## Standards context: where the spec stands on these issues (RFC 9700)
 
 The divergences above live in gaps that the standards process has since addressed at the protocol level — RFC 9700, *Best Current Practice for OAuth 2.0 Security* (supersedes RFC 6819, incorporated into OAuth 2.1):
@@ -79,6 +88,7 @@ The divergences above live in gaps that the standards process has since addresse
 ## References
 
 - [What we learned operating auth for 1,000+ APIs (Nango blog)](https://nango.dev/blog/lessons-from-operating-api-auth-for-900-apis/)
+- [Original incident PR and revert (NangoHQ/nango#3995)](https://github.com/NangoHQ/nango/pull/3995)
 - [Nango open-source repository](https://github.com/NangoHQ/nango)
 - [RFC 6749 — The OAuth 2.0 Authorization Framework (expires_in is optional, §5.1)](https://datatracker.ietf.org/doc/html/rfc6749#section-5.1)
 - [RFC 9700 — Best Current Practice for OAuth 2.0 Security](https://www.rfc-editor.org/rfc/rfc9700.html)
