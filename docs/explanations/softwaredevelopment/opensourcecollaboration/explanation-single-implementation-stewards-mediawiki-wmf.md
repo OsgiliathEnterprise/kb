@@ -37,5 +37,6 @@ Prior work: when stewards *directly control* development work, they undermine th
 - Abstract verified via arXiv API 2026-12-20 (authors: Gaughan, Shaw, Gergle). An earlier enricher draft recast this as an empirical **Debian** study naming a "third governance model" — the paper contains **no Debian** content; it is a **MediaWiki/WMF** case study (see run report of 2026-12-20).
 
 ## References
-- Paper: https://arxiv.org/abs/2612.29039
+- Paper: https://arxiv.org/abs/2612.29039 (cs.SE; DOI 10.48550/arXiv.2612.29039; submitted 2026-12-17)
+- Grant: Digital Infrastructure Insights Fund, *"The Sociotechnical Repercussions of FOSS Engineering Processes and Code Classification"*
 - Related in KB: open-source contribution governance notes (opensource-collaboration).
