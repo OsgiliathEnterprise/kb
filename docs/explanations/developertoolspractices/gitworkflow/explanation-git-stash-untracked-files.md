@@ -83,8 +83,23 @@ git stash list
 git stash pop
 ```
 
+## Version footnotes and one data-loss bug
+
+Verified against the current `git-stash` man page (Git 2.56): `push`/`save`
+accept `-u | --include-untracked` and `-a | --all`, and — contrary to the
+common complaint — `git stash show` itself learned `-u | --include-untracked |
+--only-untracked`, so `git stash show -u --stat` works without the `ls-tree`
+trick; set `stash.showIncludeUntracked=true` to make it the default.
+`git stash save` is deprecated in favour of `git stash push`.
+
+Upgrade warning: Git **2.33–2.34** had a bug that could silently *lose*
+untracked files when stashing/applying in the presence of conflicts; fixed in
+Git 2.35. If your `-u` workflows run on 2.33/2.34, upgrade before trusting a
+stash with new files.
+
 ## References
 
 - Original article: [git stash leaves the new file behind, and that is by design](https://dev.to/autocatsol/git-stash-leaves-the-new-file-behind-and-that-is-by-design-2m7c)
 - Upstream write-up: [git stash and untracked files](https://autocatsol.com/qa/git-stash-untracked-files)
+- Verified against `git-stash(1)` man page (Git 2.56: stash show -u/--only-untracked, stash.showIncludeUntracked, save deprecated) + Git 2.33–2.34 untracked-loss bug fixed in 2.35, 2026-12-20 (KB Zookeeper enrichment)
 - Related: [[tutorial-git-github-basics]]

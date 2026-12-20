@@ -38,7 +38,8 @@ Up to 3.6 % batch-1 token-time reduction on a 235B MoE (92 % of all-reduce cost 
 Extends our hybrid/offloaded serving coverage (KTransformers lineage, GPU compute notes) with a scheduling-level fix for the CPU straggler problem in tensor-parallel MoE decode. The completion-word writeback pattern and the honest p99 regression are useful priors for anyone building heterogeneous serving stacks on non-NVIDIA GPUs (Intel Arc here).
 
 ## References
-- Paper: https://arxiv.org/abs/2612.28329 (Siju Samuel — Intel Corporation)
+- Paper: https://arxiv.org/abs/2612.28329 (Siju Samuel — Intel Corporation; v1 submitted 2026-12-17; cs.DC/cs.LG/cs.PF; DOI 10.48550/arXiv.2612.28329)
+- Verified against arXiv abstract — all headline numbers reproduced exactly (3.6 % / 92 % / 2.5 % / 1.5 % / 3.2 % / 4.3 % / 5.9 % / 7.4–15.1 µs / p50 +5.3 % with p99 −3.8 % / GSM8K unchanged), 2026-12-20 (KB Zookeeper enrichment)
 - Code: https://github.com/siju-samuel/sglang/tree/siju/xpu-kt-early-reduction
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.28329
 - Related: [[explanation-mixhq-hybrid-quantization-llm-inference]], [[explanation-gpu-thermal-throttling-agentic-workloads]]

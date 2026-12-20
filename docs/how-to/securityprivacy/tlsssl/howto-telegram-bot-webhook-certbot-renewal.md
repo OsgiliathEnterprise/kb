@@ -21,11 +21,25 @@ on **every delivery** and silently sends nothing to an address it cannot trust.
 
 ## Telegram's hard requirements (verified against the Bot API docs)
 
-- HTTPS only, and only on ports **443, 80, 88 or 8443** — others are refused.
-- TLS 1.2 or newer with a **real, trusted certificate**; self-signed is never accepted.
+- HTTPS only, and only on ports **443, 80, 88 or 8443** — others are refused
+  (if you use a non-443 port, the port must appear in the webhook URL).
+- TLS 1.2 or newer — SSLv3, TLS 1.0 and TLS 1.1 are explicitly **not** supported.
+- A **verified certificate whose root CA Telegram trusts** (the trust list follows
+  the Ubuntu `ca-certificates` package). A **self-signed certificate is also
+  accepted**, but only if you upload the public key as the `certificate`
+  parameter of `setWebhook` (an IP address is then allowed as the CN) — the
+  naive "self-signed is never accepted" claim floating around is wrong; what
+  never works is self-signed *without* the `certificate` upload. An unsupported
+  root CA works the same way (supply the root as `certificate` inputFile).
 - The name in the certificate must match the webhook address — `www.example.com`
-  and `example.com` are two different names (CN or SAN must match).
+  and `example.com` are two different names (CN or SAN must match). SNI routing
+  is supported; you must supply **all intermediate certificates** so the chain
+  verifies.
+- **IPv4 only** — IPv6 is currently not supported for webhook delivery.
 - Nothing else is needed: no IP allowlist, no special port, no paid certificate.
+  If you *want* to firewall to Telegram only, allow POSTs from
+  `149.154.160.0/20` and `91.108.4.0/22` — and recheck the docs, the ranges
+  can expand.
 
 ## Step 1 — Get the certificate
 
@@ -80,6 +94,19 @@ The first shows the certificate dates; the second shows what Telegram thinks:
 the address, how many updates wait in the queue, and `last_error_message`.
 An error about TLS means the certificate, not your code.
 
+## Step 5 — Verify the caller really is Telegram
+
+Anyone who learns your webhook URL can POST fake updates to it. `setWebhook`
+accepts a `secret_token` parameter; Telegram then echoes it in the
+`X-Telegram-Bot-Api-Secret-Token` header of every delivery. Reject any POST
+whose header does not match — cheaper and stronger than IP filtering:
+
+```bash
+curl -F "url=https://bot.example.com/webhook" \
+     -F "secret_token=$(openssl rand -hex 32)" \
+     https://api.telegram.org/bot<TOKEN>/setWebhook
+```
+
 ## The four failures you will actually meet
 
 | Failure | Symptom | Fix |
@@ -91,9 +118,13 @@ An error about TLS means the certificate, not your code.
 
 ## Recovery after an expiry
 
-While the certificate is bad, Telegram cannot deliver updates but **does not
-lose them** — they queue. Renew, reload nginx, check `getWebhookInfo`; a minute
-later the bot receives everything that piled up, with no code change.
+While the certificate is bad, Telegram cannot deliver updates but keeps
+retrying failed deliveries ("we will repeat the request and give up after a
+reasonable number of attempts") and queues undelivered updates. The queue is
+generous but not infinite — plan recovery inside the 24 h window Telegram
+guarantees for update availability. Renew, reload nginx, check
+`getWebhookInfo`; a minute later the bot receives everything that piled up,
+with no code change.
 
 ## Checklist
 
@@ -101,10 +132,13 @@ later the bot receives everything that piled up, with no code change.
 - [ ] Port 443 open, port 80 reachable for the HTTP-01 check
 - [ ] certbot timer enabled, `certbot renew --dry-run` passes
 - [ ] Deploy hook reloads nginx after renewal
+- [ ] `secret_token` set on the webhook and checked in your handler
 - [ ] `getWebhookInfo` clean, queue not growing
 
 ## References
 
 - Original article: [HTTPS for a bot webhook: certbot renew and what breaks](https://dev.to/mamalubitlal/https-for-a-bot-webhook-certbot-renew-and-what-breaks-13a3)
-- Telegram Bot API manual: [setWebhook / ports](https://core.telegram.org/bots/webhooks)
+- Telegram Bot API manual: [setWebhook / ports](https://core.telegram.org/bots/webhooks) (machine-readable copy: `/bots/webhooks.md`)
+- Telegram Bot API reference: [setWebhook parameters (certificate, secret_token)](https://core.telegram.org/bots/api#setwebhook)
+- Verified against core.telegram.org webhook guide + Bot API setWebhook reference — self-signed support, subnets, IPv4-only, secret_token header corrected from the original article, 2026-12-20 (KB Zookeeper enrichment)
 - Related: [[explanation-ssl-tls-three-jobs]], [[explanation-tls-1-3-handshake-1rtt-0rtt]]
