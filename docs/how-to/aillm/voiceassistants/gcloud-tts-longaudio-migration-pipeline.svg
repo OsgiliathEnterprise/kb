@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36.0 16.0 668.0 538.0" width="668" height="538">
+<rect x="36.0" y="16.0" width="668.0" height="538.0" fill="#ffffff"/>
+<rect x="60.0" y="40.0" width="260.0" height="70.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="60.0" y="170.0" width="260.0" height="80.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="420.0" y="170.0" width="260.0" height="80.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="420.0" y="320.0" width="260.0" height="80.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="60.0" y="320.0" width="260.0" height="80.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="420.0" y="460.0" width="260.0" height="70.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 190.0 110.0 L 190.0 170.0"/><line x1="190.0" y1="170.0" x2="196.1" y2="157.4"/><line x1="190.0" y1="170.0" x2="183.9" y2="157.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 320.0 210.0 L 420.0 210.0"/><line x1="420.0" y1="210.0" x2="407.4" y2="203.9"/><line x1="420.0" y1="210.0" x2="407.4" y2="216.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 550.0 250.0 L 550.0 320.0"/><line x1="550.0" y1="320.0" x2="556.1" y2="307.4"/><line x1="550.0" y1="320.0" x2="543.9" y2="307.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 190.0 250.0 L 190.0 320.0"/><line x1="190.0" y1="320.0" x2="196.1" y2="307.4"/><line x1="190.0" y1="320.0" x2="183.9" y2="307.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 320.0 360.0 L 420.0 360.0"/><line x1="420.0" y1="360.0" x2="407.4" y2="353.9"/><line x1="420.0" y1="360.0" x2="407.4" y2="366.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 550.0 400.0 L 550.0 460.0"/><line x1="550.0" y1="460.0" x2="556.1" y2="447.4"/><line x1="550.0" y1="460.0" x2="543.9" y2="447.4"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="190.0" y="77.8">Long text</tspan><tspan x="190.0" y="97.8">(book chapter)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="190.0" y="202.8">Byte-safe chunker</tspan><tspan x="190.0" y="222.8">&lt;= 4500 UTF-8 bytes</tspan><tspan x="190.0" y="242.8">sentence boundaries</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="550.0" y="202.8">Parallel text:synthesize</tspan><tspan x="550.0" y="222.8">(ThreadPoolExecutor 4)</tspan><tspan x="550.0" y="242.8">same voice + model</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="550.0" y="362.8">ffmpeg concat demuxer</tspan><tspan x="550.0" y="382.8">-c copy (no re-encode)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="190.0" y="362.8">Ordered mp3 parts</tspan><tspan x="190.0" y="382.8">0000.mp3 ... NNNN.mp3</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="550.0" y="497.8">Single audio file</tspan><tspan x="550.0" y="517.8">listen at chunk joins</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="160.0" y="131.2">grep audit</tspan><tspan x="160.0" y="148.7">first</tspan></text>
+</svg>

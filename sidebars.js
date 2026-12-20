@@ -180,7 +180,7 @@ const sidebars = {
           type: 'category',
           label: 'Llminfrastructure',
           link: {type: 'generated-index', title: 'Llminfrastructure', slug: 'how-to/aillm/llminfrastructure'},
-          items: ['how-to/aillm/llminfrastructure/howto-exact-match-prompt-caching-single-flight', 'how-to/aillm/llminfrastructure/howto-run-gemma-3-1b-locally-transformers-js-onnx', 'how-to/aillm/llminfrastructure/howto-run-open-source-llm-gateway-fastapi', 'how-to/aillm/llminfrastructure/howto-running-nemotron-3-5-transcribe-locally', 'how-to/aillm/llminfrastructure/howto-tiered-response-caching-for-llm-costs', 'how-to/aillm/llminfrastructure/howto-tiktoken-token-budgeting-chunking'],
+          items: ['how-to/aillm/llminfrastructure/howto-exact-match-prompt-caching-single-flight', 'how-to/aillm/llminfrastructure/howto-run-gemma-3-1b-locally-transformers-js-onnx', 'how-to/aillm/llminfrastructure/howto-run-open-source-llm-gateway-fastapi', 'how-to/aillm/llminfrastructure/howto-run-qwen4-35b-a3b-locally-ollama-llamacpp-vllm', 'how-to/aillm/llminfrastructure/howto-running-nemotron-3-5-transcribe-locally', 'how-to/aillm/llminfrastructure/howto-tiered-response-caching-for-llm-costs', 'how-to/aillm/llminfrastructure/howto-tiktoken-token-budgeting-chunking'],
         },
         {
           type: 'category',
@@ -192,7 +192,7 @@ const sidebars = {
           type: 'category',
           label: 'Voiceassistants',
           link: {type: 'generated-index', title: 'Voiceassistants', slug: 'how-to/aillm/voiceassistants'},
-          items: ['how-to/aillm/voiceassistants/howto-microwakeword-voice-assistant-pipeline'],
+          items: ['how-to/aillm/voiceassistants/howto-microwakeword-voice-assistant-pipeline', 'how-to/aillm/voiceassistants/howto-replace-gcloud-tts-longaudio-chunker-stitcher'],
         },
         {
           type: 'category',
@@ -379,6 +379,12 @@ const sidebars = {
           label: 'Kubernetesoperators',
           link: {type: 'generated-index', title: 'Kubernetesoperators', slug: 'how-to/cloudinfrastructure/kubernetesoperators'},
           items: ['how-to/cloudinfrastructure/kubernetesoperators/howto-building-kubernetes-operators-with-ocaml'],
+        },
+        {
+          type: 'category',
+          label: 'Linuxadministration',
+          link: {type: 'generated-index', title: 'Linuxadministration', slug: 'how-to/cloudinfrastructure/linuxadministration'},
+          items: ['how-to/cloudinfrastructure/linuxadministration/howto-safe-linux-process-management-pgrep-pkill-systemctl'],
         },
         {
           type: 'category',
