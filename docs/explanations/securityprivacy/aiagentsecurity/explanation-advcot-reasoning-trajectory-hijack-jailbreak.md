@@ -46,6 +46,8 @@ For the KB's agent-security and red-teaming notes: the defense-relevant insight 
 
 ## References
 
-- Paper: https://arxiv.org/abs/2612.28030
+- Paper: https://arxiv.org/abs/2612.28030 — DOI: https://doi.org/10.48550/arXiv.2612.28030 (license: CC-BY-4.0)
+- Authors: Quanchen Zou, Guojun Li, Haowen Dai, Guangyuan Dong, Lei Wei, Zonghao Ying, Wenzhuo Xu, Deyue Zhang, Dongdong Yang, Xiangzheng Zhang (submitted 2026-12-17, cs.CR)
+- Verified against arXiv abstract 2026-12-20 (KB Zookeeper enrichment): 90.57% HarmBench / 89.56% StrongREJECT / 90.06% overall ASR, six frontier open-weight + proprietary LLMs, single-query zero-iteration black-box design, offline unaligned auxiliary model, resilience to token/prompt/classifier/demonstration-level defenses — all reproduced exactly
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.28030?fields=title,citationCount,year
 - Related: KB notes on CoT monitoring in `explanations/aimachinelearning/interpretability/` and jailbreak defenses in `explanations/securityprivacy/aiagentsecurity/`

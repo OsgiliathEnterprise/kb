@@ -42,6 +42,8 @@ For the KB's distributed-training and GPU-cluster operations notes, the takeaway
 
 ## References
 
-- Paper: https://arxiv.org/abs/2612.27662
+- Paper: https://arxiv.org/abs/2612.27662 — DOI: https://doi.org/10.48550/arXiv.2612.27662 (license: arXiv non-exclusive distribution 1.0)
+- Authors: Khoa Ho, Hui Zhao (University of North Texas; submitted 2026-12-16, cs.DC, cs.AR)
+- Verified against arXiv abstract 2026-12-20 (KB Zookeeper enrichment, via SearXNG + arXiv): hybrid tensor+sequence parallelism AR/RS/AG motivation, busy-wait straggler pathology, counterproductive-optimization finding and asymmetric semi-asynchronous proposal all match the abstract
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.27662?fields=title,citationCount,year
 - Related: `explanation-ring-allreduce-idle-time-stochastic-analysis.md`, `explanation-pipetempo-stagewise-accumulation-async-pipeline.md` in `explanations/aimachinelearning/trainingoptimization/`
