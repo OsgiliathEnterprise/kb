@@ -1,19 +1,18 @@
 ---
-title: Evaluating Process Rules for AI Coding Agents — Compliance, Transfer, and Judge Reliability
-diataxis: How-to
+title: Evaluating Process Rules for AI Coding Agents — Compliance, Transfer, and Judge
+  Reliability
+diataxis: How-to Guide
 domain: developer-tools-practices
 topic: ai-coding-agents
-source: 'arXiv: Evaluating Process Rules for AI Coding Agents: A Three-Layer Framework for Compliance, Transfer, and Judge Reliability (arXiv:2612.27948)'
+source: 'arXiv: Evaluating Process Rules for AI Coding Agents: A Three-Layer Framework
+  for Compliance, Transfer, and Judge Reliability (arXiv:2612.27948)'
 source_url: https://arxiv.org/abs/2612.27948
-arxiv_id: '2612.27948'
 date: 2026-12-20
 keywords:
 - knowledge-base
 - ai-coding-agents
-- evaluation
 - developer-tools-practices
 - how-to
-visibility: public
 ---
 # How to Evaluate Post-Incident Process Rules for Coding Agents (Three-Layer Framework)
 

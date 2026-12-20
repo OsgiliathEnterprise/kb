@@ -1,20 +1,18 @@
 ---
-title: Asymmetric Semi-Asynchronous Collectives Against Stragglers in Hybrid-Parallel LLM Training
+title: Asymmetric Semi-Asynchronous Collectives Against Stragglers in Hybrid-Parallel
+  LLM Training
 diataxis: Explanation
 domain: ai-machine-learning
 topic: training-optimization
-source: 'arXiv: Leveraging Collective Communication to Relieve Straggler Situation in Hybrid Parallel LLM Training (arXiv:2612.27662)'
+source: 'arXiv: Leveraging Collective Communication to Relieve Straggler Situation
+  in Hybrid Parallel LLM Training (arXiv:2612.27662)'
 source_url: https://arxiv.org/abs/2612.27662
-arxiv_id: '2612.27662'
 date: 2026-12-20
 keywords:
 - knowledge-base
 - training-optimization
-- distributed-training
-- collective-communication
-- gpu
+- ai-machine-learning
 - explanations
-visibility: public
 ---
 # Beating Stragglers with Asymmetric, Semi-Asynchronous Collectives
 

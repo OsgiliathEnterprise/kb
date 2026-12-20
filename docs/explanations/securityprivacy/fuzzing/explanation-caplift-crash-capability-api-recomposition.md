@@ -3,17 +3,15 @@ title: CapLift — Breaking the Harness Ceiling in Crash Capability Assessment
 diataxis: Explanation
 domain: security-privacy
 topic: fuzzing
-source: 'arXiv: Breaking the Harness Ceiling: Formalizing Crash Capabilities with API Recomposition (arXiv:2612.27850)'
+source: 'arXiv: Breaking the Harness Ceiling: Formalizing Crash Capabilities with
+  API Recomposition (arXiv:2612.27850)'
 source_url: https://arxiv.org/abs/2612.27850
-arxiv_id: '2612.27850'
 date: 2026-12-20
 keywords:
 - knowledge-base
 - fuzzing
 - security-privacy
-- vulnerability-management
 - explanations
-visibility: public
 ---
 # CapLift: Formalizing Crash Capabilities with API Recomposition
 

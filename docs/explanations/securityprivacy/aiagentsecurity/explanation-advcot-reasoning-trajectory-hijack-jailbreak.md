@@ -5,17 +5,12 @@ domain: security-privacy
 topic: ai-agent-security
 source: 'arXiv: AdvCoT: Jailbreaking LLMs through Reasoning Trajectory Hijacking (arXiv:2612.28030)'
 source_url: https://arxiv.org/abs/2612.28030
-arxiv_id: '2612.28030'
 date: 2026-12-20
 keywords:
 - knowledge-base
 - ai-agent-security
-- jailbreak
-- chain-of-thought
-- safety-alignment
 - security-privacy
 - explanations
-visibility: public
 ---
 # AdvCoT: Reasoning-Trajectory Hijacking as a Single-Query Jailbreak
 

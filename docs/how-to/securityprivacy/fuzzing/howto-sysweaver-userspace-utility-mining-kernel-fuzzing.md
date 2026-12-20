@@ -1,20 +1,16 @@
 ---
 title: SysWeaver — Synthesizing Kernel Fuzzing Harnesses by Mining User-Space Utilities
-diataxis: How-to
+diataxis: How-to Guide
 domain: security-privacy
 topic: fuzzing
 source: 'arXiv: SysWeaver: Mining User-space Utilities for Kernel Fuzzing (arXiv:2612.27584)'
 source_url: https://arxiv.org/abs/2612.27584
-arxiv_id: '2612.27584'
 date: 2026-12-20
 keywords:
 - knowledge-base
 - fuzzing
-- kernel-security
-- syzkaller
 - security-privacy
 - how-to
-visibility: public
 ---
 # SysWeaver: Mining User-Space Utilities for Kernel Fuzzing Harnesses
 

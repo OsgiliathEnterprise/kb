@@ -1,20 +1,16 @@
 ---
 title: NuXS — Null-Aware Kernels and Expert Parallelism for Adaptive-Compute MoEs
-diataxis: Reference
+diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
 source: 'arXiv: NuXS: Efficient Execution of Adaptive-Compute MoEs (arXiv:2612.27681)'
 source_url: https://arxiv.org/abs/2612.27681
-arxiv_id: '2612.27681'
 date: 2026-12-20
 keywords:
 - knowledge-base
 - llm-serving
-- mixture-of-experts
-- expert-parallelism
 - cloud-infrastructure
-- reference
-visibility: public
+- explanations
 ---
 # NuXS: Efficient Execution of Adaptive-Compute MoEs
 

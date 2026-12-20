@@ -3,18 +3,15 @@ title: EvoServe — Recursive Self-Improvement for LLM Inference Serving Optimiz
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: llm-serving
-source: 'arXiv: EvoServe: Evolving LLM Inference Serving Systems through Recursive Self-Improvement (arXiv:2612.27311)'
+source: 'arXiv: EvoServe: Evolving LLM Inference Serving Systems through Recursive
+  Self-Improvement (arXiv:2612.27311)'
 source_url: https://arxiv.org/abs/2612.27311
-arxiv_id: '2612.27311'
 date: 2026-12-20
 keywords:
 - knowledge-base
 - llm-serving
 - cloud-infrastructure
-- recursive-self-improvement
-- sglang
 - explanations
-visibility: public
 ---
 # EvoServe: Evolving LLM Inference Serving Systems through Recursive Self-Improvement
 

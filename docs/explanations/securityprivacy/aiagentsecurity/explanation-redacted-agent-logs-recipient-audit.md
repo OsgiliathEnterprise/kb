@@ -1,21 +1,18 @@
 ---
-title: Auditing Agent Recipients in Redacted Logs — When Privacy Filters Erase the Evidence
+title: Auditing Agent Recipients in Redacted Logs — When Privacy Filters Erase the
+  Evidence
 diataxis: Explanation
 domain: security-privacy
 topic: ai-agent-security
-source: 'arXiv: Did My Agent Email the Right Person? Auditing Recipients in Redacted Agent Logs (arXiv:2612.27678)'
+source: 'arXiv: Did My Agent Email the Right Person? Auditing Recipients in Redacted
+  Agent Logs (arXiv:2612.27678)'
 source_url: https://arxiv.org/abs/2612.27678
-arxiv_id: '2612.27678'
 date: 2026-12-20
 keywords:
 - knowledge-base
 - ai-agent-security
-- audit
-- privacy
-- llm-agents
 - security-privacy
 - explanations
-visibility: public
 ---
 # Did My Agent Email the Right Person? The Auditability Cost of Redacted Agent Logs
 
