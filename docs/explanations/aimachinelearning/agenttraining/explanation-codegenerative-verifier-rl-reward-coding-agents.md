@@ -35,6 +35,7 @@ On SWE-Bench-Verified vs a test-only reward baseline: **pass@1 45.0 vs 40.7** an
 Concrete recipe for the KB's agent-training / AI-assisted-dev coverage: when ground-truth tests are missing (internal repos, refactor tasks), rubric-conditioned generative verifiers are a viable dense-reward substitute. Raises the familiar caveat that the reward is model-judged and needs anti-gaming guards.
 
 ## References
-- Paper: https://arxiv.org/abs/2612.29253
+- Paper: https://arxiv.org/abs/2612.29253 — "Generative Verification of Evolving Code States for Early Feedback" (verified current via SearXNG, 2026-12-19)
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.29253
+- Related work (RLVR lineage): CodeRL (execution-outcome rewards for code RL); "Verifier-Grounded Agentic RL for Provably Correct Code" (dense reward computed against a live formal verifier — a stricter sibling of the rubric-critique approach)
 - Related: explanation-reckless-self-improvement-code-clones.md, explanation-self-evolving-agents-parallel-semantic-verification.md

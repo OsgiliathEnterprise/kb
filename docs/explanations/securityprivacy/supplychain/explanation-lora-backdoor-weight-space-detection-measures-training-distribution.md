@@ -16,7 +16,7 @@ keywords:
 # Weights Aren't Enough: Weight-Space LoRA Backdoor Detection Measures Training Distribution, Not Backdoors
 
 ## Overview
-Honyal et al. (Dec 2026) audit a weight-space LoRA backdoor detector reporting AUC 1.00 with zero false positives — and show the score is an artifact. Reproducing the poisoning pipeline at higher poison rates over 400 adapters, they find the detector tracks *training intensity*, not backdoor *functionality*, and two simple detector-agnostic attacks break it completely. A cautionary tale for adapter-marketplace security.
+Srivathsa H. Honyal, Pranav M. Pawar, Mithun Mukherjee et al. (arXiv:2612.28778, submitted 2026-12-17) audit a weight-space LoRA backdoor detector reporting AUC 1.00 with zero false positives — and show the score is an artifact. The threat model is public adapter hubs (e.g., Hugging Face) hosting unverified low-rank adaptation (LoRA) modules. Reproducing the poisoning pipeline at higher poison rates over 400 adapters, they find the detector tracks *training intensity*, not backdoor *functionality*, and two simple detector-agnostic attacks break it completely. A cautionary tale for adapter-marketplace security.
 
 ## Problem Statement
 Public hubs host unverified LoRA adapters; backdoored ones behave normally until a trigger fires. Weight-space scanners promise trigger-agnostic screening without executing adapters (cf. prior work arXiv:2602.15195). But benchmarks rarely verify that the "backdoored" adapters they score actually *work* — leaving detector evaluations open to measuring the wrong thing.

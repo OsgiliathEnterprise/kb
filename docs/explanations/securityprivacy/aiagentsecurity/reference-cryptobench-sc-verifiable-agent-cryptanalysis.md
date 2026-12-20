@@ -16,7 +16,7 @@ keywords:
 # CryptoBench-SC: Benchmark for Verifiable Evaluation of Agents in Symmetric Cryptanalysis
 
 ## Overview
-Wang, Li and Xie (Dec 2026) introduce a benchmark for LLM agents performing *symmetric cryptanalysis* — code-driven attack experiments that end in an interpretable bound on a cipher's security level. Its distinguishing feature is **verifiable evaluation**: because agent runs are stochastic and cryptanalysis has no unit-testable ground truth, correctness judgments are made auditable rather than trusted.
+Wang, Li and Xie (arXiv:2612.29063, submitted 2026-12-17) introduce a verifiable, **execution-based** benchmark for LLM agents performing *symmetric cryptanalysis* — code-driven attack experiments that end in an interpretable bound on a cipher's security level. Its distinguishing feature is **verifiable evaluation**: because agent runs are stochastic and cryptanalysis has no unit-testable ground truth, correctness judgments are made auditable rather than trusted.
 
 ## Benchmark Specification
 | Property | Value |
