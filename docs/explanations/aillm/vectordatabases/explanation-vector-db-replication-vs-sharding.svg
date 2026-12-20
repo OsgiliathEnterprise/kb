@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -8.0 728.0 512.0" width="728" height="512">
+<rect x="16.0" y="-8.0" width="728.0" height="512.0" fill="#ffffff"/>
+<rect x="40.0" y="120.0" width="110.0" height="60.0" rx="8" fill="none" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="260.0" y="70.0" width="150.0" height="56.0" rx="8" fill="#ffe3e3" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="260.0" y="160.0" width="150.0" height="56.0" rx="8" fill="#ffe3e3" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="480.0" y="105.0" width="120.0" height="60.0" rx="8" fill="#ffe3e3" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="260.0" y="300.0" width="150.0" height="56.0" rx="8" fill="#d3f9d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="260.0" y="390.0" width="150.0" height="56.0" rx="8" fill="#d3f9d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 155.0 148.0 L 215.0 98.0 L 255.0 88.0"/><line x1="255.0" y1="88.0" x2="241.3" y2="85.1"/><line x1="255.0" y1="88.0" x2="244.3" y2="97.0"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 155.0 152.0 L 215.0 180.0 L 255.0 184.0"/><line x1="255.0" y1="184.0" x2="243.1" y2="176.6"/><line x1="255.0" y1="184.0" x2="241.9" y2="188.9"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 415.0 98.0 L 480.0 120.0"/><line x1="480.0" y1="120.0" x2="470.0" y2="110.2"/><line x1="480.0" y1="120.0" x2="466.1" y2="121.8"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 415.0 188.0 L 480.0 166.0"/><line x1="480.0" y1="166.0" x2="466.1" y2="164.2"/><line x1="480.0" y1="166.0" x2="470.0" y2="175.8"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 120.0 185.0 L 120.0 315.0 L 255.0 350.0"/><line x1="255.0" y1="350.0" x2="244.4" y2="340.9"/><line x1="255.0" y1="350.0" x2="241.3" y2="352.8"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 150.0 315.0 L 255.0 309.0"/><line x1="255.0" y1="309.0" x2="242.1" y2="303.6"/><line x1="255.0" y1="309.0" x2="242.8" y2="315.8"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 150.0 415.0 L 255.0 401.0"/><line x1="255.0" y1="401.0" x2="241.7" y2="396.6"/><line x1="255.0" y1="401.0" x2="243.3" y2="408.7"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="32.0">Vector DB scale-out: split the index vs. add a full copy (1M vectors, Milvus)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="48.0" y="140.8">search</tspan><tspan x="48.0" y="160.8">requests</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="268.0" y="88.8">Node 1</tspan><tspan x="268.0" y="108.8">shards A + B</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="268.0" y="178.8">Node 2</tspan><tspan x="268.0" y="198.8">shards C + D</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="488.0" y="125.8">wait for</tspan><tspan x="488.0" y="145.8">BOTH + merge</tspan><tspan x="488.0" y="165.8">top-k</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="230.0" y="240.4">p99 20.2 ms (no better than 1 node), +41-71% CPU per search, fan-out tail risk</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="268.0" y="318.8">Node 1</tspan><tspan x="268.0" y="338.8">full index</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="268.0" y="408.8">Node 2</tspan><tspan x="268.0" y="428.8">full index</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="230.0" y="470.4">p99 9.1 ms (halved), 45% CPU per node, 2.2x sustainable throughput</tspan></text>
+</svg>

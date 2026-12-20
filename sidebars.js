@@ -300,7 +300,7 @@ const sidebars = {
           type: 'category',
           label: 'Cdnstatichosting',
           link: {type: 'generated-index', title: 'Cdnstatichosting', slug: 'how-to/cloudinfrastructure/cdnstatichosting'},
-          items: ['how-to/cloudinfrastructure/cdnstatichosting/howto-self-host-vector-map-tiles-protomaps-pmtiles'],
+          items: ['how-to/cloudinfrastructure/cdnstatichosting/howto-self-host-vector-map-tiles-protomaps-pmtiles', 'how-to/cloudinfrastructure/cdnstatichosting/howto-spa-deep-link-404-vercel-netlify-rewrites'],
         },
         {
           type: 'category',
@@ -336,7 +336,7 @@ const sidebars = {
           type: 'category',
           label: 'Docker',
           link: {type: 'generated-index', title: 'Docker', slug: 'how-to/cloudinfrastructure/docker'},
-          items: ['how-to/cloudinfrastructure/docker/howto-diagnose-oci-runtime-exec-failed', 'how-to/cloudinfrastructure/docker/howto-run-uptime-kuma-with-podman-quadlet-on-fedora'],
+          items: ['how-to/cloudinfrastructure/docker/howto-diagnose-oci-runtime-exec-failed', 'how-to/cloudinfrastructure/docker/howto-docker-production-gotchas-seven-behaviours', 'how-to/cloudinfrastructure/docker/howto-run-uptime-kuma-with-podman-quadlet-on-fedora'],
         },
         {
           type: 'category',
@@ -908,7 +908,7 @@ const sidebars = {
           type: 'category',
           label: 'Vectordatabases',
           link: {type: 'generated-index', title: 'Vectordatabases', slug: 'explanations/aillm/vectordatabases'},
-          items: ['explanations/aillm/vectordatabases/explanation-flowshard-out-of-core-gpu-graph-ann', 'explanations/aillm/vectordatabases/explanation-superemeans-ivf-clustering-speedup', 'explanations/aillm/vectordatabases/explanation-why-rag-hallucinates-when-retrieval-succeeds'],
+          items: ['explanations/aillm/vectordatabases/explanation-flowshard-out-of-core-gpu-graph-ann', 'explanations/aillm/vectordatabases/explanation-superemeans-ivf-clustering-speedup', 'explanations/aillm/vectordatabases/explanation-vector-db-replication-vs-sharding', 'explanations/aillm/vectordatabases/explanation-why-rag-hallucinates-when-retrieval-succeeds'],
         },
         {
           type: 'category',
@@ -1561,6 +1561,12 @@ const sidebars = {
           label: 'Salesforceapex',
           link: {type: 'generated-index', title: 'Salesforceapex', slug: 'explanations/programming/salesforceapex'},
           items: ['explanations/programming/salesforceapex/explanation-apex-raw-list-breaks-jorje-completion'],
+        },
+        {
+          type: 'category',
+          label: 'Typescript',
+          link: {type: 'generated-index', title: 'Typescript', slug: 'explanations/programming/typescript'},
+          items: ['explanations/programming/typescript/explanation-typescript-7-1-content-mappers'],
         },
         {
           type: 'category',
