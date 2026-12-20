@@ -442,6 +442,12 @@ const sidebars = {
         },
         {
           type: 'category',
+          label: 'Dataquality',
+          link: {type: 'generated-index', title: 'Dataquality', slug: 'how-to/dataengineering/dataquality'},
+          items: ['how-to/dataengineering/dataquality/howto-normalize-phone-numbers-e164-libphonenumber'],
+        },
+        {
+          type: 'category',
           label: 'Semanticqueryprocessing',
           link: {type: 'generated-index', title: 'Semanticqueryprocessing', slug: 'how-to/dataengineering/semanticqueryprocessing'},
           items: ['how-to/dataengineering/semanticqueryprocessing/how-to-optimize-semantic-query-plans-raptor'],
@@ -528,7 +534,7 @@ const sidebars = {
           type: 'category',
           label: 'Vulnerabilitymanagement',
           link: {type: 'generated-index', title: 'Vulnerabilitymanagement', slug: 'how-to/devsecops/vulnerabilitymanagement'},
-          items: ['how-to/devsecops/vulnerabilitymanagement/how-to-agentjailbreak-malicious-skill-file-risk-assessment', 'how-to/devsecops/vulnerabilitymanagement/how-to-fuzz-closed-source-gpu-compilers-miscompilation', 'how-to/devsecops/vulnerabilitymanagement/howto-run-ash-in-github-actions-pinned'],
+          items: ['how-to/devsecops/vulnerabilitymanagement/how-to-agentjailbreak-malicious-skill-file-risk-assessment', 'how-to/devsecops/vulnerabilitymanagement/how-to-fuzz-closed-source-gpu-compilers-miscompilation', 'how-to/devsecops/vulnerabilitymanagement/howto-run-ash-in-github-actions-pinned', 'how-to/devsecops/vulnerabilitymanagement/howto-run-low-cost-agentic-security-review-deepsec'],
         },
         {
           type: 'category',
@@ -1806,7 +1812,7 @@ const sidebars = {
           type: 'category',
           label: 'Testing',
           link: {type: 'generated-index', title: 'Testing', slug: 'explanations/softwaredevelopment/testing'},
-          items: ['explanations/softwaredevelopment/testing/explanation-over-mocking-snapshot-sprawl-testing-pitfalls'],
+          items: ['explanations/softwaredevelopment/testing/explanation-over-mocking-snapshot-sprawl-testing-pitfalls', 'explanations/softwaredevelopment/testing/explanation-silent-parser-failures-wrong-output-success-exit-code'],
         },
         {
           type: 'category',

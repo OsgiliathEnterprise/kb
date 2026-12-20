@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 798.0 368.0" width="798" height="368">
+<rect x="16.0" y="-4.0" width="798.0" height="368.0" fill="#ffffff"/>
+<rect x="40.0" y="80.0" width="165.0" height="100.0" rx="8" fill="#e2e3e5" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="235.0" y="80.0" width="165.0" height="100.0" rx="8" fill="#cce5ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="430.0" y="80.0" width="165.0" height="100.0" rx="8" fill="#fff3cd" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="625.0" y="80.0" width="165.0" height="100.0" rx="8" fill="#d4edda" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="210.0" width="560.0" height="60.0" rx="8" fill="#f8d7da" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="290.0" width="560.0" height="50.0" rx="8" fill="#e7f3ff" stroke="#1e1e1e" stroke-width="1.5" stroke-dasharray="7 5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 207.0 130.0 L 233.0 130.0"/><line x1="233.0" y1="130.0" x2="224.8" y2="126.0"/><line x1="233.0" y1="130.0" x2="224.8" y2="134.0"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 402.0 130.0 L 428.0 130.0"/><line x1="428.0" y1="130.0" x2="419.8" y2="126.0"/><line x1="428.0" y1="130.0" x2="419.8" y2="134.0"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 597.0 130.0 L 623.0 130.0"/><line x1="623.0" y1="130.0" x2="614.8" y2="126.0"/><line x1="623.0" y1="130.0" x2="614.8" y2="134.0"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="36.0">Deterministic phone normalization: parse -&gt; validate -&gt; format</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="48.0" y="97.2">raw list</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="11" fill="#495057" text-anchor="start"><tspan x="48.0" y="126.8">(415) 555-2671</tspan><tspan x="48.0" y="140.6">+49 30 123456 x12</tspan><tspan x="48.0" y="154.3">020 7946 0958</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="243.0" y="97.2">libphonenumber</tspan><tspan x="243.0" y="114.7">parse</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="11" fill="#495057" text-anchor="start"><tspan x="243.0" y="126.8">interpret bare numbers</tspan><tspan x="243.0" y="140.6">in defaultRegion;</tspan><tspan x="243.0" y="154.3">+ keeps own country</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="438.0" y="97.2">validate</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="11" fill="#495057" text-anchor="start"><tspan x="438.0" y="126.8">isValid vs isPossible</tspan><tspan x="438.0" y="140.6">national numbering plan</tspan><tspan x="438.0" y="154.3">reserved ranges -&gt; invalid</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="633.0" y="97.2">emit all formats</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="11" fill="#495057" text-anchor="start"><tspan x="633.0" y="126.8">e164 / e164Digits</tspan><tspan x="633.0" y="140.6">international / national</tspan><tspan x="633.0" y="154.3">rfc3966 + ext split out</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#721c24" text-anchor="start"><tspan x="50.0" y="227.6">bad row -&gt; {error: 'could not parse'} flagged, batch continues</tspan><tspan x="50.0" y="242.6">route isValid=false to review queue; never glue extension into e164</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#0c5460" text-anchor="start"><tspan x="50.0" y="307.6">one HTTP POST from n8n / Make / Zapier / curl / Python (sync endpoint returns rows)</tspan><tspan x="50.0" y="322.6">csvUrl fetch must block link-local IPs (169.254.169.254 refused = SSRF guard)</tspan></text>
+</svg>
