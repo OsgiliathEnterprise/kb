@@ -1732,6 +1732,12 @@ const sidebars = {
         },
         {
           type: 'category',
+          label: 'Privacyforensics',
+          link: {type: 'generated-index', title: 'Privacyforensics', slug: 'explanations/securityprivacy/privacyforensics'},
+          items: ['explanations/securityprivacy/privacyforensics/explanation-signal-desktop-contact-retention-after-chat-deletion'],
+        },
+        {
+          type: 'category',
           label: 'Quantumcryptography',
           link: {type: 'generated-index', title: 'Quantumcryptography', slug: 'explanations/securityprivacy/quantumcryptography'},
           items: ['explanations/securityprivacy/quantumcryptography/explanation-distributed-shor-secp256k1-block-time', 'explanations/securityprivacy/quantumcryptography/explanation-ecc-n-over-3-security-margin-december-2026', 'explanations/securityprivacy/quantumcryptography/explanation-nsa-advisory-pqc-algorithm-level-reading', 'explanations/securityprivacy/quantumcryptography/explanation-nssa-pqc-immediate-transition-advisory-dec2026', 'explanations/securityprivacy/quantumcryptography/explanation-p256-break-what-is-known-december-2026', 'explanations/securityprivacy/quantumcryptography/explanation-pq-safe-anthropic-lattice-cryptanalysis', 'explanations/securityprivacy/quantumcryptography/explanation-pqc-crypto-inventory-crypto-agility', 'explanations/securityprivacy/quantumcryptography/explanation-pqc-data-centre-fat-tree-jellyfish-benchmark', 'explanations/securityprivacy/quantumcryptography/explanation-pqc-right-answers-december-2026-tls-signatures', 'explanations/securityprivacy/quantumcryptography/explanation-qma-qcma-oracle-separation-quantum-cryptography', 'explanations/securityprivacy/quantumcryptography/explanation-reference-grover-algorithm-password-cracking-cost-model', 'explanations/securityprivacy/quantumcryptography/explanation-reference-pq-signatures-polkadot-substrate-benchmark', 'explanations/securityprivacy/quantumcryptography/explanation-reference-pqcimplement-bench-nist-pqc-llm', 'explanations/securityprivacy/quantumcryptography/explanation-tailscale-pqc-hybrid-handshake-mlkem768'],

@@ -6,7 +6,7 @@ domain: programming
 topic: frontend-javascript
 source: DEV.to Tech News
 source_url: https://dev.to/md_shohan_102187760726951/building-a-countdown-that-doesnt-lie-background-tabs-timer-drift-and-web-audio-alerts-452f
-date: 2026-11-13
+date: 2026-12-20
 keywords:
 - knowledge-base
 - frontend-javascript
@@ -43,6 +43,30 @@ const endTime = Date.now() + remainingAtPause;  // on resume
 
 A hidden tab then "catches up" instantly on the next frame — it can't lie, because it never counted ticks.
 
+## Problem 1b: multi-segment sessions — chain end times, never re-anchor on `now`
+
+Extends the single-countdown pattern to interval sessions (work/rest rounds, Tabata, HIIT). Two rules from a boxing-round-timer build post:
+
+1. **Model the session as a list of segments, each ending at a wall-clock time.** Ticks only repaint; they never decide transitions.
+
+```js
+function step() {
+  const now = Date.now();
+  while (now >= end && S[i][0] !== "done") {
+    const start = end;        // the previous end, NOT now
+    enter(i + 1, start);      // end = start + seconds * 1000
+  }
+  const rem = Math.ceil((end - now) / 1000);
+  paint(rem);
+}
+```
+
+2. **Derive the next segment's end from the previous segment's end, not from `now`.** A late tick then never stretches the session (re-anchoring on `now` after a throttled tick silently adds the stall to total duration), and the `while` loop consumes *several* missed segments in one go if the tab slept through them.
+
+Build detail worth stealing: synthesize alert sounds with the Web Audio API instead of shipping files (a boxing bell = four decaying sine partials, repeated three times), and hold the phone screen on with the **Screen Wake Lock API** while the timer runs.
+
+Sanity-check arithmetic: with `prep` seconds of get-ready time, total = `prep + rounds × work + (rounds − 1) × rest` — no rest after the last round, so a 12×3:00 boxing session with 1:00 rest and 10 s prep is **47:10, not 48:00**.
+
 ## Problem 2: nobody is watching the tab (alerts that survive backgrounding)
 
 A countdown alert must fire when the tab is *not* focused. Multiple redundant signals:
@@ -78,3 +102,4 @@ Any time-boxed UI element: Pomodoro/.focus timers, checkout countdowns, OTP expi
 ## References
 
 - [Building a Countdown That Doesn't Lie: Background Tabs, Timer Drift and Web Audio Alerts — DEV.to](https://dev.to/md_shohan_102187760726951/building-a-countdown-that-doesnt-lie-background-tabs-timer-drift-and-web-audio-alerts-452f)
+- [A Round Timer That Does Not Drift: End Times, Not setInterval Counting — DEV.to](https://dev.to/ricco020/a-round-timer-that-does-not-drift-end-times-not-setinterval-counting-5g1e) (source of the Problem 1b segment-chaining idiom, added 2026-12-20)
