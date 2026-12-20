@@ -6,7 +6,7 @@ topic: llm-serving
 source: 'arXiv: TwinCore — Bitwise-Exact CPU/GPU Hybrid MoE Serving Under Memory Pressure
   (arXiv:2612.28716)'
 source_url: https://arxiv.org/abs/2612.28716
-date: 2026-12-19
+date: 2026-12-20
 keywords:
 - knowledge-base
 - llm-serving
@@ -36,7 +36,16 @@ On Qwen4-35B-A3B-FP8 and BF16 Qwen3-Omni-30B-A3B (text thinker):
 ## Relevance to Our Domain
 Practical recipe for single-GPU / edge MoE serving where both memory headroom *and* deterministic outputs (evals, caching, regression tests) matter. Demonstrates that numerical exactness across heterogeneous backends is an achievable systems property, not a fundamental limit — relevant to any heterogeneous inference stack design.
 
+## Landscape context (enriched 2026-12-20 by KB Zookeeper)
+Prior hybrid CPU/GPU MoE serving — all sacrifice exactness for speed:
+- **Fiddler** (Kamahori, Tang, Gu, Zhu, Kasikci, ICLR 2025, arXiv:2402.07033; github.com/efeslab/fiddler) — the reference design: per-layer execution-strategy plans that place expert FFNs on CPU vs GPU to exploit each device's strength; beats single-batch, long-prefill and beam-search baselines (1.26× / 1.30× / 11.57×). It optimizes *throughput only* — CPU and GPU kernels are numerically independent, the exact drift TwinCore eliminates.
+- **MoE-Gen** — single-GPU high-throughput MoE inference with CPU-side expert computation; same determinism gap as Fiddler.
+- **vLLM `cpu_offload_gb`** — the commodity path: GBs of expert weights swapped from host RAM on demand. Simple, but swapped-in expert outputs diverge from the all-GPU reference, silently invalidating prefix caches — motivating TwinCore's eligibility gate.
+- **Take-away for heterogeneous-stack design**: the field treated CPU/GPU bitwise equivalence as out of scope (kernel-level FP semantics deemed too costly to reproduce). TwinCore shows reproducing Tensor Core accumulation order and fused-activation arithmetic with AVX2 lane mapping is feasible when expert compute is the bottleneck — determinism becomes a systems property you can engineer, not a fundamental limit.
+
 ## References
 - Paper: https://arxiv.org/abs/2612.28716
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.28716?fields=title,citationCount,year
+- Fiddler (ICLR 2025): https://arxiv.org/abs/2402.07033 · https://github.com/efeslab/fiddler
+- vLLM expert offloading discussion: https://discuss.vllm.ai/t/enable-expert-offloading/1884
 - Related: [[explanation-moe-offloading-single-gpu]], [[explanation-route-sizer-ep-sizing]]

@@ -37,7 +37,16 @@ Agents negotiate over tradable resource bundles across repeated rounds; they may
 ## Relevance to Our Domain
 For the KB's multi-agent-systems topic this is a cautionary benchmark: multi-agent frameworks evaluated in pairwise settings may be systematically unprepared for adversarial coalition dynamics. Scale-independence also weakens "use a bigger model" as a mitigation for agent negotiation failures.
 
+## Landscape context (enriched 2026-12-20 by KB Zookeeper)
+Where PluribusBench sits in the negotiation-benchmark family:
+- **NegotiationArena** (Bianchi, Chia, Yuksekgonul, Tagliabue, Jurafsky, Zou, Feb 2024, arXiv:2402.05863) — the canonical LLM-negotiation platform before this work: three scenario families (ultimatum games for shared-resource allocation, trading games for aggregate resources, buy/sell price negotiations), multi-turn free-form dialogue between LLM agents. Famous findings: behavioral tactics matter enormously (an agent *pretending to be desolate and desperate* improves its payoff ~20% against standard GPT-4), and LLMs reproduce human irrationalities. All scenarios are effectively **pairwise** — exactly the blind spot PluribusBench targets.
+- **Outcome-level bargaining benchmarks** — most negotiation research (e.g., Deal-or-No-Deal style) scores only final payoffs, hiding *how* an agent got there; PluribusBench's three-level grading (deal / round / session) is the counter-design, shared with newer process-level multi-party benchmarks (e.g., arXiv:2603.14066, multi-party negotiation games from real conversations).
+- **Why coalitional failure matters**: in game theory, 3+ player games differ qualitatively from 2-player games — coalition formation, exclusion, and core/stable-set solution concepts simply do not exist for n=2. An agent that beats humans pairwise can still be *systematically excluded* by two cooperating opponents; PluribusBench's "social exclusion" dominance is the empirical signature of that phase transition.
+- **Practical implication for agent frameworks**: eval suites for negotiating agents (procurement bots, agent-commerce, multi-agent marketplaces) should include ≥3-party settings with alliance dynamics; propose-vs-target asymmetry means prompt tuning for "make offers" will not fix being excluded from incoming coalitions.
+
 ## References
 - Paper: https://arxiv.org/abs/2612.29306
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.29306
+- NegotiationArena: https://arxiv.org/abs/2402.05863
+- Multi-party negotiation-game benchmark: https://arxiv.org/abs/2603.14066
 - Related: explanation-automated-weakness-amplification-agentic-red-teaming.md, explanation-negotiation-based-attacks-failure-mode.md
