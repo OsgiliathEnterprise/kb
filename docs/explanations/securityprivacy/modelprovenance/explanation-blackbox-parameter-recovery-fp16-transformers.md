@@ -1,24 +1,19 @@
 ---
-title: "Black-Box Parameter Recovery of Multilayer Transformers in FP16 — Weight-Theft Attack on Pythia-14M"
+title: Black-Box Parameter Recovery of Multilayer Transformers in FP16 (Weight-Theft
+  Attack on Pythia-14M)
 diataxis: Explanation
-domain: Security & Privacy
-topic: Model Provenance
-source: "arXiv"
-source_url: "https://arxiv.org/abs/2612.28787"
-arxiv_id: "2612.28787"
+domain: security-privacy
+topic: model-provenance
+source: 'arXiv: Black-Box Parameter Recovery of Multilayer Transformers in FP16: Attack
+  on Pythia-14M (arXiv:2612.28787)'
+source_url: https://arxiv.org/abs/2612.28787
 date: 2026-12-20
 keywords:
 - knowledge-base
-- Model Provenance
-- Security & Privacy
+- model-provenance
+- security-privacy
 - explanations
-- model extraction
-- weight extraction
-- transformer security
-- FP16
-visibility: public
 ---
-
 # Black-Box Parameter Recovery of Multilayer Transformers in FP16
 
 ## Overview

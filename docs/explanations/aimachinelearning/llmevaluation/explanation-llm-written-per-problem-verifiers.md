@@ -1,24 +1,18 @@
 ---
-title: "Beyond Fixed Rubrics — LLM-Written Per-Problem Verifiers for Math Diagram Evaluation"
+title: 'Beyond Fixed Rubrics: LLM-Written Per-Problem Verifiers for Math Diagram Evaluation'
 diataxis: Explanation
-domain: AI & Machine Learning
-topic: LLM Evaluation
-source: "arXiv"
-source_url: "https://arxiv.org/abs/2612.28801"
-arxiv_id: "2612.28801"
+domain: ai-machine-learning
+topic: llm-evaluation
+source: 'arXiv: Beyond Fixed Rubrics: An LLM-Written Per-Problem Verifier for Math
+  Diagrams (arXiv:2612.28801)'
+source_url: https://arxiv.org/abs/2612.28801
 date: 2026-12-20
 keywords:
 - knowledge-base
-- LLM Evaluation
-- AI & Machine Learning
+- llm-evaluation
+- ai-machine-learning
 - explanations
-- LLM-as-judge
-- programmatic verification
-- diagram generation
-- benchmark design
-visibility: public
 ---
-
 # Beyond Fixed Rubrics: An LLM-Written Per-Problem Verifier for Math Diagrams
 
 ## Overview

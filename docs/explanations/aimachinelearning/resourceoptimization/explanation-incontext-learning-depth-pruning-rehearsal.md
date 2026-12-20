@@ -1,25 +1,17 @@
 ---
-title: "In-Context Learning as a Rehearsal of Recovery for Depth Pruning"
+title: In-Context Learning as a Rehearsal of Recovery for Depth Pruning
 diataxis: Explanation
-domain: AI & Machine Learning
-topic: Resource Optimization
-source: "arXiv"
-source_url: "https://arxiv.org/abs/2612.29360"
-arxiv_id: "2612.29360"
+domain: ai-machine-learning
+topic: resource-optimization
+source: 'arXiv: In-Context Learning as a Rehearsal of Recovery for Depth Pruning (arXiv:2612.29360)'
+source_url: https://arxiv.org/abs/2612.29360
 date: 2026-12-20
 keywords:
 - knowledge-base
-- Resource Optimization
-- AI & Machine Learning
+- resource-optimization
+- ai-machine-learning
 - explanations
-- depth pruning
-- in-context learning
-- model compression
-- recovery fine-tuning
-- LoRA
-visibility: public
 ---
-
 # In-Context Learning as a Rehearsal of Recovery for Depth Pruning
 
 ## Overview

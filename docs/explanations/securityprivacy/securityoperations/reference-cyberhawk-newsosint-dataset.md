@@ -1,24 +1,19 @@
 ---
-title: "CyberHawk-NewsOSINT — Bilingual Cybersecurity News Corpus with LLM-Extracted Named Entities"
-diataxis: Reference
-domain: Security & Privacy
-topic: Security Operations
-source: "arXiv"
-source_url: "https://arxiv.org/abs/2612.28960"
-arxiv_id: "2612.28960"
+title: 'CyberHawk-NewsOSINT: Bilingual Cybersecurity News Corpus with LLM-Extracted
+  Entities'
+diataxis: Explanation
+domain: security-privacy
+topic: security-operations
+source: 'arXiv: Bless Me, for I Have OSINT: A Multi-Source Data Set of Bilingual Cybersecurity
+  News Articles (arXiv:2612.28960)'
+source_url: https://arxiv.org/abs/2612.28960
 date: 2026-12-20
 keywords:
 - knowledge-base
-- Security Operations
-- Security & Privacy
-- reference
-- OSINT
-- dataset
-- cybersecurity news
-- LLM extraction
-visibility: public
+- security-operations
+- security-privacy
+- explanations
 ---
-
 # CyberHawk-NewsOSINT: Bilingual Cybersecurity News Dataset
 
 ## Overview

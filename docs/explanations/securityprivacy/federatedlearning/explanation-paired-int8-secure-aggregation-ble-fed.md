@@ -1,25 +1,18 @@
 ---
-title: "Paired int8 Secure Aggregation for Blockchain-Auditable BLE Federated Learning"
-diataxis: Reference
-domain: Security & Privacy
-topic: Federated Learning
-source: "arXiv"
-source_url: "https://arxiv.org/abs/2612.28331"
-arxiv_id: "2612.28331"
+title: Paired int8 Secure Aggregation for Blockchain-Auditable BLE Federated Learning
+diataxis: Explanation
+domain: security-privacy
+topic: federated-learning
+source: 'arXiv: Paired int8 Secure Aggregation for Blockchain-Auditable BLE Federated
+  Learning (arXiv:2612.28331)'
+source_url: https://arxiv.org/abs/2612.28331
 date: 2026-12-20
 keywords:
 - knowledge-base
-- Federated Learning
-- Security & Privacy
-- reference
-- secure aggregation
-- quantization
-- BLE
-- edge AI
-- blockchain audit
-visibility: public
+- federated-learning
+- security-privacy
+- explanations
 ---
-
 # Paired int8 Secure Aggregation for BLE Federated Learning
 
 ## Overview
