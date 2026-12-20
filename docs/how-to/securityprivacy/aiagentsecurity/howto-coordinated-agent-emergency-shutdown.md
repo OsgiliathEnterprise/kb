@@ -35,4 +35,5 @@ For anyone running agent fleets, this reframes "kill switch" from a switch-owner
 ## References
 - Paper: https://arxiv.org/abs/2612.29291
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.29291
-- Authors incl. S. Casper and L. Staufer (agent-safety community); 29 pages, 4 figures
+- Leon Staufer, Sam Boger, Oskar Galeev, Mick Yang, Stephen Casper, Ze Shen Chin, Avijit Ghosh, Amin Oueslati, Jinge Wang, Kevin Wei — 29 pages, 4 figures, submitted 2026-12-17 (v1), cs.CY + cs.AI, CC BY 4.0, DOI: 10.48550/arXiv.2612.29291
+- Verified against arXiv abstract, 2026-12-20 (KB Zookeeper enrichment)

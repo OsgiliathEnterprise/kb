@@ -38,6 +38,7 @@ First measurement of post-quantum signature overhead on a **real, geographically
 Concrete planning numbers for post-quantum migration of transaction-ledger systems: if signature sizes grow ~4×, effective TPS at fixed block interval shrinks proportionally — governance and scaling decisions (block size, aggregation, threshold signatures) should budget for this. The generalizable method (fork Bitcoin Core with a new witness type, measure on a distributed topology) is a template for evaluating any PQ candidate.
 
 ## References
-- Paper: https://arxiv.org/abs/2612.28210
+- Paper: https://arxiv.org/abs/2612.28210 (Vincent Cautaerts, Kevin Bogner, Varesh Mishra, Tom Van Cutsem, Bart Preneel — 10 pages, 5 figures, 2 tables, submitted 2026-12-17 v1, cs.CR, DOI: 10.48550/arXiv.2612.28210)
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.28210
 - Context: NIST Additional Signatures process; HAWK withdrawal coverage (July 2026)
+- Verified against arXiv abstract, 2026-12-20 (KB Zookeeper enrichment)
