@@ -4,32 +4,33 @@ diataxis: Explanation
 domain: ai-machine-learning
 topic: llm-evaluation
 source: arXiv (2612.29403)
-date: 2026-12-19
+date: 2026-12-20
 ---
-# Curse of Corpus: On the Insufficiency of Unsupervised AUROC Evaluation for Process Reward Models
+# Curse of Corpus: Do Models Reason Beyond Counting and Composition? (Ashe et al., arXiv:2612.29403)
 
 ## Overview
-Process reward models (PRMs) that assign step-level scores for best-of-N reasoning selection are routinely benchmarked with unsupervised AUROC — treating "final-answer correctness" as the positive class and everything else as negative. This paper shows that metric is structurally unreliable: a single corpus-level label contaminates every intermediate step's score, so AUROC ends up rewarding *corpus-level cues* (topic, style, length) rather than genuine step-level discrimination.
+Process reward models (PRMs) that assign step-level scores for best-of-N reasoning selection are routinely benchmarked with step-level AUROC computed per corpus (or averaged over corpora). This paper shows that metric is structurally unreliable: under the **absorbing-label convention** (the first incorrect step *and every later step* are marked incorrect), AUROC can reward a verifier that reads no reasoning and merely knows where a step sits in a solution — and pooled over corpora, it rewards knowing **which corpus** a step came from.
 
 ## Problem Statement
-The positive/negative assignment in unsupervised PRM evaluation is inherited from the final outcome. If a whole rollout is wrong, all of its steps are labelled negative even when many steps are locally correct. AUROC computed on that mixture measures how well the PRM detects "which corpus the answer came from", not whether it can spot a bad step.
+The positive/negative assignment in unsupervised PRM evaluation is inherited from the final outcome. If a whole rollout is wrong, all of its steps are labelled negative even when many steps are locally correct. Because AUROC is an average over *pairs* of steps, both shortcuts (position and corpus identity) can be measured exactly — and they dominate the reported signal.
 
 ## Key Contribution
-- A systematic analysis showing unsupervised AUROC rankings of PRMs can **invert** under more reliable scoring protocols.
-- Identification of the label-noise mechanism: outcome-derived labels applied at step granularity ("curse of corpus").
-- A case study with **DeepSeek-PRM**, showing how conclusions about "the best PRM" change once corpus bias is controlled for.
-- Practical guidance: step-level reward models need *step-grounded* evaluation (process labels, perturbation-based negatives), not outcome-labeled AUROC.
+- **Quantified the corpus shortcut**: on the held-out set under absorbing labels, **93.84% of AUROC pairs compare steps from different corpora**. A scorer that reads no text and knows only the corpus (fit on a separate split) reaches pooled AUROC **0.9228 — beating a fine-tuned 31B verifier at 0.9151**.
+- **Quantified the position shortcut**: imposing absorbing labels on otherwise identical data raises the AUROC of a position-only score by as much as **0.3124**.
+- **Proposes A[hazard]**: a family of first-error metrics whose headline form keeps each solution only up to its first error and compares that error only against correct steps from the *same corpus, same position, same solution length*. Any scorer built purely from corpus/position/length then scores exactly **0.5** (chance), while two trained verifiers retain **0.7723 / 0.7304**.
+- **Validation against a pre-specified best-of-8 test** (graded only by final answers): across 19 scorer pairs that differ clearly in how often they pick a correct solution, the A[hazard] headline agrees with the test on **18/19**, while pooled AUROC agrees on at most **13/19**. AUROC averaged over corpora agrees on all 19 with native labels but as few as 11 with absorbing labels; the A[hazard] headline is stable under either labeling.
 
 ## Technical Approach
-The authors re-score the same PRM families under controlled protocols — step-level ground truth where available, and perturbation-constructed negatives where not — and compare rank stability against the standard unsupervised AUROC protocol. Divergent rankings quantify how much of the AUROC signal is corpus-level artifact.
+The authors re-score PRM/scorer families under controlled protocols, construct text-blind scorers (corpus-only, position-only) to expose exactly how much AUROC signal is artifact, and introduce the absorbing-vs-native label contrast to isolate the mechanism. A[hazard] is designed so that all nuisance coordinates (corpus, position, length) are conditioned away by construction.
 
 ## Results
-- Unsupervised AUROC proves insensitive — and sometimes misleading — for step-level quality.
-- PRM leaderboard orderings differ materially between unsupervised AUROC and controlled evaluation.
+- Unsupervised (pooled) AUROC is insensitive — and sometimes actively misleading — for step-level quality; leaderboard orderings differ materially from controlled evaluation.
+- A[hazard] tracks downstream best-of-N utility far better than AUROC (18 vs ≤13 of 19 decisive pairs).
 
 ## Relevance to Our Domain
-Any pipeline that does best-of-N reranking, agent self-critique or reward-model-guided search implicitly trusts PRM benchmarks. This note documents why to demand step-grounded evaluation before adopting a reward model, complementing "Ask Twice" on cross-encoder calibration for RAG faithfulness.
+Any pipeline that does best-of-N reranking, agent self-critique or reward-model-guided search implicitly trusts PRM benchmarks. This note documents why to demand step-grounded, nuisance-conditioned evaluation (like A[hazard]) before adopting a reward model, complementing "Ask Twice" on cross-encoder calibration for RAG faithfulness.
 
 ## References
-- Paper: https://arxiv.org/abs/2612.29403
+- Paper: https://arxiv.org/abs/2612.29403 (Subrata Ashe, Thomas Rochman, Naren Nallapareddy, Adhithya Ravichandran; submitted 2026-12-17, submitted to ICLR 2027)
+- Verified against arXiv abstract, 2026-12-20 (KB Zookeeper enrichment)
 - Related KB notes: how-to-ask-twice-bidirectional-faithfulness-evaluation

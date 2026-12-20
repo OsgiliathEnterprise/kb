@@ -1,34 +1,38 @@
 ---
-title: ReAdam — Shrinking Adam Optimizer State with Low-Bit Relevance Encoding
+title: ReAdam — Scale-Normalized Reformulation of Adam for Low-Bit Optimizer State
 diataxis: Explanation
 domain: ai-machine-learning
 topic: training-optimization
 source: arXiv (2612.29311)
-date: 2026-12-19
+date: 2026-12-20
 ---
-# ReAdam: Shrinking the Adam Optimizer with Low-Bits
+# ReAdam: Reformulating Adam for Low-bit Quantization
 
 ## Overview
-Adam's momentum and variance tensors consume two extra fp32 copies of every weight — often more memory than the model itself, and the tensor pair that most resists low-bit treatment because their statistics are fragile. ReAdam compresses this optimizer state using a *mixed low-bit representation of absolute relevance*: rather than quantizing gradient magnitudes directly, it encodes how relevant each coordinate is to the update, then assigns bit-widths accordingly.
+Adam's momentum and variance tensors consume two extra fp32 copies of every weight — often more memory than the model itself. Existing memory-efficient optimizers keep Adam's *raw* moment representation and quantize the two moments independently, but raw moments are unbounded and outlier-prone, forcing elaborate, memory-hungry quantization schemes. ReAdam (Prabhu, Jurafsky & Jyothi, arXiv:2612.29311, Dec 2026) asks a different question: rather than improving *how* Adam's state is quantized, can the state itself be **reparameterized** to be inherently compression-friendly?
 
 ## Problem Statement
-Naive low-bit quantization of Adam moments perturbs the second-moment estimate enough to destabilize convergence. Prior attempts either quantize gradients (changing the search direction) or compress moments with hand-tuned per-tensor bit budgets (unstable across training phases).
+Naive low-bit quantization of Adam moments perturbs the second-moment estimate enough to destabilize convergence. Prior attempts either quantize gradients (changing the search direction) or compress the raw moments with increasingly sophisticated quantizers (unstable because the statistics are heavy-tailed and unbounded).
 
 ## Key Contribution
-- Replaces magnitude-based quantization with an **absolute-relevance encoding**: coordinates that matter to the update direction keep precision; irrelevant ones shrink aggressively.
-- Mixed bit-width allocation across the momentum/variance pair, avoiding per-tensor tuning.
-- Preserves Adam's convergence behavior while cutting optimizer-state memory toward 4-bit-class budgets on standard LLM fine-tuning workloads.
+- **Scale-normalized reformulation**: the optimizer state is separated into (i) a *gradient scale* and (ii) a *normalized quantity* that corresponds directly to Adam's effective update — replacing the raw first/second moments as the objects to store.
+- **Square root of the second moment** is established as a particularly effective choice for the scale coordinate.
+- **Mathematically equivalent to Adam**: ReAdam is a reformulation, not an approximation — same update rule once the two new coordinates are decompressed.
+- Both new coordinates are far more compression-friendly than Adam's raw moments.
 
 ## Technical Approach
-Relevance is computed per coordinate from the interaction of gradient and moments; the encoder assigns high bits to high-relevance entries and heavy compression elsewhere. Decompressed moments feed the standard Adam update rule, so ReAdam is a drop-in state-compression layer — orthogonal to weight quantization (QLoRA-style) and to sharding (ZeRO/FSDP), and composable with both.
+Instead of storing momentum and variance, ReAdam stores (scale, normalized-update) pairs per coordinate and feeds the decompressed equivalents into the standard Adam update. Because the normalized quantity is bounded and well-scaled, standard low-bit quantizers work without per-tensor tuning. This makes ReAdam a drop-in state-reparameterization layer — orthogonal to weight quantization (QLoRA-style) and to sharding (ZeRO/FSDP), and composable with both.
 
 ## Results
-- Near-baseline accuracy/loss curves at substantially reduced optimizer-state memory.
-- Memory savings concentrate exactly where Adam resists compression (variance tensor).
+- On par with existing low-bit optimizers across multiple benchmarks and **three modalities: text, speech, and vision**.
+- **5.3% relative reduction in optimizer-state memory** vs. prior low-bit optimizers (modest but consistent, on top of the low-bit baseline).
+- Implementation ships as a bitsandbytes fork.
 
 ## Relevance to Our Domain
 Fine-tuning cost on self-hosted GPU clusters is dominated by optimizer state; combined with 4-bit weight quantization and ZeRO-style sharding, low-bit optimizer states are the third axis of memory reduction. Relevant for any ML-Ops capacity planning and for consumer-grade fine-tuning infrastructure.
 
 ## References
-- Paper: https://arxiv.org/abs/2612.29311
+- Paper: https://arxiv.org/abs/2612.29311 (Darshan Prabhu, Dan Jurafsky, Preethi Jyothi; submitted 2026-12-17)
+- Code: https://github.com/Darshan7575/bitsandbytes
+- Verified against arXiv abstract, 2026-12-20 (KB Zookeeper enrichment)
 - Related KB notes: explanations/aimachinelearning/resourceoptimization/*
