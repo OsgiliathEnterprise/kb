@@ -7,7 +7,7 @@ topic: ai-agent-security
 source: 'arXiv: KidnapRAG — Black-Box Reasoning Hijack of Agentic RAG via a Three-Document
   (arXiv:2607.00422)'
 source_url: https://arxiv.org/abs/2607.00422
-date: 2026-11-15
+date: 2026-12-20
 keywords:
 - knowledge-base
 - ai-agent-security
@@ -42,7 +42,18 @@ Design poisoned documents with complementary roles so that each step of the agen
 ## Relevance
 Defeats the "agentic loop as defence" narrative — iterative reasoning is an attack *amplifier*, not a filter, when reformulations are steerable. For KB RAG-security coverage: defences must verify retrieval intent stability across steps (e.g., anchor the original query, cross-check evidence provenance), not just filter individual weakly relevant documents.
 
+## Defence Landscape (added 2026-12-20, KB Zookeeper enrichment)
+KidnapRAG's three-role chain maps cleanly onto the 2026 layered-defence literature; none of these defences is evaluated against KidnapRAG specifically:
+- **RAGShield** — five-layer defense-in-depth framework that treats RAG knowledge-base poisoning as structurally analogous to software supply-chain attacks and applies supply-chain **provenance verification** at ingestion (blocks un-signed/forged documents; claim-level layers catch numerical manipulation that embedding-based defences miss). Directly counters KidnapRAG's Bait/Mal-Ins documents *if* corpus sources admit provenance tagging — weaker against publicly retrievable "legitimate-looking" documents.
+- **TriShieldRAG** — three-ring defense-in-depth: statistical poisoning-signature detection, a Retrieval Scorer that re-ranks the retrieved set by a **provenance- and consistency-weighted trust score**, and a Cross-LLM Consensus layer. Its stated precondition (poison stays a minority of retrieved top-k) is exactly the assumption KidnapRAG's chain-Link reformulation step tries to break — a good test target for the chain.
+- **ProvenanceGuard** (IEEE TIFS 2026, "Provenance-Anchored Retrieval Integrity: An Information-Theoretic Framework for Defending RAG Systems Against Retrieval Poisoning") — evaluation dataset of 120,000 documents across medical (50k PubMed), legal (30k CourtListener) and other high-stakes domains; repo (nv262-lab/ProvenanceGuard) includes **ARD (Adaptive Retrieval Diversification)**, randomising the retrieval surface to prevent targeted poisoning — an information-theoretic counter to Bait rank optimisation.
+- Practitioner consensus in 2026 write-ups: defences intervene at three pipeline stages (ingestion provenance locks, retrieval-time verification, post-compromise forensics/traceback — e.g. D-RAG at ingestion, RAGForensics after compromise). The operative lesson matches KidnapRAG's mechanism analysis: anchor the *original query intent* across reasoning steps rather than filtering each retrieved document in isolation.
+
 ## Sources
 - arXiv: https://arxiv.org/abs/2607.00422 (v2) — EMNLP 2026 main conference
 - Code: https://github.com/chanwoochoi316/KidnapRAG
 - Related: [[explanation-graphrca-metacognition-rag-epistemic-control]]
+- RAGShield: five-layer provenance-verified defence for RAG KBs (arXiv preprint, 2026)
+- TriShieldRAG: three-ring defence-in-depth framework (arXiv preprint, 2026)
+- ProvenanceGuard dataset: IEEE DataPort (120k docs, medical/legal domains); code: https://github.com/nv262-lab/ProvenanceGuard
+- Securing RAG: taxonomy of attacks and defences (survey, 2026); "Protection Is Not One Event" survey of RAG protection research (2026)

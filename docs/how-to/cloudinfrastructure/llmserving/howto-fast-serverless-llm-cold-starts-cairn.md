@@ -6,7 +6,7 @@ topic: llm-serving
 source: 'arXiv: Fast Serverless LLM Cold Starts by Sharing and Prewarming Startup
   Work (Cairn) (arXiv:2611.16180)'
 source_url: https://arxiv.org/abs/2611.16180
-date: 2026-11-15
+date: 2026-12-20
 keywords:
 - knowledge-base
 - llm-serving
@@ -44,8 +44,17 @@ Cairn decomposes the cold-start timeline into model-dependent vs model-independe
 
 For any self-hosted, bursty LLM endpoint (spiky agents, CI-triggered inference, per-tenant models), this is a concrete tuning playbook: profile your cold-start breakdown first — if weights are &lt;20% of it, caching weights alone is the wrong lever; target compilation/profiling reuse instead. Even without CXL hardware, the principle "publish identical setup artifacts once, prewarm model-independent work, swap template processes" transfers to snapshot/restore and warm-pool designs.
 
+## Industry Landscape (added 2026-12-20, KB Zookeeper enrichment)
+Cairn's "share/prewarm the model-independent phase" thesis parallels 2025–2026 production systems, which mostly attack the problem via **snapshot/restore** rather than cross-server artifact sharing:
+- **Modal** — GPU memory snapshots (alpha 2025): saves a container's CPU-memory + GPU state after warmup so restore skips init; plus a content-addressable container filesystem with lazy FUSE block loading for sub-second volume access.
+- **RunPod FlashBoot** — instead of tearing down idle workers, snapshots the worker's **process state** so the next request restores it; reported to cut vLLM cold starts to ~90 s on serverless.
+- **AWS Lambda SnapStart** — microVM snapshot/restore pattern (pre-LLM origin, now cited in serverless-GPU comparisons).
+- Independent benchmarking (Cerebrium, six-workload suite): snapshot restore cut cold starts **~71% on average** — same order as Cairn's 4.1×–5.2× on the no-local-checkpoint path, but note snapshots still pay per-instance state capture whereas Cairn shares artifacts **across** servers via CXL.
+Practical reading: for self-hosted stacks without CXL, adopt the decomposition first (profile the cold-start timeline; if weights &lt;20%, target compilation/profiling reuse), then pick per-infra: process/memory snapshots (Modal/FlashBoot-style) are the closest commodity equivalent of Cairn's template-process swap.
+
 ## References
 
 - Paper: https://arxiv.org/abs/2611.16180
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2611.16180
 - Related KB note: `cloud-infrastructure/llm-serving/explanation-batch-makespan-llm-agent-workloads.md`
+- Industry: Modal GPU memory snapshots & content-addressable FS docs; RunPod FlashBoot vLLM cold-start write-up; Cerebrium serverless-GPU cold-start benchmark (2026)
