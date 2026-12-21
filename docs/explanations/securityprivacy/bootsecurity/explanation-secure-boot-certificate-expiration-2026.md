@@ -1,25 +1,24 @@
 ---
-title: 'Secure Boot Certificate Expiration: The June 2026 Deadline for Windows and
-  Linux'
+title: 'Secure Boot Certificate Expiration: Post-Deadline Status for Windows and Linux'
 diataxis: Explanation
 domain: security-privacy
 topic: boot-security
 source: Wired Backchannel
 source_url: https://www.wired.com/story/a-critical-deadline-is-approaching-for-windows-and-linux-security/
-date: 2026-10-19
+date: 2026-12-21
 keywords:
 - knowledge-base
 - boot-security
 - security-privacy
 - explanations
 ---
-# Secure Boot Certificate Expiration: The June 2026 Deadline for Windows and Linux
+# Secure Boot Certificate Expiration: Post-Deadline Status for Windows and Linux
 
-A security-deadline explainer: beginning **June 24, 2026**, the three 2011-era Microsoft certificates that cryptographically verify firmware and software loaded during system boot start expiring. These certificates are the linchpins of **Secure Boot**, the chain of trust that checks digital signatures of everything loaded at startup (UEFI firmware, bootloaders) to prevent **UEFI bootkits** — firmware malware that loads before the OS and before any antimalware protection exists.
+A security-deadline explainer: the three 2011-era Microsoft certificates that cryptographically verify firmware and software loaded during system boot began expiring in **June 2026**. These certificates are the linchpins of **Secure Boot**, the chain of trust that checks digital signatures of everything loaded at startup (UEFI firmware, bootloaders) to prevent **UEFI bootkits** — firmware malware that loads before the OS and before any antimalware protection exists.
 
-## Status as of September 2026
+## Status as of December 2026
 
-The first two deadlines have now passed: **KEK CA 2011 expired June 24** and **UEFI CA 2011 expired June 27**. The final one — **Windows Production PCA 2011, which signs the Windows bootloader itself — expires October 19, 2026**, making it the remaining hard deadline. Per Microsoft (KB5062710), devices that never received the 2023 replacement certificates still start and operate normally and keep receiving standard updates; what they lose is the ability to receive new early-boot protections — Windows Boot Manager updates, Secure Boot database updates, revocation lists, and mitigations for newly discovered boot-level vulnerabilities. Microsoft also notes this can affect scenarios that rely on Secure Boot trust, such as BitLocker hardening or third-party bootloaders. The practical action today is the same as before: verify your device has the 2023 certificate set (both DB **and** KEK must be updated) and prioritize any machine still on the 2011 chain ahead of October 19.
+**All listed 2011 certificate expirations have now passed.** KEK CA 2011 expired **June 24, 2026**, UEFI CA 2011 expired **June 27, 2026**, and Windows Production PCA 2011 expired **October 19, 2026**. Devices that never received the 2023 replacement certificates still start and operate normally and keep receiving standard updates; what they lose is the ability to receive new early-boot protections — Windows Boot Manager updates, Secure Boot database updates, revocation lists, and mitigations for newly discovered boot-level vulnerabilities. Microsoft also notes that this can affect scenarios that rely on Secure Boot trust, such as BitLocker hardening or third-party bootloaders. The practical action now is to verify that both **DB and KEK** contain the 2023 certificate set and prioritize any machine still on the 2011 chain.
 
 ## Why the keys exist
 
@@ -36,9 +35,9 @@ In 2023, researchers disclosed **LogoFail** — a family of vulnerabilities in t
 | Microsoft Corporation KEK CA 2011 | **June 24, 2026** *(expired)* | Microsoft Corporation KEK 2K CA 2023 | KEK | Signs updates to DB and DBX |
 | Microsoft UEFI CA 2011 | **June 27, 2026** *(expired)* | Microsoft UEFI CA 2023 | DB | Signs third-party boot loaders and EFI applications |
 | Microsoft UEFI CA 2011 | **June 27, 2026** *(expired)* | Microsoft Option ROM UEFI CA 2023 | DB | Signs third-party option ROMs |
-| Microsoft Windows Production PCA 2011 | **October 19, 2026** | Windows UEFI CA 2023 | DB | Signs the Windows boot loader |
+| Microsoft Windows Production PCA 2011 | **October 19, 2026** *(expired)* | Windows UEFI CA 2023 | DB | Signs the Windows boot loader |
 
-Note: during renewal of the UEFI CA 2011 certificate, Microsoft split it into two — one for boot-loader signing and one for option-ROM signing — so systems can trust option ROMs without trusting third-party boot loaders. The last expiring row signs the Windows bootloader itself, making **October 19 the most critical date** for long-term boot integrity.
+Note: during renewal of the UEFI CA 2011 certificate, Microsoft split it into two — one for boot-loader signing and one for option-ROM signing — so systems can trust option ROMs without trusting third-party boot loaders. The last expiring row signs the Windows bootloader itself; its October 19 expiry has now passed.
 
 ## What happens to machines that miss the update
 
@@ -64,14 +63,14 @@ Note: during renewal of the UEFI CA 2011 certificate, Microsoft split it into tw
 - **RHEL 7.9** (the first RHEL with Secure Boot) never receives a dual-signed shim; any future CVE fix there will be 2023-key-only and bootable only on firmware that has the 2023 cert enrolled.
 - Practical steps: update your firmware db if an OEM/fwupd update is available (`fwupd` works for bare-metal RHEL systems), then update the shim package; verify which keys a given shim is signed with via `sudo pesign -S -i /boot/efi/EFI/redhat/shimx64.efi`.
 
-## Operational checklist (post-June 2026)
+## Operational checklist (post-expiration)
 
-1. **Verify, don't just apply** — open Windows Security → Device Security → Secure Boot and confirm the 2023 certificate set is present in both DB and KEK (per KB5062710). The June deadlines have passed; this is now a verification step, not a pre-deadline precaution.
-2. **Fleet/enterprise:** inventory machines still on the 2011 certificate set — these are your exposure window until October 19. Prioritize them for the remaining Windows Production PCA 2011 expiry.
+1. **Verify, don't just apply** — open Windows Security → Device Security → Secure Boot and confirm the 2023 certificate set is present in both DB and KEK (per KB5062710). All June and October deadlines have passed; this is now a verification and remediation step.
+2. **Fleet/enterprise:** inventory machines still on the 2011 certificate set — their early-boot security-protection updates are already unavailable. Prioritize them for immediate remediation.
 3. Contact OEM support for hardware that lacks the 2023 chain after a full update — a firmware update from the manufacturer is required (the new chain must be anchored in UEFI firmware).
 4. For Linux: confirm your distro's shim is dual-signed or 2023-key-signed, and that the firmware `db` contains the 2023 certificate; use `pesign -S -i <shim>` to check signing keys and `sbchooser` (RHEL) before installing a new shim.
 5. **Do not revoke/remove the 2011 certificates** from `dbx`/firmware — dual-signed shims and option ROMs still depend on them.
-6. Unsupported Windows 10 installs: plan migration or accept that they will lose boot-layer patching entirely after October 19.
+6. Unsupported Windows 10 installs: plan migration or accept that they will lose boot-layer patching entirely; that loss is now in effect for devices that missed the update.
 
 ## References
 
@@ -79,6 +78,8 @@ Note: during renewal of the UEFI CA 2011 certificate, Microsoft split it into tw
 - [Windows Secure Boot certificates start expiring June 24 — NotebookCheck](https://www.notebookcheck.net/Windows-Secure-Boot-certificates-start-expiring-June-24.1304838.0.html)
 - [Windows Secure Boot certificate expiration and CA updates (KB5062710) — Microsoft Support](https://support.microsoft.com/en-us/topic/windows-secure-boot-certificate-expiration-and-ca-updates-7ff40d33-95dc-4c3c-8725-a9b95457578e)
 - [Expiration of Secure Boot signing certificates in 2026 — Red Hat](https://www.redhat.com/en/blog/expiration-secure-boot-signing-certificates-2026)
+
+*Status re-verified against Microsoft KB5062710 on 2026-12-21: the October 19, 2026 Windows Production PCA 2011 expiry has passed.*
 
 ## Further Reading (added 2026-10-19 by KB Zookeeper audit)
 

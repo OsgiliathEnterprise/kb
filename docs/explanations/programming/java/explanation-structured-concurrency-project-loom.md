@@ -28,20 +28,19 @@ Consequences:
 - **Observability**: a group is one unit you can time, trace, and attribute resource usage to — the same way a request is one unit in web servers.
 - **No leaked work**: you cannot fire-and-forget a task and lose the handle — the handle is the scope itself.
 
-## Where it stands (as of the JDK 27 cycle)
+## Where it stands (verified against OpenJDK, December 2026)
 
-The API has evolved through **several preview releases** (JEP 533, in its 7th preview, targeted at JDK 27), shaped by real-world usage and community feedback. Despite a deliberately **small surface area**, it covers a wide range of structured-concurrency patterns. Two design facts worth knowing from the Devoxx Belgium 2026 session:
-
-1. The latest design sits on top of a **new lower-level API**, which is an early glimpse of a future *lower-level structured concurrency API* — expect the primitive to keep moving in JDKs after the feature stabilizes.
-2. The feature is complementary to, not a replacement for, virtual threads: virtual threads make *spawning* cheap; structured concurrency makes *managing the group* safe and observable.
+OpenJDK lists **JEP 533 as `Closed / Delivered`, Release 27**, with the title **“Structured Concurrency (Seventh Preview)”**. The summary still explicitly calls this a **preview API**: delivery in JDK 27 does not make it a final, stable API. The feature has progressed through incubator and preview releases since JDK 19, with the seventh preview in JDK 27.
 
 ### Preview 7 changes (JDK 27) — exception handling and typing
 
-The seventh preview was elevated to *integrated* status for JDK 27 and focuses on exception ergonomics rather than structure:
+The official JEP documents these API changes:
 
-- **`join()` now throws `java.util.concurrent.ExecutionException`** (instead of the earlier `FailedException`) for the standard joiners (`allSuccessfulOrThrow`, `anySuccessfulOrThrow`, `awaitAllSubtasks`) — teams catching the old type must update their catches when moving to JDK 27.
-- **`StructuredTaskScope` and `Joiner` gain a third type parameter `R_X`** (the exception type `join()` can throw): `Joiner<T, R>` becomes `Joiner<T, R, R_X>`.
-- **New `open` overload** accepting a configuration operator, so the default join policy can be customized without a second call:
+- **`StructuredTaskScope` and `Joiner` gain a third type parameter `R_X`** for the exception that `join()` can throw: `Joiner<T, R>` becomes `Joiner<T, R, R_X>`.
+- **New `open` overload** accepting an `UnaryOperator` configuration function, so the default join policy can be customized directly.
+- The joiner factories **`allSuccessfulOrThrow()`**, **`anySuccessfulOrThrow()`**, and **`awaitAllSuccessfulOrThrow()`** now create joiners whose `join()` throws **`java.util.concurrent.ExecutionException`** when the outcome is an exception. Overloads accept a `Function` to produce a different exception.
+- **`awaitAll()` has been removed.**
+- **`onTimeout()` has been replaced by `timeout()`**. If `timeout()` throws, the thrown exception has a **`CancelledByTimeoutException`** as its cause.
 
 ```java
 try (var scope = StructuredTaskScope.open(
@@ -52,7 +51,7 @@ try (var scope = StructuredTaskScope.open(
 }
 ```
 
-Unchanged from earlier previews: subtasks inherit `ScopedValue` bindings (JEP 506), the JSON thread-dump format still exposes scope hierarchies for tooling, and `StructureViolationException` still fires when a scope escapes try-with-resources or is forked from a non-owner thread. The API shape set in preview 5 is holding, so the design appears to be converging — but JEP 533 does not commit to a finalization timeline.
+Unchanged from earlier previews: subtasks inherit `ScopedValue` bindings (JEP 506), and the JSON thread-dump format exposes scope hierarchies for tooling. Because the API is still in preview, track JEP 533 before pinning it in library code.
 
 ## Related Loom/runtime context (Devoxx Belgium 2026)
 
@@ -72,6 +71,8 @@ Ron Pressler's companion keynote ("Java — The Year of the Runtime!") frames st
 - [Java — The Year of the Runtime! (Ron Pressler, Devoxx Belgium 2026)](https://inside.java/2026/10/11/devoxxbelgium-runtime-year-keynote/)
 - [OpenJDK JEP 533: Structured Concurrency](https://openjdk.org/jeps/533)
 - [JEP 533 Tightens Exception Handling in Java's Structured Concurrency for JDK 27 (InfoQ)](https://www.infoq.com/news/2026/05/jep-533-jdk-27/)
+
+*OpenJDK JEP 533 re-verified 2026-12-21: Release 27, seventh preview; removed `awaitAll()` and replaced `onTimeout()` with `timeout()`.*
 
 ## Further Reading (added 2026-10-19 by KB Zookeeper audit)
 

@@ -5,7 +5,7 @@ domain: programming
 topic: java
 source: Spring Blog
 source_url: https://spring.io/blog/2026-06-21/spring-boot-41-and-spring-batch
-date: 2026-10-19
+date: 2026-12-21
 keywords:
 - knowledge-base
 - java
@@ -17,6 +17,8 @@ keywords:
 Spring Batch was designed assuming a SQL database for job state. Recent Spring Batch versions decoupled the `JobRepository` from JDBC, and **Spring Boot 4.1 ships first-class autoconfiguration** (`spring-boot-starter-batch-data-mongodb`) so document-store users get the same zero-config experience JDBC users always had — no more keeping a relational database around just to store batch metadata.
 
 This note walks through a complete example: Batch state in **MongoDB**, data read from `customers.csv`, written into a PostgreSQL `customers` table, all services launched by a `compose.yaml`.
+
+*Current status (verified 2026-12-21): the Spring Boot 4.1 documentation remains valid for this example, but it now points to **Spring Boot 4.2.0** as the latest stable version. For a new project, use the current stable documentation; the MongoDB schema property below is unchanged.*
 
 ## Goal
 
@@ -50,6 +52,12 @@ Key details:
 
 - `spring.batch.data.mongodb.schema.initialize=true` tells the new starter to create the collections (and indexes) the `JobRepository` needs — the MongoDB equivalent of what JDBC autoconfiguration has done for SQL users.
 - Spring Boot's SQL init (`spring.sql.init.mode=always`) runs the Postgres schema on startup, so the destination table is self-serve too.
+
+Additional 4.1 settings from the reference documentation:
+
+- If creating the job repository should not open a database connection, set **`spring.batch.jdbc.database-type`** explicitly (for example, `postgresql`). This is useful for ahead-of-time processing and AOT-cache training runs.
+- If multiple `Job` beans exist, select one with **`spring.batch.job.name`**; otherwise startup execution is ambiguous.
+- Adding `@EnableBatchProcessing` disables Boot's Batch auto-configuration, including JDBC/MongoDB schema initialization. In that case, configure the job repository through the `@Enable*JobRepository` annotations instead.
 
 ## Step 3 — Define the job (two steps in sequence)
 
@@ -133,6 +141,7 @@ The historical coupling between Spring Batch and a relational database was alway
 
 - [MongoDB-backed Spring Batch jobs and more in Spring Boot 4.1 (Spring Blog)](https://spring.io/blog/2026-06-21/spring-boot-41-and-spring-batch)
 - [Spring Batch :: Spring Boot reference documentation](https://docs.spring.io/spring-boot/4.1/reference/io/spring-batch.html)
+- [Spring Batch :: latest stable Spring Boot reference (4.2.0)](https://docs.spring.io/spring-boot/reference/io/spring-batch.html)
 
 ## Further Reading (added 2026-10-19 by KB Zookeeper audit)
 
