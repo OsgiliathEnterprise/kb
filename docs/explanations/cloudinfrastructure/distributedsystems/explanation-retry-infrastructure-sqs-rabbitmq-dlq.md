@@ -43,8 +43,18 @@ The article's managed-queue example uses a seven-day delayed-retry ceiling, 30-d
 
 Page on business impact—for example, `renewal deadline passed, attempts rising, no successful send`—rather than on a green consumer dashboard alone. Include message ID, merchant ID, deadline, attempt count, and provider error so an on-call engineer can safely redrive the job. A single provider 429 should not normally wake someone overnight; a missed business deadline can.
 
+## Provider-specific DLQ behavior
+
+The official documentation adds important operational constraints:
+
+- **Amazon SQS:** the DLQ must be in the same AWS account and Region as the source queue. A redrive policy sets `maxReceiveCount`; a redrive allow policy controls which source queues may use the DLQ. For standard queues, retention age is based on the original enqueue timestamp, while FIFO queues reset that timestamp when the message moves. AWS recommends a DLQ retention period longer than the source queue's. Avoid a FIFO DLQ when exact ordering must be preserved.
+- **RabbitMQ:** messages are dead-lettered after rejection with `requeue=false`, TTL expiry, queue-length overflow, or exceeding a quorum queue's delivery limit; expiration of the whole queue does not dead-letter its messages. Prefer policies over hardcoded `x-arguments`, and grant read permission on the source queue plus write permission on the DLX. Without an explicit dead-letter routing key, the original routing keys are used. Dead-letter cycles are possible, so redrive needs a bounded retry policy.
+
+DLQ placement and redrive do not remove the need for idempotent workers: a retry or controlled redrive can still repeat a downstream side effect.
+
 ## References
 
 - [Original DEV.to article](https://dev.to/brodyvance2149/retrying-failed-jobs-infrastructure-sqs-rabbitmq-managed-queue-trade-offs-for-eu-saas-4del)
 - [AWS SQS dead-letter queues](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html)
+- [AWS SQS dead-letter queue configuration](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-configure-dead-letter-queue.html)
 - [RabbitMQ dead-letter exchanges](https://www.rabbitmq.com/docs/dlx)

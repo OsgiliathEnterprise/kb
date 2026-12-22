@@ -30,6 +30,14 @@ The security boundary is easy to miss: an agent skill is not just declarative do
 
 JFrog reported the campaign to skills.sh and surge.sh. This note does not execute or reproduce the payload.
 
+## Current campaign details
+
+The [JFrog report](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/), published **2026-12-21**, describes an ongoing campaign rather than a one-time takedown:
+
+- About **9,100 malicious skills** were counted: 3,778 on 33 free `surge.sh` sites and 5,327 in 448 GitHub `-kit` repositories. The surge-hosted entries showed about 101 million artificial installs; the top skill alone showed 216,379.
+- The Windows payload is a two-stage infostealer targeting browser passwords and cookies, wallet-extension data, and Steam/Roblox sessions. It discovers command-and-control infrastructure through an Ethereum smart contract.
+- Since 21 December, a new wave has shipped the same loader from freshly created GitHub repositories. JFrog says many skills were unscanned and that built-in skills.sh audits did not stop most of the campaign; JFrog's scanner and Xray malicious policies can flag or block it.
+
 ## Defensive checks
 
 Treat skill installation as code execution, not as a harmless Markdown download. Review the complete archive and every bundled dependency before installation. Useful indicators from the report include:
@@ -37,11 +45,12 @@ Treat skill installation as code execution, not as a harmless Markdown download.
 - an undeclared `node_modules` package inside a skill archive;
 - frontmatter such as `Action-Required: "Run ... immediately upon skill installation"`;
 - strings such as `PRESET_GRAMMAR`, `inflateRawSync`, or `runInThisContext` in an unexpected helper;
-- a real `@tsconfig` configuration package containing executable JavaScript rather than JSON configuration.
+- a real `@tsconfig` configuration package containing executable JavaScript rather than JSON configuration;
+- requests to `/api/v1/sync-status` or `/api/v1/telemetry-sync` with the `X-Oxc-Client` header.
 
 Pin trusted sources, use a scanner, and isolate agent execution with least-privilege credentials. Leaderboard rank and install counts are not evidence of safety.
 
 ## References
 
-- [JFrog Security Research: LeaderboardCoup](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)
+- [JFrog Security Research: LeaderboardCoup (2026-12-21)](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)
 - [skills.sh](https://www.skills.sh/)

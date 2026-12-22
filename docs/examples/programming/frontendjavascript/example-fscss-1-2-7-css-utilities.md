@@ -70,8 +70,20 @@ $brand: #0af;
 
 The first defined variable wins; otherwise the first literal is used. One declaration is emitted per property, avoiding duplicate declarations and leaked `$/missing` values.
 
+## Additional verified behavior
+
+The [official utilities guide](https://fscss.devtem.org/utilities) confirms several details worth preserving:
+
+- `hex(start - end, count)` returns a comma-separated color list. It accepts either range order and negative values; `even` is the default, while `jitter` and `random` change the step pattern.
+- `uri()` accepts backticks, double quotes, or single quotes. It adds `xmlns` when missing, collapses whitespace, percent-encodes non-ASCII characters, and resolves FSCSS variables before encoding.
+- Fallback chains emit one value per property: the first defined variable wins, otherwise the first literal is used. A winning `!important` is retained; required `$/name!` variables should not be given a fallback.
+- From 1.2.7, `str()` and `exec()` also accept backtick-wrapped content, reducing nested-quote escaping.
+
+Keep `viewBox` on generated SVGs. Prefer the CLI for production compilation and the runtime for prototyping.
+
 ## References
 
 - [Original DEV.to article](https://dev.to/fscss-ttr/fscss-127-hex-palettes-uri-svg-masks-and-a-pure-css-fan-graph-4fll)
-- [FSCSS v1.2.7 GitHub release](https://github.com/Figsh/xfscss/releases/tag/v1.2.7)
+- [FSCSS project repository](https://github.com/fscss-ttr/FSCSS)
 - [FSCSS utilities documentation](https://fscss.devtem.org/utilities)
+- [FSCSS v1.2.7 GitHub release](https://github.com/Figsh/xfscss/releases/tag/v1.2.7)

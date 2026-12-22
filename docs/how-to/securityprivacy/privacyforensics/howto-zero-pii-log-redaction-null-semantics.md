@@ -5,14 +5,29 @@ domain: security-privacy
 topic: privacy-forensics
 source: DEV.to Tech News
 source_url: https://dev.to/kanta13jp1/zero-pii-log-hygiene-without-weakening-your-privacy-gates-batch-185-3ji6
-date: 2026-12-22
+date: '2026-12-22'
 keywords:
 - knowledge-base
 - privacy-forensics
 - security-privacy
 - how-to
 ---
-# Zero-PII Log Hygiene: Fix Sources and Preserve Null Semantics
+---
+created: '2026-12-22'
+updated: '2026-12-22'
+type: howto
+title: 'Zero-PII Log Hygiene: Fix Sources and Preserve Null Semantics'
+domain: security-privacy
+topic: privacy-forensics
+source: DEV.to Tech News
+source_url: https://dev.to/kanta13jp1/zero-pii-log-hygiene-without-weakening-your-privacy-gates-batch-185-3ji6
+tags:
+- knowledge-base
+- privacy-forensics
+- security-privacy
+- how-to
+visibility: public
+---# Zero-PII Log Hygiene: Fix Sources and Preserve Null Semantics
 
 When an automated privacy gate fails, do not weaken the rule or add an ad-hoc allowlist. Fix the source record and keep the guardrail intact. The article's incident involved a raw Windows temp-directory path in an old Markdown heading and a broken inline-code token; correcting those source defects restored the readiness check without changing `_PRIVACY_RULES`.
 
