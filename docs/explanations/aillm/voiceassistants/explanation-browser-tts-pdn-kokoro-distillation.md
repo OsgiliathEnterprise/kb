@@ -1,0 +1,54 @@
+---
+title: How Browser TTS Became 12.9× Faster with Distillation and a Custom WebAssembly
+  Runtime
+diataxis: Explanation
+domain: AI-LLM
+topic: Voice-Assistants
+source: HackerNews
+source_url: https://mesmer.tools/free-tools/tts-generator
+date: 2026-12-22
+keywords:
+- knowledge-base
+- Voice-Assistants
+- AI-LLM
+- explanations
+---
+# How Browser TTS Became 12.9× Faster with Distillation and a Custom WebAssembly Runtime
+
+The [Paradee browser TTS page](https://mesmer.tools/free-tools/tts-generator) demonstrates a complete local speech pipeline: text is converted to phonemes by a JavaScript port of **misaki**, a distilled voice model runs in the **pdn WebAssembly engine**, and audio is streamed from a background worker. The page reports a **12.9× speed-up** over its Paradee v1.1 baseline on one desktop CPU core. Those are the author's measurements, not an independent benchmark.
+
+![Browser TTS pipeline](browser-tts-pdn-pipeline.svg)
+
+## Where the time and memory go
+
+The baseline Paradee v1.1 model is described as 7.6M parameters, an 8.46 MB file, about **15× real-time** on the test core, and a 3.6-second cold start to first sound. The final pdn configuration is much smaller and streams audio: the page reports a 136 kB runtime instead of onnxruntime-web's 21.6 MB runtime, a 2.32 MB model for the smallest configuration, and roughly 60 ms to first sound in the reported local test.
+
+The optimization sequence combines several independent techniques:
+
+1. **Faster DSP**: closed-form sine banks, block STFTs, and session-built tables.
+2. **Smaller text model and packed weights**: 4/6/8-bit storage with unpacking at load.
+3. **Copy-free decoder head**: tensor layouts designed to avoid inter-stage copies.
+4. **Decoder-head redesign**: a GAN-trained head and a distilled, narrower trunk.
+5. **Quantization-aware training**: int8 math for the largest matrix multiplications.
+6. **Streaming architecture**: removal of the LSTM path and chunked text/decoder processing.
+7. **Custom pdn runtime**: SIMD128/relaxed-SIMD, int8 dot products, FFT-based DSP, and streaming.
+
+The important system lesson is that model distillation alone is not enough: runtime size, memory traffic, and time-to-first-audio determine the interactive experience.
+
+## Quality, portability, and licensing checks
+
+The page reports UTMOS and word-error-rate results within noise of the baseline, with some statistically significant naturalness gains for the full v2f model. Phone numbers are explicitly **emulated** with Chrome CPU throttling, so treat absolute phone timings as estimates rather than device lab results.
+
+Before reusing the bundle, verify the published hashes:
+
+```bash
+sha256sum -c SHA256SUMS
+```
+
+Check the license notices carefully. The models, engine, and JavaScript are identified as Apache-2.0, but the optional **eSpeak NG** phonemizer fallback is GPL-3.0-or-later. Also preserve the required Kokoro, Paradee, Phonon, and voice-dataset credits.
+
+## References
+
+- [Original TTS article and interactive demo](https://mesmer.tools/free-tools/tts-generator)
+- [Published model checksums](https://mesmer.tools/paradee/onnx/SHA256SUMS)
+- [pdn bundle checksums](https://mesmer.tools/paradee/v2/SHA256SUMS)

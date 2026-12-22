@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6.0 26.0 878.0 258.0" width="878" height="258">
+<rect x="6.0" y="26.0" width="878.0" height="258.0" fill="#ffffff"/>
+<rect x="30.0" y="50.0" width="230.0" height="90.0" rx="8" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="330.0" y="50.0" width="230.0" height="90.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="630.0" y="50.0" width="230.0" height="90.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 260.0 95.0 L 330.0 95.0"/><line x1="330.0" y1="95.0" x2="317.4" y2="88.9"/><line x1="330.0" y1="95.0" x2="317.4" y2="101.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 560.0 95.0 L 630.0 95.0"/><line x1="630.0" y1="95.0" x2="617.4" y2="88.9"/><line x1="630.0" y1="95.0" x2="617.4" y2="101.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="17" fill="#1e1e1e" text-anchor="start"><tspan x="45.0" y="83.6">Offline encoder</tspan><tspan x="45.0" y="104.8">PBR texture set + preset</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="345.0" y="82.8">Compressed latent bundle</tspan><tspan x="345.0" y="102.8">smaller disk / VRAM footprint</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="645.0" y="82.8">HLSL / D3D12 decode</tspan><tspan x="645.0" y="102.8">GPU ALU or matrix cost</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="216.0">Trade memory capacity and bandwidth for shader compute; benchmark both.</tspan></text>
+</svg>

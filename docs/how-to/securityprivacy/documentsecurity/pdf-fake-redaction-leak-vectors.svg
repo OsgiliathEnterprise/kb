@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 978.0 423.0" width="978" height="423">
+<rect x="16.0" y="-4.0" width="978.0" height="423.0" fill="#ffffff"/>
+<rect x="40.0" y="70.0" width="340.0" height="40.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="130.0" width="340.0" height="55.0" rx="8" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="200.0" width="340.0" height="55.0" rx="8" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="270.0" width="340.0" height="55.0" rx="8" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="340.0" width="340.0" height="55.0" rx="8" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="430.0" y="130.0" width="230.0" height="120.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="710.0" y="70.0" width="260.0" height="45.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="710.0" y="135.0" width="260.0" height="45.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="710.0" y="200.0" width="260.0" height="45.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="710.0" y="265.0" width="260.0" height="60.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="430.0" y="300.0" width="230.0" height="60.0" rx="8" fill="#e5dbff" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 380.0 160.0 L 428.0 160.0"/><line x1="428.0" y1="160.0" x2="415.4" y2="153.9"/><line x1="428.0" y1="160.0" x2="415.4" y2="166.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 840.0 115.0 L 840.0 135.0"/><line x1="840.0" y1="135.0" x2="843.5" y2="127.8"/><line x1="840.0" y1="135.0" x2="836.5" y2="127.8"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 840.0 180.0 L 840.0 200.0"/><line x1="840.0" y1="200.0" x2="843.5" y2="192.8"/><line x1="840.0" y1="200.0" x2="836.5" y2="192.8"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 840.0 245.0 L 840.0 265.0"/><line x1="840.0" y1="265.0" x2="843.5" y2="257.8"/><line x1="840.0" y1="265.0" x2="836.5" y2="257.8"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 660.0 185.0 L 708.0 125.0"/><line x1="708.0" y1="125.0" x2="695.3" y2="131.0"/><line x1="708.0" y1="125.0" x2="704.9" y2="138.7"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="90.0" y="34.4">Fake PDF redaction: leak vectors vs. flat-raster burn-in defence</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="91.2">Naive 'redaction' = vector rect over text stream</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="149.2">Leak 1: hidden text survives</tspan><tspan x="55.0" y="166.7">(pdftotext / Ctrl+A recovers it)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="219.2">Leak 2: unapplied /Redact + /Square</tspan><tspan x="55.0" y="236.7">annotations in /Annots array</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="289.2">Leak 3: /Info + XMP metadata</tspan><tspan x="55.0" y="306.7">(author, producer, filenames)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="359.2">Leak 4: incremental %%EOF revisions</tspan><tspan x="55.0" y="376.7">(old unredacted objects intact)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="445.0" y="151.2">Two-pass leak scanner</tspan><tspan x="445.0" y="168.7">(PDF.js, local)</tspan><tspan x="445.0" y="186.2"> </tspan><tspan x="445.0" y="203.7">Pass A: dark-rect vs text</tspan><tspan x="445.0" y="221.2">bbox intersection (CTM stack)</tspan><tspan x="445.0" y="238.7">Pass B: raw %%EOF count,</tspan><tspan x="445.0" y="256.2">/Annots, /Info inspection</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="725.0" y="93.2">1. Render page to canvas</tspan><tspan x="725.0" y="110.7">(150-300 DPI, rotation-normalized)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="725.0" y="158.2">2. Burn opaque RGB pixels into</tspan><tspan x="725.0" y="175.7">raster under each redaction box</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="725.0" y="223.2">3. Rebuild new PDFDocument</tspan><tspan x="725.0" y="240.7">(pdf-lib, images only,</tspan><tspan x="725.0" y="258.2">updateMetadata:false)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="725.0" y="284.2">4. Self-verify: 0 text items, 0</tspan><tspan x="725.0" y="301.7">metadata, 0 annots, 1 %%EOF,</tspan><tspan x="725.0" y="319.2">100% opaque masked pixels</tspan><tspan x="725.0" y="336.7">(getImageData + pypdf/PyMuPDF)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="445.0" y="321.2">ReDoS guard on user regex:</tspan><tspan x="445.0" y="338.7">reject nested quantifiers,</tspan><tspan x="445.0" y="356.2">backreferences, unbounded</tspan><tspan x="445.0" y="373.7">wildcards before compile</tspan></text>
+</svg>
