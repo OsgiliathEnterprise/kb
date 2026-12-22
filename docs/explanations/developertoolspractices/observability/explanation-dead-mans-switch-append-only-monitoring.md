@@ -50,7 +50,8 @@ Also compare registered checks with actual invocation paths:
 
 ```bash
 # Produce sorted lists of registered names and names appearing in cron/timer ping URLs.
-# comm -23 registered spoken lists registrations that never invoke a ping.
+python3 -c "import re,pathlib;print('\n'.join(re.findall(r'^  ([a-z0-9-]+):',pathlib.Path('checks.yaml').read_text(),re.M)))" | sort > /tmp/registered
+{ crontab -l; systemctl list-timers --all --no-legend; } 2>/dev/null | grep -o '/ping/[a-z0-9-]*' | cut -d/ -f3 | sort -u > /tmp/spoken
 comm -23 /tmp/registered /tmp/spoken
 ```
 

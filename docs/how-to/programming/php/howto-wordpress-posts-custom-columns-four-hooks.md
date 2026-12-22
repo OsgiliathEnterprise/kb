@@ -14,7 +14,7 @@ keywords:
 ---
 # Add Custom Columns to the WordPress Posts List with Four Hooks
 
-The WordPress Posts list can show a post ID and a computed word count without a database migration. Four hooks are enough: one to register the columns, one to render each cell, one to make a column sortable, and one to set its width.
+The WordPress Posts list can show a post ID and a computed word count without a database migration. Four hooks are enough: one to register the columns, one to render each cell, one to make a column sortable, and one to set its width. The source article reports testing with PHP 8.5; verify the hooks and escaping behavior on your target WordPress and PHP versions.
 
 ## 1. Register the columns
 

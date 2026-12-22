@@ -6,7 +6,7 @@ domain: cloud-infrastructure
 topic: kubernetes
 source: kubernetes.io
 source_url: https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/
-date: 2026-11-24
+date: 2026-12-22
 keywords:
 - knowledge-base
 - kubernetes
@@ -15,7 +15,7 @@ keywords:
 ---
 # Kubernetes v1.38 Sneak Peek: CRI cgroup Driver, kuberc GA, Pod-Level Resources, DRA Partitions
 
-The release team published the **v1.38 sneak peek on 2026-11-23**; the release is planned for **Wednesday, 2026-12-16**. For upgrade planning, the breaking changes matter more than the shiny gates — v1.38 has two real ones (cgroup driver discovery, swap semantics) plus cleanups that will silently break scripts.
+The release team published the **v1.38 sneak peek on 2026-11-23**. The official changelog now contains **v1.38.0**, so this note preserves the pre-release snapshot rather than serving as final upgrade guidance. For deployment decisions, re-check the final release and urgent upgrade notes, especially the breaking changes and cleanups below.
 
 ## Breaking change 1: the container runtime must report the cgroup driver (KEP-4033)
 
@@ -37,7 +37,7 @@ On cgroup v2 nodes configured with `LimitedSwap`, kubelet v1.38 applies swap lim
 - **cgroup v1 phase-out continues (KEP-5573):** since v1.35 kubelet refuses to start on cgroup v1 nodes unless `failCgroupV1: false`; the escape hatch still exists in v1.38 but is explicitly a short-term fix — plan the cgroup v2 migration.
 - **Admission webhooks no longer see authn/authz virtual resources (KEP-5793):** with `ExcludeAdmissionWebhookVirtualResources` on-by-default since v1.37, validating/mutating webhooks stop receiving virtual writes to `TokenReview`, `SelfSubjectReview`, `SubjectAccessReview`, `SelfSubjectAccessReview`, `LocalSubjectAccessReview`, `SelfSubjectRulesReview`. New webhook configs naming these get a deprecation warning; the gate will be locked on at stable.
 
-## Featured enhancements (expected in v1.38)
+## Featured enhancements in v1.38
 
 | Feature | State | Why it matters |
 | --- | --- | --- |
