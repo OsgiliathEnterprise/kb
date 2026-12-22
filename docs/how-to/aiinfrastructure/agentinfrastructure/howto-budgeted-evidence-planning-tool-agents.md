@@ -42,12 +42,13 @@ Tool-using agents often make decisions after reading independent systems at diff
 2. Record source-wide and requested group receipts in a certificate rather than assuming a common snapshot.
 3. Bound each source's observation window with local revision fences.
 4. Use the dynamic program to estimate optimistic verifier bounds for selected group-count refinements.
-5. Keep observing while the bounds can settle the threshold; otherwise stop and abstain when required.
+5. Keep observing while the bounds can settle the threshold; otherwise stop and abstain when required. The full text describes a polynomial-time reachability calculation that can supply a sound stopping reason even before remaining intervals are refined.
 
 The paper also releases the planner, replay fixtures and verifiers, including controlled PostgreSQL and SQLite fixtures for independent checks of two decisions.
 
 ## Results
 
+- The full text evaluates **six sequential sensing policies and a hindsight ceiling** over the 6,435 scenarios, and checks the planner against exhaustive search.
 - Across **6,435 procurement and county replay scenarios**, adding the stopping rule to a greedy observation policy preserved its verdict on every task.
 - At a budget of **four**, additional group requests decreased by **26.8% in procurement** and **37.9% in the county replay**.
 - Every issued verdict agreed with the reference.
@@ -59,5 +60,7 @@ This is relevant to agent runtimes and database-backed tools where evidence arri
 ## References
 
 - Paper: https://arxiv.org/abs/2612.31172
+- Full text: https://arxiv.org/html/2612.31172v1
 - PDF: https://arxiv.org/pdf/2612.31172
+- DOI: https://doi.org/10.48550/arXiv.2612.31172 — subjects cs.AI and cs.DB.
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.31172

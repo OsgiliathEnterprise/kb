@@ -74,13 +74,13 @@ The `<=>` operator computes cosine distance. The authorization predicates restri
 
 ## 4. Pass only authorized chunks to Bedrock
 
-Send the query embedding to the retrieval step and place only the returned, authorized chunks into the prompt sent to Amazon Bedrock. Once confidential text enters the model context, a later prompt instruction is not a reliable security boundary.
+Send the query embedding to the retrieval step and place only the returned, authorized chunks into the prompt sent to Amazon Bedrock. Once confidential text enters the model context, a later prompt instruction is not a reliable security boundary. **Repository caveat:** the linked implementation is currently retrieval-only; it uses Bedrock optionally for embeddings and does not perform language-model generation, so the prompt step describes the article's architecture rather than code in that repository.
 
 ## 5. Test filtered vector search separately
 
 The article's reference implementation reports five passing Python unit tests, with PostgreSQL integration and Bedrock end-to-end testing still pending. Treat it as an educational reference, not a production-ready deployment.
 
-HNSW and IVFFlat approximate indexes need separate validation under selective permission filters. Depending on the planner and pgvector version, filtering can happen after candidate generation, reducing recall or returning too few rows. Compare exact search, iterative index scans, and filter-column indexes at the expected selectivity and recall target.
+HNSW and IVFFlat approximate indexes need separate validation under selective permission filters. The pgvector documentation states that exact nearest-neighbor search provides perfect recall, while approximate indexes trade some recall for speed. Depending on the planner and pgvector version, filtering can happen after candidate generation, reducing recall or returning too few rows. Compare exact search, iterative index scans, and filter-column indexes at the expected selectivity and recall target. Exact search gives perfect recall, but approximate indexes can change results as data and index contents change. The repository's `sql/002_indexes.sql` provides alternative HNSW/IVFFlat examples for this follow-up evaluation.
 
 ## Related
 
@@ -91,3 +91,5 @@ HNSW and IVFFlat approximate indexes need separate validation under selective pe
 
 - [DZone: Building Secure Enterprise RAG With AWS Bedrock and PostgreSQL](https://dzone.com/articles/secure-enterprise-rag-with-postgresql)
 - [Reference implementation: secure-rag-pgvector-bedrock](https://github.com/selva-git1982/secure-rag-pgvector-bedrock)
+- [pgvector documentation: exact and approximate indexing](https://github.com/pgvector/pgvector#indexing)
+- [Repository vector-index examples: HNSW and IVFFlat](https://github.com/selva-git1982/secure-rag-pgvector-bedrock/blob/main/sql/002_indexes.sql)

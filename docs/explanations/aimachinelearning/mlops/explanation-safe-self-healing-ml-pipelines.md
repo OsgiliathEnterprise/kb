@@ -73,10 +73,16 @@ Candidate promotion should enforce quality, slice, and operational gates. The ar
 
 A transactional registry compare-and-set operation prevents a stale recovery job from overwriting a newer production decision. MLflow-style `champion` aliases can be moved independently of inference code while registry metadata preserves lineage and rollback.
 
-The Python snippets assume custom `drift_store`, `telemetry`, `recovery`, and `registry` services. They illustrate controller logic, not drop-in libraries.
+The Python snippets assume custom `drift_store`, `telemetry`, `recovery`, and `registry` services. They illustrate controller logic, not drop-in libraries. Official MLflow documentation confirms that the Model Registry provides versioning, lineage, tags, and mutable aliases such as `champion`; the article's `compare_and_set_alias` function is illustrative, not a built-in MLflow API.
 
 Finally, observe every suppressed alert, fallback, retraining request, rejected candidate, promotion, and rollback. Use failure injection and chaos tests to validate detection accuracy, recovery latency, fallback effectiveness, and rollback reliability before production incidents expose weaknesses.
+
+In MLflow, a mutable alias can be addressed as `models:/<registered-model>@champion`; reassigning the alias changes the deployment target. The article's `compare_and_set_alias` operation remains illustrative rather than a built-in MLflow API.
+
+A concrete implementation of sustained-evidence logic is a Prometheus alerting rule: the optional `for` clause keeps an alert pending until the condition remains active for the configured duration, while `keep_firing_for` can reduce flapping. The article does not prescribe a particular vendor, so the threshold should be chosen for the system.
 
 ## References
 
 - [DZone: Engineering Self-Healing AI Pipelines](https://dzone.com/articles/engineering-self-healing-ai-pipelines)
+- [MLflow Model Registry documentation](https://mlflow.org/docs/latest/ml/model-registry/)
+- [Prometheus alerting rules](https://prometheus.io/docs/prometheus/latest/configuration/alerting_rules/) — `for` and `keep_firing_for` semantics.

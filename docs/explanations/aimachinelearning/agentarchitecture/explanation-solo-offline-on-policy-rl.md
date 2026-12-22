@@ -57,4 +57,5 @@ SOLO is relevant to agent training because it addresses the environment-simulati
 
 - Paper: https://arxiv.org/abs/2612.31328
 - PDF: https://arxiv.org/pdf/2612.31328
+- DOI: https://doi.org/10.48550/arXiv.2612.31328 — submitted 18 Dec 2026; subjects cs.LG, cs.AI and cs.CL.
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.31328

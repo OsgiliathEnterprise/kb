@@ -17,7 +17,7 @@ keywords:
 
 **Authors:** Wesley H. Kwan , Fabiha Neaz , Dev Mayank Thakkar , Rakibul Hasan
 
-**Venue:** Under review (arXiv comments).
+**Venue:** Under review (arXiv comments): 19 pages, 6 tables, 5 figures; subjects cs.CR, cs.AI, cs.CY and cs.HC.
 
 ## Overview
 
@@ -58,4 +58,5 @@ This is a useful reference for LLM privacy evaluation because it treats privacy 
 
 - Paper: https://arxiv.org/abs/2612.31206
 - PDF: https://arxiv.org/pdf/2612.31206
+- DOI: https://doi.org/10.48550/arXiv.2612.31206
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.31206

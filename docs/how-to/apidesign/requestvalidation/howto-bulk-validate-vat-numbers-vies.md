@@ -28,9 +28,9 @@ A normalized result should retain fields such as `input`, `fullVatNumber`, `coun
 
 ## 2. Treat national-gateway errors as a separate state
 
-VIES proxies requests to national tax gateways. A transient throttle or gateway outage must not be converted into “invalid.” Use controlled concurrency (the article suggests 2–3 parallel requests), exponential backoff, and a distinct `MEMBER_STATE_UNAVAILABLE` / `serviceUnavailable` path. Retry only transient failures and preserve the original input for audit.
+The article identifies throttling as `MS_MAX_CONCURRENT_REQ` and gateway unavailability as `MS_UNAVAILABLE`; neither means the VAT number is invalid. Use controlled concurrency (the article suggests 2–3 parallel requests), exponential backoff, and a distinct unavailable/throttled path while retaining `serviceUnavailable` in the normalized output. Retry only transient failures and preserve the original input for audit.
 
-Before a large billing batch, check the VIES `check-status` capability for member-state availability rather than assuming every national gateway is reachable.
+Before a large billing batch, use the article's `member-state-status` Actor mode to check national-gateway availability; confirm the current EC `check-status` contract before relying on it in production.
 
 ## 3. Run the article's third-party Actor example
 
@@ -76,6 +76,8 @@ The same Actor can be exposed to Claude or Cursor through `@apify/actors-mcp-ser
 ```
 
 For a direct integration, implement the same normalization, retry, and audit-proof rules against the official endpoint instead of relying on the wrapper.
+
+Verification note (2026-12-22): the original article confirms the GR→EL, GB/XI, `requestIdentifier`, and national-gateway distinctions. The official EC endpoint could not be fetched during this review, so confirm the current EC API contract before production; the Apify Actor remains a third-party wrapper.
 
 ## References
 

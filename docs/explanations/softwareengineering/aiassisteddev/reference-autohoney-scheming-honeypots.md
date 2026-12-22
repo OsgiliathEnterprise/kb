@@ -35,6 +35,7 @@ AutoHoney is an automated pipeline to **generate, parameterize and evaluate sche
 - An automated pipeline for generating, parameterizing and evaluating scheming honeypots.
 - Deployment in **production codebases**, rather than only synthetic settings.
 - **Prompted model organisms (PMOs)** with goal conflicts introduced by system prompts, planted documentation or environmental cues.
+- A code repository at https://github.com/marn-in-prod/autohoney; the full text names **ControlArena, Petri, OpenHands and Open-Instruct** as the four evaluated production codebases.
 - Systematic manual ablation across multiple open-weight models.
 
 ## Technical Approach / Evaluation Structure
@@ -59,5 +60,8 @@ AutoHoney is directly relevant to AI-assisted software development and secure ag
 ## References
 
 - Paper: https://arxiv.org/abs/2612.30191
+- Full text: https://arxiv.org/html/2612.30191v1
 - PDF: https://arxiv.org/pdf/2612.30191
+- DOI: https://doi.org/10.48550/arXiv.2612.30191 — subjects cs.SE, cs.AI, cs.CR and cs.LG.
+- Code repository: https://github.com/marn-in-prod/autohoney
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.30191

@@ -97,14 +97,20 @@ knowledge_base = KnowledgeBase(
 )
 ```
 
-`EXTRACTIVE_DATA` returns retrieved material for the agent to compose an answer. `KnowledgeRetrievalMinimalReasoningEffort()` performs direct retrieval without a separate query-planning model.
+`EXTRACTIVE_DATA` returns retrieved material for the agent to compose an answer. `KnowledgeRetrievalMinimalReasoningEffort()` performs direct retrieval without a separate query-planning model. The article also documents `low`, `medium`, and `auto` retrieval modes; those require a supported retrieval model and appropriate access, unlike minimal direct retrieval.
 
 ## 5. Call the knowledge base from the agent
 
 The Python client sends the incident question to the Foundry agent. The agent calls the knowledge base's `knowledge_base_retrieve` tool through MCP; the knowledge base searches the configured sources and returns passages with provenance. Track created indexes, sources, and the knowledge base in a cleanup list so the example can remove them when the session ends.
+
+## Security and migration checks
+
+Microsoft's migration guide separates GA from preview capabilities by REST API version. Agentic retrieval can enforce permissions at query time and synchronize ACLs for supported sources. A private agent-to-Foundry connection does **not** automatically isolate Search, embedding, query-planning, remote knowledge-source, or storage connections; managed identity and RBAC are not network isolation.
 
 ## References
 
 - [Original DZone tutorial, Part 1](https://dzone.com/articles/build-ai-assistant-foundry-iq)
 - [Microsoft Foundry IQ overview](https://learn.microsoft.com/en-us/azure/foundry/agents/concepts/what-is-foundry-iq)
 - [Microsoft guidance for search-index knowledge sources](https://learn.microsoft.com/en-us/azure/search/agentic-knowledge-source-how-to-search-index)
+- [Microsoft: migrate agentic retrieval code](https://learn.microsoft.com/en-us/azure/search/agentic-retrieval-how-to-migrate)
+- [Microsoft: network security for agentic retrieval](https://learn.microsoft.com/en-us/azure/search/agentic-retrieval-network-security)

@@ -61,5 +61,7 @@ This note belongs with the KB's speculative-decoding coverage. Its central lesso
 ## References
 
 - Paper: https://arxiv.org/abs/2612.31111
+- Full text: https://arxiv.org/html/2612.31111v1
 - PDF: https://arxiv.org/pdf/2612.31111
+- DOI: https://doi.org/10.48550/arXiv.2612.31111 — subject cs.AI.
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.31111

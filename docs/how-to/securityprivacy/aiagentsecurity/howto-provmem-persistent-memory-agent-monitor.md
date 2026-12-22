@@ -53,10 +53,12 @@ ProvMem is an **application-layer monitor** for LLM agents that reuse persistent
 
 ## Relevance to Our Domain
 
-ProvMem is relevant to agent-security architectures where persistent memory is a durable trust boundary. The key design point is to bind authorization to the exact action and execution context at commit time, and to require fresh confirmation after material changes. The results apply to synthetic domains, registered tools, recorded provider configurations and the paper's application-layer trusted computing base.
+ProvMem is relevant to agent-security architectures where persistent memory is a durable trust boundary. The key design point is to bind authorization to the exact action and execution context at commit time, and to require fresh confirmation after material changes. The results apply to synthetic domains, registered tools, recorded provider configurations and the paper's application-layer trusted computing base. The full text explicitly says strong Recovery-Enabled IFC and Always-Resolve Exact baselines match ProvMem on several outcomes; this is not a universal superiority claim.
 
 ## References
 
 - Paper: https://arxiv.org/abs/2612.31089
+- Full text: https://arxiv.org/html/2612.31089v1
 - PDF: https://arxiv.org/pdf/2612.31089
+- DOI: https://doi.org/10.48550/arXiv.2612.31089 — subjects cs.CR and cs.AI.
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.31089

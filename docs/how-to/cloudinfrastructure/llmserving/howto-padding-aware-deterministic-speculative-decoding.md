@@ -47,6 +47,7 @@ Fixed-shape execution can make LLM serving reproducible by keeping target-model 
 ## Results
 
 - On an **NVIDIA H200 with Qwen3-32B**, mean end-to-end latency decreased by **37.9–59.6%** relative to CoRun across **1–5 QPS**.
+- At **3–5 QPS**, it also achieved lower end-to-end latency than non-deterministic speculative decoding with a fixed speculation depth.
 - Mean time per output token decreased by **25.0–47.2%** over the same comparison.
 - In a representative workload, forward-execution decode efficiency improved by **1.53×**.
 - Across the tested varying batching and speculation conditions, the system produced **identical output token sequences and selected-token log probabilities**.
@@ -58,5 +59,7 @@ This note complements the KB's speculative-decoding coverage by focusing on fixe
 ## References
 
 - Paper: https://arxiv.org/abs/2612.31105
+- Full text: https://arxiv.org/html/2612.31105v1
 - PDF: https://arxiv.org/pdf/2612.31105
+- DOI: https://doi.org/10.48550/arXiv.2612.31105 — subjects cs.DC, cs.CL and cs.LG.
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.31105

@@ -16,7 +16,7 @@ keywords:
 
 Kubernetes 1.38 makes **kubectl user preferences (`kuberc`) stable**. A `kuberc` file lets each user opt into safer kubectl behavior without changing cluster-wide scripts. It supports command aliases, default flag values, and a policy for executable credential plugins. Unlike `kubeconfig`, it does not contain cluster addresses, usernames, or passwords.
 
-On Linux and POSIX systems the default file is `$HOME/.kube/kuberc`. Use `--kuberc` or the `KUBERC` environment variable to select another path.
+On Linux and POSIX systems the default file is `$HOME/.kube/kuberc`; on Windows it is `%USERPROFILE%\.kube\kuberc`. Use `--kuberc` or the `KUBERC` environment variable to select another path. To disable kuberc temporarily, use `KUBERC=off`; the docs also describe disabling the `KUBECTL_KUBERC` feature gate with `KUBECTL_KUBERC=false`.
 
 ## 1. Check the kubectl version and inspect the file
 
@@ -97,7 +97,7 @@ credentialPluginAllowlist:
 - An `Allowlist` policy requires a nonempty `credentialPluginAllowlist`; an allowlist supplied with another policy is a configuration error.
 - Use the `command` field. The older `name` alias is deprecated and is removed at GA; supplying both `name` and `command` is an error.
 - A basename is resolved through `PATH`. A full path pins the executable location more precisely, but symlinks are not resolved for allowlist matching.
-- `DenyAll` can break managed Kubernetes providers that rely on exec plugins. Prefer an explicit `Allowlist` containing the provider's required plugins.
+- `DenyAll` can break managed Kubernetes providers that rely on exec plugins. The Kubernetes blog recommends `DenyAll` as the simplest option; where a managed provider requires an exec plugin, prefer an explicit `Allowlist` containing the provider's required plugins and test the authentication workflow before rollout.
 - Older kubectl releases may not honor a `kubectl.config.k8s.io/v1` file. Do not assume a policy is enforced merely because the file exists.
 
 For preference-related debugging, run kubectl with increased verbosity, for example `kubectl -v=5 get pods`.
@@ -105,6 +105,8 @@ For preference-related debugging, run kubectl with increased verbosity, for exam
 ## Related
 
 - [Kubernetes v1.38 Sneak Peek: CRI cgroup Driver, kuberc GA, Pod-Level Resources, DRA Partitions](../../../explanations/cloudinfrastructure/kubernetes/explanation-k8s-v1-38-sneak-peek-breaking-changes.md)
+
+The v1.38 blog source for this note announces kuberc as stable, while the current reference page still labels kuberc **beta since v1.34** and the credential-plugin policy **beta since v1.35**. Use the v1.38 blog and the `kubectl.config.k8s.io/v1` API reference for release-specific guidance, and re-check the docs page during upgrades.
 
 ## References
 

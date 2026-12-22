@@ -33,6 +33,8 @@ The corpus contains:
 - 6 XLSX files: formulas, cross-sheet references, shared strings, number formats, and a checksum table.
 - 5 PPTX files: slide geometry, masters/layouts, speaker notes, vector cards, and multilingual typography.
 
+The repository describes a **Python 3.10+ standard-library, MIT-licensed** generator using deterministic synthetic `SYNTH-CANARY-*` tokens. Its unit suite checks bit-for-bit SHA-256 determinism and **25/25 ground-truth assertions**.
+
 ## 2. Run the audit
 
 ```bash
@@ -61,6 +63,8 @@ For the overlay-leak fixture `PDF-02`, the article reports:
 | `gs -sDEVICE=pdfwrite` | **LEAKS 100%** | Vector re-distillation preserves the hidden text bytes. |
 | `gs -sDEVICE=pdfimage24` | **CLEAN** | Rasterization removes the hidden text stream, but sacrifices selectable text and may reduce fidelity. |
 
+On the uncompressed-stream fixture `PDF-08`, `qpdf --stream-data=compress --object-streams=generate` reduced the file by **80.2%** (5,052 B to 1,001 B) while preserving its contents. Lossless compression is not redaction.
+
 Do not treat `qpdf --linearize` or `gs -sDEVICE=pdfwrite` as redaction. Verify the output with independent extractors and inspect metadata, annotations, form values, and prior revisions. For the broader threat model and true pixel burn-in pipeline, see [Why Black Boxes Over PDF Text Are Not Redaction](../../../explanations/securityprivacy/documentsecurity/explanation-pdf-fake-redaction-and-local-pixel-burnin.md).
 
 ## References
@@ -68,3 +72,4 @@ Do not treat `qpdf --linearize` or `gs -sDEVICE=pdfwrite` as redaction. Verify t
 - [Original DEV.to article](https://dev.to/chatjesus/testing-pdf-black-box-redaction-leaks-and-ooxml-fidelity-with-25-deterministic-fixtures-89)
 - [Benchmark repository](https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark)
 - [CLI remediation matrix](https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark/blob/main/results/CLI-REMEDIATION-MATRIX.md)
+- [qpdf command-line documentation](https://qpdf.readthedocs.io/en/latest/cli.html)

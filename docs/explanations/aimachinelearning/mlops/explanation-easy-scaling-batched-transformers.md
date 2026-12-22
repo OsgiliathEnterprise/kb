@@ -34,7 +34,7 @@ Traditional scaling-law workflows require training multiple full-size models at 
 
 ## Pre-Registered Result
 
-In a pre-registered test at **4.5B non-embedding parameters**, a **two-lane slice** forecast the final loss within **1.3 milli-nats** in a **68% band**, using **2.4% of the target training compute after 14% reusable calibration**. This is the paper's central evidence that a small slice can be a useful forecasting and monitoring instrument, rather than merely a model variant.
+In a pre-registered test at **4.5B non-embedding parameters**, a **two-lane slice** forecast the final loss within **1.3 milli-nats** in a **68% band (±10.7)** using **2.4% of the target training compute after 14% reusable calibration**. This is the paper's central evidence that a small slice can be a useful forecasting and monitoring instrument, rather than merely a model variant.
 
 ## Evaluation Caveat
 
@@ -49,6 +49,7 @@ This note belongs with ML-Ops and training-optimization coverage: it proposes a 
 - Paper: https://arxiv.org/abs/2612.31170
 - Full text: https://arxiv.org/html/2612.31170v1
 - PDF: https://arxiv.org/pdf/2612.31170
+- DOI: https://doi.org/10.48550/arXiv.2612.31170
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.31170
 
 ## Grounding note

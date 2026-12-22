@@ -41,7 +41,7 @@ This case study ports a real-world CFD code of approximately **110,000 lines of 
 2. Give humans instructions without directly writing, editing or reviewing code or test scripts during the port.
 3. Use bitwise identity of Fortran and C++ numerical outputs as the acceptance criterion.
 4. Independently validate the ported implementation under the tested conditions.
-5. Track operational stability and carefully select verification conditions and outputs.
+5. Track operational stability and carefully select verification conditions and outputs. The paper motivates self-hosting because research code may be confidential, and notes that C++ frameworks such as Kokkos and RAJA can support future accelerator portability.
 
 ## Results
 
@@ -57,5 +57,7 @@ This is especially relevant to scientific-computing and CFD modernization. The i
 ## References
 
 - Paper: https://arxiv.org/abs/2612.30539
+- Full text: https://arxiv.org/html/2612.30539v1
 - PDF: https://arxiv.org/pdf/2612.30539
+- DOI: https://doi.org/10.48550/arXiv.2612.30539 — subject cs.SE.
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.30539

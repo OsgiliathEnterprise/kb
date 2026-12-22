@@ -14,7 +14,7 @@ keywords:
 ---
 # Why a Final Sports Result Is Not a Final Data Record
 
-A sports API cannot stop synchronizing merely because a match has a finished state. The source article reports **6,569 completed matches** whose score or statistics changed after the initial result, plus **74 manual score corrections** where the provider remained wrong. The architectural distinction is between **the event being over** and **the data record being complete**.
+A sports API cannot stop synchronizing merely because a match has a finished state. Since **26 October 2026**, the source article reports **6,569 completed matches** whose score or statistics changed after the initial result, plus **74 manual score corrections** where the provider remained wrong. The architectural distinction is between **the event being over** and **the data record being complete**.
 
 ## Separate event state from synchronization state
 
@@ -47,3 +47,4 @@ An agent must record when it retrieved external data, distinguish provisional re
 ## References
 
 - [Original DZone article: Why a Final Score Is Not Always Final](https://dzone.com/articles/building-reliable-sports-data-api)
+- [RFC 9110: HTTP Semantics — Age header](https://www.rfc-editor.org/rfc/rfc9110.html#field.age)

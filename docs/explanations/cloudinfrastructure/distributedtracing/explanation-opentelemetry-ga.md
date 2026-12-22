@@ -42,6 +42,8 @@ The CNCF project page currently shows different LFX Insights metrics: **31,809 t
 | CNCF graduation announcement | 12,000+ contributors; 2,800+ companies; hundreds of maintainers |
 | CNCF project page / LFX Insights | 31,809 total contributors; 4,591 contributing organizations |
 
+The same CNCF announcement reported **more than 1.36 billion JavaScript API downloads** and **more than 1.3 billion Python API downloads** in the preceding twelve months, with both packages setting monthly records. It also says **Profiles is now officially alpha**, so profiling should not be treated as GA merely because traces, logs and metrics are GA.
+
 ## Why Standardization Matters
 
 Before a common telemetry standard, switching observability vendors could require replacing instrumentation libraries and rewriting telemetry code. OpenTelemetry reduces that switching cost by standardizing the collection and export layer. Competition can then move toward analysis, developer experience, and workload-specific observability rather than proprietary data formats.
@@ -77,6 +79,9 @@ OpenTelemetry's CNCF graduation is a significant production-adoption and governa
 - [CNCF: OpenTelemetry graduation announcement, May 2026](https://www.cncf.io/announcements/2026/05/21/cloud-native-computing-foundation-announces-opentelemetrys-graduation-solidifying-status-as-the-de-facto-observability-standard/)
 - [CNCF: OpenTelemetry has graduated… now what?](https://www.cncf.io/blog/2026/08/31/opentelemetry-has-graduated-now-what-2/)
 - [CNCF project page and current LFX Insights metrics](https://www.cncf.io/projects/opentelemetry/)
+- [npmx: OpenTelemetry JavaScript API downloads](https://npmx.dev/package/@opentelemetry/api)
+- [PyPI Stats: OpenTelemetry Python API downloads](https://pypistats.org/packages/opentelemetry-api)
+- [OpenTelemetry Profiles — alpha](https://opentelemetry.io/blog/2026/profiles-alpha/)
 - [OpenTelemetry Collector documentation](https://opentelemetry.io/docs/collector/)
 - [OpenTelemetry GenAI semantic conventions — current location](https://opentelemetry.io/docs/specs/semconv/gen-ai/)
 - [OpenTelemetry concepts](https://opentelemetry.io/docs/concepts/)
