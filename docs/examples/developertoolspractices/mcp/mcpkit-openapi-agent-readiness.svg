@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 36.0 908.0 268.0" width="908" height="268">
+<rect x="16.0" y="36.0" width="908.0" height="268.0" fill="#ffffff"/>
+<rect x="40.0" y="60.0" width="220.0" height="100.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="330.0" y="60.0" width="220.0" height="100.0" rx="8" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="620.0" y="60.0" width="280.0" height="100.0" rx="8" fill="#d3f9d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 260.0 110.0 L 330.0 110.0"/><line x1="330.0" y1="110.0" x2="317.4" y2="103.9"/><line x1="330.0" y1="110.0" x2="317.4" y2="116.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 550.0 110.0 L 620.0 110.0"/><line x1="620.0" y1="110.0" x2="607.4" y2="103.9"/><line x1="620.0" y1="110.0" x2="607.4" y2="116.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="104.4">OpenAPI spec</tspan><tspan x="55.0" y="126.9">operations and schemas</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="345.0" y="99.4">Static rules + generator</tspan><tspan x="345.0" y="121.9">lint and scaffold</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="635.0" y="99.4">MCP tool contract</tspan><tspan x="635.0" y="121.9">schema + annotations</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="234.4">Custom approval fields require implementation; approval must be enforced</tspan><tspan x="40.0" y="256.9">by the server or authorization layer. MCP annotations remain untrusted.</tspan></text>
+</svg>

@@ -726,7 +726,7 @@ const sidebars = {
           type: 'category',
           label: 'Llmprivacy',
           link: {type: 'generated-index', title: 'Llmprivacy', slug: 'how-to/securityprivacy/llmprivacy'},
-          items: ['how-to/securityprivacy/llmprivacy/howto-etp-mia-two-phase-membership-inference-llms', 'how-to/securityprivacy/llmprivacy/howto-mcp-consent-gateway-financial-data', 'how-to/securityprivacy/llmprivacy/howto-paname-model-privacy-audit-workflow', 'how-to/securityprivacy/llmprivacy/howto-string-lra-membership-inference-llm-table-synthesis', 'how-to/securityprivacy/llmprivacy/howto-unwrite-record-deletion-linear-attention-memory'],
+          items: ['how-to/securityprivacy/llmprivacy/howto-enforce-openrouter-zdr-and-tee-routing', 'how-to/securityprivacy/llmprivacy/howto-etp-mia-two-phase-membership-inference-llms', 'how-to/securityprivacy/llmprivacy/howto-mcp-consent-gateway-financial-data', 'how-to/securityprivacy/llmprivacy/howto-paname-model-privacy-audit-workflow', 'how-to/securityprivacy/llmprivacy/howto-string-lra-membership-inference-llm-table-synthesis', 'how-to/securityprivacy/llmprivacy/howto-unwrite-record-deletion-linear-attention-memory'],
         },
         {
           type: 'category',
@@ -2049,6 +2049,12 @@ const sidebars = {
           label: 'Browserinternals',
           link: {type: 'generated-index', title: 'Browserinternals', slug: 'examples/developertoolspractices/browserinternals'},
           items: ['examples/developertoolspractices/browserinternals/example-cardmark-39-line-wasm-phone-benchmark', 'examples/developertoolspractices/browserinternals/example-zero-login-printable-utilities-media-print-css'],
+        },
+        {
+          type: 'category',
+          label: 'Mcp',
+          link: {type: 'generated-index', title: 'Mcp', slug: 'examples/developertoolspractices/mcp'},
+          items: ['examples/developertoolspractices/mcp/example-mcpkit-openapi-agent-readiness'],
         },
         {
           type: 'category',
