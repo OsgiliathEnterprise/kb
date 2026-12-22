@@ -32,8 +32,13 @@ The article quotes Ory's product lead recommending denial **inside the agent run
 
 Other reported figures: 81% delayed or withheld at least one agent from production because of security or compliance concerns; 72% were actively implementing a defined agent security strategy; 84% called agent security a funded priority now or within 12 months.
 
+## Control mapping for runtime authorization
+
+OWASP's AI Agent Security Cheat Sheet recommends per-tool least privilege and enforcing authorization **outside the agent's context**. For sensitive actions, bind approval to the exact actor, tool, target, and normalized parameters; validate and consume a short-lived approval atomically immediately before execution. Also prefer just-in-time, ephemeral credentials and reauthorization when target or parameters change. These controls complement Ory's runtime-denial model rather than replacing identity and delegation auditing.
+
 ## References
 
 - [The New Stack article](https://thenewstack.io/ory-ai-agent-permissions/)
 - [Ory: AI agent axis of excessive permissions](https://www.ory.com/learn/the-ai-agent-axis-of-excessive-permissions)
-- [NIST](https://www.nist.gov/) and [OWASP](https://owasp.org/) best-practice background cited by the article
+- [OWASP AI Agent Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html)
+- [OWASP Top 10 for Agentic Applications 2026](https://genai.owasp.org/download/52117/)

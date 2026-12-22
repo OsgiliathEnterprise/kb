@@ -47,8 +47,8 @@ Page on business impact—for example, `renewal deadline passed, attempts rising
 
 The official documentation adds important operational constraints:
 
-- **Amazon SQS:** the DLQ must be in the same AWS account and Region as the source queue. A redrive policy sets `maxReceiveCount`; a redrive allow policy controls which source queues may use the DLQ. For standard queues, retention age is based on the original enqueue timestamp, while FIFO queues reset that timestamp when the message moves. AWS recommends a DLQ retention period longer than the source queue's. Avoid a FIFO DLQ when exact ordering must be preserved.
-- **RabbitMQ:** messages are dead-lettered after rejection with `requeue=false`, TTL expiry, queue-length overflow, or exceeding a quorum queue's delivery limit; expiration of the whole queue does not dead-letter its messages. Prefer policies over hardcoded `x-arguments`, and grant read permission on the source queue plus write permission on the DLX. Without an explicit dead-letter routing key, the original routing keys are used. Dead-letter cycles are possible, so redrive needs a bounded retry policy.
+- **Amazon SQS:** the DLQ must be in the same AWS account and Region as the source queue. A redrive policy sets `maxReceiveCount`; a redrive allow policy controls which source queues may use the DLQ. For standard queues, retention age is based on the original enqueue timestamp, while FIFO queues reset that timestamp when the message moves. AWS recommends a DLQ retention period longer than the source queue's. Avoid a FIFO DLQ when exact ordering must be preserved. Redrive can target the source queue or a custom destination of the same queue type; custom redrive velocity defaults to system-optimized and can be capped at **500 messages/s**, so ramp it gradually to avoid overwhelming the source.
+- **RabbitMQ:** messages are dead-lettered after rejection with `requeue=false`, TTL expiry, queue-length overflow, or exceeding a quorum queue's delivery limit; expiration of the whole queue does not dead-letter its messages. By default, queue-length overflow drops or dead-letters the **oldest messages at the front**; configure `overflow` explicitly if that behavior is unsuitable. Prefer policies over hardcoded `x-arguments`, grant read permission on the source queue plus write permission on the DLX, and preserve original routing keys unless a dead-letter routing key is set. Dead-letter cycles are possible, so redrive needs a bounded retry policy.
 
 DLQ placement and redrive do not remove the need for idempotent workers: a retry or controlled redrive can still repeat a downstream side effect.
 
@@ -57,4 +57,6 @@ DLQ placement and redrive do not remove the need for idempotent workers: a retry
 - [Original DEV.to article](https://dev.to/brodyvance2149/retrying-failed-jobs-infrastructure-sqs-rabbitmq-managed-queue-trade-offs-for-eu-saas-4del)
 - [AWS SQS dead-letter queues](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html)
 - [AWS SQS dead-letter queue configuration](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-configure-dead-letter-queue.html)
+- [AWS SQS dead-letter queue redrive](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-configure-dead-letter-queue-redrive.html)
 - [RabbitMQ dead-letter exchanges](https://www.rabbitmq.com/docs/dlx)
+- [RabbitMQ queue length limits](https://www.rabbitmq.com/docs/maxlength)

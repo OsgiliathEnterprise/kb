@@ -36,6 +36,8 @@ A team of coding agents can look busy while doing little that compounds: agents 
 
 The study compares swarms under different communication, workspace, and integration policies. Eight workers improved Qwen3.8-27B by **32%** on NL2RepoBench, compared with **19%** for GLM-5.3-Flash, suggesting that stronger individual workers leave less headroom for peer collaboration. Transferring communication guidance from stronger models improved a weaker swarm's reward by about **27 percentage points**, but benefits for stronger swarms were limited and inconsistent.
 
+The evaluation also used **adjusted-horizon accounting** and **SimSwarm** to distinguish useful coordination from merely verbose exchanges. In one ablation, the largest contributor held **44–85%** of surviving code; an explicit ownership and stopping vote reduced tokens by about **one-third to one-half** at similar success. These are swarm- and benchmark-specific measurements, not universal coordination guarantees.
+
 ## Relevance to Our Domain
 
 For agent infrastructure, the actionable distinction is between **adding agents** and **making their contributions accumulate**. Shared workspaces, explicit ownership, and stopping rules are organization-level controls that can improve both quality and token efficiency. This note complements the KB's multi-agent error-propagation and coordination-cost coverage by focusing on the infrastructure needed to turn parallel work into lasting progress.
@@ -43,5 +45,6 @@ For agent infrastructure, the actionable distinction is between **adding agents*
 ## References
 
 - Paper: https://arxiv.org/abs/2612.31265
+- Full text: https://arxiv.org/html/2612.31265v1
 - PDF: https://arxiv.org/pdf/2612.31265
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.31265

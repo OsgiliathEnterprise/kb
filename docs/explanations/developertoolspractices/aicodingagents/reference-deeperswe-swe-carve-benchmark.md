@@ -33,6 +33,8 @@ DeeperSWE is a benchmark and task-expansion method for evaluating coding agents 
 
 A high score on a same-repository task does not necessarily demonstrate deeper software-engineering ability if the needed answer is already inferable from the prompt and repository context. DeeperSWE makes that distinction measurable: it creates tasks requiring broader repository work and reports both the difficulty shift and the remaining reward variability. The audit of failed assertions is also a useful reminder that a failed agent assertion is not automatically an independent, hard-to-reach signal.
 
+The paper excludes the remaining **10.2%** false-negative assertions from benchmark scoring; 99.2% of those came from one parameterized Go suite. It also reports a **Medium/Hard ranking reversal**: on Medium tasks (150–999 removed LOC), Qwen4-Max and DeepSeek-V4.1-Flash tie at **37.0%**, while on Hard tasks (at least 1,000 removed LOC) GPT-6.2-Sol scores **37.8%** and the other four models score **2.7–16.2%**. Finally, the abstract says code and datasets **will be publicly released**; it does not establish that a downloadable release already exists.
+
 ## Relevance to Our Domain
 
 This is reference material for coding-agent evaluation and benchmark design. It complements the KB's existing SWE-bench and coding-agent evaluation notes by showing how a benchmark can be expanded without changing repositories, and by quantifying how much of the apparent task difficulty comes from context availability. Use the numbers as benchmark-specific results, not as universal model rankings.
@@ -40,5 +42,6 @@ This is reference material for coding-agent evaluation and benchmark design. It 
 ## References
 
 - Paper: https://arxiv.org/abs/2612.30583
+- Full text: https://arxiv.org/html/2612.30583v1
 - PDF: https://arxiv.org/pdf/2612.30583
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.30583

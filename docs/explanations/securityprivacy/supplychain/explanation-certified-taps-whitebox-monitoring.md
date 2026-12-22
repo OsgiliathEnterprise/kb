@@ -38,6 +38,8 @@ Black-box monitoring is oblivious to internal component state, which limits safe
 
 The framework turns an existing white-box monitor into a certified, composable interface. Its security argument separates evaluation integrity from runtime deployment integrity, while the TEE demonstration shows how the construction can be instantiated in practice. The abstract does not provide a broad benchmark comparison; the evidence is the cryptographic proof and the TEE-based experimental demonstration.
 
+The certificate attests to a **specific evaluated property and test environment**, not to a tap being universally safe. The paper explicitly leaves robust evaluation under distribution shift and adaptive gaming outside its scope. TEEs are a practical demonstration of the construction, not a claim that every deployment must use a TEE.
+
 ## Relevance to Our Domain
 
 This note extends the KB's agentic supply-chain coverage beyond dependency analysis and malicious-package detection. It addresses a different trust boundary: a downstream user needs assurance about a provider's runtime safety monitor without gaining access to the provider's internals. The design is relevant to multi-vendor agent deployments, model-provider assurance, and secure composition of monitoring components.
@@ -45,5 +47,6 @@ This note extends the KB's agentic supply-chain coverage beyond dependency analy
 ## References
 
 - Paper: https://arxiv.org/abs/2612.31144
+- Full text: https://arxiv.org/html/2612.31144v1
 - PDF: https://arxiv.org/pdf/2612.31144
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.31144

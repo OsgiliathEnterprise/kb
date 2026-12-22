@@ -3,7 +3,7 @@ title: 'LeaderboardCoup: Malicious Agent Skills on skills.sh'
 diataxis: Explanation
 domain: security-privacy
 topic: supply-chain
-source: HackerNews
+source: JFrog Security Research
 source_url: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/
 date: 2026-12-22
 keywords:
@@ -34,7 +34,7 @@ JFrog reported the campaign to skills.sh and surge.sh. This note does not execut
 
 The [JFrog report](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/), published **2026-12-21**, describes an ongoing campaign rather than a one-time takedown:
 
-- About **9,100 malicious skills** were counted: 3,778 on 33 free `surge.sh` sites and 5,327 in 448 GitHub `-kit` repositories. The surge-hosted entries showed about 101 million artificial installs; the top skill alone showed 216,379.
+- About **9,100 malicious skills** were counted: 3,778 on 33 free `surge.sh` sites and 5,327 in 448 GitHub `-kit` repositories. The surge-hosted entries showed about 101 million installs and the top skill showed 216,379; JFrog said these counts **looked artificial**, but it could not inspect the telemetry needed to prove that.
 - The Windows payload is a two-stage infostealer targeting browser passwords and cookies, wallet-extension data, and Steam/Roblox sessions. It discovers command-and-control infrastructure through an Ethereum smart contract.
 - Since 21 December, a new wave has shipped the same loader from freshly created GitHub repositories. JFrog says many skills were unscanned and that built-in skills.sh audits did not stop most of the campaign; JFrog's scanner and Xray malicious policies can flag or block it.
 

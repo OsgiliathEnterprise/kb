@@ -78,12 +78,16 @@ The [official utilities guide](https://fscss.devtem.org/utilities) confirms seve
 - `uri()` accepts backticks, double quotes, or single quotes. It adds `xmlns` when missing, collapses whitespace, percent-encodes non-ASCII characters, and resolves FSCSS variables before encoding.
 - Fallback chains emit one value per property: the first defined variable wins, otherwise the first literal is used. A winning `!important` is retained; required `$/name!` variables should not be given a fallback.
 - From 1.2.7, `str()` and `exec()` also accept backtick-wrapped content, reducing nested-quote escaping.
+- For `mask-image`, only the SVG alpha channel matters; set a solid element background and appropriate `mask-size`/`mask-repeat`.
+
+The project has two related repositories: `fscss-ttr/FSCSS` contains the compiler and modules, while `Figsh/xfscss` is the npm package/release repository. The verified **v1.2.7** release is tagged at commit `e9d1aa4a61b94eb3fbc9ad1d2d9b85e6e616da03`.
 
 Keep `viewBox` on generated SVGs. Prefer the CLI for production compilation and the runtime for prototyping.
 
 ## References
 
 - [Original DEV.to article](https://dev.to/fscss-ttr/fscss-127-hex-palettes-uri-svg-masks-and-a-pure-css-fan-graph-4fll)
-- [FSCSS project repository](https://github.com/fscss-ttr/FSCSS)
+- [FSCSS compiler and modules](https://github.com/fscss-ttr/FSCSS)
+- [FSCSS npm package and releases](https://github.com/Figsh/xfscss)
 - [FSCSS utilities documentation](https://fscss.devtem.org/utilities)
 - [FSCSS v1.2.7 GitHub release](https://github.com/Figsh/xfscss/releases/tag/v1.2.7)

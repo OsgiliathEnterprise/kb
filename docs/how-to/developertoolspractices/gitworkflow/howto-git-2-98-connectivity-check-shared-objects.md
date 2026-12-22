@@ -26,7 +26,9 @@ The incremental algorithm walks incoming commits from oldest to newest and desce
 
 In the article's synthetic 200,000-file repository, a one-file push took 68–72 ms with `full` versus 19–20 ms with `incremental`. GitHub reported 68–98% less CPU spent on connectivity checks across eleven large monorepos and a reduction in 95th-percentile check time from 147 ms to 58 ms.
 
-## Other useful Git 2.98 changes
+## Trust model and other useful Git 2.98 changes
+
+The incremental algorithm's correctness argument is inductive: the existing references establish a trusted boundary, each incoming commit is verified against its already-trusted parent trees in topological order, and its verified tree becomes trusted for descendants. Large boundary trees can still dominate the cost, so benchmark the actual repository rather than assuming every small push is faster.
 
 - Shared object storage: packs are checked before loose objects again, shallow fetches stop at the new boundary, and push quarantine no longer enumerates the repository's own refs as alternates a second time.
 - Squash a range without an interactive rebase todo list: `git history squash HEAD~3..HEAD~1`.
@@ -46,3 +48,5 @@ In the article's synthetic 200,000-file repository, a one-file push took 68–72
 - [GitHub Blog: Highlights from Git 2.98](https://blog.github.com/open-source/git/highlights-from-git-2-98/)
 - [Git 2.98 release notes](https://github.com/git/git/blob/v2.98.0/Documentation/RelNotes/2.98.0.adoc)
 - [Connectivity-check technical document](https://github.com/git/git/blob/v2.98.0/Documentation/technical/connectivity-check.adoc)
+- [Git 2.98 connectivity-check manual](https://git-scm.com/docs/connectivity-check/2.98.0)
+- [Git 2.98 transfer configuration](https://github.com/git/git/blob/v2.98.0/Documentation/config/transfer.adoc)

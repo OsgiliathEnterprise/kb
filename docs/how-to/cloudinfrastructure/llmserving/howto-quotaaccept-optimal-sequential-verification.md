@@ -28,7 +28,7 @@ In tree or multi-candidate speculative decoding, the target model verifies sever
 ## How-to: implement the QuotaAccept verification loop
 
 1. At a tree node with prefix `h`, let `p` be the target next-token distribution and `q` the draft distribution. Draw `b` candidates independently from `q`, retaining duplicates.
-2. Compute the position-specific thresholds once for the node. If `D_j` is the expected number of tests in the suffix beginning at position `j`, and `r(y) = p(y)/q(y)`, the acceptance probability at check `j` is
+2. Compute the position-specific thresholds once for the node. The paper reduces threshold selection to a **one-dimensional root-finding problem over the fallback probability**, avoiding a multidimensional convex optimization at each prefix. If `D_j` is the expected number of tests in the suffix beginning at position `j`, and `r(y) = p(y)/q(y)`, the acceptance probability at check `j` is
    `a_j(y) = min(1, [r(y) - D_{j+1}]_+ / (D_j - D_{j+1}))`.
 3. Test candidates in draw order. Follow the first accepted candidate's branch; if all checks fail, sample a fallback token from a distribution proportional to `[p(y) - D_1 q(y)]_+`.
 4. Apply the same procedure at subsequent tree nodes with fresh independent randomness. The paper proves that this tree protocol preserves the target sequence distribution.

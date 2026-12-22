@@ -38,15 +38,17 @@ The paper compares the gateway with a **Raw API** baseline using two LLM agents 
 
 - Even at **L1**, the gateway completed more tasks than Raw API (**97.6% vs. 94.2%**), revealed no identity or contact details, and exposed about half as many merchant names.
 - At **L3**, no merchant names or exact dates reached the agent, while task completion was **64.2%**.
-- At **L5**, no transaction rows were released.
+- At **L5**, no transaction rows were released and task completion was **26.5%**.
 - Task success depended more on the privacy policy than on the model, and the agents found **two indirect routes** to withheld values.
 
 ## Relevance to Our Domain
 
-This is a concrete pattern for MCP gateways, open banking, and financial-data minimization. It complements the KB's MCP authorization and agent-security notes by focusing on **data exposure at the provider boundary**, not only authentication or step-up authorization. The synthetic evaluation is a useful design baseline, but the indirect-route findings are a warning to test inference channels explicitly.
+This is a concrete pattern for MCP gateways, open banking, and financial-data minimization. It complements the KB's MCP authorization and agent-security notes by focusing on **data exposure at the provider boundary**, not only authentication or step-up authorization. The synthetic evaluation is a useful design baseline, but the indirect-route findings are a warning to test inference channels explicitly. The paper archives the prototype, synthetic bank, profiles, and run records at **https://doi.org/10.5281/zenodo.25072335** (repository `sabiyur/financial-consent-gateway`, release `v1.0.1-paper`).
 
 ## References
 
 - Paper: https://arxiv.org/abs/2612.31188
+- Full text: https://arxiv.org/html/2612.31188v1
 - PDF: https://arxiv.org/pdf/2612.31188
+- Archived artifacts: https://doi.org/10.5281/zenodo.25072335
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.31188

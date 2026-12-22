@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 36.0 988.0 328.0" width="988" height="328">
+<rect x="16.0" y="36.0" width="988.0" height="328.0" fill="#ffffff"/>
+<rect x="40.0" y="60.0" width="250.0" height="100.0" rx="8" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="370.0" y="60.0" width="280.0" height="100.0" rx="8" fill="#d3f9d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="730.0" y="60.0" width="250.0" height="100.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="550.0" y="240.0" width="280.0" height="100.0" rx="8" fill="#ffe8cc" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 290.0 110.0 L 370.0 110.0"/><line x1="370.0" y1="110.0" x2="357.4" y2="103.9"/><line x1="370.0" y1="110.0" x2="357.4" y2="116.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 650.0 110.0 L 730.0 110.0"/><line x1="730.0" y1="110.0" x2="717.4" y2="103.9"/><line x1="730.0" y1="110.0" x2="717.4" y2="116.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 855.0 160.0 L 730.0 240.0"/><line x1="730.0" y1="240.0" x2="743.9" y2="238.4"/><line x1="730.0" y1="240.0" x2="737.3" y2="228.0"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="96.4">Trusted claims</tspan><tspan x="55.0" y="118.9">OIDC / policy service</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="385.0" y="90.4">PostgreSQL + pgvector</tspan><tspan x="385.0" y="112.9">tenant / department / role filters</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="745.0" y="96.4">Authorized chunks</tspan><tspan x="745.0" y="118.9">cosine ranking + LIMIT 5</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="565.0" y="276.4">AWS Bedrock</tspan><tspan x="565.0" y="298.9">only permitted text enters context</tspan></text>
+</svg>

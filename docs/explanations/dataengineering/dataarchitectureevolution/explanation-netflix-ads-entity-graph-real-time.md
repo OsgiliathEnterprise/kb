@@ -30,7 +30,9 @@ Neptune uses a labeled property graph queried with Gremlin. Its single-writer ar
 
 ## Why writes are idempotent
 
-Vertex and edge IDs are deterministic. Entity IDs use domain, type, and key values; value types use parent/position or content hashes; edges use their endpoints and label. The Neptune sink converts records into idempotent `mergeV` and `mergeE` requests. Stub vertices are not overwritten by later full vertices, so independently owned pipelines do not need to coordinate.
+Vertex and edge IDs are deterministic. Entity IDs use domain, type, and key values; value types use parent/position or content hashes; edges use their endpoints and label. The Neptune sink converts records into idempotent `mergeV` and `mergeE` requests. Stub vertices are not overwritten by later full vertices, so independently owned pipelines do not need to coordinate. Netflix adds a GraphQL `@primaryKey` annotation because `@key` alone is not a sufficient identifier when a type has multiple keys.
+
+The article also reports a writer benchmark of about **130,000 graph elements/s** on an `r8g.24xlarge` instance with batch size 50. Rebuilding the roughly 165M-element graph would take about **21 minutes** at that rate with zero contention and sink overhead, so that is an idealized estimate rather than an end-to-end recovery guarantee. The default Iceberg/Neptune consistency check runs every **30 minutes**.
 
 ## Real-time means eventually consistent
 
@@ -43,10 +45,11 @@ Csafe = C × 0.80
 
 Here `N` is processor concurrency, `L̄` is average API processing time, and `S̄eff` includes batch-flush and sink-wait time. In the reported example, maximum capacity was 24.5 events/s, the 80% safe level was 19.6 events/s, and observed load peaked at 22.8 events/s—above the safe level even though it had not exceeded maximum.
 
-The main trade-off is a shared graph dependency with eventual consistency and a single writer. Authorization must be as rigorous as in the source systems, and the graph must contain every relationship needed for an authorization decision.
+The main trade-off is a shared graph dependency with eventual consistency and a single writer. Authorization must be as rigorous as in the source systems, and the graph must contain every relationship needed for an authorization decision. AWS confirms that a Neptune cluster has one primary writer and up to **15 read replicas**, with reads sharing the cluster storage volume and usually little replication lag.
 
 ## References
 
 - [Netflix Technology Blog: Building a Real-Time Ads Entity Graph](https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371)
+- [Amazon Neptune DB clusters and instances](https://docs.aws.amazon.com/neptune/latest/userguide/feature-overview-db-clusters.html)
 - [Amazon Neptune](https://aws.amazon.com/neptune/)
 - [Apache TinkerPop Gremlin](https://tinkerpop.apache.org/gremlin.html)

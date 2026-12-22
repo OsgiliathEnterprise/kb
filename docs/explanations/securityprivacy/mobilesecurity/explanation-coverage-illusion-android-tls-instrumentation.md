@@ -34,7 +34,11 @@ Previous TLS instrumentation techniques have not been compared systematically fo
 
 ## Technical Approach and Publication Details
 
-Advaita uses eBPF instrumentation to observe TLS traffic across Android's more fragmented library landscape. The paper is published in the *Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security (CCS '26)*, pp. 3744–3758, with DOI **10.1145/3830454.3846690**. The arXiv record also points to an artifact repository at `https://github.com/xandfury/advaita_artifacts`.
+Advaita uses eBPF instrumentation to observe TLS traffic across Android's more fragmented library landscape. The paper is published in the *Proceedings of the 2026 ACM SIGSAC Conference on Computer and Communications Security (CCS '26)*, pp. 3744–3758, with DOI **10.1145/3830454.3846690**.
+
+The archived artifact contains captures and analysis code for **50 apps**, tested between January and April 2026 on a Pixel 6 running Android 15, with 20-minute manual tests across Advaita, Aosp-Sci, Frida, and Mitmproxy. The Zenodo record provides `advaita_artifacts.zip` (18.4 MB), including Parquet data, packet captures, and notebooks.
+
+Treat the policy findings as **potential** violations, not automatic proof: the paper's responsible-disclosure appendix notes that Google said co-transmission alone is not sufficient evidence of a policy violation. Missing observations also depend on the instrumentation stack and test methodology.
 
 ## Relevance to Our Domain
 
@@ -43,7 +47,9 @@ This note strengthens the KB's mobile-security and privacy-audit coverage. Its m
 ## References
 
 - Paper: https://arxiv.org/abs/2612.31216
+- Full text: https://arxiv.org/html/2612.31216v1
 - PDF: https://arxiv.org/pdf/2612.31216
 - ACM DOI: https://doi.org/10.1145/3830454.3846690
-- Artifact: https://github.com/xandfury/advaita_artifacts
+- Archived artifact: https://zenodo.org/records/22313562
+- Code repository: https://github.com/xandfury/advaita_artifacts
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.31216

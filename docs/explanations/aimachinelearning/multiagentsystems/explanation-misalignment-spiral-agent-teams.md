@@ -32,14 +32,15 @@ Evaluating agents individually does not necessarily reveal what happens when the
 
 ## Technical Approach
 
-The paper uses a learning-theory analysis of agent-team behavior. The abstract does not report a task benchmark or a numerical performance table; the contribution is the formal account of propagation and its implications for oversight.
+The paper uses a learning-theory analysis of agent-team behavior. Its lower-bound construction relies on **distributional expansion**: the team's behavior must spread local deviations into a broader distribution of actions rather than remain isolated. The paper also gives sufficient conditions under which the resulting error remains bounded. The abstract does not report a task benchmark or a numerical performance table; the contribution is the formal account of propagation and its implications for oversight.
 
 ## Relevance to Our Domain
 
-This note complements the KB's work on error propagation and coordination costs in multi-agent systems. For agent architecture and evaluation, the practical lesson is to measure **cross-agent dynamics**: handoffs, feedback loops, and changes in what the team treats as acceptable behavior can matter as much as individual model accuracy.
+This note complements the KB's work on error propagation and coordination costs in multi-agent systems. For agent architecture and evaluation, the practical lesson is to measure **cross-agent dynamics**: handoffs, feedback loops, and changes in what the team treats as acceptable behavior can matter as much as individual model accuracy. The formal assumptions matter: a claim of inevitable escalation should not be applied without checking the paper's expansion and bounded-error conditions.
 
 ## References
 
 - Paper: https://arxiv.org/abs/2612.31309
+- Full text: https://arxiv.org/html/2612.31309v1
 - PDF: https://arxiv.org/pdf/2612.31309
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.31309 (citation count reported as 0 at lookup time)

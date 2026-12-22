@@ -6,7 +6,7 @@ domain: programming
 topic: frontend-javascript
 source: DEV.to Tech News
 source_url: https://dev.to/thereleasedesk/we-let-oxlint-loose-on-a-real-react-codebase-the-speed-wasnt-the-surprise-1gl9
-date: 2026-12-21
+date: 2026-12-22
 keywords:
 - knowledge-base
 - frontend-javascript
@@ -91,7 +91,9 @@ The official February 2026 announcement introduced Oxfmt as **beta**, with JavaS
 ## References
 
 - [We let Oxlint loose on a real React codebase. The speed wasn't the surprise (DEV.to)](https://dev.to/thereleasedesk/we-let-oxlint-loose-on-a-real-react-codebase-the-speed-wasnt-the-surprise-1gl9)
+- [Excalidraw PR #10697: replace ESLint/Prettier with Oxc (contributor-reported benchmarks)](https://github.com/excalidraw/excalidraw/pull/10697)
 - [Oxc project (Oxlint / Oxfmt)](https://oxc.rs)
+- [Official Oxc benchmarks](https://oxc.rs/docs/guide/benchmarks)
 - [Oxfmt: Oxc Formatter Alpha (Oxc blog, 2025-12-01)](https://oxc.rs/blog/2025-12-01-oxfmt-alpha.html)
 - [Oxfmt Beta (Oxc blog, 2026-02-24)](https://oxc.rs/blog/2026-02-24-oxfmt-beta)
 - [Migrate from Prettier (Oxfmt docs)](https://oxc.rs/docs/guide/usage/formatter/migrate-from-prettier.html)

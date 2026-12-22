@@ -32,7 +32,8 @@ These results are version- and library-specific. The article gives Datadog Java 
 
 ## Practical controls
 
-- Seed a routing key in both `baggage` and `tracestate` at the edge when redundancy is acceptable.
+- Seed a routing key in both `baggage` and `tracestate` at the edge when redundancy is acceptable, but do not put credentials, API keys, or PII in baggage: OpenTelemetry warns that it may be logged or sent to untrusted downstream services.
+- The W3C specification requires platforms to propagate all list members only while the resulting header has **at most 64 entries and 8,192 bytes**. Above either limit, entries may be dropped; if full propagation is impossible, no partial list members should be emitted.
 - Test each protocol hop on the wire; do not use a tracing dashboard as the only assertion.
 - Make the consumer context current before the handler runs, and use a span link for the producer relationship where appropriate.
 - Add a single-hop propagation check to CI so tracer or client upgrades fail the build.
@@ -45,4 +46,6 @@ These results are version- and library-specific. The article gives Datadog Java 
 - [Context propagation results](https://contextpropagation.io/)
 - [Signadot context-propagation-matrix harness](https://github.com/signadot/context-propagation-matrix)
 - [W3C Baggage specification](https://www.w3.org/TR/baggage/)
+- [OpenTelemetry context propagation](https://opentelemetry.io/docs/concepts/context-propagation)
+- [OpenTelemetry Baggage API](https://opentelemetry.io/docs/specs/otel/baggage/api)
 - [Related KB note: How to Fix Context Propagation Across gRPC and REST](../../../how-to/cloudinfrastructure/distributedtracing/howto-fix-context-propagation-grpc-rest.md)

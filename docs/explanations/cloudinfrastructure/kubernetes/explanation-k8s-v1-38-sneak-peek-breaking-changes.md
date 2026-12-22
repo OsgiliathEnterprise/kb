@@ -33,7 +33,7 @@ On cgroup v2 nodes configured with `LimitedSwap`, kubelet v1.38 applies swap lim
 ## Removals and silent behavior changes
 
 - **kubectl WebSocket opt-out env vars removed:** `KUBECTL_REMOTE_COMMAND_WEBSOCKETS` and `KUBECTL_PORT_FORWARD_WEBSOCKETS` (SPDY opt-outs from the KEP-4006 transition) do nothing in v1.38 — remove them from scripts/CI. kubectl always tries WebSockets first, falls back to SPDY.
-- **kuberc credential-plugin allowlist:** the stable `kubectl.config.k8s.io/v1` API **drops the `name` alias** — every allowlist entry must use `command` (the `name` field has been deprecated since v1.36). Change entries now.
+- **kuberc credential-plugin allowlist:** the stable `kubectl.config.k8s.io/v1` API **drops the `name` alias** — every allowlist entry must use `command` (the `name` field has been deprecated since v1.36). Change entries now. See the [kuberc configuration how-to](../../../how-to/cloudinfrastructure/kubernetes/howto-kubectl-kuberc-stable-credential-plugin-policy.md) for commands and policy examples.
 - **cgroup v1 phase-out continues (KEP-5573):** since v1.35 kubelet refuses to start on cgroup v1 nodes unless `failCgroupV1: false`; the escape hatch still exists in v1.38 but is explicitly a short-term fix — plan the cgroup v2 migration.
 - **Admission webhooks no longer see authn/authz virtual resources (KEP-5793):** with `ExcludeAdmissionWebhookVirtualResources` on-by-default since v1.37, validating/mutating webhooks stop receiving virtual writes to `TokenReview`, `SelfSubjectReview`, `SubjectAccessReview`, `SelfSubjectAccessReview`, `LocalSubjectAccessReview`, `SelfSubjectRulesReview`. New webhook configs naming these get a deprecation warning; the gate will be locked on at stable.
 

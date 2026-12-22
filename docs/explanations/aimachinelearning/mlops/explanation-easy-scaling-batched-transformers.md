@@ -36,6 +36,10 @@ Traditional scaling-law workflows require training multiple full-size models at 
 
 In a pre-registered test at **4.5B non-embedding parameters**, a **two-lane slice** forecast the final loss within **1.3 milli-nats** in a **68% band**, using **2.4% of the target training compute after 14% reusable calibration**. This is the paper's central evidence that a small slice can be a useful forecasting and monitoring instrument, rather than merely a model variant.
 
+## Evaluation Caveat
+
+The dense-baseline comparison depends on the resource being matched. When **accelerator time** is matched, the paper reports that the 76M dense 16-layer model completed **27% more updates** and beat the best batched-transformer variant by **32.7 mCE** (2.8953 versus 2.9280); across configurations, dense leads batched by **24.1–59.5 mCE**. The paper describes the batched transformers' quality advantage as a **matched-token result** and says realizing it at matched wall-clock time requires reducing the per-step overhead of narrow lanes.
+
 ## Relevance to Our Domain
 
 This note belongs with ML-Ops and training-optimization coverage: it proposes a way to reduce the cost of scaling experiments and to monitor a large run through a smaller slice. The architecture is also relevant to model design because lane count becomes an explicit resource/quality trade-off. The reported forecast is specific to the pre-registered 4.5B setting, so it should be read as evidence for the method rather than a guaranteed result for every model family.
@@ -43,5 +47,6 @@ This note belongs with ML-Ops and training-optimization coverage: it proposes a 
 ## References
 
 - Paper: https://arxiv.org/abs/2612.31170
+- Full text: https://arxiv.org/html/2612.31170v1
 - PDF: https://arxiv.org/pdf/2612.31170
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.31170
