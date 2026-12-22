@@ -50,3 +50,7 @@ This note belongs with ML-Ops and training-optimization coverage: it proposes a 
 - Full text: https://arxiv.org/html/2612.31170v1
 - PDF: https://arxiv.org/pdf/2612.31170
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.31170
+
+## Grounding note
+
+2026-12-22: the full-text audit removed an unsupported wall-clock reversal and the **17.8 mCE** figure. The verified dense-baseline comparison is at matched accelerator time (**32.7 mCE**; **24.1–59.5 mCE** across configurations); the paper describes the batched transformers' quality advantage as a matched-token result.
