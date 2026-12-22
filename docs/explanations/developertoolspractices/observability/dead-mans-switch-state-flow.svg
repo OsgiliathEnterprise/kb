@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 36.0 948.0 148.0" width="948" height="148">
+<rect x="16.0" y="36.0" width="948.0" height="148.0" fill="#ffffff"/>
+<rect x="40.0" y="60.0" width="250.0" height="100.0" rx="8" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="350.0" y="60.0" width="250.0" height="100.0" rx="8" fill="#d3f9d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="660.0" y="60.0" width="280.0" height="100.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 290.0 110.0 L 350.0 110.0"/><line x1="350.0" y1="110.0" x2="337.4" y2="103.9"/><line x1="350.0" y1="110.0" x2="337.4" y2="116.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 600.0 110.0 L 660.0 110.0"/><line x1="660.0" y1="110.0" x2="647.4" y2="103.9"/><line x1="660.0" y1="110.0" x2="647.4" y2="116.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="94.4">Job ping</tspan><tspan x="55.0" y="116.9">append-only journal</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="365.0" y="94.4">Reconcile every check</tspan><tspan x="365.0" y="116.9">backfill missing pings</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="675.0" y="94.4">Derived status file</tspan><tspan x="675.0" y="116.9">rebuildable, not authoritative</tspan></text>
+</svg>

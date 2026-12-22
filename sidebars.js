@@ -22,7 +22,7 @@ const sidebars = {
           type: 'category',
           label: 'Agentarchitecture',
           link: {type: 'generated-index', title: 'Agentarchitecture', slug: 'tutorials/aimachinelearning/agentarchitecture'},
-          items: ['tutorials/aimachinelearning/agentarchitecture/tutorial-financial-agents-in-the-wild', 'tutorials/aimachinelearning/agentarchitecture/tutorial-while-loop-message-list-chatbot'],
+          items: ['tutorials/aimachinelearning/agentarchitecture/tutorial-financial-agents-in-the-wild', 'tutorials/aimachinelearning/agentarchitecture/tutorial-nango-zendesk-salesforce-resolution-agent', 'tutorials/aimachinelearning/agentarchitecture/tutorial-while-loop-message-list-chatbot'],
         },
         {
           type: 'category',
@@ -107,6 +107,12 @@ const sidebars = {
           label: 'Esotericlanguages',
           link: {type: 'generated-index', title: 'Esotericlanguages', slug: 'tutorials/programming/esotericlanguages'},
           items: ['tutorials/programming/esotericlanguages/tutorial-graphlang-functional-language-in-c'],
+        },
+        {
+          type: 'category',
+          label: 'Frontendjavascript',
+          link: {type: 'generated-index', title: 'Frontendjavascript', slug: 'tutorials/programming/frontendjavascript'},
+          items: ['tutorials/programming/frontendjavascript/tutorial-offline-qr-inventory-scanner-browser'],
         },
         {
           type: 'category',
@@ -276,7 +282,7 @@ const sidebars = {
           type: 'category',
           label: 'Eventdrivenarchitecture',
           link: {type: 'generated-index', title: 'Eventdrivenarchitecture', slug: 'how-to/backendengineering/eventdrivenarchitecture'},
-          items: ['how-to/backendengineering/eventdrivenarchitecture/howto-idempotent-job-queue-consumers-at-least-once', 'how-to/backendengineering/eventdrivenarchitecture/howto-idempotent-webhook-handlers-nodejs', 'how-to/backendengineering/eventdrivenarchitecture/howto-telegram-bot-railway-deploy-overlap'],
+          items: ['how-to/backendengineering/eventdrivenarchitecture/howto-idempotent-job-queue-consumers-at-least-once', 'how-to/backendengineering/eventdrivenarchitecture/howto-idempotent-webhook-handlers-nodejs', 'how-to/backendengineering/eventdrivenarchitecture/howto-telegram-bot-error-code-zero-troubleshooting', 'how-to/backendengineering/eventdrivenarchitecture/howto-telegram-bot-railway-deploy-overlap'],
         },
         {
           type: 'category',
@@ -618,7 +624,7 @@ const sidebars = {
           type: 'category',
           label: 'Php',
           link: {type: 'generated-index', title: 'Php', slug: 'how-to/programming/php'},
-          items: ['how-to/programming/php/howto-php-nov-2026-security-release-triage'],
+          items: ['how-to/programming/php/howto-php-nov-2026-security-release-triage', 'how-to/programming/php/howto-wordpress-posts-custom-columns-four-hooks'],
         },
         {
           type: 'category',
@@ -1070,7 +1076,7 @@ const sidebars = {
           type: 'category',
           label: 'Requestauthentication',
           link: {type: 'generated-index', title: 'Requestauthentication', slug: 'explanations/apidesign/requestauthentication'},
-          items: ['explanations/apidesign/requestauthentication/explanation-oauth-provider-divergence-1000-apis'],
+          items: ['explanations/apidesign/requestauthentication/explanation-oauth-provider-divergence-1000-apis', 'explanations/apidesign/requestauthentication/explanation-unofficial-dacia-api-auth-flow-cli'],
         },
         {
           type: 'category',
@@ -1394,7 +1400,7 @@ const sidebars = {
           type: 'category',
           label: 'Observability',
           link: {type: 'generated-index', title: 'Observability', slug: 'explanations/developertoolspractices/observability'},
-          items: ['explanations/developertoolspractices/observability/explanation-counterfactual-observability-agentic-ai', 'explanations/developertoolspractices/observability/explanation-federated-systems-of-systems-observability-lessons', 'explanations/developertoolspractices/observability/explanation-harness-matters-agentic-root-cause-analysis', 'explanations/developertoolspractices/observability/explanation-kustodian-telemetry-semantics-agentic-querying', 'explanations/developertoolspractices/observability/explanation-mmodel-object-grounded-evidence-access-diagnosis', 'explanations/developertoolspractices/observability/explanation-netflix-genai-request-capture-pipeline', 'explanations/developertoolspractices/observability/explanation-nginx-log-analyzer-visitor-counting', 'explanations/developertoolspractices/observability/explanation-otel-histogram-buckets-ai-sre-p99', 'explanations/developertoolspractices/observability/explanation-silent-job-failure-success-signals-vs-outcome-checks', 'explanations/developertoolspractices/observability/reference-loghub3-agentic-cloud-observability-benchmark'],
+          items: ['explanations/developertoolspractices/observability/explanation-counterfactual-observability-agentic-ai', 'explanations/developertoolspractices/observability/explanation-dead-mans-switch-append-only-monitoring', 'explanations/developertoolspractices/observability/explanation-federated-systems-of-systems-observability-lessons', 'explanations/developertoolspractices/observability/explanation-harness-matters-agentic-root-cause-analysis', 'explanations/developertoolspractices/observability/explanation-kustodian-telemetry-semantics-agentic-querying', 'explanations/developertoolspractices/observability/explanation-mmodel-object-grounded-evidence-access-diagnosis', 'explanations/developertoolspractices/observability/explanation-netflix-genai-request-capture-pipeline', 'explanations/developertoolspractices/observability/explanation-nginx-log-analyzer-visitor-counting', 'explanations/developertoolspractices/observability/explanation-otel-histogram-buckets-ai-sre-p99', 'explanations/developertoolspractices/observability/explanation-silent-job-failure-success-signals-vs-outcome-checks', 'explanations/developertoolspractices/observability/reference-loghub3-agentic-cloud-observability-benchmark'],
         },
         {
           type: 'category',
@@ -1419,6 +1425,12 @@ const sidebars = {
           label: 'Vulnerabilitymanagement',
           link: {type: 'generated-index', title: 'Vulnerabilitymanagement', slug: 'explanations/devsecops/vulnerabilitymanagement'},
           items: ['explanations/devsecops/vulnerabilitymanagement/explanation-beyond-success-rate-cost-aware-security-agent-evaluation', 'explanations/devsecops/vulnerabilitymanagement/explanation-daydreaming-stealing-hidden-agent-skills', 'explanations/devsecops/vulnerabilitymanagement/explanation-i2r-bench-llm-pentesting-lifecycle', 'explanations/devsecops/vulnerabilitymanagement/explanation-streetlight-research-attention-vs-exploitation', 'explanations/devsecops/vulnerabilitymanagement/how-on-demand-context-vulnerability-detection', 'explanations/devsecops/vulnerabilitymanagement/reference-cybermaze-multi-host-ctf-framework', 'explanations/devsecops/vulnerabilitymanagement/reference-cybertempt-vulnerability-shortcut-benchmark', 'explanations/devsecops/vulnerabilitymanagement/reference-patchbench-ai-agent-vulnerability-patching', 'explanations/devsecops/vulnerabilitymanagement/reference-sok-llm-automated-penetration-testing-landscape'],
+        },
+        {
+          type: 'category',
+          label: 'Computergraphics',
+          link: {type: 'generated-index', title: 'Computergraphics', slug: 'explanations/gamedev/computergraphics'},
+          items: ['explanations/gamedev/computergraphics/explanation-radiance-sweeping-2d-global-illumination'],
         },
         'explanations/general/explanation-2026-11-17',
         'explanations/general/explanation-2026-11-18',

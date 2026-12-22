@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 36.0 928.0 148.0" width="928" height="148">
+<rect x="16.0" y="36.0" width="928.0" height="148.0" fill="#ffffff"/>
+<rect x="40.0" y="60.0" width="240.0" height="100.0" rx="8" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="340.0" y="60.0" width="240.0" height="100.0" rx="8" fill="#d3f9d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="640.0" y="60.0" width="280.0" height="100.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 280.0 110.0 L 340.0 110.0"/><line x1="340.0" y1="110.0" x2="327.4" y2="103.9"/><line x1="340.0" y1="110.0" x2="327.4" y2="116.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 580.0 110.0 L 640.0 110.0"/><line x1="640.0" y1="110.0" x2="627.4" y2="103.9"/><line x1="640.0" y1="110.0" x2="627.4" y2="116.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="99.4">Camera + BarcodeDetector</tspan><tspan x="55.0" y="121.9">secure context / fallback</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="355.0" y="99.4">inFlight lock</tspan><tspan x="355.0" y="121.9">1500 ms payload cooldown</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="655.0" y="94.4">One IndexedDB transaction</tspan><tspan x="655.0" y="116.9">items + scan_events; calibrated PDF</tspan></text>
+</svg>
