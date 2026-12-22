@@ -20,7 +20,7 @@ This tutorial builds the core of an offline inventory PWA: camera scanning, dupl
 
 ## 1. Start the camera and detector
 
-`BarcodeDetector` requires a secure context and has limited browser availability. Check for support and load a WASM/ZXing fallback only when the native API is absent.
+`BarcodeDetector` requires a secure context, has limited browser availability, and is experimental; MDN also notes support in Web Workers. Check for support and use the `barcode-detector/pure` fallback shown below only when the native API is absent.
 
 ```js
 const stream = await navigator.mediaDevices.getUserMedia({
@@ -114,7 +114,7 @@ The transaction completing, rather than the individual `put`, is the commit poin
 
 For an Avery 5160 sheet, the article and companion repository use a 3 × 10 grid on US Letter paper. Each label is 66.675 × 25.4 mm, or 189 × 72 PostScript points. True point coordinates avoid the browser print scaling that can misalign CSS grids.
 
-Install the companion CLI and print a calibration sheet before using sticky labels:
+Install the companion CLI (Node.js 18 or newer) and print a calibration sheet before using sticky labels. The CLI also supports `-f thermal4x6` for 4×6 thermal labels and `--qr-ec` for QR error-correction level.
 
 ```bash
 npm install -g avery-5160-qr-bin-labels

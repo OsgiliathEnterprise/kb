@@ -50,6 +50,8 @@ Check the library-specific settings rather than assuming one global value:
 - **python-telegram-bot:** configure connect and read timeouts explicitly with `ApplicationBuilder`.
 - **Telethon / Pyrogram:** configure connection retries, retry delay, and request timeout, and use the account's own `api_id` and `api_hash` where required.
 
+Telegram's Bot API documents `getUpdates` as the long-polling method; the socket/read timeout is a library or HTTP-client setting, not a Telegram error code.
+
 ## 4. Repeat the request as the service user
 
 Root and the bot account can have different proxy variables, firewall rules, or systemd restrictions.
@@ -70,4 +72,5 @@ Log the HTTP status when available, the exception class, target host, and timing
 ## References
 
 - [Original DEV.to troubleshooting article](https://dev.to/mamalubitlal/your-telegram-bot-stopped-with-error-code-0-five-checks-before-you-edit-the-code-4ea4)
+- [Telegram Bot API: getUpdates](https://core.telegram.org/bots/api#getupdates)
 - [Related KB note: Telegram bot safety across rolling deploys](howto-telegram-bot-railway-deploy-overlap.md)

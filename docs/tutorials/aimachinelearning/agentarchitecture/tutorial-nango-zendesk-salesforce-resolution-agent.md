@@ -84,7 +84,7 @@ The session permits only `get-ticket`, `get-ticket-comments`, `resolve-ticket`, 
 
 ## Production limitations
 
-The repository is a demo, not a finished multi-tenant service. Its tenants are hard-coded, its SQLite queue suits one backend process, and the two systems have no cross-system transaction. Nango's records cache is not a long-term database; payloads can be pruned. Add human review for uncertain decisions, a shared queue for multiple workers, durable application state, and reconciliation for partial writes.
+The repository is a demo, not a finished multi-tenant service. Its tenants are hard-coded, its SQLite queue suits one backend process, and the two systems have no cross-system transaction. Nango's records cache is not a long-term database; the repository says payloads are pruned after 30 days without updates, and its minute-by-minute Zendesk sync can leave about two minutes of latency. Free-plan functions may pause every two weeks. Add human review for uncertain decisions, a shared queue for multiple workers, durable application state, and reconciliation for partial writes. In production, use a dedicated integration user because writes appear as the connected account.
 
 ## References
 

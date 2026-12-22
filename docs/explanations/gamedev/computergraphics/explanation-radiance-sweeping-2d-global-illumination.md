@@ -62,7 +62,7 @@ For an N × N drawing with K directions per bin, the source reports:
 - Sweep working memory: **O(NK)**.
 - Peak memory including per-pixel drawing and lighting: **O(N² + NK)**.
 
-The author reports under 6 ms on a 3080 Ti at 3840 × 2160, under 3 ms when computing color at one-third resolution, and under 20 ms on a phone with those settings. These are the author's measurements, not independent benchmarks. The simple column-by-column version also performs many sequential dispatches and texture read/writes; shared-memory tiling is a later optimization.
+The author reports under 6 ms on a 3080 Ti at 3840 × 2160, under 3 ms when computing color at one-third resolution, and under 20 ms on a phone with those settings. These are the author's measurements, not independent benchmarks. The later column-loop implementation performs 256 sequential dispatches for a 256 × 256 drawing and writes texture data that is immediately read by the neighboring pixel; shared-memory tiling is a later optimization.
 
 ## Why this matters
 

@@ -43,7 +43,7 @@ python src/dacia_api.py get '/commerce/v1/accounts/<id>/vehicles?country=gb'
 
 `login` performs the interactive email-code step. `state` prints a read-only telemetry summary. The generic `get` command is useful for inspecting verified read endpoints, but it should not be treated as permission to invoke undocumented writes.
 
-The repository caches device IDs, account ID, and VIN in `~/.config/dacia-api/device.json` with mode `600`; it says the password is not stored there. Keep that file and any real tokens out of commits and logs.
+The repository caches device IDs, account ID, and VIN in `~/.config/dacia-api/device.json` with mode `600`; it says the password is not stored there. Keep that file and any real tokens out of commits and logs. Its auth notes specify a 900-second (15-minute) JWT lifetime and automatic refresh within 60 seconds of expiry. Both `apikey` and `x-gigya-id_token` are required; adding an `Authorization: Bearer` header causes the repository's reported `401`.
 
 ## Endpoint and safety caveats
 
