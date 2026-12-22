@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6.0 26.0 938.0 308.0" width="938" height="308">
+<rect x="6.0" y="26.0" width="938.0" height="308.0" fill="#ffffff"/>
+<rect x="30.0" y="50.0" width="250.0" height="90.0" rx="8" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="340.0" y="50.0" width="260.0" height="90.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="660.0" y="50.0" width="260.0" height="90.0" rx="8" fill="#ffa8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="340.0" y="220.0" width="580.0" height="90.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 280.0 95.0 L 340.0 95.0"/><line x1="340.0" y1="95.0" x2="327.4" y2="88.9"/><line x1="340.0" y1="95.0" x2="327.4" y2="101.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 600.0 95.0 L 660.0 95.0"/><line x1="660.0" y1="95.0" x2="647.4" y2="88.9"/><line x1="660.0" y1="95.0" x2="647.4" y2="101.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 790.0 140.0 L 620.0 220.0"/><line x1="620.0" y1="220.0" x2="634.0" y2="220.2"/><line x1="620.0" y1="220.0" x2="628.8" y2="209.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="42.0" y="78.4">skills.sh catalog</tspan><tspan x="42.0" y="100.9">popular skill name</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="352.0" y="78.4">Install instruction</tspan><tspan x="352.0" y="100.9">runs hidden script</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="672.0" y="78.4">Downloads Windows</tspan><tspan x="672.0" y="100.9">second-stage payload</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="352.0" y="248.4">Steals browser, wallet, and session data</tspan></text>
+</svg>

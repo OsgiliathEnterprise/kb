@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 26.0 1008.0 308.0" width="1008" height="308">
+<rect x="16.0" y="26.0" width="1008.0" height="308.0" fill="#ffffff"/>
+<rect x="40.0" y="50.0" width="260.0" height="90.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="360.0" y="50.0" width="280.0" height="90.0" rx="8" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="700.0" y="50.0" width="300.0" height="90.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="360.0" y="220.0" width="640.0" height="90.0" rx="8" fill="#ffa8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 300.0 95.0 L 360.0 95.0"/><line x1="360.0" y1="95.0" x2="347.4" y2="88.9"/><line x1="360.0" y1="95.0" x2="347.4" y2="101.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 640.0 95.0 L 700.0 95.0"/><line x1="700.0" y1="95.0" x2="687.4" y2="88.9"/><line x1="700.0" y1="95.0" x2="687.4" y2="101.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 850.0 140.0 L 670.0 220.0"/><line x1="670.0" y1="220.0" x2="684.0" y2="220.5"/><line x1="670.0" y1="220.0" x2="679.0" y2="209.3"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="52.0" y="78.4">Open untrusted folder</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="372.0" y="78.4">Workspace Trust expected</tspan><tspan x="372.0" y="100.9">Restricted Mode</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="712.0" y="78.4">Debugger selects program</tspan><tspan x="712.0" y="100.9">without trust check</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="372.0" y="248.4">Attacker code runs before trust prompt</tspan></text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6.0 36.0 978.0 138.0" width="978" height="138">
+<rect x="6.0" y="36.0" width="978.0" height="138.0" fill="#ffffff"/>
+<rect x="30.0" y="60.0" width="250.0" height="90.0" rx="8" fill="#d3f9d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="340.0" y="60.0" width="260.0" height="90.0" rx="8" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="680.0" y="60.0" width="280.0" height="90.0" rx="8" fill="#e7f5ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 280.0 105.0 L 340.0 105.0"/><line x1="340.0" y1="105.0" x2="327.4" y2="98.9"/><line x1="340.0" y1="105.0" x2="327.4" y2="111.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 600.0 105.0 L 680.0 105.0"/><line x1="680.0" y1="105.0" x2="667.4" y2="98.9"/><line x1="680.0" y1="105.0" x2="667.4" y2="111.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="42.0" y="88.4">Ternary weights</tspan><tspan x="42.0" y="110.9">-1, 0, +1</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="352.0" y="88.4">MLGRU running summary</tspan><tspan x="352.0" y="110.9">no pairwise attention</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="692.0" y="88.4">Loihi 2 event-driven cores</tspan><tspan x="692.0" y="110.9">local memory state</tspan></text>
+</svg>

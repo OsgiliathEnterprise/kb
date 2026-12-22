@@ -6,7 +6,7 @@ domain: programming
 topic: frontend-javascript
 source: DEV.to Tech News
 source_url: https://dev.to/thereleasedesk/we-let-oxlint-loose-on-a-real-react-codebase-the-speed-wasnt-the-surprise-1gl9
-date: 2026-10-21
+date: 2026-12-21
 keywords:
 - knowledge-base
 - frontend-javascript
@@ -51,7 +51,7 @@ Three of Excalidraw's custom rules have no built-in Oxlint version:
 2. `import/order` — Oxfmt can sort imports instead, but that's a formatting change, not a lint error.
 3. `dot-notation` — minor.
 
-Escapes: Oxlint's **JS plugin support** (load the original ESLint plugin through Oxlint — still **alpha**) or the official "run both" setup: `oxlint && eslint` with `eslint-plugin-oxlint` disabling the rules Oxlint already covers.
+Escapes: Oxlint's **JS plugin support** (load the original ESLint plugin through Oxlint — still **alpha**) or the official "run both" setup: `oxlint && eslint`. The official announcement also provides **`oxlint-plugin-eslint`** to run ESLint built-in rules as an Oxlint JS plugin. When keeping ESLint alongside Oxfmt, use **`eslint-config-prettier`** — a config that disables styling rules, not an additional lint-rule plugin — to avoid formatter/linter conflicts.
 
 **Migration tooling trap:** `@oxlint/migrate` only reads **ESLint v9/v10 "flat" configs**. Excalidraw still used the legacy `.eslintrc.json`, so its config had to be ported by hand. If your project is on ESLint 8 or older, budget time for manual porting.
 
@@ -67,6 +67,17 @@ It even caught a trap: **Oxfmt's default line width is 100, Prettier's is 80** �
 
 Bonus: Prettier 2.6 couldn't even parse one of Excalidraw's TypeScript files (newer generic syntax) — the team had added a "skip Prettier here" comment above it. Oxfmt read it fine.
 
+## Official migration guardrails (verified 2026-12-21)
+
+The current Oxfmt migration guide adds several constraints that matter in real repositories:
+
+- Oxfmt's output is closest to **Prettier v3.10.1**; upgrading Prettier first is optional but minimizes differences.
+- **Prettier plugins are not supported** (some popular plugins have native equivalents), and some options are unsupported. The beta announcement's "100% Prettier compatibility" refers to JavaScript/TypeScript conformance tests, not universal plugin compatibility.
+- Configuration migration reads Prettier-compatible JSON/JS/TS configs, but **YAML, JSON5 and TOML configs are not supported**. Nested configs are not searched, so run migration in each directory that has a Prettier config and review warnings.
+- If `printWidth` is not specified, migration sets it to **80** to preserve Prettier's default; otherwise Oxfmt's own default is 100.
+
+The official Oxlint JS-plugin announcement provides a useful plugin-heavy counterpoint to the Excalidraw zero/low-plugin numbers: on Node.js's 6,298-file repository with 98 JavaScript lint rules, ESLint took **1m43s** and Oxlint took **21s** (**4.8×**), not the headline 50–100×. The same announcement lists remaining limitations: no custom type-aware rules, limited support for some frontend custom file formats, and known Windows out-of-memory issues. Treat the Excalidraw timings as a case study, not a universal migration estimate.
+
 ## Practical conclusion
 
 - If you only want the win today: move Prettier out of ESLint (saves ~10 s here) — no tool switch.
@@ -75,7 +86,7 @@ Bonus: Prettier 2.6 couldn't even parse one of Excalidraw's TypeScript files (ne
 
 ## Maturity check
 
-As of October 2026, Oxlint is the mature half of the pair, while **Oxfmt** reached **alpha in December 2025** and **beta in February 2026** (per the Oxc project blog). Budget the formatter migration accordingly — the `--migrate=prettier` command is the stable path, but expect Oxfmt defaults to still shift between beta releases.
+The official February 2026 announcement introduced Oxfmt as **beta**, with JavaScript/TypeScript conformance coverage and additional file formats; its roadmap still included Prettier plugin support. The current migration guide is therefore the better source for compatibility decisions than the headline benchmark. The official March 2026 announcement introduced Oxlint JS plugins as **alpha**, with broad ESLint API coverage but the limitations listed above. Budget for rule review, plugin review and manual config porting rather than assuming a drop-in migration.
 
 ## References
 

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6.0 36.0 948.0 318.0" width="948" height="318">
+<rect x="6.0" y="36.0" width="948.0" height="318.0" fill="#ffffff"/>
+<rect x="30.0" y="60.0" width="230.0" height="90.0" rx="8" fill="#d3f9d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="320.0" y="60.0" width="250.0" height="90.0" rx="8" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="630.0" y="60.0" width="230.0" height="90.0" rx="8" fill="#e7f5ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="300.0" y="240.0" width="250.0" height="90.0" rx="8" fill="#e7f5ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="650.0" y="240.0" width="280.0" height="90.0" rx="8" fill="#d3f9d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 260.0 105.0 L 320.0 105.0"/><line x1="320.0" y1="105.0" x2="307.4" y2="98.9"/><line x1="320.0" y1="105.0" x2="307.4" y2="111.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 570.0 105.0 L 630.0 105.0"/><line x1="630.0" y1="105.0" x2="617.4" y2="98.9"/><line x1="630.0" y1="105.0" x2="617.4" y2="111.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 700.0 150.0 L 520.0 240.0"/><line x1="520.0" y1="240.0" x2="534.0" y2="239.9"/><line x1="520.0" y1="240.0" x2="528.5" y2="228.9"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 790.0 150.0 L 830.0 240.0"/><line x1="830.0" y1="240.0" x2="830.5" y2="226.0"/><line x1="830.0" y1="240.0" x2="819.3" y2="231.0"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="42.0" y="88.4">Keyspace-complete</tspan><tspan x="42.0" y="110.9">CDC keys</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="332.0" y="88.4">Flink GraphQL</tspan><tspan x="332.0" y="110.9">enrichment</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="642.0" y="88.4">Avro entity record</tspan><tspan x="642.0" y="110.9">+ key stubs</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="312.0" y="268.4">Iceberg sink</tspan><tspan x="312.0" y="290.9">history and audit</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="662.0" y="268.4">Neptune sink</tspan><tspan x="662.0" y="290.9">mergeV / mergeE</tspan></text>
+</svg>
