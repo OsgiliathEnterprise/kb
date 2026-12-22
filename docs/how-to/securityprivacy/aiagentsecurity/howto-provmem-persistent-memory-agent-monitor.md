@@ -49,6 +49,7 @@ ProvMem is an **application-layer monitor** for LLM agents that reuse persistent
 - Only ProvMem artifacts supported reconstruction of the **exact issuer grant and complete provenance closure**.
 - An earlier rewrite rule produced **2,100 authorized but proposal-incompatible commits**; canonical rewriting with version-bound confirmation produced **zero** in the deterministic suite.
 - All **670 benign ProvMem commits** in the frozen replay carried the expected certificate.
+- Confirmation binding was tested separately on **4,200 fault cases and 300 controls**; only **27 of 654 targeted continuations** produced a parser-valid action.
 
 ## Relevance to Our Domain
 

@@ -17,6 +17,8 @@ keywords:
 
 **Authors:** Wesley H. Kwan , Fabiha Neaz , Dev Mayank Thakkar , Rakibul Hasan
 
+**Venue:** Under review (arXiv comments).
+
 ## Overview
 
 This paper studies LLMs as agents that make data-sharing decisions on behalf of owners. It focuses on **interdependent privacy (IDP)**: a person's privacy can be affected not only by their own decisions but also by other people's data-sharing behavior. The benchmark contains **1,620 vignettes** with matched IDP and non-IDP conditions and systematically varied contextual factors.

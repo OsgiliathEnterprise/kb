@@ -44,7 +44,7 @@ Tool-using agents often make decisions after reading independent systems at diff
 4. Use the dynamic program to estimate optimistic verifier bounds for selected group-count refinements.
 5. Keep observing while the bounds can settle the threshold; otherwise stop and abstain when required.
 
-The paper also releases the planner, replay fixtures and verifiers, including controlled PostgreSQL and SQLite fixtures for independent checks.
+The paper also releases the planner, replay fixtures and verifiers, including controlled PostgreSQL and SQLite fixtures for independent checks of two decisions.
 
 ## Results
 

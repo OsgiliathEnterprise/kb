@@ -50,6 +50,9 @@ Drafter-free speculative decoding can use n-gram frequencies to rank continuatio
 - In the main SGLang tests, it outperformed SSSD in **23 of 24 paired Spec-Bench runs**, with **0.5–3.1% faster time per load**.
 - On code editing, it was **2.4–4.5% faster than SSSD** and **1.2–3.1% faster than tuned discounts** in every run.
 - Normalizing probabilities over retrieved siblings preserved rankings but cost **1.3–5.0 points**.
+- Applying the Qwen2.5-7B scorer unchanged to four other targets changed gains by only **−0.2 to +0.2 points** relative to target-specific fits; a chat-fitted scorer also transferred to code.
+- Source/depth discounts retained a median **28%** of CalTree-LR's gain on HumanEval and **18%** on CanItEdit (versus **37%** on Spec-Bench), falling below SSSD in up to **5 of 20 settings**. Discounts tuned on the same replays recovered **24–53%** of the Spec-Bench gain.
+- On Spec-Bench, CalTree-LR changed throughput by **−0.3 to +1.4%** relative to discounts, which build trees at native cost.
 
 ## Relevance to Our Domain
 

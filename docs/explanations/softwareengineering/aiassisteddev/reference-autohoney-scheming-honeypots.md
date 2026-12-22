@@ -16,7 +16,7 @@ keywords:
 ---
 # AutoHoney: Automating, Deploying, and Evaluating Scheming Honeypots Across Production Codebases
 
-**Authors:** Martin Ciesielski-Listwan , Alyssia Jovellanos , Victoria Krakovna
+**Authors:** Martin Ciesielski-Listwan , Alyssia Jovellanos , Victoria Krakovna (first two authors contributed equally)
 
 **Venue:** NeurIPS 2026 Track on Evaluations and Datasets (arXiv comments).
 
