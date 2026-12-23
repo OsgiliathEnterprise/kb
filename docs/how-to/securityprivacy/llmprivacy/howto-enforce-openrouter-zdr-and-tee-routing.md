@@ -26,6 +26,8 @@ Use this procedure when an application must keep inference requests on Zero Data
 
 OpenRouter announced four provider classifications: Provisional, Safety Retention, Standard ZDR, and Verified ZDR. The announced tier rollout is December 24, 2026. Provisional providers are excluded from default routing and require explicit opt-in.
 
+The official Verified ZDR definition also requires prompts, completions, images, files, and tool inputs/outputs to stay out of persistent storage and logs, and not be used for training, evaluation, fine-tuning, or human review. Content in memory or caches may live only as long as needed to serve the request; allowed exceptions must be listed with their retention period.
+
 ## 2. Require ZDR for an individual request
 
 Set `provider.zdr` to `true` in the request's provider preferences:
@@ -104,6 +106,7 @@ TEE means **TEE or nothing**. If no attested TEE endpoint is available, the requ
 - [OpenRouter: Encrypted inference with TEE endpoints](https://openrouter.ai/blog/announcements/tee-encrypted-inference/)
 - [OpenRouter: Provider security transparency](https://openrouter.ai/blog/announcements/provider-security-transparency/)
 - [OpenRouter: Zero Data Retention documentation](https://openrouter.ai/docs/guides/features/zdr)
+- [OpenRouter: Introducing Verified ZDR](https://openrouter.ai/blog/announcements/verified-zdr/)
 - [Dragos: AI Supply Chain Security — What Canary Tokens Found](https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens)
 - [OpenRouter: CSAM Screening Across OpenRouter](https://openrouter.ai/blog/announcements/csam-screening/)
 - [OpenRouter: public ZDR endpoint list API](https://openrouter.ai/api/v1/endpoints/zdr)

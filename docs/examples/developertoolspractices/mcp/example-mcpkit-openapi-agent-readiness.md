@@ -28,6 +28,8 @@ This example demonstrates the static checks and generated tool contract describe
 
 The sample's high-severity findings include a missing `operationId`, an unflagged destructive `DELETE`, an undocumented write operation, a missing response schema, and missing `securitySchemes`.
 
+For the sample, the before/after block scores are clarity **7.5→25/25**, schema **15.2→20.7/25**, safety **13.1→20/20**, contract **6.2→15/15**, and distribution kit **0→15/15**, totaling **42→96**.
+
 The article's detailed rubric includes summaries of at most 80 characters, descriptions of at least 40 characters, and a budget of six parameters per tool. Its sample produces 36 findings. Auto-Generate leaves the eight-parameter endpoint and parameters without real examples or enums unresolved, which is why the result is 96/100 rather than 100/100 with five residual findings.
 
 ## 2. What generation changes

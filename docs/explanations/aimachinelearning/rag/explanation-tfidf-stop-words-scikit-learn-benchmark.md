@@ -38,7 +38,10 @@ The source's worked values match that formula. For **N = 59** and `df = 16`, `ln
 | `sublinear_tf=True` | Changed MRR from 0.828 to 0.839, without changing first places | Replaces term frequency with `1 + log(tf)`, limiting repeated-word dominance. |
 | `norm='l2'` | Default | Makes cosine similarity equivalent to a dot product between normalized vectors. |
 | Binary term presence | Worst result: 3/50 first and MRR 0.286 | Length normalization can punish long, vocabulary-rich documents. |
+| Raw counts + English stop words | 35/50 first and MRR 0.816 | Shows that stop-word removal alone produced part of the early gain. |
 | BM25 with `k1=1.5`, `b=0.75` | 37/50 first and MRR 0.852 | The source ran BM25 without a stop-word list, so its comparison with the best TF-IDF was not controlled. |
+
+The source also reports that **26 of the 50 queries began with “what is”**. Its results therefore do not support attributing the improvement to IDF weighting alone: raw counts with stop words removed already reached 35/50, while TF-IDF with stop words removed reached 39/50.
 
 ## Implications for RAG and search evaluation
 

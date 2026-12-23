@@ -1,11 +1,11 @@
 ---
-title: 'Spring AI Agent: ModelGraphAgent as a Typed Graph Harness Around a Model'
+title: 'Spring AI Agent: Type-Safe Graph Harness, Checkpoints, Streaming, and A2A'
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture
 source: Spring Blog
 source_url: https://spring.io/blog/2026/12/09/spring-ai-modelgraphagent
-date: 2026-12-09
+date: 2026-12-23
 keywords:
 - knowledge-base
 - agent-architecture
@@ -25,8 +25,6 @@ A plain agent is "a model in a loop": answer or ask for tools, run them, repeat.
 - **A structure you can see** — the graph is data as much as code: drawable, reviewable, discussable.
 
 Honest caveat from the author: if control flow is *not* the hard part of your problem, plain code calling a model is simpler and should be preferred.
-
-![Diagram 1 — explanation-spring-ai-agent-modelgraphagent-typed-graph](explanation-spring-ai-agent-modelgraphagent-typed-graph-excalidraw-1.svg)
 
 ## Two scales, one model
 
@@ -89,6 +87,107 @@ try {
 
 **Design consequence to remember:** on resume the graph re-follows its edges from the output of the last completed node, so **edge conditions must be pure functions of that output**. Tool failures don't kill the run either — the exception message is handed back to the model as the tool result so it can recover.
 
+## Java/Kotlin API and integration details
+
+Merged from the two public JVM overview notes on 2026-12-23. Spring AI Agent was announced on 3 December 2026 on top of **Spring AI 2.1**, with a planned merge into **Spring AI 3.0 in May 2027**. The experimental dependency is:
+
+```xml
+<dependency>
+  <groupId>org.springframework.experimental.ai</groupId>
+  <artifactId>spring-ai-agent</artifactId>
+  <version>0.8.0</version>
+</dependency>
+```
+
+Spring AI 2.1 already added session memory with compaction, tool-call confirmation, and reasoning that survives round trips. Spring AI Agent layers type-safe graphs, durability, and A2A interoperability on top. The JetBrains collaboration draws on **Koog** design principles, including type safety and composable graph workflows.
+
+### Agent API and ChatClient interop
+
+`Agent<I, O>` supports synchronous and asynchronous execution; `ChatClientAgent` wraps an existing `ChatClient` as an `Agent<String, O>`:
+
+```java
+// Synchronous, wait for the result
+AgentRunResult<O> result(I input);
+<R> AgentRunResult<O> resumeResult(RunIdentification id, R answer);
+
+// Asynchronous, returns immediately
+AgentRun<O> run(I input);
+<R> AgentRun<O> resumeRun(RunIdentification id, R answer);
+```
+
+```java
+Agent<String, String> weatherAgent = ChatClientAgent.builder(weatherClient)
+    .name("weather").description("Answers weather questions").build();
+ChatClient client = ChatClient.builder(chatModel)
+    .defaultTools(AgentTools.asToolCallback(weatherAgent))
+    .build();
+```
+
+### Streaming with stream-source
+
+The agent API uses **stream-source** for imperative streaming on virtual threads, with a platform-thread fallback on older Java versions. Adapters convert `Source<T>` to and from Reactive Streams; Reactor `Flux`/`Mono` and `WebClient` remain available. The planned Spring AI 3.0 direction is to make the same model available across APIs and remove the mandatory Reactor dependency.
+
+```java
+try (AgentRun<String> run = agent.run("Weather in Paris?")) {
+    Source<AgentEvent> events = run.events();
+    while (events.receiveNext()) {   // blocks; cheap on a virtual thread
+        if (events.next() instanceof ModelFrameEvent(_, TextDelta(var text))) {
+            IO.print(text);
+        }
+    }
+}
+```
+
+### Full graph and orchestration examples
+
+A complete typed graph can combine a tool loop, a guardrail, and a human approval node:
+
+```java
+var loop = AgentNodes.subgraph("toolCallLoop", ToolCallLoop.builder()
+    .inputType(ResearchRequest.class, r -> "Research %s over the next %d months"
+        .formatted(r.ticker(), r.horizonMonths()))
+    .outputType(Report.class).build());
+var guardrail = Node.builder("guardrail").inputType(Report.class)
+    .outputType(Review.class).action(Compliance::review).build();
+var approve = AgentNodes.interrupt("approve", Review.class, Report.class,
+    review -> "Approve this report? " + review.issues());
+
+var graph = Graph.builder()
+    .inputType(ResearchRequest.class).outputType(Report.class)
+    .build(g -> g.edge(g.start, loop).edge(loop, guardrail)
+        .edge(guardrail, g.end, Review::isClean, Review::report)
+        .conditionalEdge(guardrail, approve, Review::isFlagged)
+        .edge(approve, g.end));
+
+var agent = ModelGraphAgent.builder(graph, chatModel)
+    .instructions("You are a financial research assistant").tools(new MarketDataTools()).build();
+```
+
+For multi-agent orchestration, `GraphAgent` can run subagents in parallel. For example, a triage agent can structure a cancelled-flight message and three rebooking agents can run concurrently:
+
+```java
+Node<Disruption, Option> rebook = AgentNodes.parallel("rebook",
+    List.of(AgentNodes.subAgent("flights", flights), AgentNodes.subAgent("partners", partners),
+        AgentNodes.subAgent("rail", rail)),
+    SelectionPolicy.<Option>first().withTimeout(Duration.ofSeconds(30)),
+    options -> options.stream().filter(Objects::nonNull).findFirst().orElseThrow(), Option.class);
+
+var graph = Graph.sequence(AgentNodes.subAgent("triage", triage)).then(rebook).build();
+var agent = GraphAgent.builder(graph).build();
+```
+
+Each subagent can have its own model, tools, instructions, and permissions. Deterministic graph edges choose the next agent; when an agent is used as a tool, the model chooses. `SelectionPolicy` variants include `first()`, `all()`, `firstMatching(..)`, and `atLeast(n, timeout)`. `ExecutionContextPropagation` controls conversation visibility: default `DELEGATED` adds request/answer to the parent conversation, while `FORKED` gives parallel branches a copy and returns only their output.
+
+### Session, checkpoints, and enterprise features
+
+- `SessionFeature` integrates with Spring AI Session for conversation memory and compaction.
+- `CheckpointFeature` supports crash recovery and human-in-the-loop resume, with in-memory and file checkpoint stores provided out of the box.
+- Subgraphs/subagents and built-in **A2A** protocol support provide enterprise interoperability; an agent can live inside a Spring Boot application and call existing services directly.
+- Kotlin has first-class extensions and DSLs such as `start then loop then guardrail` and `transformingEdge(...)`.
+- Hooks run at run boundaries, interceptors wrap model calls/tool calls/nodes/conversation updates, and listeners asynchronously observe typed events. Features installed at the top level also apply to subagents.
+
+Watch for expected API churn while the project is incubating, and for Reactor becoming optional across Spring AI as the stream-source direction matures.
+
 ## Related
 - [[explanation-long-horizon-agents-durable-execution]] — the same checkpoint/resume discipline from the Martin Fowler side
 - [[howto-build-effectively-once-agent-workflows]] — idempotency keys and resume across retry layers
@@ -100,3 +199,5 @@ try {
 - [spring-projects-experimental/spring-ai-agent on GitHub](https://github.com/spring-projects-experimental/spring-ai-agent) — incubating repo; see `DESIGN.md` and offline integration tests (`HumanInTheLoopTests`, `ParallelTests`, `TripPlannerTests`, all run against a scripted model)
 - [Spring AI Agent announcement (2026-12-03)](https://spring.io/blog/2026/12/03/spring-ai-agent-announcement)
 - [JetBrains blog: Spring AI Agent for Java and Kotlin](https://blog.jetbrains.com/kotlin/2026/12/spring-ai-agent-for-java-and-kotlin-the-next-step-in-the-jetbrains-spring-partnership/) — confirms plan to merge into Spring AI 3.0 (scheduled May 2027)
+- [Koog documentation](https://docs.koog.ai/) — JetBrains agentic framework whose design principles overlap with Spring AI Agent
+- [A2A protocol](https://a2a-protocol.org/latest/) — interoperability reference for agent-to-agent communication

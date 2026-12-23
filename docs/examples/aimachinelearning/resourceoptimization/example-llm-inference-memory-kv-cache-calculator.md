@@ -1,12 +1,12 @@
 ---
-title: 'Worked Example: LLM Inference Memory Math — Weights and GQA KV Cache for Qwen3
-  8B'
+title: 'Worked Example: LLM Inference Memory Math and Serving Decisions — Weights
+  and GQA KV Cache'
 diataxis: Example
 domain: ai-machine-learning
 topic: resource-optimization
 source: Sebastian Raschka (LLM Architecture Gallery)
 source_url: https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/
-date: 2026-12-15
+date: 2026-12-23
 keywords:
 - knowledge-base
 - resource-optimization
@@ -55,6 +55,17 @@ Keep weights at 4-bit, keep KV at BF16: weights ≈ 3.73 GiB but KV cache stays 
 
 For Qwen3 30B-A3B, each token activates only ~3B parameters — but the next token may route to different experts, so **all 30B parameters must stay resident** (60 GB in BF16). Activated ≠ resident.
 
+## Serving decisions and estimate limits
+
+Merged from the public LLM-serving explanation on 2026-12-23. The same arithmetic supports several serving decisions:
+
+- **KV-cache quantization** (16 → 8 bit) is often the cheapest long-context win once weights are already quantized.
+- **Batch size** trades directly against context length in the same memory budget. A 4K prompt + 1K generation at batch 8 caches the same 32,768 tokens as 32K at batch 1; both give about 20.83 GB total in the Qwen3 8B BF16 example.
+- **GQA group size** is a first-order architectural lever on KV-cache size at design time.
+- For MoE models, count all resident parameters rather than only activated parameters. For example, Qwen4 35B-A3B activates about 20B parameters per token, but all 35B parameters must remain resident; its approximately 20B n-gram lookup tables alone take about 10 GB at 4 bits.
+
+The estimate excludes temporary index buffers, fixed recurrent state, optional multi-token prediction layers, activations/prefill buffers, and allocator overhead. On a 24 GB GPU with 20.83 GB used, the roughly 3.17 GB remainder is what those runtime components and the allocator must absorb; keep an additional safety reserve for peak memory.
+
 ## Practical Rules of Thumb
 
 - Batch 1, 4K context, Qwen3 8B BF16: ≈ 17.21 GB (16.00 weights + 1.21 KV).
@@ -69,6 +80,9 @@ For Qwen3 30B-A3B, each token activates only ~3B parameters — but the next tok
 
 - [Low GPU Utilization in LLM Inference](../../../explanations/aimachinelearning/resourceoptimization/explanation-low-gpu-utilization-in-llm-inference.md)
 - [NARIQ Trellis PTQ Low-Bit GGUF](../../../explanations/aimachinelearning/resourceoptimization/explanation-nariq-trellis-ptq-low-bit-gguf.md)
+- [BraidKV: Bandwidth-Demand-Aware KV Cache Placement](../../../explanations/cloudinfrastructure/llmserving/explanation-braidkv-bandwidth-demand-aware-kv-cache-placement.md)
+- [MementoKV: Query-Agnostic KV Cache Compression](../../../explanations/cloudinfrastructure/llmserving/explanation-memento-query-agnostic-kv-cache-compression.md)
+- [KVCC: Compiling KV Cache Optimizations](../../../how-to/cloudinfrastructure/llmserving/howto-kvcc-compiling-kv-cache-optimizations.md)
 
 ## References
 
