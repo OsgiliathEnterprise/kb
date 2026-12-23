@@ -1,5 +1,5 @@
 ---
-title: 'NACRE: Native Confidential Containers via RISC-V Hardware-Software Co-Design'
+title: 'NACRE: Rethinking Confidential Containers through Native Architectural Support'
 diataxis: Explanation
 domain: cloud-native
 topic: cloud-security
@@ -12,7 +12,7 @@ keywords:
 - cloud-native
 - explanations
 ---
-# NACRE: Native Confidential Containers via RISC-V Hardware-Software Co-Design
+# NACRE: Rethinking Confidential Containers through Native Architectural Support
 
 ## Overview
 
@@ -49,10 +49,11 @@ Linux containers get density and fast lifecycles by sharing the host kernel — 
 - **The unit-of-protection mismatch is real**: if you run confidential workloads in containers today, the protection boundary (enclave/VM) and the deployment boundary (container) are different things — NACRE's argument for aligning them is worth tracking as RISC-V AP-TEE matures
 - **Authority separation pattern** (manage resources vs. access state) generalizes to any host/guest trust design, including cloud-native attestation flows
 - **Overhead data point**: &lt;3.5% syscall overhead and ~2% nginx throughput cost for a single-container private-memory substrate is competitive with existing CVM approaches — relevant when choosing between confidential VMs and native confidential containers
-- Ecosystem context: RISC-V AP-TEE task group specs, IBM ACE-RISCV, COFFER TEE — NACRE sits in the same design space but targets container granularity specifically
+- Ecosystem context: RISC-V AP-TEE task group specs, IBM ACE-RISCV, COFFER TEE — NACRE sits in the same design space but targets container granularity specifically. **Status verified 2026-12-23:** the AP-TEE repository explicitly says its specifications are not ratified and may change, so treat the proposed CoVE application ABI as evolving rather than a finalized standard.
 
 ## References
 
-- Paper: https://arxiv.org/abs/2609.03849
+- Paper: Linke Song, Wenhao Wang, Weijie Liu, and Rui Hou, *NACRE: Rethinking Confidential Containers through Native Architectural Support* (arXiv v1, 2026-09-03): https://arxiv.org/abs/2609.03849 — DOI: https://doi.org/10.48550/arXiv.2609.03849. The abstract confirms the authority-separation design, prototype paths, 3.5% lmbench and 1.9% nginx results; the paper is a position paper with FPGA evaluation still pending.
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2609.03849
-- Ecosystem: RISC-V AP-TEE specs (riscv-non-isa/riscv-ap-tee), IBM ACE-RISCV, COFFER TEE
+- RISC-V AP-TEE TG specifications (repository status and proposed CoVE ABI): https://github.com/riscv-non-isa/riscv-ap-tee
+- Ecosystem: IBM ACE-RISCV, COFFER TEE
