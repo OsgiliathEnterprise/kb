@@ -26,19 +26,28 @@ At Lambda's density (thousands of microVMs per bare-metal host), iptables' linea
 
 ## Architecture: Three Cooperating Pieces
 
-![Diagram 1 — explanation-aws-lambda-ebpf-rust-flow-logging](explanation-aws-lambda-ebpf-rust-flow-logging-excalidraw-1.svg)
+```
+Control plane
+  |
+  | gRPC over Unix domain socket
+  v
+Orchestrator (privileged, one per host)
+  |
+  +-- per network: eBPF capture -> ring buffer -> Rust tagger -> Ion records
+```
 
 ### Kernel Capture Layer (eBPF)
 
 - Small eBPF programs attached to the `clsact` qdisc on both ingress and egress of each network's virtual devices (4 attach points per network)
 - **Observe-only**: every program reads the packet and returns "keep going" — no code path can copy, block, drop, or rewrite a packet
 - Per-packet event is ~24 bytes for IPv4: `ip_version`, `protocol`, `direction`, `device_id`, `local_port`, `remote_port`, `flags_and_bytes` (8-bit TCP flags + 24-bit byte count), addresses, timestamp
+- Events use a reserve-then-commit ring-buffer sequence, avoiding a syscall copy and per-CPU bookkeeping
 - Direction normalization happens in-kernel: "local" always means the sandbox side, so userspace never reasons about direction when grouping flows
 
 ### Tagger (Rust, unprivileged)
 
 - One tagger per network, running with **no elevated privileges**
-- Single-threaded async runtime: one task reads the ring, another owns flow state, a third writes parcels
+- Single-threaded async runtime: one task reads the ring, another owns flow state, a third writes parcels; the ring is drained with epoll, and only ring-descriptor receipt and Ion serialization use a blocking pool
 - Flow map keyed by `(device, five-tuple, tenant_attribution_handle)` — attribution comes from dedicated ring + devices, not from parsing shared traffic
 - Serializes completed flows into Amazon Ion records every minute (aligned to top of second), written to temp name → flush → rename for atomic visibility
 - Each tagger runs in a few hundred KB RAM against ~1 MB budget
@@ -47,7 +56,7 @@ At Lambda's density (thousands of microVMs per bare-metal host), iptables' linea
 
 - Owns all elevated operations: loading eBPF programs, wiring traffic control, spawning/supervising taggers
 - Exposes lifecycle API over Unix domain socket (gRPC): create flows, activate flow, recycle, tear down, health check
-- **Create** is heavy (loads eBPF, configures TC, spawns tagger); **Activate** is light (&lt;2 ms p90, &lt;10 ms p99.9) — just hands over metadata and flips to steady-state
+- **Create** is heavy (loads eBPF, configures TC, spawns tagger); device attachment is batched when many networks are stood up because it contends for a kernel lock; **Activate** is light (&lt;2 ms p90, &lt;10 ms p99.9) — just hands over metadata and flips to steady-state
 
 ## Key Design Decisions
 
