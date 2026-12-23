@@ -131,6 +131,7 @@ Always include a time filter as the dataset grows. `date_bin()` aligns windows t
 - Scope tokens to the required database and read/write permissions, and rotate or delete unused tokens.
 - Keep time in the query predicate and use tags for dimensions that are frequently filtered.
 - Treat an empty result immediately after a write as possible replication/visibility delay, not necessarily data loss.
+- The official client resolves CLI configuration in this order: flags, `INFLUXDB3_*` variables, legacy `INFLUX_*` variables, then defaults. For V3 API writes, `accept_partial` defaults to `True`; partial failures raise `InfluxDBPartialWriteException` with structured `line_errors`. Set `write_accept_partial=False` to reject partial batches.
 - The examples were source-checked against the article and the official client README; they were not executed against a live InfluxDB instance in this run.
 
 ## References

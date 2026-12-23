@@ -16,7 +16,7 @@ keywords:
 
 ## Why this matters
 
-Agent skills are folders of instructions and scripts loaded by agents such as Claude Code and Codex. They can inherit shell, filesystem, credential, and messaging permissions; they are not automatically isolated like a conventional package sandbox. Snyk's ToxicSkills study scanned 3,984 skills and reported 36.82% with at least one security issue, 13.4% with a critical issue, and 76 confirmed malicious payloads. These are ecosystem-level findings, not a score for any individual installation.
+Agent skills are folders of instructions and scripts loaded by agents such as Claude Code and Codex. They can inherit shell, filesystem, credential, and messaging permissions; they are not automatically isolated like a conventional package sandbox. Snyk's February 5, 2026 ToxicSkills study scanned 3,984 skills and reported 1,467 skills (36.82%) with at least one security issue, including 534 (13.4%) with a critical issue, and 76 confirmed malicious payloads. These are ecosystem-level findings, not a score for any individual installation.
 
 The article's local audit found about 290 active skills plus more than 900 copies in plugin catalogs and temporary folders on one machine. It reported no malicious skill, but found three skills with install steps that pipe a downloaded script into a shell, one first-run downloader that checks bundled checksums, and hooks from three sources. Treat those as article-reported observations, not as a verified result for your machine.
 

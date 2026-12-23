@@ -24,7 +24,7 @@ Use this procedure when an application must keep inference requests on Zero Data
 | Verified ZDR | Standard ZDR plus a quarterly independent audit or a passed Stripe vendor security assessment | Audits inspect provider systems; they do not make the router's plaintext view disappear |
 | TEE endpoint | Hardware-isolated inference where the provider's host, network, and staff handle ciphertext rather than the prompt | OpenRouter still receives the request in plaintext before sealing it for the enclave |
 
-OpenRouter announced four provider classifications: Provisional, Safety Retention, Standard ZDR, and Verified ZDR. The announced tier rollout is December 24, 2026. Provisional providers are excluded from default routing and require explicit opt-in.
+OpenRouter announced four provider classifications: Provisional, Safety Retention, Standard ZDR, and Verified ZDR. Provisional providers are excluded from default routing and require explicit opt-in. The timing differs by source: OpenRouter's December 21 announcements say Verified ZDR and TEE routing are starting that day, while The New Stack's December 22 article says the four classifications start Thursday (December 24). Verify the current rollout in OpenRouter's settings and endpoint list rather than relying on one date.
 
 The official Verified ZDR definition also requires prompts, completions, images, files, and tool inputs/outputs to stay out of persistent storage and logs, and not be used for training, evaluation, fine-tuning, or human review. Content in memory or caches may live only as long as needed to serve the request; allowed exceptions must be listed with their retention period.
 
