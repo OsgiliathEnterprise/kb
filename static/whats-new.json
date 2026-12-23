@@ -12,6 +12,12 @@
     "time": "6 min read"
   },
   {
+    "title": "Chrome 159 Fileapi Sandbox Escape",
+    "type": "How-To",
+    "link": "/how-to/securityprivacy/vulnerabilitymanagement/howto-chrome-159-fileapi-sandbox-escape",
+    "time": "2 min read"
+  },
+  {
     "title": "Mcp Security Hardening",
     "type": "How-To",
     "link": "/how-to/securityprivacy/aiagentsecurity/howto-mcp-security-hardening",
@@ -28,11 +34,5 @@
     "type": "How-To",
     "link": "/how-to/programming/linux/howto-swap-zram-zswap-hibernate-nixos",
     "time": "4 min read"
-  },
-  {
-    "title": "Idempotency Key Replay Spring Boot Checkout",
-    "type": "How-To",
-    "link": "/how-to/programming/java/howto-idempotency-key-replay-spring-boot-checkout",
-    "time": "3 min read"
   }
 ]
