@@ -28,6 +28,8 @@ This example demonstrates the static checks and generated tool contract describe
 
 The sample's high-severity findings include a missing `operationId`, an unflagged destructive `DELETE`, an undocumented write operation, a missing response schema, and missing `securitySchemes`.
 
+The article's detailed rubric includes summaries of at most 80 characters, descriptions of at least 40 characters, and a budget of six parameters per tool. Its sample produces 36 findings. Auto-Generate leaves the eight-parameter endpoint and parameters without real examples or enums unresolved, which is why the result is 96/100 rather than 100/100 with five residual findings.
+
 ## 2. What generation changes
 
 The article says Auto-Generate derives missing operation IDs and descriptions, documents parameters, adds approval markers to write routes, adds 400 and 429 responses with a shared error schema, and adds the selected authentication scheme. It also generates a nine-file Agent Pack containing MCP client configuration, a tool manifest, TypeScript and Python server scaffolds, `llms.txt`, agent instructions, and a CLI wrapper.
@@ -37,6 +39,8 @@ A concrete generated CLI invocation shown by the article is:
 ```bash
 node mcpkit-cli.mjs listInvoices limit=5
 ```
+
+The browser tool is an offline single HTML file. Its optional AI-assisted description improvement sends requests only to the selected provider and keeps the API key in `localStorage`; review that path before entering credentials, and do not confuse it with the rule-based offline scorer.
 
 ## 3. Normalized tool-manifest example
 

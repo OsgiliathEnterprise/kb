@@ -50,7 +50,7 @@ Check the library-specific settings rather than assuming one global value:
 - **python-telegram-bot:** configure connect and read timeouts explicitly with `ApplicationBuilder`.
 - **Telethon / Pyrogram:** configure connection retries, retry delay, and request timeout, and use the account's own `api_id` and `api_hash` where required.
 
-Telegram's Bot API documents `getUpdates` as the long-polling method; the socket/read timeout is a library or HTTP-client setting, not a Telegram error code.
+Telegram's Bot API documents `getUpdates` as the long-polling method; the socket/read timeout is a library or HTTP-client setting, not a Telegram error code. The official documentation also says `getUpdates` and outgoing webhooks are mutually exclusive: polling will not work while a webhook is configured. Recalculate `offset` after each response to avoid duplicate updates, and note that Telegram retains undelivered updates for at most 24 hours.
 
 ## 4. Repeat the request as the service user
 

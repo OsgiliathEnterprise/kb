@@ -52,7 +52,7 @@ add_action('manage_post_posts_custom_column', function ($column, $post_id) {
 }, 10, 2);
 ```
 
-The word count is calculated in PHP for every row. It is not a `wp_posts` column.
+The word count is calculated in PHP for every row. It is not a `wp_posts` column. PHP's `str_word_count()` uses locale-dependent alphabetic characters and **does not support multibyte locales**; for international content, use a Unicode-aware tokenizer. Cache counts or move the calculation off the request path if large lists make the per-row work noticeable.
 
 ## 3. Make only the ID column sortable
 
@@ -83,6 +83,10 @@ For a custom post type, replace `post` in the hook names with the post type: for
 
 This approach is reasonable for one or two fixed columns. It becomes harder to maintain when editors frequently reorder or configure columns; a settings screen plus stored preferences is then a better fit. Test on a staging site before enabling the must-use plugin on production.
 
+**Source disclosure:** the original author discloses that they write with the team behind WP Adminify and promotes its Admin Columns module. Treat the tutorial as vendor-associated; the hook mechanics still need independent testing on your target WordPress and PHP versions.
+
 ## References
 
 - [Original DEV.to article: Add custom columns to the WordPress Posts list with four hooks](https://dev.to/didurroy/add-custom-columns-to-the-wordpress-posts-list-with-four-hooks-41d)
+- [WordPress: `manage_{$post_type}_posts_columns`](https://developer.wordpress.org/reference/hooks/manage_post_type_posts_columns/)
+- [PHP: `str_word_count`](https://www.php.net/manual/en/function.str-word-count.php) — locale and multibyte limitations.

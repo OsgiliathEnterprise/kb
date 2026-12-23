@@ -70,7 +70,7 @@ ORDER BY embedding <=> :query_embedding
 LIMIT 5;
 ```
 
-The `<=>` operator computes cosine distance. The authorization predicates restrict the rows before the authorized set is ranked and truncated to five chunks. For users with multiple roles, use the appropriate OR of role checks or an equivalent JSONB containment test.
+The `<=>` operator computes cosine distance. The authorization predicates restrict the rows before the authorized set is ranked and truncated to five chunks. For users with multiple roles, the reference implementation uses PostgreSQL JSONB `?|` (for example, `metadata->'allowed_roles' ?| :authorized_roles`) rather than a single `?` check. It also inserts retrieval-audit records transactionally with the returned document identifiers. If you switch embedding providers, recreate and reseed the database so stored and query embeddings use the same model and dimension; the deterministic local-hashing mode is only for demos and cannot support semantic quality or recall claims.
 
 ## 4. Pass only authorized chunks to Bedrock
 

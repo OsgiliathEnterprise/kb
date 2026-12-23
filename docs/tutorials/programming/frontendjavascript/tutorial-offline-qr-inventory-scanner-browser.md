@@ -37,6 +37,8 @@ const Detector = 'BarcodeDetector' in window
 const detector = new Detector({ formats: ['qr_code'] });
 ```
 
+For the native API, optionally verify that `await BarcodeDetector.getSupportedFormats()` includes `qr_code` before constructing the detector. MDN also lists several image inputs accepted by `detect()`, including `HTMLVideoElement`, `ImageBitmap`, `OffscreenCanvas`, `VideoFrame`, `Blob`, and `ImageData`; handle camera and detector errors explicitly when falling back.
+
 A request for 60 fps is a target, not a guarantee. Measure detection latency on the actual phone.
 
 ## 2. Prevent overlapping detections and duplicate scans
@@ -77,7 +79,7 @@ Return a cleanup function that sets `stopped = true` and stops every media track
 
 ## 3. Make the stock decrement atomic
 
-Update `items` and append to `scan_events` in one `readwrite` IndexedDB transaction. Keep all requests and mutations inside the request callback; do not insert an `await` that lets the transaction become inactive.
+Update `items` and append to `scan_events` in one `readwrite` IndexedDB transaction. Keep all requests and mutations inside the request callback; do not insert an `await` that lets the transaction become inactive. IndexedDB transactions start when created, not at the first request, and automatically commit when no requests or other outstanding work remain. Constraint violations, quota errors, and uncaught handler exceptions can abort the transaction.
 
 ```js
 export function applyOfflineScanDelta(db, binId, delta = -1) {
@@ -130,3 +132,4 @@ Print at **Actual size / 100%**, verify the 50 mm ruler, and calibrate offsets w
 - [Original DEV.to tutorial](https://dev.to/deluxi_yabu/how-to-build-a-60fps-offline-qr-code-inventory-scanner-in-the-browser-barcodedetector-indexeddb-480l)
 - [MDN: Barcode Detection API](https://developer.mozilla.org/en-US/docs/Web/API/Barcode_Detection_API)
 - [Companion label generator and CLI](https://github.com/LiuZhiXiong/avery-5160-qr-bin-labels)
+- [MDN: IDBTransaction](https://developer.mozilla.org/en-US/docs/Web/API/IDBTransaction) — transaction lifetime, auto-commit, and abort behavior.

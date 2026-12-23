@@ -43,7 +43,8 @@ ZDR can also be enforced at account, API-key guardrail, or model-group scope. Th
 For strict privacy requirements, review the current [OpenRouter ZDR documentation](https://openrouter.ai/docs/guides/features/zdr), because ZDR is not an absolute prohibition on every copy:
 
 - Safety Retention endpoints may be allowed unless the privacy settings select **ZDR only**. Safety Retention permits abuse-prevention retention without permitting training.
-- The documentation describes CSAM screening and legally required preservation as exceptions to no routine storage.
+- The documentation describes CSAM screening and legally required preservation as exceptions to no routine storage. CSAM screening applies to **all inference, including ZDR traffic**; flagged content may be retained for human review, reporting, and legal preservation. OpenRouter's announcement describes a one-year preservation requirement for material reported under 18 U.S.C. § 2258A, not general retention of every flagged item.
+- If Safety Retention has not been explicitly configured, OpenRouter says self-serve accounts allow it while enterprise accounts use ZDR only. Google and all-other-model Safety Retention choices are separate, and a guardrail can only be stricter than the account setting.
 - Implicit in-memory caching is allowed under OpenRouter's current policy.
 - ZDR routing controls do not govern every plugin or server tool. Web Search and Web Fetch using the Firecrawl engine are rejected when ZDR is enforced.
 
@@ -91,6 +92,7 @@ TEE means **TEE or nothing**. If no attested TEE endpoint is available, the requ
 - Treat canaries and fingerprinting as provider-side monitoring. They can detect later use of bait credentials or anomalous routing, cache, timing, and model-serving behavior; they are not customer-configurable privacy controls.
 - Do not describe `:tee` as end-to-end encryption. OpenRouter can read the plaintext request before it encrypts the request to the attested enclave.
 - Remember that an attestation proves which software is running, not that the serving stack is correct.
+- OpenRouter says it continuously rechecks attestations and stops endpoints that fail from receiving `:tee` traffic. TEE is separate from and sits on top of ZDR; most frontier closed models do not yet run in TEEs, so ZDR remains the control for those models.
 
 ![OpenRouter ZDR, TEE, and provider-assurance boundaries](openrouter-zdr-tee-assurance.svg)
 
@@ -103,6 +105,8 @@ TEE means **TEE or nothing**. If no attested TEE endpoint is available, the requ
 - [OpenRouter: Provider security transparency](https://openrouter.ai/blog/announcements/provider-security-transparency/)
 - [OpenRouter: Zero Data Retention documentation](https://openrouter.ai/docs/guides/features/zdr)
 - [Dragos: AI Supply Chain Security — What Canary Tokens Found](https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens)
+- [OpenRouter: CSAM Screening Across OpenRouter](https://openrouter.ai/blog/announcements/csam-screening/)
+- [OpenRouter: public ZDR endpoint list API](https://openrouter.ai/api/v1/endpoints/zdr)
 
 ## Related
 

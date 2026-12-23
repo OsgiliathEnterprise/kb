@@ -77,10 +77,11 @@ The same Actor can be exposed to Claude or Cursor through `@apify/actors-mcp-ser
 
 For a direct integration, implement the same normalization, retry, and audit-proof rules against the official endpoint instead of relying on the wrapper.
 
-Verification note (2026-12-22): the original article confirms the GR→EL, GB/XI, `requestIdentifier`, and national-gateway distinctions. The official EC endpoint could not be fetched during this review, so confirm the current EC API contract before production; the Apify Actor remains a third-party wrapper.
+Verification note (2026-12-22): the original article confirms the GR→EL, GB/XI, `requestIdentifier`, and national-gateway distinctions. The official VIES web page confirms that GB validation ceased on 2021-01-01 and that XI is used for Northern Ireland. It also warns of upgrade interruptions on 2026-12-22 from 19:00 to 23:59 CET; the REST endpoint itself remained unreachable during this review, so confirm the current EC API contract before production. The Apify Actor remains a third-party wrapper.
 
 ## References
 
 - [Original DEV.to article](https://dev.to/kanglee24/how-to-bulk-validate-eu-vat-numbers-with-official-audit-proof-gr-el-handling-via-vies-rest-api-4lh)
 - [VIES REST check-vat-number endpoint](https://ec.europa.eu/taxation_customs/vies/rest-api/check-vat-number)
 - [Article's Apify Actor store page](https://apify.com/customary_flatiron/eu-vies-vat-validator-api)
+- [European Commission: VIES on-the-Web](https://ec.europa.eu/taxation_customs/vies/) — GB/XI guidance and current service notices.

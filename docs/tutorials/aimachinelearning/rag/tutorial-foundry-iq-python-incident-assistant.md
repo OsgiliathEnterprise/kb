@@ -16,6 +16,8 @@ keywords:
 
 This tutorial builds a small incident assistant that retrieves service documentation, runbooks, and past incidents through **Foundry IQ (Azure AI Search)**. The agent can suggest checks and cite evidence, but a human still decides whether to roll back a release.
 
+Connecting documents does not retrain the model: content is retrieved at question time, and updating the searchable content changes what the assistant can retrieve. The same knowledge base can be shared by multiple agents, and applications can also query it directly through REST or a supported SDK without routing through a Foundry agent.
+
 ![Foundry IQ incident-assistant retrieval flow](foundry-iq-incident-assistant.svg)
 
 ## Learning goals
@@ -114,3 +116,4 @@ Microsoft's migration guide separates GA from preview capabilities by REST API v
 - [Microsoft guidance for search-index knowledge sources](https://learn.microsoft.com/en-us/azure/search/agentic-knowledge-source-how-to-search-index)
 - [Microsoft: migrate agentic retrieval code](https://learn.microsoft.com/en-us/azure/search/agentic-retrieval-how-to-migrate)
 - [Microsoft: network security for agentic retrieval](https://learn.microsoft.com/en-us/azure/search/agentic-retrieval-network-security)
+- [Microsoft: query a knowledge base directly](https://learn.microsoft.com/en-us/azure/search/agentic-retrieval-how-to-retrieve)

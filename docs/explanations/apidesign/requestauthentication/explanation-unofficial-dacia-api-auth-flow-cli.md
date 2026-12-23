@@ -29,6 +29,8 @@ The repository describes this sequence:
 
 The repository reports that using `Authorization: Bearer <JWT>` instead receives a `401`. Treat that as a property of this unofficial integration, not as general Gigya behavior.
 
+The authentication notes also distinguish common failures: `403042` is a generic bad-credentials response, `403101` means TFA verification is pending, and `403120` indicates a temporary lockout after repeated bad attempts (approximately 5–6 minutes in the notes). Initial TFA setup requires the `gmid` and `ucid` device cookies, and `accounts.getJWT` requests a 900-second token. The CLI caches that token atomically; its `logout` command clears the cached JWT while retaining device cookies. Avoid repeated login attempts when a lockout is active.
+
 ## Read-only CLI
 
 The CLI uses only the Python standard library and requires Python 3.10 or newer.

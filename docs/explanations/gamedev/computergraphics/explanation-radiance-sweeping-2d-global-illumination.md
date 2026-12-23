@@ -54,6 +54,8 @@ for (let i = 0; i < directionsPerBin; i++) {
 
 The article uses `mix(straight, diagonal, slope)` for this sampling. Repeated interpolation can blur a point light, so filtering and edge refinement are separate concerns.
 
+The simple implementation uses one dispatch per column. A single-dispatch loop over columns would require synchronization with work in other workgroups, which workgroup barriers cannot provide; the author describes shared-memory tiling as a later optimization. The W3C WebGPU specification was a Candidate Recommendation Draft dated 2026-11-16 at review time, so validate the implementation against the target browser rather than treating the spec date as a stability guarantee.
+
 ## Complexity and reported performance
 
 For an N × N drawing with K directions per bin, the source reports:
@@ -72,3 +74,4 @@ The algorithm replaces hundreds of naive ray steps with a directional dynamic-pr
 
 - [Original article and interactive demo: Radiance Sweeping](https://jason.today/radiance-sweeping-post)
 - [Related work: Holographic Radiance Cascades](https://arxiv.org/abs/2505.02041)
+- [W3C: WebGPU](https://www.w3.org/TR/webgpu/) — specification status and API reference.

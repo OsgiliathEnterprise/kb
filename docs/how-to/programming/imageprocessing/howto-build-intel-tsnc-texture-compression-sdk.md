@@ -16,6 +16,8 @@ keywords:
 
 Intel's **Texture Set Neural Compression (TSNC) SDK** is a public, MIT-licensed SDK for compressing multi-channel PBR material sets. It provides C/C++ compression and decompression APIs, an HLSL shader API, command-line tools, and a TSNC Editor. The design trades storage and VRAM footprint for GPU decompression work; it is not a drop-in replacement for fixed-function BCn texture formats.
 
+Phoronix independently reports Intel's **up to 18×** claim against uncompressed textures and says Intel Arc B-Series is the main focus, with A-Series and AMD/NVIDIA GPUs also supported. Do not confuse this SDK with the older `GameTechDev/TextureSetNeuralCompressionSample` repository: that project is archived, uses DirectX 12 Cooperative Vectors, and has different prerequisites and build instructions.
+
 ![TSNC compression and runtime decode pipeline](tsnc-compression-pipeline.svg)
 
 ## 1. Check the build prerequisites
@@ -65,3 +67,5 @@ The official README lists a known issue that can produce lower texture-set quali
 
 - [Original DEV.to article](https://dev.to/mango7777/intel-open-sources-tsnc-neural-texture-compression-sdk-claiming-18x-smaller-textures-526e)
 - [Intel TSNC SDK repository and build instructions](https://github.com/intel/tsnc)
+- [Phoronix: Intel announces open-source TSNC](https://www.phoronix.com/news/Intel-Texture-Set-Neural-TSNC)
+- [Archived predecessor sample](https://github.com/GameTechDev/TextureSetNeuralCompressionSample) — different Cooperative Vectors demo; do not use its build instructions for `intel/tsnc`.

@@ -46,6 +46,8 @@ journalctl -u cron-healthcheck --since '-14 days' \
 
 Compare those names with the state file and backfill missing timestamps from the journal. Then verify the result through the live status endpoint, not only by rereading the file that was just written.
 
+The source's concrete writer fix was to reload state per check and merge alert writes onto a fresh read; atomic rename protects readers from partial files, not from lost logical updates. `journalctl` reads both rotated and current journal files, so define retention and rotation before relying on the journal as long-term evidence.
+
 Also compare registered checks with actual invocation paths:
 
 ```bash
@@ -68,3 +70,4 @@ A monitor that can never ping will eventually page, but a healthy-looking summar
 ## References
 
 - [Original DEV.to article: Your Dead-Man's Switch Is Lying to You](https://dev.to/agentcreations/your-dead-mans-switch-is-lying-to-you-4m9o)
+- [systemd: journalctl](https://www.freedesktop.org/software/systemd/man/latest/journalctl.html) — journal filtering and rotated/current file behavior.

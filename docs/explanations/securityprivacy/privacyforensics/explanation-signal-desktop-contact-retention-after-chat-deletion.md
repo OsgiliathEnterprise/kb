@@ -6,7 +6,7 @@ domain: security-privacy
 topic: privacy-forensics
 source: HackerNews
 source_url: https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/
-date: 2026-12-20
+date: 2026-12-22
 keywords:
 - knowledge-base
 - privacy-forensics
@@ -71,7 +71,7 @@ Deleting individual chats is **not** a reliable identity-removal operation. Unti
 | macOS | `~/Library/Application Support/Signal` |
 | Linux | `~/.config/Signal` |
 
-(Or Settings → General → Delete Data.)
+(Or Settings → General → Delete Data.) Signal's official support documentation clarifies that deleting Signal Desktop data removes local data from that computer but **does not delete the Signal account**; the account remains active on the phone and other linked devices.
 
 3. **Do not relink Signal Desktop until after the border crossing / search** — relinking re-syncs the Storage Service contact set and restored the deleted contact in the lab test. Restoring from a backup can also re-introduce records.
 4. Caveats: neither method touches old backups, snapshots or deleted-but-untrimmed storage; findings were verified on macOS only (Windows/Linux runtime not tested); mobile apps out of scope; the real-world retention lifetime of these rows is unknown.
@@ -95,5 +95,7 @@ Deletion in a client-server-synced app is a **distributed operation with three d
 - [Signals of Contact: What Signal Desktop Keeps After You Delete a Chat — RESIDENT.NGO Threat Lab](https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/)
 - [Signal Desktop v8.32.0 database schema — GitHub](https://github.com/signalapp/Signal-Desktop/blob/v8.32.0/DATABASE_SCHEMA.md)
 - [Signal macOS Desktop App Doesn't Actually Delete Messages — Privacy Guides](https://www.privacyguides.org/news/2026-05-29/signal-macos-desktop-app-doesnt-actually-delete-messages-when-it-should/)
+- [Signal Problems — Montréal Counter-information](https://mtlcounterinfo.org/signal-problems/)
+- [Privacy issue: Group and contact data isn’t actually deleted — Signal Community](https://community.signalusers.org/t/privacy-issue-group-and-contact-data-isnt-actually-deleted/76519)
 - [Delete Account — Delete Signal Desktop data — Signal Support](https://support.signal.org/hc/en-us/articles/360007061192-Delete-Account)
 - [signalbackup-tools — GitHub](https://github.com/bemusement/signalbackup-tools)
