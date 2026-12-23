@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 36.0 908.0 288.0" width="908" height="288">
+<rect x="16.0" y="36.0" width="908.0" height="288.0" fill="#ffffff"/>
+<rect x="40.0" y="60.0" width="210.0" height="80.0" rx="0" fill="#c4e0f2" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="330.0" y="60.0" width="240.0" height="80.0" rx="0" fill="#d9ccff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="650.0" y="60.0" width="250.0" height="80.0" rx="0" fill="#f9e0a3" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="650.0" y="220.0" width="250.0" height="80.0" rx="0" fill="#cdeac0" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 250.0 100.0 L 330.0 100.0"/><line x1="330.0" y1="100.0" x2="317.4" y2="93.9"/><line x1="330.0" y1="100.0" x2="317.4" y2="106.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 570.0 100.0 L 650.0 100.0"/><line x1="650.0" y1="100.0" x2="637.4" y2="93.9"/><line x1="650.0" y1="100.0" x2="637.4" y2="106.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 775.0 140.0 L 775.0 220.0"/><line x1="775.0" y1="220.0" x2="781.1" y2="207.4"/><line x1="775.0" y1="220.0" x2="768.9" y2="207.4"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="145.0" y="102.5">VS Code clients</tspan><tspan x="145.0" y="120.0">GitHub Mobile / desktop</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="450.0" y="102.5">GitHub environment host</tspan><tspan x="450.0" y="120.0">must stay awake</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="775.0" y="102.5">code agent host</tspan><tspan x="775.0" y="120.0">chat.automations.runInBackground</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="775.0" y="262.4">Scheduled automations</tspan><tspan x="775.0" y="279.9">continue without clients</tspan></text>
+</svg>
