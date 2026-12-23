@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 46.0 728.0 278.0" width="728" height="278">
+<rect x="16.0" y="46.0" width="728.0" height="278.0" fill="#ffffff"/>
+<rect x="40.0" y="70.0" width="180.0" height="80.0" rx="0" fill="#c4e0f2" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="280.0" y="70.0" width="180.0" height="80.0" rx="0" fill="#d9ccff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="520.0" y="70.0" width="200.0" height="80.0" rx="0" fill="#f9e0a3" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="520.0" y="220.0" width="200.0" height="80.0" rx="0" fill="#cdeac0" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="220.0" width="360.0" height="80.0" rx="0" fill="#f3d1d1" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 220.0 110.0 L 280.0 110.0"/><line x1="280.0" y1="110.0" x2="267.4" y2="103.9"/><line x1="280.0" y1="110.0" x2="267.4" y2="116.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 460.0 110.0 L 520.0 110.0"/><line x1="520.0" y1="110.0" x2="507.4" y2="103.9"/><line x1="520.0" y1="110.0" x2="507.4" y2="116.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 620.0 150.0 L 620.0 220.0"/><line x1="620.0" y1="220.0" x2="626.1" y2="207.4"/><line x1="620.0" y1="220.0" x2="613.9" y2="207.4"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="130.0" y="112.5">OCI registry</tspan><tspan x="130.0" y="129.9">seccomp JSON + digest</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="370.0" y="112.5">kubelet</tspan><tspan x="370.0" y="129.9">PullSecurityProfile</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="620.0" y="112.5">runtime</tspan><tspan x="620.0" y="129.9">merge by intersection</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="620.0" y="262.4">container</tspan><tspan x="620.0" y="279.9">only the permitted syscalls</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="220.0" y="262.4">Base profile + node baseline</tspan><tspan x="220.0" y="279.9">can narrow access, never widen it</tspan></text>
+</svg>
