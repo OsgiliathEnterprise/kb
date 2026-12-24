@@ -5,7 +5,7 @@ domain: ai-machine-learning
 topic: multi-agent-systems
 source: 'arXiv: Do LLM Debaters Mention the Votes That Change Their Answers? (arXiv:2612.37633)'
 source_url: https://arxiv.org/abs/2612.37633
-date: '2026-12-23'
+date: '2026-12-24'
 keywords:
 - knowledge-base
 - multi-agent-systems
@@ -28,7 +28,17 @@ In 872 exam replies across five models, Gemma detected peer references in at lea
 
 The results distinguish reasoning traces from final explanations: vote-related information can be present in one and absent in the other. The random-draw comparison is exploratory and model-dependent, so it should not be treated as a universal bound. The paper links code and data at https://github.com/123yaroslav/debate-replays.
 
+## Bibliographic details
+
+- **Author:** Yaroslav Rogoza (ITMO University)
+- **Submitted:** 22 December 2026 (v1)
+- **Subject:** Computation and Language (cs.CL)
+- **DOI:** https://doi.org/10.48550/arXiv.2612.37633
+- **Full text:** https://arxiv.org/html/2612.37633v1
+
 ## References
 
 - https://arxiv.org/abs/2612.37633
+- https://doi.org/10.48550/arXiv.2612.37633
+- https://arxiv.org/html/2612.37633v1
 - Code and data: https://github.com/123yaroslav/debate-replays

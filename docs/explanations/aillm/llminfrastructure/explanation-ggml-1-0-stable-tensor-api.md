@@ -85,7 +85,7 @@ backend reimplementation consumes the same public surface.
 
 - [[howto-run-7b-llm-inference-on-cpu-llama-cpp-gguf]] — the CPU inference workflow this library powers
 - [[explanation-janas-moe-ssd-streaming-llm-inference]] — another take on the MoE-expert-caching theme
-- [[explanation-what-ollama-is-and-standardization-gap]] — the packaging layer above ggml/llama.cpp
+- [[explanation-why-local-llms-and-ollama]] — the packaging layer above ggml/llama.cpp
 
 ## Official semver rules and distribution channels (enriched 2026-11-15)
 

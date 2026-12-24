@@ -1,18 +1,20 @@
 ---
-title: Certainly Rational? LLM Uncertainty in Strategic Games
+title: Certainly Rational? What LLM Uncertainty Quantification Can Reveal in Strategic
+  Games
 diataxis: Explanation
 domain: ai-machine-learning
 topic: llm-evaluation
-source: 'arXiv: Certainly Rational? LLM Uncertainty in Strategic Games (arXiv:2612.37656)'
+source: 'arXiv: Certainly Rational? What LLM Uncertainty Quantification Can Reveal
+  in Strategic Games (arXiv:2612.37656)'
 source_url: https://arxiv.org/abs/2612.37656
-date: '2026-12-23'
+date: '2026-12-24'
 keywords:
 - knowledge-base
 - llm-evaluation
 - ai-machine-learning
 - explanations
 ---
-# Certainly Rational? — LLM Uncertainty in Strategic Games
+# Certainly Rational? What LLM Uncertainty Quantification Can Reveal in Strategic Games
 
 ## Overview
 
@@ -30,6 +32,16 @@ The paper evaluates whether LLM uncertainty quantification reveals individual ra
 
 The authors conclude that LLM uncertainty can reveal both individual rationality and collective strategic outcomes, while greater self-consistency need not imply an informational advantage. This distinguishes confidence as a prediction signal from confidence as evidence of better information.
 
+## Bibliographic details
+
+- **Authors:** Dylan Bouchard and Huiwen Hu
+- **Submitted:** 22 December 2026 (v1)
+- **Subjects:** Computer Science and Game Theory (cs.GT); Computation and Language (cs.CL)
+- **DOI:** https://doi.org/10.48550/arXiv.2612.37656
+- **Full text:** https://arxiv.org/html/2612.37656v1
+
 ## References
 
 - https://arxiv.org/abs/2612.37656
+- https://doi.org/10.48550/arXiv.2612.37656
+- https://arxiv.org/html/2612.37656v1

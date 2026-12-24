@@ -133,4 +133,4 @@ Run it in the background during long sessions (or convert the alert branch to `s
 - [Canonical post with companion benchmarks — The Zero-Dollar Dev](https://thezerodollardev.blogspot.com/2026/11/silent-cpu-fallback-in-ollama-how-to.html)
 - [Ollama official FAQ — ollama ps PROCESSOR column, context size, Flash Attention & KV-cache env vars](https://docs.ollama.com/faq)
 - [Ollama official GPU docs — GPU selection, CUDA_VISIBLE_DEVICES, Linux suspend/resume CPU fallback](https://docs.ollama.com/gpu)
-- Sibling notes: `howto-check-model-sizes-gpu-memory.md`, `explanation-what-ollama-is-and-standardization-gap.md`
+- Sibling notes: `howto-check-model-sizes-gpu-memory.md`, `explanation-why-local-llms-and-ollama.md`
