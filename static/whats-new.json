@@ -6,6 +6,12 @@
     "time": "3 min read"
   },
   {
+    "title": "Java Rag Langchain4J Spring Boot Pgvector",
+    "type": "Tutorials",
+    "link": "/tutorials/aimachinelearning/rag/tutorial-java-rag-langchain4j-spring-boot-pgvector",
+    "time": "2 min read"
+  },
+  {
     "title": "Rag Freshness Incremental Indexing Sync Production",
     "type": "How-To",
     "link": "/how-to/systemdesign/search/howto-rag-freshness-incremental-indexing-sync-production",
@@ -28,11 +34,5 @@
     "type": "How-To",
     "link": "/how-to/programming/linux/howto-transfer-files-over-an-ethernet-patch-cable",
     "time": "3 min read"
-  },
-  {
-    "title": "Swap Zram Zswap Hibernate Nixos",
-    "type": "How-To",
-    "link": "/how-to/programming/linux/howto-swap-zram-zswap-hibernate-nixos",
-    "time": "4 min read"
   }
 ]
