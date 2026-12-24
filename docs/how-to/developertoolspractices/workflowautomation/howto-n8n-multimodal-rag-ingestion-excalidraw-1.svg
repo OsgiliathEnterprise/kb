@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 16.0 968.0 308.0" width="968" height="308">
+<rect x="16.0" y="16.0" width="968.0" height="308.0" fill="#ffffff"/>
+<rect x="40.0" y="40.0" width="180.0" height="60.0" rx="0" fill="#c4e0f2" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="140.0" width="180.0" height="60.0" rx="0" fill="#f9e0a3" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="240.0" width="180.0" height="60.0" rx="0" fill="#d9ccff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="300.0" y="140.0" width="180.0" height="60.0" rx="0" fill="#c4e0f2" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="540.0" y="140.0" width="180.0" height="60.0" rx="0" fill="#f9e0a3" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="780.0" y="140.0" width="180.0" height="60.0" rx="0" fill="#cdeac0" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 220.0 70.0 L 300.0 140.0"/><line x1="300.0" y1="140.0" x2="294.6" y2="127.1"/><line x1="300.0" y1="140.0" x2="286.5" y2="136.3"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 220.0 170.0 L 300.0 170.0"/><line x1="300.0" y1="170.0" x2="287.4" y2="163.9"/><line x1="300.0" y1="170.0" x2="287.4" y2="176.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 220.0 270.0 L 300.0 200.0"/><line x1="300.0" y1="200.0" x2="286.5" y2="203.7"/><line x1="300.0" y1="200.0" x2="294.6" y2="212.9"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 480.0 170.0 L 540.0 170.0"/><line x1="540.0" y1="170.0" x2="527.4" y2="163.9"/><line x1="540.0" y1="170.0" x2="527.4" y2="176.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 720.0 170.0 L 780.0 170.0"/><line x1="780.0" y1="170.0" x2="767.4" y2="163.9"/><line x1="780.0" y1="170.0" x2="767.4" y2="176.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="130.0" y="81.2">PDF</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="130.0" y="181.2">Image OCR</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="130.0" y="281.2">Podcast</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="390.0" y="181.2">Apify actors</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="630.0" y="181.2">Merge + normalize</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="870.0" y="181.2">Embedding store</tspan></text>
+</svg>

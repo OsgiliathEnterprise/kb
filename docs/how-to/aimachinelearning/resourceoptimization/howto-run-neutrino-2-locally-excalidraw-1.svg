@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 36.0 908.0 298.0" width="908" height="298">
+<rect x="16.0" y="36.0" width="908.0" height="298.0" fill="#ffffff"/>
+<rect x="40.0" y="60.0" width="220.0" height="70.0" rx="0" fill="#c4e0f2" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="360.0" y="60.0" width="220.0" height="70.0" rx="0" fill="#f9e0a3" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="680.0" y="60.0" width="220.0" height="70.0" rx="0" fill="#cdeac0" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="360.0" y="240.0" width="220.0" height="70.0" rx="0" fill="#d9ccff" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 260.0 95.0 L 360.0 95.0"/><line x1="360.0" y1="95.0" x2="347.4" y2="88.9"/><line x1="360.0" y1="95.0" x2="347.4" y2="101.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 580.0 95.0 L 680.0 95.0"/><line x1="680.0" y1="95.0" x2="667.4" y2="88.9"/><line x1="680.0" y1="95.0" x2="667.4" y2="101.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 470.0 130.0 L 470.0 240.0"/><line x1="470.0" y1="240.0" x2="476.1" y2="227.4"/><line x1="470.0" y1="240.0" x2="463.9" y2="227.4"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="150.0" y="106.2">Packed weights 4.80 GB</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="470.0" y="106.2">Fermion-KV compact 0.85 GB</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="790.0" y="106.2">Total RAM 6.3 GB</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="470.0" y="286.2">131K context on 16 GB M5</tspan></text>
+</svg>
