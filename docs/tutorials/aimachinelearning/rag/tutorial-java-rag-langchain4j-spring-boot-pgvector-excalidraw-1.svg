@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 46.0 708.0 278.0" width="708" height="278">
+<rect x="16.0" y="46.0" width="708.0" height="278.0" fill="#ffffff"/>
+<rect x="40.0" y="70.0" width="260.0" height="80.0" rx="0" fill="#c4e0f2" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="400.0" y="70.0" width="260.0" height="80.0" rx="0" fill="#d9ccff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="220.0" width="260.0" height="80.0" rx="0" fill="#f9e0a3" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 300.0 110.0 L 400.0 110.0"/><line x1="400.0" y1="110.0" x2="387.4" y2="103.9"/><line x1="400.0" y1="110.0" x2="387.4" y2="116.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="170.0" y="112.5">/api/assistant/chat</tspan><tspan x="170.0" y="129.9">RAG over policy documents</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="530.0" y="112.5">Optional PostgreSQL</tspan><tspan x="530.0" y="129.9">pgvector</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="170.0" y="262.4">/api/fraud/assess</tspan><tspan x="170.0" y="279.9">CustomerTools + FraudAssessment</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="400.0" y="252.8">Fraud -&gt; RAG is not implemented</tspan></text>
+</svg>

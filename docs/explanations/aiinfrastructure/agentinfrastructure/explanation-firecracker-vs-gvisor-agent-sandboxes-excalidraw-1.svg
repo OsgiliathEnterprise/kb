@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 36.0 908.0 298.0" width="908" height="298">
+<rect x="16.0" y="36.0" width="908.0" height="298.0" fill="#ffffff"/>
+<rect x="40.0" y="140.0" width="200.0" height="70.0" rx="0" fill="#f9e0a3" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="320.0" y="60.0" width="240.0" height="70.0" rx="0" fill="#c4e0f2" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="320.0" y="240.0" width="240.0" height="70.0" rx="0" fill="#d9ccff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="680.0" y="140.0" width="220.0" height="70.0" rx="0" fill="#cdeac0" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 240.0 175.0 L 320.0 120.0"/><line x1="320.0" y1="120.0" x2="306.2" y2="122.1"/><line x1="320.0" y1="120.0" x2="313.1" y2="132.2"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 240.0 175.0 L 320.0 230.0"/><line x1="320.0" y1="230.0" x2="313.1" y2="217.8"/><line x1="320.0" y1="230.0" x2="306.2" y2="227.9"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 560.0 95.0 L 680.0 140.0"/><line x1="680.0" y1="140.0" x2="670.4" y2="129.8"/><line x1="680.0" y1="140.0" x2="666.1" y2="141.3"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 560.0 275.0 L 680.0 230.0"/><line x1="680.0" y1="230.0" x2="666.1" y2="228.7"/><line x1="680.0" y1="230.0" x2="670.4" y2="240.2"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="140.0" y="177.4">Untrusted</tspan><tspan x="140.0" y="194.9">agent code</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="440.0" y="97.5">Firecracker</tspan><tspan x="440.0" y="115.0">KVM + guest kernel</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="440.0" y="277.4">gVisor</tspan><tspan x="440.0" y="294.9">user-space Sentry kernel</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="790.0" y="177.4">Host kernel</tspan><tspan x="790.0" y="194.9">and devices</tspan></text>
+</svg>

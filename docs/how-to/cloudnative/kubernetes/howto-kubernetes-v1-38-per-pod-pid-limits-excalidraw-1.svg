@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 36.0 908.0 278.0" width="908" height="278">
+<rect x="16.0" y="36.0" width="908.0" height="278.0" fill="#ffffff"/>
+<rect x="40.0" y="60.0" width="220.0" height="70.0" rx="0" fill="#c4e0f2" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="220.0" width="220.0" height="70.0" rx="0" fill="#f9e0a3" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="360.0" y="140.0" width="220.0" height="70.0" rx="0" fill="#d9ccff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="680.0" y="140.0" width="220.0" height="70.0" rx="0" fill="#cdeac0" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 260.0 95.0 L 360.0 140.0"/><line x1="360.0" y1="140.0" x2="351.0" y2="129.2"/><line x1="360.0" y1="140.0" x2="346.0" y2="140.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 260.0 255.0 L 360.0 210.0"/><line x1="360.0" y1="210.0" x2="346.0" y2="209.6"/><line x1="360.0" y1="210.0" x2="351.0" y2="220.8"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 580.0 175.0 L 680.0 175.0"/><line x1="680.0" y1="175.0" x2="667.4" y2="168.9"/><line x1="680.0" y1="175.0" x2="667.4" y2="181.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="150.0" y="97.5">Node</tspan><tspan x="150.0" y="115.0">podPidsLimit</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="150.0" y="257.4">Pod</tspan><tspan x="150.0" y="274.9">limits.pids</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="470.0" y="177.4">kubelet</tspan><tspan x="470.0" y="194.9">min(node, pod)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="790.0" y="177.4">cgroup v2</tspan><tspan x="790.0" y="194.9">pids.max</tspan></text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 56.0 948.0 128.0" width="948" height="128">
+<rect x="16.0" y="56.0" width="948.0" height="128.0" fill="#ffffff"/>
+<rect x="40.0" y="80.0" width="180.0" height="80.0" rx="0" fill="#c4e0f2" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="280.0" y="80.0" width="180.0" height="80.0" rx="0" fill="#d9ccff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="520.0" y="80.0" width="180.0" height="80.0" rx="0" fill="#f9e0a3" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="760.0" y="80.0" width="180.0" height="80.0" rx="0" fill="#cdeac0" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 220.0 120.0 L 280.0 120.0"/><line x1="280.0" y1="120.0" x2="267.4" y2="113.9"/><line x1="280.0" y1="120.0" x2="267.4" y2="126.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 460.0 120.0 L 520.0 120.0"/><line x1="520.0" y1="120.0" x2="507.4" y2="113.9"/><line x1="520.0" y1="120.0" x2="507.4" y2="126.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 700.0 120.0 L 760.0 120.0"/><line x1="760.0" y1="120.0" x2="747.4" y2="113.9"/><line x1="760.0" y1="120.0" x2="747.4" y2="126.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="130.0" y="122.5">ID3 tag</tspan><tspan x="130.0" y="139.9">syncsafe size</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="370.0" y="122.5">4-byte frame</tspan><tspan x="370.0" y="139.9">header</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="610.0" y="122.5">Validate next</tspan><tspan x="610.0" y="139.9">frame</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="850.0" y="122.5">Slice preview</tspan><tspan x="850.0" y="139.9">bytes</tspan></text>
+</svg>
