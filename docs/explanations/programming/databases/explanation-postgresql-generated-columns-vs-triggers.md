@@ -86,13 +86,19 @@ WHERE NOT tg.tgisinternal;
 
 That asymmetry is the strongest argument for generated columns: only one of the two approaches tells you which values the database derives without reading application code. If you inherit a schema with trigger-maintained columns, document what each trigger maintains as a column description.
 
-See [postgresql-generated-columns-vs-triggers.excalidraw](postgresql-generated-columns-vs-triggers.svg) for the decision flow.
+See [PostgreSQL generated-columns decision flow](postgresql-generated-columns-vs-triggers.svg) for the decision flow.
+
+## Current documentation check (2026-12-25)
+
+The current PostgreSQL manual confirms that generated columns default to `VIRTUAL`; `STORED` must be requested explicitly. A virtual column occupies no storage and is computed when read, while a stored column is computed on insert or update and occupies storage. Generated columns are conceptually updated after `BEFORE` triggers, and a `BEFORE` trigger cannot access the generated column. For logical replication, the manual says generated columns are currently supported only for stored generated columns, controlled by `publish_generated_columns` or the publication column list. These details should be checked against the major version in use rather than treated as a trigger-bypass guarantee.
 
 ## References
 
 - [PostgreSQL Generated Column vs Trigger: Which to Use for a Derived Column (DEV.to)](https://dev.to/tbson87/postgresql-generated-column-vs-trigger-which-to-use-for-a-derived-column-518p)
 - [PostgreSQL 18 Release Notes — virtual generated columns](https://www.postgresql.org/docs/release/18.0/)
 - [PostgreSQL Documentation: Generated Columns](https://www.postgresql.org/docs/current/ddl-generated-columns.html)
+- [PostgreSQL: ALTER TABLE](https://www.postgresql.org/docs/current/sql-altertable.html)
+- [PostgreSQL: Client Connection Defaults — session_replication_role](https://www.postgresql.org/docs/current/runtime-config-client.html#GUC-SESSION-REPLICATION-ROLE)
 
 ## Further Reading (added 2026-10-19 by KB Zookeeper audit)
 

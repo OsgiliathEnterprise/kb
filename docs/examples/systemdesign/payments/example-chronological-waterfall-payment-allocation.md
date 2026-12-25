@@ -24,6 +24,10 @@ The article's example has a $400 September statement, a $600 October statement, 
 
 The priority model is: oldest `UNPAID` or `PARTIALLY_PAID` statement by due date, then subsequent statements, then current unbilled purchases, and finally any excess as a credit balance. Historical purchases remain immutable; only payment tracking such as the statement's settled/remaining amount changes.
 
+## Regulatory caveat
+
+This chronological order is the article's FinLedger implementation model, **not a universal banking-law rule**. In the US, Regulation Z § 1026.53 generally requires a payment above the required minimum periodic payment for an open-end, not home-secured consumer credit plan to be allocated first to the balance with the highest APR, then to other balances in descending APR order, subject to the regulation's exceptions. Issuer terms and other jurisdictions can differ. Use the worked example to understand the algorithm, not as payment-policy or legal guidance.
+
 ![Chronological waterfall allocation](chronological-waterfall-payment.svg)
 
 ## Executable Python example
@@ -97,3 +101,4 @@ The assertions above reproduce the article's $500 example. In production, wrap a
 ## References
 
 - [Original article: Oldest Bill First — The Chronological Waterfall Engine](https://dev.to/devanshu_patil/oldest-bill-first-the-chronological-waterfall-engine-that-allocates-credit-card-payments-1345)
+- [CFPB — Regulation Z § 1026.53, Allocation of payments](https://www.consumerfinance.gov/rules-policy/regulations/1026/53/)

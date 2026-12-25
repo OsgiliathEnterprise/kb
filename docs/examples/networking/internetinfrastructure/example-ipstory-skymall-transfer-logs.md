@@ -16,6 +16,12 @@ keywords:
 
 The article introduces `ipstory`, a command-line utility that downloads transfer logs from all five regional Internet registries and stores them in SQLite. It can answer questions about an organization, a CIDR block, or a sequence of transfers.
 
+## Installation and evidence boundaries
+
+The current project README requires Python 3.12+ and [`uv`](https://docs.astral.sh/uv/); it installs with `uv tool install ipstory`. Run `ipstory update` to download the registry transfer files, and optionally `ipstory import-history` for archived legacy logs. The README describes the initial update as roughly 130 MB and the resulting database as roughly 250 MB; both are approximate and version-dependent.
+
+Beyond the basic queries below, the project supports `trace`, `snapshot`, `diff`, `descendants`, `ancestors`, and `whois`. Historical holders are **inferred from registry reports**, not verified registrants, and unknown history is deliberately preserved. `--live` and `whois` use public RDAP lookups and send the queried resource to that service; other queries are local. Read the registry terms before redistributing a database built from their files.
+
 ## Reproduce the investigation pattern
 
 ```bash
@@ -45,3 +51,6 @@ SkyMall filed for bankruptcy in 2015 and Oak Point acquired leftovers in January
 
 - [Quin: What happened to SkyMall's IP addresses?](https://quin.fyi/posts/skymall.html)
 - [ipstory source repository](https://github.com/trypsynth/ipstory)
+- [ipstory README — installation, commands, and output semantics](https://github.com/trypsynth/ipstory)
+- [ipstory data sources and registry terms](https://github.com/trypsynth/ipstory/blob/main/docs/DATA_SOURCES.md)
+- [ipstory historical reconstruction and uncertainty model](https://github.com/trypsynth/ipstory/blob/main/docs/HISTORY.md)
