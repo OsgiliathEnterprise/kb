@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="26.0 66.0 1018.0 138.0" width="1018" height="138">
+<rect x="26.0" y="66.0" width="1018.0" height="138.0" fill="#ffffff"/>
+<rect x="50.0" y="90.0" width="250.0" height="90.0" rx="0" fill="#c4e0f2" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="410.0" y="90.0" width="250.0" height="90.0" rx="0" fill="#f9e0a3" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="770.0" y="90.0" width="250.0" height="90.0" rx="0" fill="#cdeac0" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 300.0 135.0 L 410.0 135.0"/><line x1="410.0" y1="135.0" x2="397.4" y2="128.9"/><line x1="410.0" y1="135.0" x2="397.4" y2="141.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 660.0 135.0 L 770.0 135.0"/><line x1="770.0" y1="135.0" x2="757.4" y2="128.9"/><line x1="770.0" y1="135.0" x2="757.4" y2="141.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="175.0" y="137.4">Arm64 XNU / macOS</tspan><tspan x="175.0" y="154.9">Pectin or Project Malum</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="535.0" y="137.4">Windfall</tspan><tspan x="535.0" y="154.9">native Arm Metal driver</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="895.0" y="137.4">AMD GPU</tspan><tspan x="895.0" y="154.9">Polaris / RDNA2 / RDNA3</tspan></text>
+</svg>

@@ -18,22 +18,7 @@ This tutorial follows the DZone law-firm experiment: keep relational data in Sno
 
 ## Architecture
 
-```excalidraw
-{
-  "type": "drawing",
-  "version": 2,
-  "source": "https://github.com/excalidraw/excalidraw",
-  "elements": [
-    {"id": "snowflake", "type": "rectangle", "x": 50, "y": 90, "width": 240, "height": 90, "strokeColor": "#1e1e1e", "backgroundColor": "#c4e0f2", "fillStyle": "solid", "strokeWidth": 2, "text": {"content": "Snowflake\nsource tables stay in place", "fontSize": 14, "fontFamily": 1}},
-    {"id": "vg", "type": "rectangle", "x": 390, "y": 90, "width": 260, "height": 90, "strokeColor": "#1e1e1e", "backgroundColor": "#f9e0a3", "fillStyle": "solid", "strokeWidth": 2, "text": {"content": "Neo4j Virtual Graph\nCypher -> SQL, read-only", "fontSize": 14, "fontFamily": 1}},
-    {"id": "agent", "type": "rectangle", "x": 750, "y": 90, "width": 240, "height": 90, "strokeColor": "#1e1e1e", "backgroundColor": "#cdeac0", "fillStyle": "solid", "strokeWidth": 2, "text": {"content": "Aura Agents\nquestion answering", "fontSize": 14, "fontFamily": 1}},
-    {"id": "ontology", "type": "rectangle", "x": 390, "y": 270, "width": 260, "height": 90, "strokeColor": "#1e1e1e", "backgroundColor": "#d9ccff", "fillStyle": "solid", "strokeWidth": 2, "text": {"content": "Regular Aura DB\nontology + business rules", "fontSize": 14, "fontFamily": 1}},
-    {"id": "a1", "type": "arrow", "x": 290, "y": 135, "width": 100, "height": 0, "strokeColor": "#1e1e1e", "backgroundColor": "transparent", "fillStyle": "solid", "strokeWidth": 2, "points": [[0, 0], [100, 0]]},
-    {"id": "a2", "type": "arrow", "x": 650, "y": 135, "width": 100, "height": 0, "strokeColor": "#1e1e1e", "backgroundColor": "transparent", "fillStyle": "solid", "strokeWidth": 2, "points": [[0, 0], [100, 0]]},
-    {"id": "a3", "type": "arrow", "x": 520, "y": 180, "width": 0, "height": 90, "strokeColor": "#1e1e1e", "backgroundColor": "transparent", "fillStyle": "solid", "strokeWidth": 2, "points": [[0, 0], [0, 90]]}
-  ]
-}
-```
+![Diagram 1 — tutorial-neo4j-virtual-graph-snowflake](tutorial-neo4j-virtual-graph-snowflake-excalidraw-1.svg)
 
 The important property is that there is **no graph copy pipeline** to keep synchronized. Virtual Graph translates Cypher into SQL and pushes it to Snowflake. It is read-only and supports only a subset of Cypher.
 

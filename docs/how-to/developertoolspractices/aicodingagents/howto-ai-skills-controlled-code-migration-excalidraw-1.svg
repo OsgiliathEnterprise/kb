@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 76.0 1088.0 138.0" width="1088" height="138">
+<rect x="16.0" y="76.0" width="1088.0" height="138.0" fill="#ffffff"/>
+<rect x="40.0" y="100.0" width="210.0" height="90.0" rx="0" fill="#c4e0f2" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="310.0" y="100.0" width="210.0" height="90.0" rx="0" fill="#f9e0a3" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="580.0" y="100.0" width="210.0" height="90.0" rx="0" fill="#d9ccff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="850.0" y="100.0" width="230.0" height="90.0" rx="0" fill="#cdeac0" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 250.0 145.0 L 310.0 145.0"/><line x1="310.0" y1="145.0" x2="297.4" y2="138.9"/><line x1="310.0" y1="145.0" x2="297.4" y2="151.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 520.0 145.0 L 580.0 145.0"/><line x1="580.0" y1="145.0" x2="567.4" y2="138.9"/><line x1="580.0" y1="145.0" x2="567.4" y2="151.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 790.0 145.0 L 850.0 145.0"/><line x1="850.0" y1="145.0" x2="837.4" y2="138.9"/><line x1="850.0" y1="145.0" x2="837.4" y2="151.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="145.0" y="147.4">1. Inventory</tspan><tspan x="145.0" y="164.9">dependencies + contracts</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="415.0" y="147.4">2. Narrow AI skills</tspan><tspan x="415.0" y="164.9">bounded transformations</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="685.0" y="147.4">3. Behavioral checks</tspan><tspan x="685.0" y="164.9">tests + static analysis</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="965.0" y="147.4">4. Review + staged rollout</tspan><tspan x="965.0" y="164.9">no automatic apply</tspan></text>
+</svg>

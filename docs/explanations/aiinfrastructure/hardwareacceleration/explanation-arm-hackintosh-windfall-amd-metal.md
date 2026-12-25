@@ -20,20 +20,7 @@ The article describes an experimental Arm64 macOS stack running on a System76 Th
 
 Windfall is a native Arm Metal driver for AMD GPUs. It works with either Pectin or Project Malum and adds support for Polaris-class cards in theory, with RDNA2 and RDNA3 support demonstrated in the article.
 
-```excalidraw
-{
-  "type": "drawing",
-  "version": 2,
-  "source": "https://github.com/excalidraw/excalidraw",
-  "elements": [
-    {"id": "xnu", "type": "rectangle", "x": 50, "y": 90, "width": 250, "height": 90, "strokeColor": "#1e1e1e", "backgroundColor": "#c4e0f2", "fillStyle": "solid", "strokeWidth": 2, "text": {"content": "Arm64 XNU / macOS\nPectin or Project Malum", "fontSize": 14, "fontFamily": 1}},
-    {"id": "windfall", "type": "rectangle", "x": 410, "y": 90, "width": 250, "height": 90, "strokeColor": "#1e1e1e", "backgroundColor": "#f9e0a3", "fillStyle": "solid", "strokeWidth": 2, "text": {"content": "Windfall\nnative Arm Metal driver", "fontSize": 14, "fontFamily": 1}},
-    {"id": "gpu", "type": "rectangle", "x": 770, "y": 90, "width": 250, "height": 90, "strokeColor": "#1e1e1e", "backgroundColor": "#cdeac0", "fillStyle": "solid", "strokeWidth": 2, "text": {"content": "AMD GPU\nPolaris / RDNA2 / RDNA3", "fontSize": 14, "fontFamily": 1}},
-    {"id": "a1", "type": "arrow", "x": 300, "y": 135, "width": 110, "height": 0, "strokeColor": "#1e1e1e", "backgroundColor": "transparent", "fillStyle": "solid", "strokeWidth": 2, "points": [[0, 0], [110, 0]]},
-    {"id": "a2", "type": "arrow", "x": 660, "y": 135, "width": 110, "height": 0, "strokeColor": "#1e1e1e", "backgroundColor": "transparent", "fillStyle": "solid", "strokeWidth": 2, "points": [[0, 0], [110, 0]]}
-  ]
-}
-```
+![Diagram 1 — explanation-arm-hackintosh-windfall-amd-metal](explanation-arm-hackintosh-windfall-amd-metal-excalidraw-1.svg)
 
 ## Concrete hardware findings
 

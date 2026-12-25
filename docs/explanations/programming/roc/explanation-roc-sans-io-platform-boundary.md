@@ -42,21 +42,7 @@ step = |phase, event| match (phase, event) {
 
 The `timer` function likewise returns `NoTimer` or `After(milliseconds)`; it does not sleep. A host-side `main!` can call `Sleep.millis!`, `Stdout.line!`, and `Stdin.line!`, then feed the resulting events back into the pure module. The article's `expect` examples test transitions without a clock, socket, or terminal.
 
-```excalidraw
-{
-  "type": "drawing",
-  "version": 2,
-  "source": "https://github.com/excalidraw/excalidraw",
-  "elements": [
-    {"id": "core", "type": "rectangle", "x": 60, "y": 80, "width": 300, "height": 100, "strokeColor": "#1e1e1e", "backgroundColor": "#c4e0f2", "fillStyle": "solid", "strokeWidth": 2, "text": {"content": "Roc pure core\nstate + events -> next state", "fontSize": 14, "fontFamily": 1}},
-    {"id": "host", "type": "rectangle", "x": 560, "y": 80, "width": 300, "height": 100, "strokeColor": "#1e1e1e", "backgroundColor": "#f9e0a3", "fillStyle": "solid", "strokeWidth": 2, "text": {"content": "Host platform\nclock, socket, stdout", "fontSize": 14, "fontFamily": 1}},
-    {"id": "test", "type": "rectangle", "x": 310, "y": 280, "width": 300, "height": 100, "strokeColor": "#1e1e1e", "backgroundColor": "#cdeac0", "fillStyle": "solid", "strokeWidth": 2, "text": {"content": "Simulated host\ndeterministic tests", "fontSize": 14, "fontFamily": 1}},
-    {"id": "a1", "type": "arrow", "x": 360, "y": 130, "width": 200, "height": 0, "strokeColor": "#1e1e1e", "backgroundColor": "transparent", "fillStyle": "solid", "strokeWidth": 2, "points": [[0, 0], [200, 0]]},
-    {"id": "a2", "type": "arrow", "x": 560, "y": 130, "width": -200, "height": 0, "strokeColor": "#1e1e1e", "backgroundColor": "transparent", "fillStyle": "solid", "strokeWidth": 2, "points": [[0, 0], [-200, 0]]},
-    {"id": "a3", "type": "arrow", "x": 460, "y": 180, "width": 0, "height": 100, "strokeColor": "#1e1e1e", "backgroundColor": "transparent", "fillStyle": "solid", "strokeWidth": 2, "points": [[0, 0], [0, 100]]}
-  ]
-}
-```
+![Diagram 1 — explanation-roc-sans-io-platform-boundary](explanation-roc-sans-io-platform-boundary-excalidraw-1.svg)
 
 ## Design consequences
 

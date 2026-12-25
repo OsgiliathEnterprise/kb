@@ -18,22 +18,7 @@ A platform or language migration is a controlled engineering process, not a requ
 
 ## Pipeline
 
-```excalidraw
-{
-  "type": "drawing",
-  "version": 2,
-  "source": "https://github.com/excalidraw/excalidraw",
-  "elements": [
-    {"id": "inventory", "type": "rectangle", "x": 40, "y": 100, "width": 210, "height": 90, "strokeColor": "#1e1e1e", "backgroundColor": "#c4e0f2", "fillStyle": "solid", "strokeWidth": 2, "text": {"content": "1. Inventory\ndependencies + contracts", "fontSize": 14, "fontFamily": 1}},
-    {"id": "skills", "type": "rectangle", "x": 310, "y": 100, "width": 210, "height": 90, "strokeColor": "#1e1e1e", "backgroundColor": "#f9e0a3", "fillStyle": "solid", "strokeWidth": 2, "text": {"content": "2. Narrow AI skills\nbounded transformations", "fontSize": 14, "fontFamily": 1}},
-    {"id": "tests", "type": "rectangle", "x": 580, "y": 100, "width": 210, "height": 90, "strokeColor": "#1e1e1e", "backgroundColor": "#d9ccff", "fillStyle": "solid", "strokeWidth": 2, "text": {"content": "3. Behavioral checks\ntests + static analysis", "fontSize": 14, "fontFamily": 1}},
-    {"id": "review", "type": "rectangle", "x": 850, "y": 100, "width": 230, "height": 90, "strokeColor": "#1e1e1e", "backgroundColor": "#cdeac0", "fillStyle": "solid", "strokeWidth": 2, "text": {"content": "4. Review + staged rollout\nno automatic apply", "fontSize": 14, "fontFamily": 1}},
-    {"id": "a1", "type": "arrow", "x": 250, "y": 145, "width": 60, "height": 0, "strokeColor": "#1e1e1e", "backgroundColor": "transparent", "fillStyle": "solid", "strokeWidth": 2, "points": [[0, 0], [60, 0]]},
-    {"id": "a2", "type": "arrow", "x": 520, "y": 145, "width": 60, "height": 0, "strokeColor": "#1e1e1e", "backgroundColor": "transparent", "fillStyle": "solid", "strokeWidth": 2, "points": [[0, 0], [60, 0]]},
-    {"id": "a3", "type": "arrow", "x": 790, "y": 145, "width": 60, "height": 0, "strokeColor": "#1e1e1e", "backgroundColor": "transparent", "fillStyle": "solid", "strokeWidth": 2, "points": [[0, 0], [60, 0]]}
-  ]
-}
-```
+![Diagram 1 — howto-ai-skills-controlled-code-migration](howto-ai-skills-controlled-code-migration-excalidraw-1.svg)
 
 ## 1. Build an inventory
 

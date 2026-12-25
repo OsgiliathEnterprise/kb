@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 36.0 648.0 328.0" width="648" height="328">
+<rect x="16.0" y="36.0" width="648.0" height="328.0" fill="#ffffff"/>
+<rect x="40.0" y="60.0" width="250.0" height="80.0" rx="0" fill="#c4e0f2" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="390.0" y="60.0" width="250.0" height="80.0" rx="0" fill="#f9e0a3" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="390.0" y="260.0" width="250.0" height="80.0" rx="0" fill="#d9ccff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="260.0" width="250.0" height="80.0" rx="0" fill="#cdeac0" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 290.0 100.0 L 390.0 100.0"/><line x1="390.0" y1="100.0" x2="377.4" y2="93.9"/><line x1="390.0" y1="100.0" x2="377.4" y2="106.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 515.0 140.0 L 515.0 260.0"/><line x1="515.0" y1="260.0" x2="521.1" y2="247.4"/><line x1="515.0" y1="260.0" x2="508.9" y2="247.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 390.0 300.0 L 290.0 300.0"/><line x1="290.0" y1="300.0" x2="302.6" y2="306.1"/><line x1="290.0" y1="300.0" x2="302.6" y2="293.9"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="165.0" y="102.5">Blanket instruction active</tspan><tspan x="165.0" y="120.0">rules + approvals unchanged</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="515.0" y="102.5">Any human utterance</tspan><tspan x="515.0" y="120.0">stop + invalidate</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="515.0" y="302.4">Stopped state</tspan><tspan x="515.0" y="319.9">no automatic resume</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="165.0" y="302.4">Explicit new instruction</tspan><tspan x="165.0" y="319.9">authorizes resumption</tspan></text>
+</svg>

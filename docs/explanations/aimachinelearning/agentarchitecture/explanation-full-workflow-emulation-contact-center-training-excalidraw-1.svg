@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 26.0 938.0 313.0" width="938" height="313">
+<rect x="16.0" y="26.0" width="938.0" height="313.0" fill="#ffffff"/>
+<rect x="40.0" y="50.0" width="250.0" height="75.0" rx="0" fill="#c4e0f2" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="360.0" y="50.0" width="250.0" height="75.0" rx="0" fill="#f9e0a3" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="680.0" y="50.0" width="250.0" height="75.0" rx="0" fill="#d9ccff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="360.0" y="240.0" width="250.0" height="75.0" rx="0" fill="#cdeac0" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="240.0" width="250.0" height="75.0" rx="0" fill="#f5d0a9" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 290.0 88.0 L 360.0 88.0"/><line x1="360.0" y1="88.0" x2="347.4" y2="81.9"/><line x1="360.0" y1="88.0" x2="347.4" y2="94.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 610.0 88.0 L 680.0 88.0"/><line x1="680.0" y1="88.0" x2="667.4" y2="81.9"/><line x1="680.0" y1="88.0" x2="667.4" y2="94.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 165.0 125.0 L 165.0 240.0"/><line x1="165.0" y1="240.0" x2="171.1" y2="227.4"/><line x1="165.0" y1="240.0" x2="158.9" y2="227.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 485.0 125.0 L 485.0 240.0"/><line x1="485.0" y1="240.0" x2="491.1" y2="227.4"/><line x1="485.0" y1="240.0" x2="478.9" y2="227.4"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="165.0" y="90.0">Customer emulation</tspan><tspan x="165.0" y="107.5">LLM caller personas</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="485.0" y="90.0">System + context</tspan><tspan x="485.0" y="107.5">sandbox CRM + state</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="805.0" y="90.0">Trainee interface</tspan><tspan x="805.0" y="107.5">desktop + telemetry</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="485.0" y="279.9">Evaluation + analytics</tspan><tspan x="485.0" y="297.4">conversation + resolution</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="165.0" y="279.9">Redis live state</tspan><tspan x="165.0" y="297.4">pub/sub event path</tspan></text>
+</svg>

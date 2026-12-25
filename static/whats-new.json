@@ -6,6 +6,18 @@
     "time": "3 min read"
   },
   {
+    "title": "N8N Ai Invoice Extractor",
+    "type": "Tutorials",
+    "link": "/tutorials/developertoolspractices/workflowautomation/tutorial-n8n-ai-invoice-extractor",
+    "time": "3 min read"
+  },
+  {
+    "title": "Neo4J Virtual Graph Snowflake",
+    "type": "Tutorials",
+    "link": "/tutorials/aimachinelearning/rag/tutorial-neo4j-virtual-graph-snowflake",
+    "time": "3 min read"
+  },
+  {
     "title": "Java Rag Langchain4J Spring Boot Pgvector",
     "type": "Tutorials",
     "link": "/tutorials/aimachinelearning/rag/tutorial-java-rag-langchain4j-spring-boot-pgvector",
@@ -22,17 +34,5 @@
     "type": "How-To",
     "link": "/how-to/securityprivacy/vulnerabilitymanagement/howto-chrome-159-fileapi-sandbox-escape",
     "time": "2 min read"
-  },
-  {
-    "title": "Mcp Security Hardening",
-    "type": "How-To",
-    "link": "/how-to/securityprivacy/aiagentsecurity/howto-mcp-security-hardening",
-    "time": "7 min read"
-  },
-  {
-    "title": "Transfer Files Over An Ethernet Patch Cable",
-    "type": "How-To",
-    "link": "/how-to/programming/linux/howto-transfer-files-over-an-ethernet-patch-cable",
-    "time": "3 min read"
   }
 ]

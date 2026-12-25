@@ -6,7 +6,7 @@ domain: identity-security
 topic: authorization
 source: DEV.to Tech News
 source_url: https://dev.to/kstriabintang/access-control-belongs-in-the-database-not-the-ui-al3
-date: 2026-11-06
+date: '2026-12-25'
 keywords:
 - knowledge-base
 - authorization
@@ -82,6 +82,15 @@ Caveats worth remembering: RLS policies apply to non-superuser roles (BYPASSRLS
 roles and table owners bypass them unless `FORCE ROW LEVEL SECURITY`), so the
 application must connect as a scoped role, not the owner.
 
+## Rollout and verification checklist
+
+The 2026-12-25 DEV.to article adds a useful production checklist:
+
+- Enable RLS **table by table**, starting with the most sensitive data, and require a policy for every new table in an exposed schema. The default should be deny.
+- Test as the restricted role that the application actually uses. Testing as the table owner can hide the problem because owners bypass RLS unless `FORCE ROW LEVEL SECURITY` is used.
+- Do not treat an empty result as proof that a policy works. A policy that returns no rows and a policy that was never applied can look identical; use a positive control that should return rows as well as negative tests that should return none.
+- Exercise neighbouring tables and schemas, direct database access, analytics tools, and background jobs, not only the application endpoint.
+
 ## Related notes
 
 - `explanation-authz-models-ubac-rbac-abac-pbac.md` — RLS policies are
@@ -92,3 +101,4 @@ application must connect as a scoped role, not the owner.
 
 - **Access control belongs in the database, not the UI (DEV.to, K. Striabintang)**: [https://dev.to/kstriabintang/access-control-belongs-in-the-database-not-the-ui-al3](https://dev.to/kstriabintang/access-control-belongs-in-the-database-not-the-ui-al3)
 - **PostgreSQL Row Security (official docs)**: [https://www.postgresql.org/docs/current/ddl-rowsecurity.html](https://www.postgresql.org/docs/current/ddl-rowsecurity.html)
+- **Row-level security, and the day it matters (DEV.to, 2026-12-25)**: [Row-level security, and the day it matters](https://dev.to/techveus/row-level-security-and-the-day-it-matters-24nn)

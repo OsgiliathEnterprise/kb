@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36.0 56.0 848.0 348.0" width="848" height="348">
+<rect x="36.0" y="56.0" width="848.0" height="348.0" fill="#ffffff"/>
+<rect x="60.0" y="80.0" width="300.0" height="100.0" rx="0" fill="#c4e0f2" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="560.0" y="80.0" width="300.0" height="100.0" rx="0" fill="#f9e0a3" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="310.0" y="280.0" width="300.0" height="100.0" rx="0" fill="#cdeac0" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 360.0 130.0 L 560.0 130.0"/><line x1="560.0" y1="130.0" x2="547.4" y2="123.9"/><line x1="560.0" y1="130.0" x2="547.4" y2="136.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 560.0 130.0 L 360.0 130.0"/><line x1="360.0" y1="130.0" x2="372.6" y2="136.1"/><line x1="360.0" y1="130.0" x2="372.6" y2="123.9"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 460.0 180.0 L 460.0 280.0"/><line x1="460.0" y1="280.0" x2="466.1" y2="267.4"/><line x1="460.0" y1="280.0" x2="453.9" y2="267.4"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="210.0" y="132.4">Roc pure core</tspan><tspan x="210.0" y="149.9">state + events -&gt; next state</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="710.0" y="132.4">Host platform</tspan><tspan x="710.0" y="149.9">clock, socket, stdout</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="460.0" y="332.4">Simulated host</tspan><tspan x="460.0" y="349.9">deterministic tests</tspan></text>
+</svg>

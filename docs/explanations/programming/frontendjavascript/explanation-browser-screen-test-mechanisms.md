@@ -37,21 +37,7 @@ This is an estimate, not a lab measurement. Variable refresh rate, battery-saver
 
 Full-screen solid colours, primaries, yellow/cyan/magenta, grey, gradients, near-black steps, and a one-pixel checkerboard help reveal dead pixels, stuck subpixels, backlight bleed, banding, uniformity problems, and scaling artifacts. The user must inspect and record those observations; the browser cannot see the panel.
 
-```excalidraw
-{
-  "type": "drawing",
-  "version": 2,
-  "source": "https://github.com/excalidraw/excalidraw",
-  "elements": [
-    {"id": "browser", "type": "rectangle", "x": 50, "y": 80, "width": 280, "height": 90, "strokeColor": "#1e1e1e", "backgroundColor": "#c4e0f2", "fillStyle": "solid", "strokeWidth": 2, "text": {"content": "Browser APIs\ndevicePixelRatio + rAF", "fontSize": 14, "fontFamily": 1}},
-    {"id": "measured", "type": "rectangle", "x": 410, "y": 80, "width": 280, "height": 90, "strokeColor": "#1e1e1e", "backgroundColor": "#f9e0a3", "fillStyle": "solid", "strokeWidth": 2, "text": {"content": "Measured estimates\nresolution + refresh rate", "fontSize": 14, "fontFamily": 1}},
-    {"id": "patterns", "type": "rectangle", "x": 50, "y": 270, "width": 280, "height": 90, "strokeColor": "#1e1e1e", "backgroundColor": "#d9ccff", "fillStyle": "solid", "strokeWidth": 2, "text": {"content": "Full-screen patterns\ncolour + grey fields", "fontSize": 14, "fontFamily": 1}},
-    {"id": "human", "type": "rectangle", "x": 410, "y": 270, "width": 280, "height": 90, "strokeColor": "#1e1e1e", "backgroundColor": "#cdeac0", "fillStyle": "solid", "strokeWidth": 2, "text": {"content": "Human observation\ndead pixels, bleed, banding", "fontSize": 14, "fontFamily": 1}},
-    {"id": "a1", "type": "arrow", "x": 330, "y": 125, "width": 80, "height": 0, "strokeColor": "#1e1e1e", "backgroundColor": "transparent", "fillStyle": "solid", "strokeWidth": 2, "points": [[0, 0], [80, 0]]},
-    {"id": "a2", "type": "arrow", "x": 330, "y": 315, "width": 80, "height": 0, "strokeColor": "#1e1e1e", "backgroundColor": "transparent", "fillStyle": "solid", "strokeWidth": 2, "points": [[0, 0], [80, 0]]}
-  ]
-}
-```
+![Diagram 1 — explanation-browser-screen-test-mechanisms](explanation-browser-screen-test-mechanisms-excalidraw-1.svg)
 
 ## Safe test procedure
 
