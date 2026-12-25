@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 36.0 1038.0 358.0" width="1038" height="358">
+<rect x="16.0" y="36.0" width="1038.0" height="358.0" fill="#ffffff"/>
+<rect x="40.0" y="160.0" width="170.0" height="80.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="280.0" y="160.0" width="200.0" height="80.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="550.0" y="160.0" width="190.0" height="80.0" rx="8" fill="#d0bfff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="820.0" y="60.0" width="210.0" height="80.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="820.0" y="260.0" width="210.0" height="90.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 212.0 200.0 L 277.0 200.0"/><line x1="277.0" y1="200.0" x2="264.4" y2="193.9"/><line x1="277.0" y1="200.0" x2="264.4" y2="206.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 482.0 200.0 L 547.0 200.0"/><line x1="547.0" y1="200.0" x2="534.4" y2="193.9"/><line x1="547.0" y1="200.0" x2="534.4" y2="206.1"/></g>
+<g stroke="#2f9e44" stroke-width="1.5" fill="none"><path d="M 742.0 180.0 L 817.0 100.0"/><line x1="817.0" y1="100.0" x2="803.9" y2="105.0"/><line x1="817.0" y1="100.0" x2="812.9" y2="113.4"/></g>
+<g stroke="#e03131" stroke-width="1.5" fill="none"><path d="M 742.0 220.0 L 817.0 305.0"/><line x1="817.0" y1="305.0" x2="813.3" y2="291.5"/><line x1="817.0" y1="305.0" x2="804.1" y2="299.6"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="192.8">Ad opportunity</tspan><tspan x="55.0" y="212.8">(member arrives)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="295.0" y="186.2">Randomization</tspan><tspan x="295.0" y="203.7">MurmurHash3</tspan><tspan x="295.0" y="221.2">(campaign_id + member_id)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="565.0" y="186.2">LIVE auction</tspan><tspan x="565.0" y="203.7">same targeting, ranking,</tspan><tspan x="565.0" y="221.2">bid evaluation for both arms</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="835.0" y="89.2">TREATMENT</tspan><tspan x="835.0" y="106.7">focal ad wins -&gt; serves</tspan><tspan x="835.0" y="124.2">real impression logged</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="835.0" y="283.4">CONTROL</tspan><tspan x="835.0" y="299.6">focal ad wins -&gt; WITHHELD</tspan><tspan x="835.0" y="315.9">(runner-up serves)</tspan><tspan x="835.0" y="332.1">ghost impression logged</tspan><tspan x="835.0" y="348.4">at real-logging moment</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="15" fill="#1971c2" text-anchor="start"><tspan x="40.0" y="342.0">Compare EXPOSED treatment vs control members who WOULD HAVE been exposed</tspan><tspan x="40.0" y="360.8">(ghost impressions accumulate in parallel with real impressions; SRM / rpSRM monitored to ~0%)</tspan></text>
+</svg>

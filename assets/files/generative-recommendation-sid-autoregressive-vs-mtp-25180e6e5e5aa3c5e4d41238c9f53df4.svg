@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="96.0 -4.0 868.0 448.0" width="868" height="448">
+<rect x="96.0" y="-4.0" width="868.0" height="448.0" fill="#ffffff"/>
+<rect x="120.0" y="110.0" width="380.0" height="240.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="150.0" y="160.0" width="70.0" height="40.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="230.0" y="160.0" width="70.0" height="40.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="310.0" y="160.0" width="70.0" height="40.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="390.0" y="160.0" width="70.0" height="40.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="560.0" y="110.0" width="380.0" height="240.0" rx="8" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="690.0" y="155.0" width="120.0" height="36.0" rx="8" fill="#ffec99" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="585.0" y="250.0" width="70.0" height="40.0" rx="8" fill="#ffec99" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="670.0" y="250.0" width="70.0" height="40.0" rx="8" fill="#ffec99" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="755.0" y="250.0" width="70.0" height="40.0" rx="8" fill="#ffec99" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="840.0" y="250.0" width="70.0" height="40.0" rx="8" fill="#ffec99" stroke="#1e1e1e" stroke-width="1.5"/>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="120.0" y="32.8">Netflix generative recommendation: SID generation - autoregressive beam search vs multi-token prediction</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="200.0" y="70.4">member history + context -&gt; LLM (Qwen3-8B + 4 SID tokens in vocab) -&gt; recommend title as 4-token Semantic ID</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="160.0" y="133.2">Autoregressive (+beam search)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="155.0" y="179.6">SID t1</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="235.0" y="179.6">SID t2</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="315.0" y="179.6">SID t3</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="395.0" y="179.6">SID t4</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="140.0" y="229.6">each token conditioned on prefix;</tspan><tspan x="140.0" y="244.6">beam search keeps several valid SID prefixes</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="140.0" y="284.6">constrained decoding: every step restricted</tspan><tspan x="140.0" y="299.6">to valid SIDs of eligible catalog</tspan><tspan x="140.0" y="314.6">-&gt; +2.0% ranking, +7.3% discovery, -62% train cost</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="600.0" y="133.2">Multi-token prediction (MTP)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="700.0" y="172.6">shared context</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="590.0" y="269.6">SID t1</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="675.0" y="269.6">SID t2</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="760.0" y="269.6">SID t3</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="845.0" y="269.6">SID t4</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="580.0" y="309.6">all 4 codes predicted in parallel, independent -&gt;</tspan><tspan x="580.0" y="324.6">~75% more req/s, but codes can form poor SID;</tspan><tspan x="580.0" y="339.6">ranking objective added to compensate</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="140.0" y="390.4">Decision: autoregressive default (quality + training cost). MTP when serving throughput or full-catalog scoring matters.</tspan></text>
+</svg>

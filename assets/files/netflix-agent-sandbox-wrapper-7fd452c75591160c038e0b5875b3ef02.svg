@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 1068.0 458.0" width="1068" height="458">
+<rect x="16.0" y="-4.0" width="1068.0" height="458.0" fill="#ffffff"/>
+<rect x="40.0" y="90.0" width="300.0" height="130.0" rx="8" fill="#d0bfff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="480.0" y="90.0" width="260.0" height="130.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="820.0" y="90.0" width="240.0" height="130.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="480.0" y="330.0" width="260.0" height="100.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="330.0" width="300.0" height="100.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 340.0 150.0 L 480.0 150.0"/><line x1="480.0" y1="150.0" x2="467.4" y2="143.9"/><line x1="480.0" y1="150.0" x2="467.4" y2="156.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 740.0 150.0 L 820.0 150.0"/><line x1="820.0" y1="150.0" x2="807.4" y2="143.9"/><line x1="820.0" y1="150.0" x2="807.4" y2="156.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 610.0 220.0 L 610.0 330.0"/><line x1="610.0" y1="330.0" x2="616.1" y2="317.4"/><line x1="610.0" y1="330.0" x2="603.9" y2="317.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 190.0 330.0 L 340.0 380.0"/><line x1="340.0" y1="380.0" x2="330.0" y2="370.2"/><line x1="340.0" y1="380.0" x2="326.1" y2="381.8"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="24" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="39.2">Netflix agent isolation wrapper</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="50.0" y="112.8">Sandboxed agent process</tspan><tspan x="50.0" y="132.8">(bubblewrap on Linux /</tspan><tspan x="50.0" y="152.8">seatbelt on macOS)</tspan><tspan x="50.0" y="172.8">no host credentials</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="490.0" y="112.8">MITM proxy (outside)</tspan><tspan x="490.0" y="132.8">L4/L7 + TLS + DNS control</tspan><tspan x="490.0" y="152.8">attaches agent identity</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="830.0" y="112.8">Management server</tspan><tspan x="830.0" y="132.8">policy propagation</tspan><tspan x="830.0" y="152.8">(protobuf -&gt; yaml/json)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="490.0" y="352.8">Central collector</tspan><tspan x="490.0" y="372.8">fleetwide activity</tspan><tspan x="490.0" y="392.8">observability</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="50.0" y="352.8">Policy control plane</tspan><tspan x="50.0" y="372.8">restrict method/path/</tspan><tspan x="50.0" y="392.8">GraphQL mutation, kill</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="370.0" y="139.6">all traffic</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="740.0" y="139.6">policies</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="570.0" y="264.6">audit events</tspan></text>
+</svg>
