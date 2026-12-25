@@ -6,7 +6,7 @@ domain: developer-tools-practices
 topic: ai-coding-agents
 source: DEV.to Tech News
 source_url: https://dev.to/iam-tech/ai-agent-tool-schemas-cut-47-the-duplicate-yaml-key-that-disabled-nothing-4fkp
-date: 2026-10-15
+date: 2026-12-25
 keywords:
 - knowledge-base
 - ai-coding-agents
@@ -39,7 +39,7 @@ hermes --profile coder prompt-size --json
 Two measurement details worth stealing:
 
 - The per-toolset array is named `toolsets_breakdown`, not `toolsets` — a small trap when scripting over the JSON.
-- For real token counts rather than guesses, send the text to Ollama's `/api/generate` and read `prompt_eval_count`. For these schemas it came out at **~3.97 bytes per token**, which converts `prompt-size` byte counts to tokens cleanly.
+- For real token counts rather than guesses, send the text to Ollama's `/api/generate` and read `prompt_eval_count`. The official API defines it as the number of tokens in the prompt; `prompt_eval_cached_count` is the subset read from cache, and the duration fields are in nanoseconds. For these schemas `prompt_eval_count` came out at **~3.97 bytes per token**, which converts `prompt-size` byte counts to tokens cleanly.
 - A wire-capture rig (a fake OpenAI-compatible endpoint pointed at by the agent) records exactly what goes over the wire. Keep the **largest** request of a run, not the first — the first call is often a small one without tools.
 
 ## Deciding by usage, not by guessing
@@ -67,7 +67,7 @@ agent:
   disabled_toolsets: []
 ```
 
-It looked right — `grep -A6` showed the new list exactly where expected. And it did **nothing**. Farther down the same block, the file already contained `disabled_toolsets: []`. YAML does not error on a duplicate key in a mapping; PyYAML silently keeps the **last** one. The list parsed to `[]`, every tool stayed enabled, and nothing complained.
+It looked right — `grep -A6` showed the new list exactly where expected. And it did **nothing**. Farther down the same block, the file already contained `disabled_toolsets: []`. YAML 1.2.2 requires mapping keys to be unique, so this duplicate-key document is not valid YAML. PyYAML 6.0.5 is permissive in this case: `safe_load` accepts it and keeps the **last** value (verified directly on 2026-12-25). The list parsed to `[]` under that parser, every tool stayed enabled, and nothing complained; a stricter parser could reject the file instead.
 
 The boring-but-important fixes:
 
@@ -117,7 +117,7 @@ That is **~5,400 tokens saved per specialist turn — roughly 9 seconds at the m
 
 - **Measure the prompt before blaming the model.** On small GPUs, prefill dominates, and tool schemas can be most of the prefill (here: 74% of prompt tokens).
 - **Trim by recorded usage.** Message history is the evidence; zero calls across ~1,900 messages is a clear signal.
-- **Never trust a config edit verified with grep.** Parse it. Duplicate YAML keys don't error; the last one wins.
+- **Never trust a config edit verified with grep.** Parse it. Duplicate YAML mapping keys violate the YAML data model; permissive parsers such as PyYAML may accept them and keep the last value, while stricter parsers may reject them.
 - **Check how your CLI writes lists.** A list quoted into a string looks fine and does nothing.
 - **Measure again after every change.** The only proof the trim happened was the byte count going down.
 
@@ -130,3 +130,5 @@ That is **~5,400 tokens saved per specialist turn — roughly 9 seconds at the m
 ## References
 
 - [AI agent tool schemas cut 47%: the duplicate YAML key that disabled nothing (DEV.to)](https://dev.to/iam-tech/ai-agent-tool-schemas-cut-47-the-duplicate-yaml-key-that-disabled-nothing-4fkp)
+- [YAML 1.2.2 specification — mapping keys must be unique](https://yaml.org/spec/1.2.2/)
+- [Ollama API — `/api/generate` response statistics](https://github.com/ollama/ollama/blob/main/docs/api.md)

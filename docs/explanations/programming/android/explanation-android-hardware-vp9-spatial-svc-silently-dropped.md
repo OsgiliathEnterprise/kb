@@ -80,11 +80,16 @@ Verification:
 ## Lessons for anyone shipping SVC on Android
 
 1. **Capability reports are lies until verified on the wire.** The encoder reported full spatial SVC; the actual layer output only shows up in a packet capture. Verify with an actual capture, not the API.
-2. **One SSRC breaks simulcast-oriented accounting.** Anything in libWebRTC that maps SSRC → simulcast index silently collapses to index 0 under spatial SVC — bitrate targets, bandwidth allocation, and quality scoring all read the wrong number.
+2. **One SSRC can break simulcast-oriented accounting.** In the SRST configuration used in this incident, anything in libWebRTC that maps SSRC → simulcast index silently collapses to index 0 — bitrate targets, bandwidth allocation, and quality scoring all read the wrong number.
 3. **No pre-flight check exists.** Android 17's layering schema API is temporal-only; there is no way to ask "will this device emit spatial layers?" before committing to L3T3.
 4. **Server-side transcoding is the fallback that makes hardware encoders safe** — when the client can't be trusted to produce the ladder, the SFU builds it.
 
+## Standards caveat (checked 2026-12-25)
+
+The W3C's **Scalable Video Coding (SVC) Extension for WebRTC** Working Draft (14 September 2026) distinguishes **SRST** — all layers in one RTP stream with a single SSRC — from **MRST**, which uses multiple RTP streams and a distinct SSRC per layer. The single-SSRC accounting failure described above therefore applies to the SRST configuration used in this incident, not to every possible SVC deployment. The draft also places SVC capability discovery under the Media Capabilities specification; that API contract does not prove that a particular Android hardware encoder can emit spatial layers, so the on-wire verification above remains necessary. The W3C document is a work in progress, not a device-support guarantee.
+
 ## References
 
-- [Android Hardware VP9 Accepts Spatial SVC, Then Drops the Layers (DEV.to, Getstream, original source)](https://dev.to/getstreamhq/android-hardware-vp9-accepts-spatial-svc-then-drops-the-layers-17gd)
+- [What Actually Happens When Android's Hardware Encoder Hits SVC (DEV.to, Getstream, original source)](https://dev.to/getstreamhq/android-hardware-vp9-accepts-spatial-svc-then-drops-the-layers-17gd)
+- [W3C: Scalable Video Coding (SVC) Extension for WebRTC — Working Draft, 14 September 2026](https://www.w3.org/TR/webrtc-svc/)
 - Related KB note: [[Scaling Real-Time APIs to 100k+ Concurrent Connections with WebSockets, SSE, and Redis Pub/Sub]] (the SFU/fan-out side of real-time media delivery)

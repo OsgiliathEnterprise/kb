@@ -6,7 +6,7 @@ domain: system-design
 topic: distributed-systems-testing
 source: HackerNews
 source_url: https://celld.dev/docs/engineering/deterministic-simulation-testing/
-date: 2026-10-11
+date: 2026-12-25
 keywords:
 - knowledge-base
 - distributed-systems-testing
@@ -79,6 +79,15 @@ Replay = same code + settings + seed. Each run lets you inspect the exact moment
 
 This is the same lineage as "Eight Fallacies of Distributed Computing" (the network is reliable, latency is zero, …) — DST is the practical answer to those fallacies: instead of assuming the fallacies away, make the simulator break them on purpose, deterministically.
 
+## Additional source details
+
+The original walkthrough adds two useful boundary conditions:
+
+- In the simplified replay, Cell A inserts a row into SQLite, and celld saves that change to object storage **before** confirming success to the client. Other requests or background tasks can run during that gap, which is why their interleaving matters.
+- The alarm invariant also covers eviction: if celld unloads the cell while waiting for the 10:05 alarm, it must first ensure that a wake entry for 10:05 is in place. An unload is not a way to lose the only mechanism that reactivates the cell.
+
+The source article links these details to a pinned celld source snapshot (`12d5b6333fe52717325addcfe1e99e9fd4f77bcd`), which is useful when checking whether later implementation changes alter the model.
+
 ## Diagram
 
 ![celld DST: simulator controls order, seed makes it reproducible, checker validates invariants](celld-deterministic-simulation.svg)
@@ -86,4 +95,5 @@ This is the same lineage as "Eight Fallacies of Distributed Computing" (the netw
 ## References
 
 - [Deterministic simulation testing in celld — exploring execution orders and reproducing bugs](https://celld.dev/docs/engineering/deterministic-simulation-testing/)
+- [celld source snapshot referenced by the article](https://github.com/denoland/celld/blob/12d5b6333fe52717325addcfe1e99e9fd4f77bcd/README.md)
 - [The Eight Fallacies of Distributed Computing](https://nighthacks.com/jag/res/Fallacies.html)
