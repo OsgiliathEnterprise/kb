@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 16.0 668.0 418.0" width="668" height="418">
+<rect x="16.0" y="16.0" width="668.0" height="418.0" fill="#ffffff"/>
+<rect x="40.0" y="40.0" width="240.0" height="70.0" rx="0" fill="#c4e0f2" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="420.0" y="40.0" width="240.0" height="70.0" rx="0" fill="#f9e0a3" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="230.0" y="190.0" width="240.0" height="70.0" rx="0" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="340.0" width="240.0" height="70.0" rx="0" fill="#d9ccff" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 280.0 110.0 L 420.0 190.0"/><line x1="420.0" y1="190.0" x2="412.1" y2="178.4"/><line x1="420.0" y1="190.0" x2="406.0" y2="189.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 350.0 225.0 L 420.0 90.0"/><line x1="420.0" y1="90.0" x2="408.8" y2="98.3"/><line x1="420.0" y1="90.0" x2="419.7" y2="104.0"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 280.0 330.0 L 40.0 330.0"/><line x1="40.0" y1="330.0" x2="52.6" y2="336.1"/><line x1="40.0" y1="330.0" x2="52.6" y2="323.9"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="160.0" y="86.2">EIM-1 approved in L2</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="540.0" y="86.2">Codex and internet in L1</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="350.0" y="236.2">Employee-built relay</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="160.0" y="386.2">Message board: about 15,000 messages</tspan></text>
+</svg>

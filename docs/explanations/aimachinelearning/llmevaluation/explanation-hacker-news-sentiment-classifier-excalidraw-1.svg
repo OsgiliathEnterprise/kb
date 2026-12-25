@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 36.0 868.0 288.0" width="868" height="288">
+<rect x="16.0" y="36.0" width="868.0" height="288.0" fill="#ffffff"/>
+<rect x="40.0" y="60.0" width="220.0" height="70.0" rx="0" fill="#c4e0f2" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="340.0" y="60.0" width="220.0" height="70.0" rx="0" fill="#d9ccff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="640.0" y="60.0" width="220.0" height="70.0" rx="0" fill="#cdeac0" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="340.0" y="230.0" width="220.0" height="70.0" rx="0" fill="#f9e0a3" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 260.0 95.0 L 340.0 95.0"/><line x1="340.0" y1="95.0" x2="327.4" y2="88.9"/><line x1="340.0" y1="95.0" x2="327.4" y2="101.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 560.0 95.0 L 640.0 95.0"/><line x1="640.0" y1="95.0" x2="627.4" y2="88.9"/><line x1="640.0" y1="95.0" x2="627.4" y2="101.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 750.0 130.0 L 340.0 230.0"/><line x1="340.0" y1="230.0" x2="353.7" y2="233.0"/><line x1="340.0" y1="230.0" x2="350.8" y2="221.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="150.0" y="106.2">HN stories and comments</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="450.0" y="106.2">Kadoa + Jev classification</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="750.0" y="106.2">Sampling and aggregation</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="450.0" y="276.2">Lab and model sentiment</tspan></text>
+</svg>
