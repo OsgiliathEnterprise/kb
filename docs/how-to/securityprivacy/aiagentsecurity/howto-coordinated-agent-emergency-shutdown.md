@@ -5,7 +5,13 @@ diataxis: How-to Guide
 domain: security-privacy
 topic: ai-agent-security
 source: arXiv (2612.29291)
+source_url: https://arxiv.org/abs/2612.29291
 date: 2026-12-20
+keywords:
+- knowledge-base
+- ai-agent-security
+- security-privacy
+- how-to
 ---
 # Coordinating AI Agent Emergency Shutdowns: Building the Communication Layer Behind Kill Switches
 

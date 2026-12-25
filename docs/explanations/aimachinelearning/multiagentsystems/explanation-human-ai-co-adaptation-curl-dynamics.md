@@ -5,7 +5,13 @@ diataxis: Explanation
 domain: ai-machine-learning
 topic: multi-agent-systems
 source: arXiv (2612.29398)
+source_url: https://arxiv.org/abs/2612.29398
 date: 2026-12-20
+keywords:
+- knowledge-base
+- multi-agent-systems
+- ai-machine-learning
+- explanations
 ---
 # Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt
 

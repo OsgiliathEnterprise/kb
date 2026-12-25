@@ -7,7 +7,7 @@ topic: gpu-compute
 source: 'arXiv: A Survey of Large Language Model Quantization: Representation, Optimization,
   (arXiv:2612.04985)'
 source_url: https://arxiv.org/abs/2612.04985
-date: 2026-12-05
+date: 2026-12-25
 keywords:
 - knowledge-base
 - gpu-compute
@@ -37,7 +37,7 @@ Rather than organizing by model size or by year, the survey organizes by *design
 As a survey, the paper contributes no new benchmarks; its contribution is the organizing framework and the curated coverage. The practical payoff is a reusable taxonomy for (a) locating any specific quantization technique within the design space, and (b) reasoning about which perspective is the likely bottleneck when a low-bit deployment underperforms on a given target.
 
 ## Relevance to Our Domain
-Directly supports the KB's **GPU compute / efficient inference** coverage, where concrete low-bit work already lives (e.g., sub-3-bit quantization references, fast 4-bit KV-cache decoding on Hopper, FP4 MLA decoding). This survey provides the *conceptual scaffold* to connect those individual techniques: it tells you whether a given method's advantage comes from its representation choice, its calibration/optimization strategy, or its system/kernel integration — and which of those must move next. Useful as a reference note that other quantization entries can link back to.
+Directly supports the KB's **GPU compute / efficient inference** coverage, where concrete low-bit work already lives (e.g., sub-3-bit quantization references, fast 4-bit KV-cache decoding on Hopper, FP4 MLA decoding). This survey provides the *conceptual scaffold* to connect those individual techniques: it tells you whether a given method's advantage comes from its representation choice, its calibration/optimization strategy, or its system/kernel integration — and which of those must move next. Useful as a reference note that other quantization entries can link back to for context.
 
 ## References
 - Paper: https://arxiv.org/abs/2612.04985 (v1, submitted 2026-12-03; primary stat.ML)

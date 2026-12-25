@@ -4,7 +4,13 @@ diataxis: Explanation
 domain: ai-machine-learning
 topic: llm-evaluation
 source: arXiv (2612.29403)
+source_url: https://arxiv.org/abs/2612.29403
 date: 2026-12-20
+keywords:
+- knowledge-base
+- llm-evaluation
+- ai-machine-learning
+- explanations
 ---
 # Curse of Corpus: Do Models Reason Beyond Counting and Composition? (Ashe et al., arXiv:2612.29403)
 

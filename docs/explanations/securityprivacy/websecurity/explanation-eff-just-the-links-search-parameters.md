@@ -23,7 +23,7 @@ The two search providers use different parameters:
 
 The option is enabled by default and can be switched off to reload the normal results page. The extension supports Chrome, Firefox, Edge, Safari, Brave, and Vivaldi, including Firefox on Android and Safari on iOS/iPadOS; Safari requires additional permission steps.
 
-This is not a universal AI-content blocker. It targets the summary panels at the top of results, while AI-generated material elsewhere on a page or on individual websites can remain. It also requires access to Google and Bing so it can rewrite their URLs. EFF states that it does not collect personal information or search history; that claim should be checked against the extension's source and permissions before relying on it for a privacy policy.
+This is not a universal AI-content blocker. It targets the summary panels at the top of results, while AI-generated material elsewhere on a page or on individual websites can remain. EFF's FAQ says processing is on-device and no search history or other information is collected or shared; access to Google and Bing is needed to rewrite requests, not to collect data. In private or incognito profiles, Google may initially show CAPTCHAs or limited results. Safari requires enabling the extension and granting Google and Bing access in Safari Extensions Settings. The tool only hides AI Overviews; it does not remove AI-generated results elsewhere.
 
 The resulting URL shapes are illustrative:
 
@@ -35,3 +35,5 @@ Bing:   https://www.bing.com/search?q=QUERY&noAI=1
 ## References
 
 - [Developpez coverage of EFF Just the Links](https://web.developpez.com/actu/390430/La-nouvelle-extension-de-navigateur-de-l-EFF-Just-the-Links-reduit-Google-et-Bing-a-uniquement-les-liens-une-astuce-qui-supprime-les-resumes-generes-par-l-IA-tout-en-conservant-les-outils-utiles/)
+- [EFF Just the Links homepage and FAQ](https://www.eff.org/pages/just-links)
+- [EFF Just the Links source repository](https://github.com/EFForg/just-the-links)

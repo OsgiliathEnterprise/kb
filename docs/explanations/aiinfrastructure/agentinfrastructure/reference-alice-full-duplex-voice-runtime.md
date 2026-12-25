@@ -5,7 +5,13 @@ diataxis: Explanation
 domain: ai-infrastructure
 topic: agent-infrastructure
 source: arXiv (2612.28911)
+source_url: https://arxiv.org/abs/2612.28911
 date: 2026-12-20
+keywords:
+- knowledge-base
+- agent-infrastructure
+- ai-infrastructure
+- explanations
 ---
 # Reference: ALICE — Modular Full-Duplex AI Companion (Project Alicization Technical Report)
 

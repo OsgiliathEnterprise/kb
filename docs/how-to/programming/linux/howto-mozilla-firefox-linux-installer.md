@@ -28,7 +28,12 @@ The installer can also configure automatic updates, select Firefox ESR, Beta, De
 
 A `curl | sh` entry point still executes remote code. For a production machine, fetch and inspect the script and verify its signature before execution rather than treating the one-liner as inherently safe. Also check which package format you actually selected, because channel and language-pack support differs between APT/RPM, Snap, Flatpak, and tar.
 
+## Profile migration and key verification
+
+When switching from Snap or Flatpak to a Mozilla repository, Mozilla says to import the existing profile with Sync or copy the old profile files after closing all Firefox instances; `firefox -P` selects a profile. For APT setups, verify Mozilla's published signing-key fingerprint `35BAA0B33E9EB396F59CA838C0BA5CE6DC6315A3` before adding the repository.
+
 ## References
 
 - [Developpez coverage of the installer](https://linux.developpez.com/actu/390438/Mozilla-lance-un-script-universel-permettant-d-installer-le-navigateur-web-Firefox-sur-n-importe-quelle-distribution-Linux/)
 - [Mozilla announcement linked by the article](https://www.firefox.com/en-US/blog/install-firefox-on-linux/)
+- [Mozilla support: Install Firefox on Linux](https://support.mozilla.org/en-US/kb/install-firefox-linux)

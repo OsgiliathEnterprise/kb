@@ -4,7 +4,13 @@ diataxis: Explanation
 domain: ai-infrastructure
 topic: agent-infrastructure
 source: arXiv (2612.29028)
+source_url: https://arxiv.org/abs/2612.29028
 date: 2026-12-20
+keywords:
+- knowledge-base
+- agent-infrastructure
+- ai-infrastructure
+- explanations
 ---
 # MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management
 

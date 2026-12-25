@@ -38,6 +38,11 @@ Disable `jdtls` or `kotlin_lsp` for the same file types while testing, so two la
 
 Licensing needs separate attention: the plugin itself is Apache 2.0, but the downloaded JetBrains language server is a distinct product with its own license. The article reports a 30-day free trial followed by an IntelliJ IDEA Ultimate subscription requirement. Because the project is new, treat it as an experiment rather than a production dependency.
 
+## Operational caveats
+
+The repository describes the plugin as pre-alpha. The server bundle needs about 2 GB of free memory, more during Maven or Gradle imports. Load the plugin at startup rather than lazy-loading it for Java or Kotlin file types, because project import begins when Neovim starts in a project directory. First start asks for EULA acceptance, region, and data sharing; headless setups need `accept_eula = true`, and `:IntellijLspLicense` manages trial, account, activation-code, and license-server setup.
+
 ## References
 
 - [Developpez: JetBrains announces the Neovim plugin](https://jetbrains.developpez.com/actu/390461/Un-cadeau-de-Noel-avant-l-heure-JetBrains-annonce-un-nouveau-plugin-Neovim-qui-offre-une-prise-en-charge-de-Java-et-Kotlin-notamment-les-fonctionnalites-intelligentes-de-l-EDI-JetBrains-IntelliJ-IDEA/)
+- [JetBrains repository and setup documentation](https://github.com/JetBrains/intellij-lsp.nvim)

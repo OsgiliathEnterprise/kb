@@ -4,7 +4,13 @@ diataxis: Explanation
 domain: security-privacy
 topic: data-processing
 source: arXiv (2612.29134)
+source_url: https://arxiv.org/abs/2612.29134
 date: 2026-12-19
+keywords:
+- knowledge-base
+- data-processing
+- security-privacy
+- explanations
 ---
 # Zero-Budget Denoising for Optimizing Differentially Private Synthetic Data Generation
 

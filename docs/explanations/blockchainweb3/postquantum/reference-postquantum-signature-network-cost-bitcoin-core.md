@@ -5,7 +5,13 @@ diataxis: Explanation
 domain: blockchain-web3
 topic: post-quantum
 source: arXiv (2612.28210)
+source_url: https://arxiv.org/abs/2612.28210
 date: 2026-12-20
+keywords:
+- knowledge-base
+- post-quantum
+- blockchain-web3
+- explanations
 ---
 # Reference: Measured Network Cost of Post-Quantum Signatures in Bitcoin Core (HAWK-512)
 

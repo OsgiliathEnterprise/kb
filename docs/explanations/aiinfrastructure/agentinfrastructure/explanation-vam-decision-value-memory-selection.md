@@ -4,7 +4,13 @@ diataxis: Explanation
 domain: ai-infrastructure
 topic: agent-infrastructure
 source: arXiv (2612.29081)
+source_url: https://arxiv.org/abs/2612.29081
 date: 2026-12-20
+keywords:
+- knowledge-base
+- agent-infrastructure
+- ai-infrastructure
+- explanations
 ---
 # From Relevance to Decision Value: Trajectory-Grounded Memory Valuation for LLM Agents (VAM)
 

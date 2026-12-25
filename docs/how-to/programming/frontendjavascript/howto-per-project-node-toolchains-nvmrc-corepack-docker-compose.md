@@ -6,7 +6,7 @@ domain: programming
 topic: frontend-javascript
 source: DEV.to Tech News
 source_url: https://dev.to/abidali671/five-clients-five-node-versions-per-project-toolchains-with-nvmrc-corepack-and-docker-compose-g7n
-date: 2026-10-21
+date: 2026-12-25
 keywords:
 - knowledge-base
 - frontend-javascript
@@ -122,7 +122,7 @@ docker compose down       # stop them, volumes survive
 
 ## Result
 
-Switching clients is: `cd` (fnm picks up `.nvmrc`), `pnpm` (Corepack picks up `packageManager`), `docker compose up -d` (named project, unique port). The repo answers "which Node / which package manager / which database" — your head doesn't have to.
+Switching clients is: `cd` (fnm picks up `.nvmrc`), `pnpm` (Corepack picks up `packageManager`), `docker compose up -d` (named project, unique port). The repo answers "which Node / which package manager / which database" — you do not have to remember those versions yourself.
 
 ## References
 

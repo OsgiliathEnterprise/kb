@@ -5,7 +5,7 @@ domain: ai-machine-learning
 topic: resource-optimization
 source: DEV.to Tech News
 source_url: https://dev.to/ji_ai/python-jsondumps-ensureascii-made-my-claude-prompts-23x-bigger-4k45
-date: 2026-11-28
+date: 2026-12-25
 keywords:
 - knowledge-base
 - resource-optimization
@@ -63,7 +63,7 @@ Plus a regression test that fails if `\u` appears in any rendered prompt — the
 
 ## Diagnostic lesson
 
-The author initially blamed the Korean tokenizer (non-Latin scripts do cost more tokens per word, so *a* gap was expected). The 3x gap was only found by **printing the final rendered prompt string** instead of inspecting the Python objects: `print(turns)` shows Korean perfectly because the damage exists only in the serialized form. Rule: log the final string you send, not the objects you built it from.
+The author initially blamed the Korean tokenizer (non-Latin scripts do cost more tokens per word, so *a* gap was expected). The 3x gap was only found by **printing the final rendered prompt string** instead of inspecting the Python objects: `print(turns)` shows Korean perfectly because the damage exists only in the serialized form. Rule: log the final string you send, not only the objects used to build it.
 
 ## References
 

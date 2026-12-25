@@ -4,7 +4,13 @@ diataxis: Explanation
 domain: ai-machine-learning
 topic: dl-architectures
 source: arXiv (2612.29437)
-date: 2026-12-20
+source_url: https://arxiv.org/abs/2612.29437
+date: 2026-12-25
+keywords:
+- knowledge-base
+- dl-architectures
+- ai-machine-learning
+- explanations
 ---
 # Joint Discrete Diffusion: A Tiny CRF Head That Fixes Low-Step Parallel Decoding
 
@@ -25,10 +31,10 @@ Within a denoising step, independent token sampling ignores pairwise dependencie
 The backbone stays frozen; the CRF head reweights the backbone's marginals with pairwise transition scores parameterized as low-rank contextual matrices (emission/context split), giving exact tractable inference via forward-backward over the chain. The reveal-all training objective exposes neighbouring-token statistics that small-reveal training never samples — the practical key that makes dependence learnable post-hoc.
 
 ## Relevance to Our Domain
-A serving-relevant result: throughput of diffusion LMs is dominated by step count, and JoDD gets higher-quality output at 2× fewer steps with a head costing ~0.01% of backbone parameters — attractive for inference stacks where adapters/post-heads can be hot-swapped per workload (text vs. code vs. math) without touching the backbone. A counterpoint to autoregressive-only decoding assumptions in LLM-serving capacity planning.
+A serving-relevant result: throughput of diffusion LMs is dominated by step count, and JoDD gets higher-quality output at 2× fewer steps with a head costing 72k–135k parameters (about 100k in the abstract) — attractive for inference stacks where adapters/post-heads can be hot-swapped per workload (text vs. code vs. math) without touching the backbone. A counterpoint to autoregressive-only decoding assumptions in LLM-serving capacity planning.
 
 ## References
 - Paper: https://arxiv.org/abs/2612.29437 (Andreas Bjerregaard, Ole Winther — submitted 2026-12-17 v1, cs.LG/cs.AI/cs.CL, accepted at ICLR 2027, CC BY 4.0, DOI: 10.48550/arXiv.2612.29437)
 - Code: https://github.com/yhsure/joint-discrete-diffusion
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.29437
-- Verified against arXiv abstract, 2026-12-20 (KB Zookeeper enrichment)
+- Abstract and full text checked against arXiv on 2026-12-25.

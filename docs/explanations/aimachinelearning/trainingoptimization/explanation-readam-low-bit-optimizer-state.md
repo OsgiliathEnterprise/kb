@@ -4,7 +4,13 @@ diataxis: Explanation
 domain: ai-machine-learning
 topic: training-optimization
 source: arXiv (2612.29311)
+source_url: https://arxiv.org/abs/2612.29311
 date: 2026-12-20
+keywords:
+- knowledge-base
+- training-optimization
+- ai-machine-learning
+- explanations
 ---
 # ReAdam: Reformulating Adam for Low-bit Quantization
 

@@ -4,7 +4,13 @@ diataxis: Explanation
 domain: security-privacy
 topic: data-processing
 source: arXiv (2612.28307)
+source_url: https://arxiv.org/abs/2612.28307
 date: 2026-12-20
+keywords:
+- knowledge-base
+- data-processing
+- security-privacy
+- explanations
 ---
 # Improved Consistent Release of Hierarchical Counts (Top-Down DP Mechanism)
 
