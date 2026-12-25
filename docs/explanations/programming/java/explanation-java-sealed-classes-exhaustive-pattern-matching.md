@@ -12,7 +12,9 @@ keywords:
 - programming
 - explanations
 ---
-Java 17 ([JEP 409](https://openjdk.org/jeps/409)) introduced **sealed types**, which let you explicitly list the allowed subtypes of an interface or base class. If you know functional programming languages with algebraic datatypes, view a sealed interface as the Java equivalent of a datatype declaration:
+Java 17 ([JEP 409](https://openjdk.org/jeps/409)) introduced **sealed types**, which let you explicitly list the allowed subtypes of an interface or base class. If you know functional programming languages with algebraic datatypes, view a sealed interface as the Java equivalent of a datatype declaration.
+
+**Version baseline:** sealed classes and interfaces were finalized in Java 17, but the record patterns and pattern-matching `switch` used in the examples below require Java 21. Pattern matching for `switch` was finalized by [JEP 441](https://openjdk.org/jeps/441), alongside record patterns from [JEP 440](https://openjdk.org/jeps/440). Do not label the complete example as Java 17-only.
 
 ```java
 public sealed interface SealedType {
@@ -87,7 +89,9 @@ Related: How to rewrite instanceof chains as pattern-matching switches — the e
 ## References
 
 - [Java sealed classes and exhaustive pattern matching](https://neilmadden.blog/2026/04/24/java-sealed-classes-and-exhaustive-pattern-matching/) — Neil Madden, Apr 24, 2026
-- [JEP 409: Sealed Classes and Interfaces](https://openjdk.org/jeps/409)
+- [JEP 409: Sealed Classes and Interfaces](https://openjdk.org/jeps/409) — finalized in Java 17
+- [JEP 440: Record Patterns](https://openjdk.org/jeps/440) — finalized in Java 21
+- [JEP 441: Pattern Matching for switch](https://openjdk.org/jeps/441) — finalized in Java 21
 - [JEP 524: PEM-Encoded Cryptographic Objects (preview)](https://openjdk.org/jeps/524)
 - [java.lang.MatchException (Javadoc)](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/MatchException.html)
 
@@ -95,4 +99,4 @@ Related: How to rewrite instanceof chains as pattern-matching switches — the e
 
 - [Sealed Classes and Exhaustive Pattern Matching: How They Change API Design, Not Just Syntax - Java Code Geeks](https://www.javacodegeeks.com/2026/04/sealed-classes-and-exhaustive-pattern-matching-how-they-change-api-design-not-just-syntax.html) — Sealed classes and exhaustive pattern matching are stable in Java 17 and 21. Most articles show the syntax.
 - [🚀 Mastering Sealed Classes & Switch Pattern Matching in Java: Write Safer, Smarter Code!](https://medium.com/@masha.komarkofffa/mastering-sealed-classes-switch-pattern-matching-in-java-write-safer-smarter-code-8700e69a3f6f) — 🚀 Mastering Sealed Classes & Switch Pattern Matching in Java Introduction 🚀 Java 17 introduced sealed classes, and now, with enhanced switch pattern matching…
-- [Java sealed classes: permits, non-sealed and pattern matching](https://www.theserverside.com/tip/Use-sealed-classes-in-Java-to-control-your-inheritance) — Learn how Java sealed classes control inheritance with sealed, permits, final and non-sealed, and how closed hierarchies enable exhaustive pattern mat
+- [Java sealed classes: permits, non-sealed and pattern matching](https://www.theserverside.com/tip/Use-sealed-classes-in-Java-to-control-your-inheritance) — Learn how `sealed`, `permits`, `final`, and `non-sealed` control inheritance and how closed hierarchies enable exhaustive pattern matching with `switch`
