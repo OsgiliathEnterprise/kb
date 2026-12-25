@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 76.0 958.0 118.0" width="958" height="118">
+<rect x="16.0" y="76.0" width="958.0" height="118.0" fill="#ffffff"/>
+<rect x="40.0" y="100.0" width="190.0" height="70.0" rx="0" fill="#c4e0f2" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="280.0" y="100.0" width="190.0" height="70.0" rx="0" fill="#f9e0a3" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="520.0" y="100.0" width="190.0" height="70.0" rx="0" fill="#d9ccff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="760.0" y="100.0" width="190.0" height="70.0" rx="0" fill="#cdeac0" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 230.0 135.0 L 270.0 135.0"/><line x1="270.0" y1="135.0" x2="257.4" y2="128.9"/><line x1="270.0" y1="135.0" x2="257.4" y2="141.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 470.0 135.0 L 510.0 135.0"/><line x1="510.0" y1="135.0" x2="497.4" y2="128.9"/><line x1="510.0" y1="135.0" x2="497.4" y2="141.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 710.0 135.0 L 750.0 135.0"/><line x1="750.0" y1="135.0" x2="737.4" y2="128.9"/><line x1="750.0" y1="135.0" x2="737.4" y2="141.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="135.0" y="137.4">Gmail Trigger</tspan><tspan x="135.0" y="154.9">PDF attachment</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="375.0" y="137.4">Extract from File</tspan><tspan x="375.0" y="154.9">PDF text</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="615.0" y="137.4">AI Agent</tspan><tspan x="615.0" y="154.9">typed JSON</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="855.0" y="137.4">Google Sheets</tspan><tspan x="855.0" y="154.9">Append Row</tspan></text>
+</svg>
