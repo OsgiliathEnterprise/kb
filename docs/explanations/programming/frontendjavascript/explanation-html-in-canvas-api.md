@@ -5,7 +5,7 @@ domain: programming
 topic: frontend-javascript
 source: HackerNews
 source_url: https://developer.chrome.com/blog/html-in-canvas-origin-trial
-date: 2026-10-23
+date: 2026-12-25
 keywords:
 - knowledge-base
 - frontend-javascript
@@ -14,7 +14,7 @@ keywords:
 ---
 # HTML-in-Canvas API: Drawing Live DOM into 2D, WebGL, and WebGPU Canvases
 
-The **HTML-in-Canvas API** (WICG proposal) lets you draw live DOM elements directly into a 2D `<canvas>`, a WebGL texture, or a WebGPU texture — while the element **remains real HTML**: still interactable, accessible, and connected to browser features (translate, find-in-page, reader mode, extensions, dark mode, DevTools). It is currently in **origin trial in Chrome 148–150**; in Chrome 149+ Canary it is behind the `chrome://flags/#canvas-draw-element` flag.
+The **HTML-in-Canvas API** (WICG proposal) lets you draw live DOM elements directly into a 2D `<canvas>`, a WebGL texture, or a WebGPU texture — while the element **remains real HTML**: still interactable, accessible, and connected to browser features (translate, find-in-page, reader mode, extensions, dark mode, DevTools). It remains experimental during an origin trial **extended through Chrome 160**. Chrome 155+ uses `content="drawable"` and optional `drawable` descendants; earlier Chrome versions used `layoutsubtree` and different method signatures. The examples below distinguish current behavior from legacy behavior where needed.
 
 ## DOM vs Canvas — and why the split is artificial
 
@@ -43,16 +43,18 @@ The API bridges the two: HTML lives *inside* the `<canvas>` element, and its tra
 
 ### Phase 1: canvas setup
 
-1. Add the `layoutsubtree` attribute to `<canvas>` — this makes the browser aware of nested content, prepares it for display inside the canvas, and exposes it to accessibility trees:
+1. For Chrome 155+, add `content="drawable"` to `<canvas>` and mark independently drawn descendants with `drawable`. This opts the subtree into canvas layout/drawing and exposes the content to accessibility trees. Older Chrome versions use the boolean `layoutsubtree` attribute instead:
 
 ```html
-<canvas id="canvas" style="width: 200px; height: 200px;" layoutsubtree>
-  <div id="form_element">
+<canvas id="canvas" style="width: 200px; height: 200px;" content="drawable">
+  <div id="form_element" drawable>
     <label for="name">Name:</label>
     <input id="name" type="text">
   </div>
 </canvas>
 ```
+
+For legacy Chrome, use `<canvas layoutsubtree>` and omit the descendant `drawable` attribute. A nested `drawable` descendant is drawn independently and is excluded from its parent's drawable subtree.
 
 2. **Size the canvas grid to the device scale factor** to avoid blurriness (use `devicePixelContentBoxSize` when available):
 
@@ -73,44 +75,41 @@ observer.observe(canvas, options);
 
 The `paint` event fires whenever the element redraws (text highlight, user input). Render inside it:
 
-- **2D context**: `ctx.drawElementImage(element, x, y)` — returns a transform value
-- **WebGL**: `gl.texElementImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, element)` — like `texImage2D` but takes a DOM element as source
-- **WebGPU**: `root.device.queue.copyElementImageToTexture(element, { texture: targetTexture })` — analogous to `copyExternalImageToTexture`
+- **2D context**: `ctx.drawElementImage(element, x, y)` draws the latest element snapshot. In Chrome 155+, it returns `void` and the browser automatically synchronizes DOM geometry, hit testing, and accessibility bounds. Older Chrome returns a `DOMMatrix` that must be applied manually.
+- **WebGL**: Chrome 155+ uses `gl.texElementSubImage2D(...)` after explicitly allocating texture storage. Chrome 150–154 uses the three-argument `texElementImage2D`; older versions use the six-argument form.
+- **WebGPU**: Chrome 155+ uses `queue.drawElementImageToTexture({ source: element }, { texture, size })`. Earlier versions use `copyElementImageToTexture` with different argument shapes.
 
 ```js
-canvas.onpaint = () => {
+canvas.addEventListener('paint', () => {
   ctx.reset();
-  let transform = ctx.drawElementImage(form_element, 0, 0);
-  form_element.style.transform = transform.toString(); // keep interactivity working
-};
+  ctx.drawElementImage(form_element, 0, 0);
+  // Chrome 155+: no manual style.transform update is needed for 2D.
+});
 ```
 
-### Phase 3: CSS transform synchronization
+For Chrome &lt;155, capture the returned `DOMMatrix` and assign it to `element.style.transform`; do not mix that legacy pattern with the automatic Chrome 155+ synchronization.
 
-The browser must know where the element *physically* sits so it can map event zones (click/hover) correctly:
+### Phase 3: geometry synchronization
 
-- **2D**: apply the transform returned by `drawElementImage` to `element.style.transform`.
-- **WebGL/WebGPU**: the on-screen position depends on how the shader uses the output texture. With a typical model-view-projection, use the convenience function `element.getElementTransform()` with a composed DOMMatrix:
+The browser must know where the element *physically* sits so it can map event zones (click/hover) and accessibility bounds correctly:
 
-1. Convert the WebGL MVP matrix to a `DOMMatrix`
-2. Normalize the element (pixels → 1×1 unit square, center it, flip Y)
-3. Map unit space back to the canvas viewport (stretch, flip Y again — WebGL up-is-positive vs CSS down-is-positive)
-4. Multiply in order: `Viewport * MVP * Normalization`, then apply the result via `canvas.getElementTransform(element, screenSpaceTransform)`
+- **2D, Chrome 155+**: synchronization is automatic after `drawElementImage`. For manual control, pass `{ preserveElementGeometry: true }` and use `canvas.updateElementGeometry()`.
+- **WebGL/WebGPU**: explicitly call `canvas.updateElementGeometry(element, { canvasTransform })` after drawing into the texture and rendering the 3D scene. The `canvasTransform` is a `DOMMatrix` describing the element's border box in canvas coordinates.
 
 ```js
-const mvpDOM = new DOMMatrix(Array.from(htmlElementMVP));
-const width = targetHTMLElement.offsetWidth;
-const height = targetHTMLElement.offsetHeight;
-const cssToUnitSpace = new DOMMatrix()
-  .scale(1 / width, -1 / height, 1)   // shrink to unit size, flip Y
-  .translate(-width / 2, -height / 2); // center
-const clipToCanvasViewport = new DOMMatrix()
-  .translate(canvas.width / 2, canvas.height / 2)
-  .scale(canvas.width / 2, -canvas.height / 2, 1);
-const screenSpaceTransform = clipToCanvasViewport.multiply(mvpDOM).multiply(cssToUnitSpace);
-const computed = canvas.getElementTransform(targetHTMLElement, screenSpaceTransform);
-if (computed) targetHTMLElement.style.transform = computed.toString();
+canvas.addEventListener('paint', () => {
+  device.queue.drawElementImageToTexture(
+    { source: form_element },
+    { texture: targetTexture, size: { width: 200, height: 200 } }
+  );
+  drawScene();
+
+  const canvasTransform = new DOMMatrix().translate(40, 60);
+  canvas.updateElementGeometry(form_element, { canvasTransform });
+});
 ```
+
+Legacy Chrome used `getElementTransform()` plus manual `style.transform` assignment. Current 3D code should use `updateElementGeometry()` instead.
 
 ## Library and framework support
 
@@ -122,11 +121,11 @@ if (computed) targetHTMLElement.style.transform = computed.toString();
 - **Cross-origin content**: the API does not work with cross-origin iframe content (security/privacy)
 - **Main-thread drawing**: HTML-in-canvas is drawn with JavaScript, so scrolling and animations cannot update independently of JS the way they do outside canvas — consider scrolling the whole canvas vs. putting scrolling content inside it
 
-## Status and ecosystem (researched 2026-10-23)
+## Status and ecosystem (rechecked 2026-12-25)
 
-- Origin trial active in **Chrome 148–150** (trial ID 3478467762190286849); Canary 149+ behind the `canvas-draw-element` flag
-- The API is still iterating — Chrome's follow-up post documents API changes in Chrome 150 and 155 (WebGL/WebGPU updates, canvas attributes, hit-test synchronization), so treat implementation details as unstable during the trial
-- WICG explainer lives on GitHub (living document); community demo collection ("awesome-html-in-canvas") has demos like a WebGL 3D book with CSS-swappable fonts, a WebGPU jelly slider refracting light, an animated SVG billboard, and refractive typography that stays selectable and find-in-page searchable
+- The origin trial (ID 3478467762190286849) has been **extended through Chrome 160**; renew the origin-trial token to keep offering the feature.
+- Chrome 150 changed WebGL/WebGPU call signatures. Chrome 155 renamed the drawing methods, replaced `layoutsubtree` with `content="drawable"`, added independently drawable descendants, required explicit WebGL texture allocation, made 2D geometry synchronization automatic, and added explicit 3D `updateElementGeometry()` synchronization. Treat implementation details as unstable during the trial.
+- The living WICG explainer also describes `requestPaint()`, `captureElementImage()`/`ElementImage` snapshots that can be transferred to workers and drawn to `OffscreenCanvas`, and `updateElementGeometry()`/`clearElementGeometry()`. Community demos include a WebGL 3D book, a WebGPU jelly slider, an animated SVG billboard, and refractive selectable typography.
 
 ![Diagram 1 — explanation-html-in-canvas-api](explanation-html-in-canvas-api-excalidraw-1.svg)
 

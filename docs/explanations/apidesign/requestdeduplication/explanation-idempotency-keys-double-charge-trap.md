@@ -55,6 +55,15 @@ The backend stores one row per key (`user, key, order, status, result`) and the 
 
 The backend passes the payment provider its **own provider key derived from K1**, saved *before* the call. If the backend crashes after the provider charged but before saving the result, the retry reuses that provider key and the provider returns the original charge instead of creating a new one. Then the row is updated to `succeeded` with the provider result.
 
+### Provider rules are not interchangeable
+
+The client key and the provider key solve the same retry problem, but their retention and error semantics differ:
+
+- **Stripe API v1:** keys may be up to 255 characters and should be random UUIDs or similarly high-entropy values. Stripe saves the first response after endpoint execution begins and returns that saved response (including a `500`) to retries. Keys are removed after they are at least 24 hours old; reusing a removed key is treated as a new request. Reusing a key with a different endpoint or parameters produces an idempotency error. Do not rely on idempotency keys for `GET` or `DELETE`. Stripe API v2 has different retry behavior, so check the API version rather than copying v1 assumptions.
+- **Adyen:** the `idempotency-key` header accepts at most 64 characters; Adyen recommends a UUID. Keys are scoped to a company account and remain valid for 7–14 days after first submission. Deduplication is not shared across regional endpoints. A response containing `transient-error: true` explicitly permits retry with the same key; an in-progress duplicate can return HTTP `409` or `422` with error code `704`. Check the returned `idempotency-key` header to confirm idempotent processing and handle HTTP headers case-insensitively.
+
+These provider rules reinforce the lifecycle above: a retry is safe only while the provider still recognizes the key and the request is otherwise identical.
+
 ## UI response handling
 
 | UI gets | Meaning | UI action | Key |
@@ -108,3 +117,5 @@ async function pay(orderId) {
 ## References
 
 - [Idempotency Keys — The Double-Charge Trap — DEV.to](https://dev.to/zeeshanali0704/idempotency-keys-the-double-charge-trap-106o) (primary source)
+- [Stripe API reference: Idempotent requests](https://docs.stripe.com/api/idempotent_requests) — key size, saved responses, parameter matching, and API v1 retention
+- [Adyen Docs: API idempotency](https://docs.adyen.com/development-resources/api-idempotency/) — key scope, 7–14 day validity, regional behavior, and transient-error handling
