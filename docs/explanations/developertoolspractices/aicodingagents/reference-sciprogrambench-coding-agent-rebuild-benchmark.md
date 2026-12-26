@@ -5,7 +5,7 @@ domain: developer-tools-practices
 topic: ai-coding-agents
 source: arXiv
 source_url: https://arxiv.org/abs/2612.26678
-date: 2026-12-17
+date: 2026-12-25
 keywords:
 - knowledge-base
 - ai-coding-agents
@@ -50,6 +50,12 @@ The ~25-point gap between scientific and general-purpose programs quantifies how
 - Adds a rigorous, no-LLM-judge evaluation datapoint to our coding-agent benchmark corpus (SWE-bench family measures patches; SciProgramBench measures full reconstruction with scientific correctness).
 - Useful for setting expectations on "rebuild this legacy tool with agents" projects: best-in-class agents still fail ~37% of behavioral cases and much more on science-grounded cases.
 - The executable-reference grading pattern is reusable for internal QA of agent-generated code where a reference implementation exists.
+
+## Source Details
+- Authors: Yuyang Wu et al. (17 authors); submitted 2026-12-16; subjects cs.SE and cs.AI.
+- Additional result: among the science cases answered by Claude Opus 5.5, 16.7% were wrong, and no product was rebuilt in full.
+- DOI: https://doi.org/10.48550/arXiv.2612.26678
+- HTML: https://arxiv.org/html/2612.26678v1
 
 ## References
 - Paper: https://arxiv.org/abs/2612.26678

@@ -54,7 +54,17 @@ The kubelet enforces the lower of the Pod limit and the node's `podPidsLimit`:
 
 Verify the resulting `pids.max` in the Pod's cgroup and inspect Pod events when a requested limit was capped. This is especially useful for fork-bomb containment and for preserving PID headroom for logging, monitoring, and service-mesh Pods.
 
+## Alpha limitations and edge cases
+
+- The accepted `pids` range is **128–16384**. Higher requirements must use the node-level `podPidsLimit` instead.
+- `hostPID: true` does not bypass the limit: the Pod cgroup is still capped independently of the shared PID namespace.
+- With `cgroupsPerQOS: false`, Pod-level cgroups are not created and the limit is silently not enforced even though the Pod is admitted.
+- `LimitRange` defaults and `status.resources` reporting are not available yet. Disabling the feature gate and restarting the kubelet can make running Pods with `limits.pids` fail admission; plan rollback carefully.
+- Beta is targeted for v1.39, including default enablement, LimitRange support, enacted-limit status reporting, and stricter node filtering.
+
 ## References
 
 - [Kubernetes Blog: Per-Pod PID Limits in Alpha](https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/)
+- [PID Limiting concept page](https://kubernetes.io/docs/concepts/policy/pid-limiting/)
+- [Feature gates](https://kubernetes.io/docs/reference/command-line-tools-reference/feature-gates/)
 - [KEP-6063](https://github.com/kubernetes/enhancements/tree/master/keps/sig-node/6063-pod-level-pid-limit)
