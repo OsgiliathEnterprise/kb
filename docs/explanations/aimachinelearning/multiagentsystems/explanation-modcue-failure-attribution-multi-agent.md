@@ -5,7 +5,7 @@ domain: ai-machine-learning
 topic: multi-agent-systems
 source: arXiv
 source_url: https://arxiv.org/abs/2612.26013
-date: 2026-12-17
+date: 2026-12-25
 keywords:
 - knowledge-base
 - multi-agent-systems
@@ -41,6 +41,8 @@ The core idea is treating the multi-agent trace as observable state-machine data
 
 ## References
 - Paper: https://arxiv.org/abs/2612.26013
+- DOI: https://doi.org/10.48550/arXiv.2612.26013
+- HTML: https://arxiv.org/html/2612.26013v1
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.26013?fields=title,citationCount,year
 - Who&When benchmark paper: https://arxiv.org/abs/2505.00212 (ICML 2025: https://proceedings.mlr.press/v267/zhang25cq.html)
 - Benchmark repo: https://github.com/ag2ai/Agents_Failure_Attribution

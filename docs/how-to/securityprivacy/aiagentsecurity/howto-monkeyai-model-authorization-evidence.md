@@ -53,6 +53,21 @@ Ticket **T-88** is invented: member `u-104` needs model `m-7`.
 
 The expected output is therefore **pending verification**, not “authorized.” Changing the billing filter from `grant` to `charge` does not change that result.
 
+### Group-grant variant: candidate path is not effective access
+
+The companion **Access Tickets** article applies the same evidence boundary to a group grant. In its hypothetical example, model `M-204` has `enabled = true`, `groupIds = ["g-finance"]`, and `memberIds = []`; member `u-77` belongs to `g-finance`.
+
+| Check | Result | Evidence status |
+| --- | --- | --- |
+| Model enabled | `true` | Editor snapshot |
+| Group listed | `g-finance` | Editor snapshot |
+| Member in listed group | Yes | Directory record |
+| Candidate path under the article's editorial rule | Yes | Calculated, not a vendor policy |
+| Client offers the model | Not observed | Unknown |
+| Server allows the call | Not observed | Unknown |
+
+Keep the ticket **pending verification** until a permitted client or server observation is recorded. Changing `groupIds` to `["g-legal"]` makes that specific finance route unlisted, but does not prove universal denial because direct grants or other groups may provide other routes.
+
 ![Diagram 1 — howto-monkeyai-model-authorization-evidence](howto-monkeyai-model-authorization-evidence-excalidraw-1.svg)
 
 ## Related notes
@@ -62,6 +77,7 @@ The expected output is therefore **pending verification**, not “authorized.”
 ## References
 
 - [DEV.to: MonkeyAI — A Billing 'Grant' Row Is Not Model Authorization](https://dev.to/jiwoowu364/monkeyai-a-billing-grant-row-is-not-model-authorization-odk)
+- [DEV.to: MonkeyAI Access Tickets — What a Group Grant Does Not Prove](https://dev.to/andrewcooper578/monkeyai-access-tickets-what-a-group-grant-does-not-prove-5557)
 - [MonkeyAI README: self-host setup and model access](https://github.com/chaitin/MonkeyAI/blob/1c519dd74bd790bde9ce1c561c6760c425aea3ce/README.md#self-host-monkeyai)
 - [MonkeyAI model editor source](https://github.com/chaitin/MonkeyAI/blob/1c519dd74bd790bde9ce1c561c6760c425aea3ce/monkeyai/web/src/pages/admin/models-page.tsx#L319-L325)
 - [MonkeyAI billing details source](https://github.com/chaitin/MonkeyAI/blob/1c519dd74bd790bde9ce1c561c6760c425aea3ce/monkeyai/web/src/pages/admin/billing-details-page.tsx#L88-L89)

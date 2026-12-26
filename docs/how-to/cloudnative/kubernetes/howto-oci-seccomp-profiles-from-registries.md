@@ -3,7 +3,7 @@ title: Distribute seccomp profiles as OCI artifacts with Kubernetes v1.38
 diataxis: How-to Guide
 domain: cloud-native
 topic: kubernetes
-source: kubernetes io
+source: Kubernetes Blog
 source_url: https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/
 date: '2026-12-22'
 keywords:
@@ -93,8 +93,12 @@ The command prints `denied`. On a node that did not have the profile cached, the
 - A pull failure leaves the Pod `Pending`, emits `SecurityProfilePullFailed`, and retries with backoff.
 - Invalid artifacts, oversized profiles, or non-seccomp content produce `SecurityProfileRejected`; retrying cannot fix them.
 - The kubelet emits `SecurityProfilePulled` on actual fetches. The `kubelet_security_profile_pull_duration_seconds` histogram records pull duration, cache hits, and failures.
+- Profile pulls use the Pod's image-pull credentials. A profile already cached on a node is available to every Pod referencing that digest without a per-Pod credential check; seccomp profiles are not secrets, and registry permissions should not be treated as a security boundary.
+- Pulled profiles are removed after they have been unreferenced for longer than the kubelet's `imageMaximumGCAge`; the default of zero disables this cleanup.
+- A container restart can trigger another profile pull. A failure then holds back only that container while the rest of the Pod keeps running.
 - CRI-O logs `SecurityProfileMergeConstrained` and exposes `container_runtime_crio_security_profile_merges_constrained_total` for merges that remove permissions.
 - The scheduler places OCI-profile Pods only on nodes declaring `SecurityProfileOCI`. A Pod with `nodeName` bypasses scheduling, so old or unsupported kubelets can be a serious alpha-version hazard.
+- Beta cannot begin before v1.41; SIG Node also plans AppArmor support and a review of per-Pod credential checks for cached profiles.
 
 ## Related KB notes
 
@@ -107,3 +111,4 @@ The command prints `denied`. On a node that did not have the profile cached, the
 - [Restrict a Container's Syscalls with seccomp](https://kubernetes.io/docs/tutorials/security/seccomp/)
 - [ORAS documentation](https://oras.land/)
 - [CRI-O support PR](https://github.com/cri-o/cri-o/pull/10382)
+- [containerd support PR](https://github.com/containerd/containerd/pull/14517)

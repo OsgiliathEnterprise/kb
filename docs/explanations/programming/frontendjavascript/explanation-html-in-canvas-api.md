@@ -3,7 +3,7 @@ title: 'HTML-in-Canvas API: Drawing Live DOM into 2D, WebGL, and WebGPU Canvases
 diataxis: Explanation
 domain: programming
 topic: frontend-javascript
-source: HackerNews
+source: Chrome for Developers
 source_url: https://developer.chrome.com/blog/html-in-canvas-origin-trial
 date: 2026-12-25
 keywords:
@@ -115,6 +115,11 @@ Legacy Chrome used `getElementTransform()` plus manual `style.transform` assignm
 
 - **Three.js**: experimental support via `THREE.HTMLTexture` — `material.map = new THREE.HTMLTexture(uiElement)`
 - **PlayCanvas**: HTML texture API — `htmlTexture.setSource(htmlElement)` on the `paint` event, `material.diffuseMap = htmlTexture`
+- **Babylon.js**: `BABYLON.HtmlTexture` with `material.diffuseTexture`
+- **PixiJS**: support shipped in v8.19.0 via `HTMLSource` and `Sprite.from(...)`
+- **CanvasUI**: an open-source UI-component library using HTML-in-Canvas
+
+These are third-party community implementations, not official Google or Chrome-team projects; check each project's current support status before relying on it.
 
 ## Limitations (conscient, by design)
 
@@ -132,6 +137,7 @@ Legacy Chrome used `getElementTransform()` plus manual `style.transform` assignm
 ## References
 
 - [Introducing the HTML-in-Canvas API origin trial (Chrome for Developers)](https://developer.chrome.com/blog/html-in-canvas-origin-trial)
+- [HTML-in-Canvas overview and current implementation docs](https://developer.chrome.com/docs/web-platform/html-in-canvas)
 - [HTML-in-Canvas updates: Iterating toward a better Web API (Chrome 150/155 changes)](https://developer.chrome.com/blog/html-in-canvas-ot-changes)
 - [WICG HTML-in-Canvas explainer (GitHub)](https://github.com/WICG/html-in-canvas)
 - [HTML-in-Canvas Chrome Platform Status](https://chromestatus.com/feature/5172548013916160)

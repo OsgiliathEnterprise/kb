@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6.0 6.0 938.0 278.0" width="938" height="278">
+<rect x="6.0" y="6.0" width="938.0" height="278.0" fill="#ffffff"/>
+<rect x="30.0" y="30.0" width="240.0" height="80.0" rx="8" fill="#c4e0f2" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="330.0" y="30.0" width="240.0" height="80.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="660.0" y="30.0" width="260.0" height="80.0" rx="8" fill="#d9ccff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="330.0" y="180.0" width="240.0" height="80.0" rx="8" fill="#cdeac0" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="660.0" y="180.0" width="260.0" height="80.0" rx="8" fill="#f9e0a3" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 270.0 70.0 L 330.0 70.0"/><line x1="330.0" y1="70.0" x2="317.4" y2="63.9"/><line x1="330.0" y1="70.0" x2="317.4" y2="76.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 570.0 70.0 L 660.0 70.0"/><line x1="660.0" y1="70.0" x2="647.4" y2="63.9"/><line x1="660.0" y1="70.0" x2="647.4" y2="76.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 450.0 110.0 L 450.0 180.0"/><line x1="450.0" y1="180.0" x2="456.1" y2="167.4"/><line x1="450.0" y1="180.0" x2="443.9" y2="167.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 790.0 110.0 L 790.0 180.0"/><line x1="790.0" y1="180.0" x2="796.1" y2="167.4"/><line x1="790.0" y1="180.0" x2="783.9" y2="167.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 570.0 220.0 L 660.0 220.0"/><line x1="660.0" y1="220.0" x2="647.4" y2="213.9"/><line x1="660.0" y1="220.0" x2="647.4" y2="226.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="69.4">Persona + scenario</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="340.0" y="69.4">Agent target</tspan><tspan x="340.0" y="91.9">REST / gRPC / MCP / A2A</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="670.0" y="64.4">Deterministic checks</tspan><tspan x="670.0" y="86.9">+ LLM judges</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="340.0" y="219.4">Transcript + result</tspan><tspan x="340.0" y="241.9">+ metrics</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="670.0" y="219.4">CI baseline gate</tspan><tspan x="670.0" y="241.9">latency + cost</tspan></text>
+</svg>
