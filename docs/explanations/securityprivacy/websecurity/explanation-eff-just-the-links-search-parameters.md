@@ -18,8 +18,8 @@ EFF's Just the Links browser extension removes AI-generated summaries from Googl
 
 The two search providers use different parameters:
 
-- Google: `tbs=1`
-- Bing: `noAI=1`
+- Google: `tbs=1` — EFF describes this as a user-discovered workaround, not an explicit opt-out mechanism.
+- Bing: `noAI=1` — the explicit parameter used to suppress AI Overviews.
 
 The option is enabled by default and can be switched off to reload the normal results page. The extension supports Chrome, Firefox, Edge, Safari, Brave, and Vivaldi, including Firefox on Android and Safari on iOS/iPadOS; Safari requires additional permission steps.
 

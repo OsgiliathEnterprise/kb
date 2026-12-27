@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 708.0 298.0" width="708" height="298">
+<rect x="16.0" y="-4.0" width="708.0" height="298.0" fill="#ffffff"/>
+<rect x="40.0" y="90.0" width="180.0" height="80.0" rx="8" fill="#e2e3e5" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="280.0" y="90.0" width="180.0" height="80.0" rx="8" fill="#e2e3e5" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="520.0" y="90.0" width="180.0" height="80.0" rx="8" fill="#e2e3e5" stroke="#1e1e1e" stroke-width="1.5"/>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="36.0">BART longest-prefix lookup (conceptual)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="117.8">Trie node</tspan><tspan x="55.0" y="137.8">8-bit stride</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="295.0" y="117.8">256-bit bitset</tspan><tspan x="295.0" y="137.8">AND + POPCNT/LZCNT</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="535.0" y="117.8">Best covering</tspan><tspan x="535.0" y="137.8">prefix wins</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="222.8">Leaves/fringes and path compression reduce nodes; frozen tables compile to flat arrays.</tspan></text>
+</svg>

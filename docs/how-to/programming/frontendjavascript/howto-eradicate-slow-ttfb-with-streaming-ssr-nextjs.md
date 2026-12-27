@@ -112,10 +112,10 @@ export default function RevenueSkeleton() {
 
 Streaming SSR trades TTFB against `<head>` completeness. Frameworks pick one of four strategies: **Block** (wait for all data), **First-Flush** (head locked after first chunk, late data dropped), **Patch** (late-streamed `<script>` mutates `document.head` client-side), or **Block + Stream** (block for bots via User-Agent, stream for users).
 
-Production gotchas (from a 2026 cross-framework study):
+Production gotchas (verified against the Next.js documentation on 2026-12-27):
 
-- **Next.js 15 regression**: `generateMetadata()` became non-blocking by default → broken social-preview cards on Twitter/Facebook/Slack, because those crawlers **don't execute JS** and drop the connection before late-streamed OG tags arrive. Fix: extend `htmlLimitedBots` with missing UA patterns.
-- **Next.js 16**: stabilizes **Partial Pre-Rendering (PPR)** and ships **bot-aware streaming** (rated best overall): users get streamed HTML with metadata injected via `<script>` and hoisted to `<head>` by React 19's native metadata hoisting; detected bots (Googlebot, Bingbot, Twitter/Facebook/LinkedIn/Slack/Discord in the default `htmlLimitedBots` list) get a blocking, complete `<head>`. Residual risk: niche crawlers not on the list.
+- **Next.js 15.2+**: `generateMetadata()` can stream after the initial UI. HTML-limited bots receive blocking metadata before the response so the tags are present in the initial `<head>`; do not assume every social crawler is broken by default.
+- **Streaming metadata**: Next.js appends streamed metadata to `<body>`. HTML-limited bots such as Bingbot, Twitterbot, and Slackbot receive a complete `<head>`. `Googlebot` is **not** in the default HTML-limited list because Next.js has verified that it reads streamed metadata. The `htmlLimitedBots` option **replaces** the default list rather than extending it, and broader patterns can slow matched requests. Streaming metadata and `htmlLimitedBots` were introduced in Next.js 15.2.0.
 ```tsx
 // app/products/[id]/page.tsx
 export async function generateMetadata({ params }) {
@@ -123,9 +123,9 @@ export async function generateMetadata({ params }) {
   const product = await fetch(`/api/products/${id}`).then(r => r.json())
   return { title: product.name, openGraph: { images: [product.image] } }
 }
-// Users see the page instantly; bots wait for this to resolve.
+// Users and DOM-capable crawlers can use streamed metadata; HTML-limited bots wait.
 ```
-- **Rule of thumb**: keep `<head>` data out of the streaming path entirely, or use bot-aware rendering. **Interop 2026** is standardizing this with `<link rel="expect" href="#target" blocking="render">` — the browser withholds paint until the target element parses, removing the need for framework patching hacks (Chrome/Edge stable since v124; Safari/Firefox in development).
+- **Rule of thumb**: keep critical `<head>` data out of the streaming path where possible. Use `htmlLimitedBots` only for bots confirmed to need initial HTML; the configuration replaces the default list rather than extending it.
 - **Verify in a real network trace**, not just localhost — CDNs and proxies buffer chunks and can silently disable streaming end-to-end.
 
 ## Verification
@@ -142,5 +142,7 @@ See [nextjs-streaming-ssr-suspense.excalidraw](nextjs-streaming-ssr-suspense.svg
 
 - [Eradicating Slow TTFB: Streaming SSR in Next.js (dev.to, 2026-09-18)](https://dev.to/iprajapatiparesh/eradicating-slow-ttfb-streaming-ssr-in-nextjs-22dm)
 - [Next.js docs: Streaming](https://nextjs.org/docs/app/guides/streaming)
+- [Next.js docs: `htmlLimitedBots` (official config reference)](https://nextjs.org/docs/app/api-reference/config/next-config-js/htmlLimitedBots)
+- [Next.js docs: `generateMetadata` and streaming metadata](https://nextjs.org/docs/app/api-reference/functions/generate-metadata)
 - [Next.js docs: Loading UI and streaming (App Router)](https://nextjs.org/docs/14/app/building-your-application/routing/loading-ui-and-streaming)
 - [Server-Side Streaming SEO in 2026: A Cross-Framework Study (Unhead, 2026-03-05)](https://unhead.unjs.io/learn/research/streaming-head-performance)

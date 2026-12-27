@@ -7,7 +7,7 @@ topic: ci-cd-security
 source: 'arXiv: How Safe Is Your Terraform Pipeline? A Study of CI/CD Gating Practices
   in Public GitHub Workflows (arXiv:2612.39463)'
 source_url: https://arxiv.org/abs/2612.39463
-date: 2026-12-24
+date: 2026-12-27
 keywords:
 - knowledge-base
 - ci-cd-security
@@ -25,7 +25,8 @@ This study examines how Terraform and OpenTofu pipelines in public GitHub Action
 - **Sample:** 127 public workflows.
 - **Variables:** 21, covering approval gates, credential handling, static analysis, and risk indicators.
 - **Classifier validation:** 92.4% accuracy, with a 95% confidence interval of [89.8, 94.4], against hand-coded labels.
-- **Risk classification:** workflows are labeled HIGH risk when they are ungated, push-triggered, and running on static credentials.
+- **Sampling:** GitHub code search on 18 December 2026 produced about 42,800 candidate workflow results; 300 candidates were sampled and screened to 127 after exclusions for forks, archived or inactive repositories, templates, tutorials, course assignments, demos, duplicate workflows, and destroy-only workflows.
+- **Risk classification:** HIGH requires the full combination of auto-approve, a push or multi-event trigger, no environment protection, no manual gate, and static credentials; it is not enough to have only one of these conditions.
 
 ## Key Findings
 

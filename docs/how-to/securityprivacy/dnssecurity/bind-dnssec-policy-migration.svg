@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 788.0 298.0" width="788" height="298">
+<rect x="16.0" y="-4.0" width="788.0" height="298.0" fill="#ffffff"/>
+<rect x="40.0" y="80.0" width="200.0" height="70.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="280.0" y="80.0" width="220.0" height="70.0" rx="8" fill="#ffec99" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="540.0" y="80.0" width="240.0" height="70.0" rx="8" fill="#d0bfff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="280.0" y="200.0" width="220.0" height="70.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="32.8">BIND auto-dnssec to dnssec-policy migration</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="106.2">Inspect DNSKEY</tspan><tspan x="55.0" y="123.7">KSK 257 / ZSK 256</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="245.0" y="121.0">→</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="295.0" y="106.2">Match existing keys</tspan><tspan x="295.0" y="123.7">avoid default-policy rollover</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="505.0" y="121.0">→</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="555.0" y="106.2">Dynamic or inline signing</tspan><tspan x="555.0" y="123.7">publish CDS / CDNSKEY</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="295.0" y="226.2">Update parent DS</tspan><tspan x="295.0" y="243.7">verify DNSSEC validation</tspan></text>
+</svg>

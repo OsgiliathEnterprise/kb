@@ -21,7 +21,7 @@ A complete walkthrough for taking a trained scikit-learn model (or any joblib-se
 - AWS account with SageMaker enabled, AWS CLI configured (`aws configure`)
 - Trained model saveable with `joblib` (`model.pkl` / `.joblib`)
 - `requirements.txt` with dependencies (sklearn, pandas, numpy)
-- Python 3.8+
+- Python 3.10+ for current SageMaker Scikit-learn 1.4–2 containers; older 1.2–1 containers support Python 3.8 (see the compatibility note below)
 
 ## Step 1 — Save the model and pin dependencies
 
@@ -30,13 +30,15 @@ import joblib
 joblib.dump(model, "model.pkl")
 ```
 
-`requirements.txt` (keep both files in the same folder):
+`requirements.txt` (keep both files in the same folder). The pins below are a legacy example; choose versions supported by your selected SageMaker container:
 
 ```
-sklearn==1.2.0
+scikit-learn==1.2.0
 pandas==1.5.0
 numpy==1.23.0
 ```
+
+**Current container compatibility (verified 2026-12-27):** SageMaker's Scikit-learn 1.4–2 containers require Python 3.10+, NumPy 2.1.0+, SciPy 1.15.3+, joblib 1.5.2+, and threadpoolctl 3.6.0+. The 1.2–1 container line supports Python 3.8. Pin the model artifact and `requirements.txt` together rather than assuming the legacy example pins match a current container.
 
 ## Step 2 — Upload to S3
 
@@ -162,9 +164,9 @@ The same model and container can run in real-time and serverless modes, so you c
 
 If your model's utilization is low (check `CPUUtilization`/memory in CloudWatch), right-size the instance down before you add instances — a smaller instance plus autoscaling beats a big instance running at 5%.
 
-## SDK version note (verified 2026-11-13)
+## SDK version note (verified 2026-12-27)
 
-The code above uses the **V2-style SDK API** (`SKLearnModel`, `get_execution_role`, `deploy(initial_instance_count=...)`), which still installs and works via the `sagemaker` meta-package. As of **v3.x** (latest v3.29.0, Nov 2026), the SageMaker Python SDK has been rearchitected into modular packages (`sagemaker-core`, `sagemaker-train`, `sagemaker-serve`, `sagemaker-mlops`) and V3 replaces the legacy `Estimator`/`Model`/`Predictor` interfaces with unified classes such as `ModelTrainer` and `ModelBuilder`. For new projects, start on V3 (`pip install sagemaker` then the `sagemaker.serve` / `sagemaker.train` APIs); the four-function `inference.py` contract (`model_fn`/`input_fn`/`predict_fn`/`output_fn`) and the cost/cleanup advice in this note are unchanged. Note also that `py_version="py3"` in the V2 snippet is a legacy alias — pin a supported Python (e.g. `py310`+) or use the V3 API which selects the framework image for you.
+The code above uses the **V2-style SDK API** (`SKLearnModel`, `get_execution_role`, `deploy(initial_instance_count=...)`), which still installs and works via the `sagemaker` meta-package. As of **v3.x** (latest v3.34.0, published 2026-12-24), the SageMaker Python SDK has been rearchitected into modular packages (`sagemaker-core`, `sagemaker-train`, `sagemaker-serve`, `sagemaker-mlops`) and V3 replaces the legacy `Estimator`/`Model`/`Predictor` interfaces with unified classes such as `ModelTrainer` and `ModelBuilder`. For new projects, start on V3 (`pip install sagemaker` then the `sagemaker.serve` / `sagemaker.train` APIs); the four-function `inference.py` contract (`model_fn`/`input_fn`/`predict_fn`/`output_fn`) and the cost/cleanup advice in this note are unchanged. Note also that `py_version="py3"` in the V2 snippet is a legacy alias — pin a supported Python (e.g. `py310`+) or use the V3 API which selects the framework image for you.
 
 ## Diagram
 ![Diagram 1 — howto-deploy-ml-model-to-sagemaker-endpoint](howto-deploy-ml-model-to-sagemaker-endpoint-excalidraw-1.svg)
@@ -176,4 +178,5 @@ The code above uses the **V2-style SDK API** (`SKLearnModel`, `get_execution_rol
 - [Automatic scaling of SageMaker models — AWS docs](https://docs.aws.amazon.com/sagemaker/latest/dg/endpoint-auto-scaling.html)
 - [How to set up cloud budget alerts on AWS/GCP/Azure — DEV.to](https://dev.to/muskan_8abedcc7e12/how-to-set-up-cloud-budget-alerts-on-aws-gcp-azure-4ne) (companion cost-control note)
 - [SageMaker Python SDK V3 documentation](https://sagemaker.readthedocs.io/en/stable/)
-- [sagemaker-python-sdk releases (V3 line, latest v3.29.0)](https://github.com/aws/sagemaker-python-sdk/releases)
+- [Resources for using Scikit-learn with Amazon SageMaker AI — container and Python compatibility](https://docs.aws.amazon.com/sagemaker/latest/dg/sklearn.html)
+- [sagemaker-python-sdk v3.34.0 release (published 2026-12-24)](https://github.com/aws/sagemaker-python-sdk/releases/tag/v3.34.0)

@@ -133,7 +133,7 @@ stages:
 
 ## Step 5 — Revisions: zero-downtime rollouts and instant rollback
 
-Default is **single-revision mode** (new deployment fully replaces the old one). Switch to multiple-revision mode to control cutover explicitly:
+Default is **single-revision mode**: the old revision keeps receiving traffic until the new revision has provisioned, scaled to the expected replica count, and passed its readiness probes; traffic then moves and the old revision is deprovisioned. Switch to **multiple-revision mode** to control activation and traffic splitting explicitly:
 
 ```bash
 az containerapp revision set-mode \
@@ -160,6 +160,11 @@ az containerapp revision copy \
 
 "Redeploy a previous known-good state" should be a single fast command available under incident pressure, not a rebuild-from-source scramble.
 
+## Current platform checks (verified 2026-12-27)
+
+- Editing scaling rules creates a new immutable revision. In multiple-revision mode, the old revision remains available with its old scaling rules until traffic is changed.
+- Deployment labels are available in preview for named `dev`, `staging`, and `prod` revisions and URL-based routing. Inactive-revision retention defaults to 100 entries and can be adjusted with `--max-inactive-revisions` (preview).
+
 ## Cost model note
 
 Container Apps bills per **vCPU-second and GiB-second actually consumed**, not per provisioned instance-hour — a workload that scales to zero (like the queue worker above) costs nothing while idle. Meaningfully different from an always-on VM or AKS node pool that keeps running whether or not it's doing work.
@@ -185,3 +190,5 @@ Practical implication for the howto above: the managed-identity + KEDA + revisio
 - [Full lab repo: azure-container-apps-cicd-lab](https://github.com/raphgm/azure-container-apps-cicd-lab)
 - [What's new in Azure Container Apps at Build'26 (Microsoft, Jun 2026)](https://techcommunity.microsoft.com/blog/appsonazureblog/whats-new-in-azure-container-apps-at-build26/4524184)
 - [ACA Sandboxes](https://aka.ms/aca/sandboxes) · [ACA Express](https://aka.ms/aca/express/launch)
+- [Microsoft: update and deploy changes with revisions](https://learn.microsoft.com/en-us/azure/container-apps/revisions)
+- [Microsoft: scaling rules in Azure Container Apps](https://learn.microsoft.com/en-us/azure/container-apps/scale-app)

@@ -34,7 +34,7 @@ The serving router's token distribution is the scheduling oracle: it determines 
 - On bursty production traces: **3.3× faster than LLMStation** and **14× faster than a stock trainer colocated under CUDA MPS**, with p90 inference latency within 7% of serving alone.
 
 ## Relevance to Our Domain
-For GPU fleets running MoE serving, this quantifies a previously ignored waste channel (EP bubbles, 8–13% of prefill) and turns it into free fine-tuning capacity without a dedicated training cluster. The "compiler derives training chunks from the served model as-is" trick removes the usual porting cost that blocks colocation adoption. Complements [[howto-kernellopt-agentic-gpu-kernel-optimization]] (GPU efficiency line) and our LLM serving notes.
+For GPU fleets running MoE serving, this quantifies a previously ignored waste channel (EP bubbles, 8–13% of prefill) and turns it into free fine-tuning capacity without a dedicated training cluster. The "compiler derives training chunks from the served model as-is" trick removes the usual porting cost that blocks colocation adoption. Complements our LLM serving notes.
 
 ## References
 - Paper: https://arxiv.org/abs/2611.24496

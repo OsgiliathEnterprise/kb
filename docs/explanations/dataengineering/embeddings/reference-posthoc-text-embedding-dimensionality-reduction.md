@@ -5,7 +5,7 @@ domain: data-engineering
 topic: embeddings
 source: arXiv (2612.29450)
 source_url: https://arxiv.org/abs/2612.29450
-date: 2026-12-25
+date: 2026-12-27
 keywords:
 - knowledge-base
 - embeddings
@@ -29,6 +29,12 @@ GeoPres is the strongest method on average in the paper's comparisons and statis
 ## Practical Use
 
 Choose a reduction method according to the downstream task and the desired retention ratio rather than assuming one universal winner. The paper provides empirical profiles across tasks and retention ratios rather than one universal compression factor.
+
+## Paper details
+
+- **Authors:** Konstantinos Kalyfommatos, Andrianos Michail, Marius Huber, Bill Psomas, Simon Clematide, and Juri Opitz.
+- **Submission and venue metadata:** submitted 17 December 2026; listed for EACL 2027 Findings; subjects cs.CL and cs.IR.
+- **Post-hoc meaning:** the embedding model remains frozen; the reduced representation is learned afterward without retraining the original model.
 
 ## References
 

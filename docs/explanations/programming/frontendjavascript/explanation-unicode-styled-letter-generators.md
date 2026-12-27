@@ -42,8 +42,10 @@ Some expected positions are holes: `ℂ`, `ℍ`, `ℕ`, `ℙ`, `ℚ`, `ℝ`, and
 
 Portuguese is a special case: mathematical alphabets generally do not define accented letters such as `ã`, `ç`, and `õ`. The article offers three choices—strip the accent and convert the base, preserve the accented character, or decompose and add a combining mark—and recommends making that choice explicit and predictable.
 
-NFKC normalization folds styled characters such as `𝐀` and `Ⓐ` back to `A`. That is useful for search and comparison but means styled text must not be used as a structured identifier. Screen readers may also announce each character or handle combining marks poorly, so decorative output needs a plain-text accessible alternative. For example, copying uses `navigator.clipboard.writeText(resultado)`, which requires a secure context and can reject; provide a manual-selection fallback.
+NFKC normalization folds styled characters such as `𝐀` and `Ⓐ` back to `A`. That is useful for search and comparison but means styled text must not be used as a structured identifier. Unicode UAX #15 defines NFKC as compatibility decomposition followed by canonical composition and lists font and circled variants as compatibility equivalents. It also cautions that some compatibility characters carry semantic distinctions, so normalization should be a deliberate comparison step rather than a general rewrite of identifiers. Screen readers may also announce each character or handle combining marks poorly, so decorative output needs a plain-text accessible alternative. For example, copying uses `navigator.clipboard.writeText(resultado)`, which requires a secure context and can reject; provide a manual-selection fallback.
 
 ## References
 
 - [DEV.to: Como funciona um gerador de letras diferentes: Unicode por baixo dos panos](https://dev.to/walidar1991/como-funciona-um-gerador-de-letras-diferentes-unicode-por-baixo-dos-panos-3c11)
+- [Unicode UAX #15: Unicode Normalization Forms](https://www.unicode.org/reports/tr15/)
+- [Unicode 18.0 chart: Mathematical Alphanumeric Symbols](https://www.unicode.org/charts/PDF/U1D400.pdf)

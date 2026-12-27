@@ -51,7 +51,6 @@ This is the medical imaging instance of a general evaluation pattern — see the
 ## See also
 
 - [SoK: Understanding the Gap Between Jailbreak Evaluation Scores and Attack Effectiveness](explanation-sok-jailbreak-evaluation-score-effectiveness-gap.md)
-- How to Select an LLM Benchmark Leaderboard for Your Use Case
 
 ## References
 

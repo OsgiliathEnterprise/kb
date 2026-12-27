@@ -14,7 +14,7 @@ keywords:
 ---
 # Check Whether cgroup v1 Nodes Will Brick During a Kubernetes Upgrade to v1.35+
 
-Since **Kubernetes v1.35**, the kubelet setting `failCgroupV1` defaults to **`true`**: on a node still running **cgroup v1**, the kubelet refuses to start, so the node goes `NotReady` — and on a **control-plane node it is worse**, because the kubelet starts the API server and etcd as static pods, so after a reboot they do not come back either. cgroup v1 support has been deprecated starting with v1.35 (see [the Kubernetes blog](https://kubernetes.io/blog/2026-10-06/kubernetes-cgroups-v2-shift/)), and the `failCgroupV1` escape hatch is slated for removal (community reports point to v1.38).
+Since **Kubernetes v1.35**, the kubelet setting `failCgroupV1` defaults to **`true`**: on a node still running **cgroup v1**, the kubelet refuses to start, so the node goes `NotReady` — and on a **control-plane node it is worse**, because the kubelet starts the API server and etcd as static pods, so after a reboot they do not come back either. cgroup v1 support has been deprecated starting with v1.35 (see [the Kubernetes blog](https://kubernetes.io/blog/2026/10/06/kubernetes-cgroups-v2-shift/)), and the blog tracks removal of the `failCgroupV1` escape hatch in **Kubernetes v1.38**.
 
 ## Step 1 — Check one node
 
@@ -54,9 +54,11 @@ OSes that default to cgroup v1: **CentOS 7, RHEL 7/8, Ubuntu 18.04/20.04, Amazon
 
 ## Fix path
 
+Official Kubernetes requirements are a Linux kernel **5.8 or later** (5.9+ recommended for memory QoS), a runtime with cgroup v2 support, and the kubelet and runtime configured with the same cgroup driver. Documented examples include containerd 1.4+ and CRI-O 1.20+.
+
 1. Migrate the node to cgroup v2 (in place where the OS allows it, otherwise a new OS image).
 2. Verify the kubelet **and** containerd/crictl cgroup drivers are aligned on `systemd`/`cgroup v2` (check the kubelet config and the runtime config).
-3. Only if you must stay on v1 for the upgrade itself, set `failCgroupV1: false` as a **temporary** escape hatch and track its removal date.
+3. Only if you must stay on v1 for the upgrade itself, set `failCgroupV1: false` as a **temporary** escape hatch and track its planned removal in Kubernetes v1.38.
 
 ## Diagram
 
@@ -66,5 +68,5 @@ OSes that default to cgroup v1: **CentOS 7, RHEL 7/8, Ubuntu 18.04/20.04, Amazon
 
 - [One command tells you if your next Kubernetes upgrade will brick a node — DEV.to](https://dev.to/sai_pisey_02/one-command-tells-you-if-your-next-kubernetes-upgrade-will-brick-a-node-4g06) (primary source)
 - [Full post on saipisey.com](https://saipisey.com/blog/cgroup-v1-kubelet-check) (extended version: in-place vs reimage, driver checks, escape-hatch expiry)
-- [The Shift to cgroup v2 in Kubernetes — kubernetes.io blog](https://kubernetes.io/blog/2026-10-06/kubernetes-cgroups-v2-shift/) (official deprecation context)
+- [The Shift to cgroup v2 in Kubernetes — kubernetes.io blog](https://kubernetes.io/blog/2026/10/06/kubernetes-cgroups-v2-shift/) (official deprecation context)
 - [About cgroup v2 — kubernetes.io docs](https://kubernetes.io/docs/concepts/architecture/cgroups/) (feature state and removal policy)

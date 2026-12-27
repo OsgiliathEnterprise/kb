@@ -6,7 +6,7 @@ domain: AI-LLM
 topic: LLM-Infrastructure
 source: 'HackerNews: DeepSeek search and fetch – $0.75 per 1000 successful requests'
 source_url: https://api-docs.deepseek.com/guides/search/
-date: 2026-10-28
+date: 2026-12-27
 keywords:
 - knowledge-base
 - LLM-Infrastructure
@@ -32,11 +32,11 @@ Headers: `Authorization: Bearer <DeepSeek API Key>`, `Content-Type: application/
 
 | Field | Type | Required | Default | Description |
 |---|---|---|---|---|
-| `query` | string | Yes | — | 1–128 Unicode chars, not all whitespace; supports query operators |
+| `query` | string | Yes | — | 1–10000 Unicode chars, not all whitespace; supports query operators |
 | `count` | integer | No | `10` | 1–50 results |
-| `ori_question` | string | No | — | user's original question (1–128 chars) to improve query understanding |
+| `ori_question` | string | No | — | user's original question (1–10000 chars) to improve query understanding |
 | `localization` | string | No | `""` | optional IP address used to localize results |
-| `need_content` | boolean | No | `false` | whether to return page content in `content` (always empty string when false) |
+| `need_content` | boolean | No | `false` | whether to return page content in `content` (empty string for text search, empty array for image search when false) |
 
 Unknown fields are ignored.
 
@@ -55,6 +55,10 @@ Unknown fields are ignored.
 
 Example combined query: `{"query": "DeepSeek site:github.com OR site:huggingface.co lang:en after:2025", "count": 10}`.
 
+## Image search (added 2026-12-25)
+
+The official change log announces Search API image search with `type: text_to_image` and `type: image_to_image`; results can contain images and text. Text and image searches share the same **$0.75 per 1,000 successful requests** price and Search QPS quota. Use the [Search API reference](https://api-docs.deepseek.com/api/search/) for the request schema and image-size limits; the older guide page still says image search is unsupported, while the 2026-12-25 changelog and API reference confirm support.
+
 **Response:** HTTP 200 with a `results` array (empty array = no matches). Each item:
 
 | Field | Type | Description |
@@ -63,9 +67,9 @@ Example combined query: `{"query": "DeepSeek site:github.com OR site:huggingface
 | `title` / `url` | string | result identity |
 | `snippet` | string | short summary, ~100–200 chars, for UI display |
 | `summary` | string | long summary, ~600–800 chars, intended to be read by a model |
-| `content` | string | page content; empty when `need_content` is false or content unavailable |
+| `content` | string or object[] | page content; for text search a string, for image search an array of text/image segments; empty when `need_content` is false |
 | `site_name` / `site_icon` | string/null | provenance metadata |
-| `date` | string/null | publication time, RFC 3339 UTC |
+| `date` | string/null | publication time, RFC 3339; the API reference formats it with `+08:00` |
 | `authority` | integer | 0–4 tier (`-1` unknown); ≥3 = highly authoritative |
 
 ## Fetch API
@@ -105,9 +109,9 @@ Rule: **408/429/5xx → wait and retry; 402 → top up; other 4xx → do not ret
 - **Failed requests, empty search results, and timeouts are not billed.**
 - `count` only controls how many results come back — it does **not** affect price.
 
-**Rate limits** (independent per API; one doesn't consume the other's quota): **5 QPS per account** for each of Search and Fetch, computed at account level regardless of API key, separate from model concurrency limits. Above limit → HTTP 429. Fetch additionally has a **per-domain QPS limit**.
+**Rate limits** (independent per API; one doesn't consume the other's quota): **100 QPS for Search and 25 QPS for Fetch per account**, computed at account level regardless of API key and separate from model concurrency limits. Above limit → HTTP 429. Fetch additionally has a **per-domain QPS limit**.
 
-**Migration note:** when using the DeepSeek API through DeepSeek Harness, Claude Code, or Codex, server-side tool calls already hit the Search and Fetch APIs. Those calls are currently free; **per-request billing starts 00:00 Beijing time on November 1, 2026**.
+**Current billing for model-triggered tools (verified 2026-12-27):** starting at 12:00 Beijing time on **November 18, 2026**, server-side search and web-fetch calls triggered while calling a model are not separately billed; returned results are appended to the model context and billed as model token usage. Direct client calls to the standalone Search and Fetch APIs remain **$0.75 per 1,000 successful requests**. Harness routing depends on the configured web-search provider.
 
 ## Why the shape matters
 
@@ -119,11 +123,13 @@ Rule: **408/429/5xx → wait and retry; 402 → top up; other 4xx → do not ret
 ## Further reading
 
 - [CodeGurus: DeepSeek search and fetch — $0.75 per 1000 successful requests](https://codegurus.eu/deepseek-search-and-fetch-0-75-per-1000-successful-requests/) — current pricing and endpoint confirmation: `POST https://api.deepseek.com/v1/tools/search` and `POST /v1/tools/fetch`, same bearer auth as the main API, billed per *successful* request.
-- [The New Stack: DeepSeek undercuts search API rivals](https://thenewstack.io/deepseek-web-search-api/) — pricing context: DeepSeek is temporarily waiving Search/Fetch charges for server-side tool calls made through DeepSeek Harness, Claude Code, and Codex via its API — relevant if you route agent tool calls through a harness rather than calling the endpoints directly.
-- [DeepSeek pricing page](https://deepseek.ai/pricing) — note: DeepSeek does not publish RPM/TPM rate limits anywhere in its documentation; the retry policy in this note is therefore the only client-side backstop.
+- [The New Stack: DeepSeek undercuts search API rivals](https://thenewstack.io/deepseek-web-search-api/) — historical pricing context; model-triggered server-side billing changed on November 18, 2026, so use the official pricing page for current charges.
+- [DeepSeek pricing page](https://deepseek.ai/pricing) — independent pricing context; the official API documentation publishes account-level Search/Fetch QPS limits, while model RPM/TPM limits are separate.
 
 ## References
 
 - [DeepSeek Search & Fetch API guide (official docs)](https://api-docs.deepseek.com/guides/search/)
+- [DeepSeek Models & Pricing (official docs)](https://api-docs.deepseek.com/quick_start/pricing/)
+- [DeepSeek API Change Log — image search added 2026-12-25](https://api-docs.deepseek.com/updates/)
 - [Search API reference](https://api-docs.deepseek.com/api/search)
 - [Fetch API reference](https://api-docs.deepseek.com/api/fetch)
