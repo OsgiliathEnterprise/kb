@@ -108,6 +108,8 @@ SELECT now() - pg_last_xact_replay_timestamp() AS replication_lag;
 
 Independent of HA (which protects against instance/zone failure) — **backups protect against your own mistakes** (a bad `DELETE`, a botched migration), which HA would faithfully replicate to the standby too.
 
+Azure uses snapshot backups plus transaction-log (WAL) backups. The default retention is 7 days and can be extended to 35 days. For normal point-in-time recovery, Microsoft documents an RPO of up to five minutes; geo-restore from geo-replicated backups can have up to one hour of RPO. PITR restores the appropriate snapshot and then replays WAL files into a **new** server. Recovery time depends on the amount of log replay, not just database size.
+
 ```bash
 # Geo-redundant backup can ONLY be set at server creation (no --geo-redundant-backup on update);
 # retention is updatable any time (7-35 days)

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6.0 -4.0 778.0 298.0" width="778" height="298">
+<rect x="6.0" y="-4.0" width="778.0" height="298.0" fill="#ffffff"/>
+<rect x="30.0" y="70.0" width="210.0" height="80.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="290.0" y="70.0" width="230.0" height="80.0" rx="8" fill="#ffec99" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="570.0" y="70.0" width="190.0" height="80.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="290.0" y="190.0" width="470.0" height="80.0" rx="8" fill="#d3f9d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="30.0" y="32.8">Dolphin 2612: JIT block-cache invalidation</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="42.0" y="96.2">Game replaces code</tspan><tspan x="42.0" y="113.7">PowerPC cache instructions</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="245.0" y="111.0">→</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="302.0" y="96.2">icbi invalidates JIT blocks</tspan><tspan x="302.0" y="113.7">dcbf / dcbst may also flush</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="525.0" y="111.0">→</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="582.0" y="96.2">2612 removes dcbst</tspan><tspan x="582.0" y="113.7">invalidations: fewer rebuilds</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="302.0" y="216.2">Also: Adreno zero-input shader workaround (~2% penalty)</tspan><tspan x="302.0" y="233.7">and map/vector + bitset JIT optimizations</tspan></text>
+</svg>

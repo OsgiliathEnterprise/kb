@@ -71,7 +71,26 @@ An error-contract test that checks only status + "is it JSON" cannot catch a wro
 - Test the *code value*, not just the status — otherwise the bug survives the test suite.
 - When the consumer is an agent deciding whether to retry, ambiguity defaults to a dangerous action (duplicate side effects); specificity lets the tool fail closed and check state before retrying.
 
+## Consistent error envelope (RSS 2026-12-27)
+
+A second article proposes one nested envelope for every endpoint:
+
+```json
+{
+  "error": {
+    "code": "user_not_found",
+    "message": "No user with that id.",
+    "requestId": "req_123"
+  }
+}
+```
+
+The three fields serve different consumers: `code` is the stable machine branch point, `message` is safe human guidance, and `requestId` connects a client report to server logs. Apply the same envelope to validation errors, including the failing field and reason; avoid account-existence disclosure on authentication failures; return generic public details for unexpected failures while retaining diagnostics in logs; and keep HTTP status semantics intact.
+
+This complements the flat `code` convention above. Choose one canonical envelope and map it consistently across handlers rather than allowing flat and nested variants to accumulate. Contract tests should assert the semantic code and request correlation fields, not merely JSON validity or HTTP status.
+
 ## References
 
 - [OpenSandbox told me my request body was invalid. I hadn't sent one. (DEV.to)](https://dev.to/aws-builders/opensandbox-told-me-my-request-body-was-invalid-i-hadnt-sent-one-2o03)
+- [DEV.to: your API needs a boring error shape](https://dev.to/psrockstar098/your-api-needs-a-boring-error-shape-2760)
 - [OpenSandbox PR #3533 (GitHub)](https://github.com/opensandbox-group/OpenSandbox/pull/3533)

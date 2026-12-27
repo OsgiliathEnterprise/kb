@@ -6,7 +6,7 @@ domain: security-privacy
 topic: web-security
 source: DEV.to Tech News
 source_url: https://dev.to/deepak_kumar_44eb8741f4b2/i-read-every-security-advisory-this-week-so-you-dont-have-to-this-is-the-most-personal-and-54jc
-date: 2026-10-27
+date: 2026-12-27
 keywords:
 - knowledge-base
 - web-security
@@ -60,8 +60,8 @@ apt policy php8.3   # swap in your version
 
 Two bugs worry most:
 
-- **CVE-2026-112398** (CWE-122 heap overflow): a crafted **FlashPix** file can run code from a single `Image.open()` when `olefile` is installed. Pillow detects formats by *content*, so renaming the upload to `.png` does not save you.
-- **CVE-2026-96639**: multi-frame images (PSD, MPO, DCX, MIC) can make Pillow **write past a buffer** when you `seek()` through frames.
+- **CVE-2026-112398** (CWE-122 heap overflow): a crafted **FlashPix** file can run code from a single `Image.open()` when `olefile` is installed. Pillow detects formats by *content*, so renaming the upload to `.png` does not save you. The official advisory says affected versions are `<= 12.3.0`; `13.0.0` is patched.
+- **CVE-2026-96639**: multi-frame images (PSD, MPO, DCX, MIC) can reuse stale native image storage after frame mode transitions, causing out-of-bounds reads/writes during `seek()` / `frame.load()`. The official advisory says affected versions are `>= 11.0.0, <= 12.3.0`; `13.0.0` is patched.
 
 **The pip trap**: Pillow 13 needs Python 3.11+. On Python 3.10, `pip install -U pillow` "succeeds" but quietly installs a vulnerable 12.x. Fail loudly instead:
 
@@ -108,6 +108,8 @@ Checklist:
 - [Node2Shell: CVE-2026-111497 and the fix — Aikido](https://www.aikido.dev/blog/node2shell-nodejs-brotli-rce-cve-2026-111497)
 - [Node.js CVE-2026-111497: which versions to upgrade — hol.org](https://hol.org/blog/cve-2026-111497nodejs-brotli-decoder-out-of-bounds-write)
 - [CVE-2026-112398 Pillow FlashPix heap overflow — OpenCVE](https://app.opencve.io/cve/CVE-2026-112398)
+- [Pillow GHSA-5x8w-8jj5-q52h — FlashPix heap overflow (official advisory)](https://github.com/python-pillow/Pillow/security/advisories/GHSA-5x8w-8jj5-q52h)
+- [Pillow GHSA-v9pv-5gc8-w2m6 — multi-frame native storage reuse (official advisory)](https://github.com/python-pillow/Pillow/security/advisories/GHSA-v9pv-5gc8-w2m6)
 - [Pillow crafted-image vulnerabilities — ByteMuni](https://bytemuni.com/cyber-security/pillow-vulnerability-cve-2026-96639/)
 - [PHP2Shell patches for web servers — ByteMuni](https://bytemuni.com/cyber-security/php2shell-patches-for-php-web-servers/)
 - [CISA KEV: Collabora Online + Arista VeloCloud — ByteMuni](https://bytemuni.com/cyber-security/cisa-kev-collabora-online-arista-velocloud/)

@@ -19,7 +19,8 @@ stored as JSON, so there is nothing to keep in sync.
 
 - Duality views arrived in **MySQL 9.4**, but writes were **Enterprise-only**.
 - **MySQL 9.7.0 brought writes to the free Community edition** — if you read an older post saying writes need
-  Enterprise, it was right at the time and isn't anymore.
+  Enterprise, it was right at the time and isn't anymore. The Community DML enhancement is **WL#17246**.
+- MySQL 9.7 also added support for **auto-increment columns in DML operations** on JSON duality views (**WL#17056**).
 - Oracle Database has a similarly named feature; it's a different product and its behavior says nothing about
   MySQL's.
 
@@ -151,7 +152,8 @@ command layer), snapshot semantics like invoices (JSON column), composite primar
 
 - [MySQL JSON Duality Views, One Database Two Models (DZone, originally bazlur.com)](https://dzone.com/articles/mysql-json-duality-views)
 - [Companion project (code, SQL, captured test evidence)](https://github.com/rokon12/order-duality)
-- [MySQL 9.7.0 release notes (duality view writes in Community)](https://dev.mysql.com/doc/relnotes/mysql/9.7/en/news-9-7-0.html)
+- [MySQL 9.7.0 release notes (WL#17246 Community DML and WL#17056 auto-increment)](https://dev.mysql.com/doc/relnotes/mysql/9.7/en/news-9-7-0.html)
+- [MySQL Worklog WL#17246: Community JSON Duality View DML](https://dev.mysql.com/worklog/task/?id=17246)
 - [CREATE JSON DUALITY VIEW (MySQL 9.7 reference)](https://dev.mysql.com/doc/refman/9.7/en/create-json-duality-view.html)
 - [Updatable JSON duality views / rollback behavior](https://dev.mysql.com/doc/refman/9.7/en/json-duality-views-updatable.html)
 - [JAV concurrency (etag semantics)](https://dev.mysql.com/doc/refman/9.7/en/jdv-concurrency.html)

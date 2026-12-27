@@ -5,7 +5,7 @@ domain: software-development
 topic: ai-assisted-development
 source: 'arXiv: Barriers to GenAI Integration During Large-Scale Agile Transformation'
 source_url: https://arxiv.org/abs/2611.25967
-date: '2026-12-19'
+date: '2026-12-27'
 keywords:
 - knowledge-base
 - ai-assisted-development

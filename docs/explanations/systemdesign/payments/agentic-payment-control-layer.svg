@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6.0 -4.0 758.0 298.0" width="758" height="298">
+<rect x="6.0" y="-4.0" width="758.0" height="298.0" fill="#ffffff"/>
+<rect x="30.0" y="80.0" width="190.0" height="70.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="255.0" y="80.0" width="200.0" height="70.0" rx="8" fill="#ffec99" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="500.0" y="80.0" width="210.0" height="70.0" rx="8" fill="#d0bfff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="255.0" y="200.0" width="220.0" height="70.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="32.8">Agentic payment control layer</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="45.0" y="106.2">LLM proposes</tspan><tspan x="45.0" y="123.7">read-only tools only</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="225.0" y="121.0">→</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="270.0" y="106.2">Deterministic policy</tspan><tspan x="270.0" y="123.7">re-verify live state</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="460.0" y="121.0">→</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="515.0" y="106.2">Signed approval</tspan><tspan x="515.0" y="123.7">bound to payload hash</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="270.0" y="226.2">Deterministic execution</tspan><tspan x="270.0" y="243.7">idempotency + ledger + audit</tspan></text>
+</svg>

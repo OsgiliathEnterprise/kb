@@ -52,4 +52,4 @@ The practical benchmark of "how far can MoE inference be pushed on affordable Bl
 
 - Paper: https://arxiv.org/abs/2611.16219
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2611.16219
-- Related KB notes: `cloud-infrastructure/gpu-compute/howto-kernellopt-agentic-gpu-kernel-optimization.md`, `cloud-infrastructure/gpu-compute/howto-megaops-tile-level-kernel-overlapping.md`
+- Related KB notes: `cloud-infrastructure/gpu-compute/howto-megaops-tile-level-kernel-overlapping.md`

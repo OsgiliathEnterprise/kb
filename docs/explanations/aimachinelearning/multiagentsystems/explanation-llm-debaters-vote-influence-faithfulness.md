@@ -5,7 +5,7 @@ domain: ai-machine-learning
 topic: multi-agent-systems
 source: 'arXiv: Do LLM Debaters Mention the Votes That Change Their Answers? (arXiv:2612.37633)'
 source_url: https://arxiv.org/abs/2612.37633
-date: '2026-12-24'
+date: '2026-12-27'
 keywords:
 - knowledge-base
 - multi-agent-systems
@@ -25,6 +25,8 @@ Across three models, this bound exceeded the share of explanations with a detect
 In 872 exam replies across five models, Gemma detected peer references in at least four in five reasoning traces but fewer than one in ten explanations from the same replies.
 
 ## Interpretation and limits
+
+For lone dissenters, let `p_0` and `p_v` be adoption probabilities without peer messages and with bare votes. The paper estimates the minimum share requiring votes as `L = max(0, 1 - p_0/p_v)` when `p_v > 0`; subtracting the detected mention share gives the reported gap. This is a lower bound across decisions, not identification of which individual switches required votes.
 
 The results distinguish reasoning traces from final explanations: vote-related information can be present in one and absent in the other. The random-draw comparison is exploratory and model-dependent, so it should not be treated as a universal bound. The paper links code and data at https://github.com/123yaroslav/debate-replays.
 

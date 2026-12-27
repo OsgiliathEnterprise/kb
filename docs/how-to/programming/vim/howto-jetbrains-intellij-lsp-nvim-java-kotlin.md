@@ -40,7 +40,7 @@ Licensing needs separate attention: the plugin itself is Apache 2.0, but the dow
 
 ## Operational caveats
 
-The repository describes the plugin as pre-alpha. The server bundle needs about 2 GB of free memory, more during Maven or Gradle imports. Load the plugin at startup rather than lazy-loading it for Java or Kotlin file types, because project import begins when Neovim starts in a project directory. First start asks for EULA acceptance, region, and data sharing; headless setups need `accept_eula = true`, and `:IntellijLspLicense` manages trial, account, activation-code, and license-server setup.
+The repository describes the plugin as pre-alpha. The server bundle needs about 2 GB of free memory, more during Maven or Gradle imports. Load the plugin at startup rather than lazy-loading it for Java or Kotlin file types, because project import begins when Neovim starts in a project directory. First start asks for EULA acceptance, region, and data sharing; headless setups need `accept_eula = true`, and `:IntellijLspLicense` manages trial, account, activation-code, and license-server setup. Without a valid license, the server starts but answers no language requests. The consent options also accept a region (`africa`, `americas`, `apac`, `china`, `europe`, or `middle_east`) and a data-sharing mode (`full`, `anonymous`, or `none`).
 
 ## References
 

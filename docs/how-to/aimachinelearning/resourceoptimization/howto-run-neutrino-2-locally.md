@@ -29,6 +29,10 @@ fermion serve neutrino-2
 
 `fermion serve` starts an OpenAI-compatible API at `http://127.0.0.1:8000/v1`.
 
+## Runtime and artifact checks
+
+The model card lists Apple silicon on macOS 26 or later, or an NVIDIA GPU; the server weight file requires `fermion-research` 0.3.1 or later. The CLI downloads the required weights and draft head on first run and checks their SHA-256 hashes. The default context is 32K tokens; use `--ctx 65k` or `--ctx 131k` when more context is needed. The speculative decoding head can be disabled with `--no-spec`.
+
 ## Call the local API
 
 ```python
@@ -62,10 +66,11 @@ The compact mode is reported to hold the full **131,072-token** context in 6.3 G
 
 ## Accuracy and license checks
 
-Fermion reports **86.97%** average accuracy versus **88.01%** for the official release across nine benchmarks, or **98.8% retained**, using 11,689 prompts and the same thinking budget and sandbox setup. The weights use the **Fermion Community License 1.1**; the CLI is Apache-2.0. Larger organizations may need a commercial license.
+Fermion reports **86.97%** average accuracy versus **88.01%** for the official release across nine benchmarks, or **98.8% retained**, using 11,689 prompts and the same thinking budget and sandbox setup. The weights use the **Fermion Community License 1.1**; the CLI is Apache-2.0. Research, education, and personal use are free; organizations under US$1M in revenue and US$1M in funding raised can use the free tier after one registration. Larger organizations need a commercial license.
 
 ## References
 
 - [Fermion Research: Neutrino-2 release and technical details](https://www.fermionresearch.com/research/neutrino-2/)
 - [Hugging Face: FermionResearch/Neutrino-2 model card](https://huggingface.co/FermionResearch/Neutrino-2)
 - [Fermion documentation](https://www.fermionresearch.com/docs/)
+- [Fermion quickstart: runtime defaults and API options](https://www.fermionresearch.com/docs/quickstart/)
