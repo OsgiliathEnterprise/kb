@@ -12,7 +12,7 @@ keywords:
 - programming
 - explanations
 ---
-JEP 546 (owner Erik Österlund, status *Targeted* for JDK 28, component hotspot/gc, issue JDK-8377305) makes ZGC
+JEP 546 (owner Erik Österlund, status *Integrated* for JDK 28 as verified against the official JEP page on 2026-12-28, component hotspot/gc, issue JDK-8377305) makes ZGC
 manage its own heap size. Instead of you choosing `-Xmx` and `-XX:SoftMaxHeapSize` by hand, you run:
 
 ```bash
@@ -108,7 +108,7 @@ soft-maximum behavior, done automatically.
 
 ## References
 
-- [JEP 546: Adaptive Heap Sizing for ZGC](https://openjdk.org/jeps/546) (targeted for JDK 28)
+- [JEP 546: Adaptive Heap Sizing for ZGC](https://openjdk.org/jeps/546) — status **Integrated**, release JDK 28 (verified 2026-12-28)
 - [JEP 545: Faster Startup and Warmup with ZGC](https://openjdk.org/jeps/545) — the companion startup/warmup work
 - [JEP 377: The Z Garbage Collector](https://openjdk.org/jeps/377)
 - [The Java Magazine: JEP 546 targeted at JDK 28](https://inside.java/2026-10-19/jep546-target-jdk28/)

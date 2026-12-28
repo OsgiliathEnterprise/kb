@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 678.0 278.0" width="678" height="278">
+<rect x="16.0" y="-4.0" width="678.0" height="278.0" fill="#ffffff"/>
+<rect x="40.0" y="80.0" width="150.0" height="70.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="250.0" y="80.0" width="190.0" height="70.0" rx="8" fill="#d0bfff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="500.0" y="80.0" width="170.0" height="70.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="32.8">GPU JSON parsing: bytes to tokens</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="65.0" y="121.2">JSON bytes</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="265.0" y="106.2">map + exclusive prefix scan</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="520.0" y="106.2">string state per byte</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="211.2">Monoid composition gives O(n) work and O(log n) parallel depth; later stages find tokens and nesting.</tspan></text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 948.0 438.0" width="948" height="438">
+<rect x="16.0" y="-4.0" width="948.0" height="438.0" fill="#ffffff"/>
+<rect x="40.0" y="80.0" width="180.0" height="80.0" rx="8" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="260.0" y="80.0" width="180.0" height="80.0" rx="8" fill="#e7f5ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="480.0" y="80.0" width="200.0" height="80.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="740.0" y="80.0" width="200.0" height="80.0" rx="8" fill="#d3f9d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="480.0" y="230.0" width="200.0" height="80.0" rx="8" fill="#e6fcff" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 220.0 120.0 L 260.0 120.0"/><line x1="260.0" y1="120.0" x2="247.4" y2="113.9"/><line x1="260.0" y1="120.0" x2="247.4" y2="126.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 440.0 120.0 L 480.0 120.0"/><line x1="480.0" y1="120.0" x2="467.4" y2="113.9"/><line x1="480.0" y1="120.0" x2="467.4" y2="126.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 680.0 120.0 L 740.0 120.0"/><line x1="740.0" y1="120.0" x2="727.4" y2="113.9"/><line x1="740.0" y1="120.0" x2="727.4" y2="126.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 580.0 160.0 L 580.0 230.0"/><line x1="580.0" y1="230.0" x2="586.1" y2="217.4"/><line x1="580.0" y1="230.0" x2="573.9" y2="217.4"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="32.8">Intel D270 / Qwen4 inference path</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="50.0" y="106.2">Qwen4-35B-A3B</tspan><tspan x="50.0" y="123.7">MXFP4 W4A4</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="270.0" y="106.2">KV cache</tspan><tspan x="270.0" y="123.7">MXFP4 + FP8 index</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="490.0" y="106.2">Fused MoE + attention</tspan><tspan x="490.0" y="123.7">XPU graph kernels</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="750.0" y="106.2">SGLang / vLLM</tspan><tspan x="750.0" y="123.7">XPU backends</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="490.0" y="256.2">MTP draft/verify</tspan><tspan x="490.0" y="273.7">GPU-side state commits</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="371.2">Benchmark boundary: 8K/1K tokens, MTP on</tspan><tspan x="40.0" y="388.7">Aggregate throughput and per-user p90 are different metrics</tspan></text>
+</svg>

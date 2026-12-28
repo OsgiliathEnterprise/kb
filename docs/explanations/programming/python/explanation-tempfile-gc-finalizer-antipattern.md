@@ -45,14 +45,14 @@ Three compounding problems:
 
 ## The Real Fix: Deterministic Lifecycle via Context Managers
 
-The rewrite enforced one rule: **creating the folder and cleaning it up must happen in the same place.** All access to the temp files happens inside a `with` block, so deletion is guaranteed at block exit — even when an exception propagates:
+The rewrite enforced one rule: **creating the folder and cleaning it up must happen in the same place.** All access to the temp files happens inside a `with` block, so cleanup is attempted at block exit — even when an exception propagates:
 
 ```python
 with tempfile.TemporaryDirectory(prefix="ude_xml_") as tmpdir:
     write_doxyfile(tmpdir)
     xml = run_doxygen(tmpdir)      # if this raises...
-    parse(xml)                     # ...the directory is still deleted on exit
-# guaranteed cleanup here, no GC involved
+    parse(xml)                     # ...cleanup is still attempted on exit
+# cleanup is attempted here; handle any cleanup error, no GC involved
 ```
 
 Two supporting measures:
@@ -67,17 +67,27 @@ Two supporting measures:
 3. **`with` blocks make exception paths free.** The context manager's `__exit__` runs on both normal and exceptional exits — this is exactly what `try/finally` gives you without the boilerplate, and it works even when the resource spans multiple classes (pass the directory path down; only the owner holds the handle).
 4. **Add a janitor for anything that can leak.** Orphaned artifacts from crashed runs are inevitable in long-lived CI runners; a pre-run sweep converts "disk full" into a logged warning.
 
+## Current API Caveats (verified 2026-12-27)
+
+- `TemporaryDirectory` can clean up on context exit, explicit `cleanup()`, object destruction, or interpreter shutdown. Context exit and explicit `cleanup()` provide deterministic timing for cleanup attempts; destruction and shutdown can surface cleanup errors at unpredictable times.
+- `ignore_cleanup_errors=True` (Python 3.10+) makes explicit or implicit cleanup best-effort and suppresses otherwise unhandled errors. It can leave artifacts and hide failures, so it is not a substitute for deterministic cleanup.
+- `delete=False` (Python 3.12+) disables cleanup on context exit for debugging or conditional cleanup. It does not make finalization deterministic.
+- Do not modify the directory tree concurrently with cleanup. The documentation warns that cleanup is not robust against tree modification; on platforms without attack-resistant `shutil.rmtree`, symlink manipulation during cleanup can also be unsafe.
+- A hard process kill can bypass context exit entirely, so the janitor sweep remains useful defense in depth.
+
 ## References
 
 - [The Leak That Won't Die: How We Broke Python's tempfile — DEV.to](https://dev.to/flude_team/the-leak-that-wont-die-how-we-broke-pythons-tempfile-95o)
 - [Python docs: tempfile — Temporary files and directories](https://docs.python.org/3/library/tempfile.html)
+- [Python 3.12 docs: `TemporaryDirectory`](https://docs.python.org/3.12/library/tempfile.html#tempfile.TemporaryDirectory)
+- [Python 3.12 docs: `shutil.rmtree`](https://docs.python.org/3.12/library/shutil.html#shutil.rmtree)
 
 ## Further Reading
 
 - [PEP 442 — Safe object finalization](https://peps.python.org/pep-0442/) — since Python 3.4, `__del__` is *safe* to define even with reference cycles, but timing remains non-deterministic: safety ≠ determinism, which is exactly the trap the Flude engine hit.
-- [bpo-19077 — More robust TemporaryDirectory cleanup](https://bugs.python.org/issue19077) — the CPython thread that hardened `TemporaryDirectory.__exit__` (Windows retry logic; later `ignore_cleanup_errors` in 3.10 and `onexc`/`onerror` cleanup callbacks in 3.12). Cleanup robustness was added *around the context manager*, not the finalizer — confirming where CPython considers the ownership boundary.
-- [cpython#85034 — TemporaryDirectory context manager can fail to remove directory](https://github.com/python/cpython/issues/85034) — even the blessed path has known failure modes; pair it with the janitor sweep.
-- [Right way to clean up a temporary folder in a Python class (Stack Overflow)](https://stackoverflow.com/questions/13379742/right-way-to-clean-up-a-temporary-folder-in-python-class) — community consensus: prefer explicit `cleanup()`/context manager; `weakref.finalize` is the acceptable finalizer substitute when you truly must register one.
+- [bpo-19077 — More robust TemporaryDirectory cleanup](https://bugs.python.org/issue19077) — the CPython thread that hardened `TemporaryDirectory.__exit__`. `ignore_cleanup_errors` was added to `TemporaryDirectory` in Python 3.10 and `delete` in 3.12; the `onexc`/`onerror` callbacks belong to `shutil.rmtree` (`onexc` was added and `onerror` deprecated in 3.12), not to `TemporaryDirectory`. Cleanup robustness was added *around the context manager*, not the finalizer — confirming where CPython considers the ownership boundary.
+- [cpython#85034 — TemporaryDirectory context manager can fail to propagate exceptions generated within its context](https://github.com/python/cpython/issues/85034) — cleanup failures can mask the original exception; the issue reports a fix for Python 3.8/3.9. This is an exception-propagation issue, not a general failure to remove the directory.
+- [Right way to clean up a temporary folder in a Python class (Stack Overflow)](https://stackoverflow.com/questions/13379742/right-way-to-clean-up-a-temporary-folder-in-python-class) — the accepted answer prefers explicit `try/finally` or a context manager and notes that a hard process kill can still bypass cleanup.
 
 ## Related
 

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 768.0 298.0" width="768" height="298">
+<rect x="16.0" y="-4.0" width="768.0" height="298.0" fill="#ffffff"/>
+<rect x="40.0" y="90.0" width="180.0" height="90.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="280.0" y="90.0" width="190.0" height="90.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="530.0" y="90.0" width="230.0" height="90.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="22" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="37.6">Ghostboot: sealed LXC update rehearsal</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="127.8">LXC clone</tspan><tspan x="55.0" y="147.8">own update script</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="295.0" y="127.8">Portless bridge</tspan><tspan x="295.0" y="147.8">IP + ARP drop</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="545.0" y="117.8">Isolated namespace</tspan><tspan x="545.0" y="137.8">fake DNS + TCP sink</tspan><tspan x="545.0" y="157.8">no route out</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="232.8">Two unchanged baselines + one changed clone -&gt; masked destination/count report</tspan></text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 908.0 318.0" width="908" height="318">
+<rect x="16.0" y="-4.0" width="908.0" height="318.0" fill="#ffffff"/>
+<rect x="40.0" y="100.0" width="180.0" height="80.0" rx="8" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="300.0" y="60.0" width="260.0" height="90.0" rx="8" fill="#d3f9d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="300.0" y="200.0" width="260.0" height="90.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="640.0" y="60.0" width="260.0" height="90.0" rx="8" fill="#e7f5ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="640.0" y="200.0" width="260.0" height="90.0" rx="8" fill="#f3f0ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 220.0 100.0 L 300.0 100.0"/><line x1="300.0" y1="100.0" x2="287.4" y2="93.9"/><line x1="300.0" y1="100.0" x2="287.4" y2="106.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 220.0 240.0 L 300.0 240.0"/><line x1="300.0" y1="240.0" x2="287.4" y2="233.9"/><line x1="300.0" y1="240.0" x2="287.4" y2="246.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 560.0 245.0 L 640.0 245.0"/><line x1="640.0" y1="245.0" x2="627.4" y2="238.9"/><line x1="640.0" y1="245.0" x2="627.4" y2="251.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 560.0 105.0 L 640.0 105.0"/><line x1="640.0" y1="105.0" x2="627.4" y2="98.9"/><line x1="640.0" y1="105.0" x2="627.4" y2="111.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="32.8">Unified multimodal API architecture</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="131.2">Client / SDK</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="315.0" y="91.2">Compatibility routes</tspan><tspan x="315.0" y="108.7">OpenAI / Anthropic / Gemini</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="315.0" y="231.2">Native async jobs</tspan><tspan x="315.0" y="248.7">202 + task ID + webhook/poll</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="655.0" y="91.2">Live catalog</tspan><tspan x="655.0" y="108.7">inputSchema + examples</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="655.0" y="231.2">Billing ledger</tspan><tspan x="655.0" y="248.7">hold -&gt; settle / release</tspan></text>
+</svg>

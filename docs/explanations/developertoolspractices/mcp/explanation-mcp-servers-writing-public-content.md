@@ -7,7 +7,7 @@ topic: mcp
 source: 'DEV.to Tech News: What We Learned Letting Claude and ChatGPT Edit Live Websites
   Over MCP'
 source_url: https://dev.to/thinslatelabs/what-we-learned-letting-claude-and-chatgpt-edit-live-websites-over-mcp-5b55
-date: 2026-10-18
+date: 2026-12-27
 keywords:
 - knowledge-base
 - mcp
@@ -56,11 +56,13 @@ Hosts handle tool results differently: some show the model only the text content
 
 Same discipline for safety hints: each tool declares whether it is **read-only, destructive, or touches the outside world**, from one table in the codebase, so hosts can decide when to ask the user first.
 
-## 5. OAuth for native clients needs loopback on any port
+For MCP protocol **2026-07-28**, `outputSchema` is optional rather than universally required. When present, it defaults to JSON Schema 2020-12 unless `$schema` is explicit; servers must return structured results that conform to it, and clients should validate them. Tool annotations are hints and must be treated as untrusted unless they come from trusted servers.
+
+## 5. OAuth for native clients: pin loopback behavior to the protocol version
 
 Remote MCP over OAuth worked first time in **browser** hosts. It broke for **native** clients like Claude Code, which sign in through a `localhost` callback on a **random port** — their redirect check wanted an exact match.
 
-The fix is in the spec for native apps: **loopback redirect URIs are allowed on any port**. Once accepted, sign-in worked everywhere. **Client ID Metadata Documents** also meant no dynamic client registration was needed for the hosts they cared about.
+The article describes **loopback redirect URIs on any port** as the fix for native apps, and says Client ID Metadata Documents avoided dynamic client registration for those hosts. Do not generalize that statement to every MCP/OAuth flow. In MCP protocol **2026-07-28**, Dynamic Client Registration is deprecated and retained for backwards compatibility; new implementations should use Client ID Metadata Documents. The client-registration specification requires redirect URIs in authorization requests to match those registered in the metadata document, so loopback-port behavior must be checked against the target protocol version and registration mechanism.
 
 ## 6. Different hosts need different tool sets
 
@@ -79,3 +81,6 @@ If you are building an MCP server that writes to anything public:
 
 - [What We Learned Letting Claude and ChatGPT Edit Live Websites Over MCP (DEV.to)](https://dev.to/thinslatelabs/what-we-learned-letting-claude-and-chatgpt-edit-live-websites-over-mcp-5b55)
 - [Keepp developer docs (MCP server connection)](https://keepp.link/developers)
+- [MCP 2026-07-28: Tools](https://modelcontextprotocol.io/specification/2026-07-28/server/tools)
+- [MCP 2026-07-28: Authorization](https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization)
+- [MCP 2026-07-28: Client Registration](https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization/client-registration)

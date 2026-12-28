@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -14.0 348.0 468.0" width="348" height="468">
+<rect x="16.0" y="-14.0" width="348.0" height="468.0" fill="#ffffff"/>
+<rect x="40.0" y="50.0" width="300.0" height="60.0" rx="8" fill="#c4e0f2" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="130.0" width="300.0" height="60.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="210.0" width="300.0" height="60.0" rx="8" fill="#ffe8cc" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="290.0" width="300.0" height="60.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="370.0" width="300.0" height="60.0" rx="8" fill="#d3f9d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 190.0 110.0 L 190.0 130.0"/><line x1="190.0" y1="130.0" x2="193.5" y2="122.8"/><line x1="190.0" y1="130.0" x2="186.5" y2="122.8"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 190.0 190.0 L 190.0 210.0"/><line x1="190.0" y1="210.0" x2="193.5" y2="202.8"/><line x1="190.0" y1="210.0" x2="186.5" y2="202.8"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 190.0 270.0 L 190.0 290.0"/><line x1="190.0" y1="290.0" x2="193.5" y2="282.8"/><line x1="190.0" y1="290.0" x2="186.5" y2="282.8"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 190.0 350.0 L 190.0 370.0"/><line x1="190.0" y1="370.0" x2="193.5" y2="362.8"/><line x1="190.0" y1="370.0" x2="186.5" y2="362.8"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="24.4">Cloud and AI consumption sources</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="50.0" y="82.8">1. Ingest cloud + AI telemetry</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="50.0" y="162.8">2. Normalize + allocate (FOCUS)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="50.0" y="242.8">3. Analyze + forecast</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="50.0" y="322.8">4. Govern + approve actions</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="50.0" y="402.8">5. Present KPIs + billing</tspan></text>
+</svg>

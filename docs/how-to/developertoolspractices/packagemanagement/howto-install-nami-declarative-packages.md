@@ -14,7 +14,7 @@ keywords:
 ---
 # Install nami and declare packages in user.nami
 
-nami is an alpha package manager with declarative packages, user/project configuration, generations, history, and rollback. The site describes Linux and macOS 14+ support; the current release is v0.41.1.
+nami is an alpha package manager with declarative packages, user/project configuration, generations, history, and rollback. The site describes Linux and macOS 14+ support; the latest release endpoint reports v0.47.0.
 
 ## Install safely
 
@@ -61,6 +61,8 @@ nami diff
 
 Each change gets a generation and rollback is a symlink switch. `nami undo` rolls back the previous generation. Project-level `project.nami` can define package sets and commands such as `nami shell`, `nami run test`, and `nami up`; lockfiles pin package versions.
 
+Validate declarations before applying them with `nami check user.nami`. The official language documentation lists undefined names, unused imports, unknown keys, and type errors as static checks.
+
 ## Caveats
 
 nami is alpha software and is not a drop-in replacement for every Nix workflow. Test package declarations in a disposable environment first, especially on ARM and macOS. This procedure was not executed locally.
@@ -68,5 +70,6 @@ nami is alpha software and is not a drop-in replacement for every Nix workflow. 
 ## References
 
 - [nami home page and configuration examples](https://namios.dev/#)
+- [nami language reference](https://namios.dev/language)
 - [nami installation documentation](https://namios.dev/docs/nami/install)
 - [nami latest release](https://namios.dev/releases/latest)

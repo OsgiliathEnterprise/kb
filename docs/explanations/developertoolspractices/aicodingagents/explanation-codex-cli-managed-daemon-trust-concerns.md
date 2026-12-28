@@ -6,7 +6,7 @@ domain: developer-tools-practices
 topic: ai-coding-agents
 source: HackerNews
 source_url: https://github.com/openai/codex/issues/48195
-date: 2026-10-14
+date: 2026-12-28
 keywords:
 - knowledge-base
 - ai-coding-agents
@@ -77,6 +77,12 @@ The issue asks for `daemon_auto_start` to be **opt-in (default `false`) for the 
 - [#51763](https://github.com/openai/codex/issues/51763) (Oct 7) — the daemon auto-updated itself to 0.161.0 *mid-turn* while the installed CLI was 0.160.1: the active turn failed with `Server is draining; retry after reconnecting (code -32600)`, and new sessions were then blocked with "Background server has incompatible feature settings". A commenter traced the trigger to the `api_key_model_discovery` default flipping from `false` to `true` between the two versions.
 - **Fix in [rust-v0.162.1](https://github.com/openai/codex/releases/tag/rust-v0.162.1) (Oct 9)** — "startup failures caused by differences between a running background server's feature settings and CLI defaults". This addresses the symptom above but not the auto-start default itself.
 - [#49418](https://github.com/openai/codex/issues/49418) (Sept 30) — the reverse drift: CLI upgraded (reported pairs 0.159.2→daemon 0.157.1, 0.160.0→daemon 0.157.1) while the daemon stays old, with knock-on Windows updater failures ("standalone Codex updater exited with status exit code: 1"). See the `daemon update --from-cli` sync procedure above.
+
+### Later status checks (2026-12-28)
+
+- The [official configuration reference](https://learn.chatgpt.com/docs/config-file/config-reference) still does not list `daemon_auto_start` or `daemon_updates`; the opt-out remains absent from that reference.
+- [#48195](https://github.com/openai/codex/issues/48195) remains open. An exploratory [2026-12-19 lab report](https://github.com/Balistid/balistid-lab/tree/main/experiments/2026-12-19-codex-daemon) found that Codex 0.179.0 did **not** auto-start a daemon in a fresh, signed-out VM; source comparison and one-run tests attributed that behavior to 0.174.0, when the GCP/gateway setup wizards became default-on. This is a signed-out, version-specific result—not a general opt-in default fix for signed-in CLI use.
+- The same lab observed a manually started 0.179.0 daemon copying a 433 MB platform package, contacting `ab.chatgpt.com` and `releases.openai.com`, and leaving the updater running after `daemon stop`. These are single-run network-metadata observations, not proof of payload contents or universal behavior.
 
 ## Related Issues
 

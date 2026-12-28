@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 868.0 348.0" width="868" height="348">
+<rect x="16.0" y="-4.0" width="868.0" height="348.0" fill="#ffffff"/>
+<rect x="40.0" y="80.0" width="260.0" height="180.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="320.0" y="80.0" width="260.0" height="180.0" rx="8" fill="#d3f9d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="600.0" y="80.0" width="260.0" height="180.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="24" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="39.2">Gemini cryptanalysis safeguard boundary</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="112.8">BLOCKED / LIMITED</tspan><tspan x="55.0" y="132.8">Break widely used cryptography</tspan><tspan x="55.0" y="152.8">Weaken hardness assumptions</tspan><tspan x="55.0" y="172.8">Reduce complexity-class gaps</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="335.0" y="112.8">DEFENSIVE USE ALLOWED</tspan><tspan x="335.0" y="132.8">Port code to post-quantum crypto</tspan><tspan x="335.0" y="152.8">Use cryptographic libraries</tspan><tspan x="335.0" y="172.8">Security reviews and hardening</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="615.0" y="112.8">RESEARCH ALLOWED</tspan><tspan x="615.0" y="132.8">Textbook cryptanalysis</tspan><tspan x="615.0" y="152.8">Mathematical proof generation/checking</tspan><tspan x="615.0" y="172.8">AlphaProof Code / Signal</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="302.8">Policy boundary, not evidence that any specific scheme is broken</tspan></text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 748.0 288.0" width="748" height="288">
+<rect x="16.0" y="-4.0" width="748.0" height="288.0" fill="#ffffff"/>
+<rect x="40.0" y="80.0" width="220.0" height="80.0" rx="8" fill="#d0bfff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="300.0" y="80.0" width="180.0" height="80.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="520.0" y="80.0" width="180.0" height="80.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="32.8">Multiplicative growth: mean and median diverge</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="111.2">Typical 60/40 outcome</tspan><tspan x="55.0" y="128.7">1.4^60 * 0.6^40 = 0.78</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="315.0" y="116.2">Median: $78.29</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="535.0" y="116.2">Mean: $219,976</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="221.2">For even-money p=0.6, full Kelly is p-q=0.20; doubling it removes typical growth.</tspan></text>
+</svg>
