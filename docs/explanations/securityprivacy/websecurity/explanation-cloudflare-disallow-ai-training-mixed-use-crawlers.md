@@ -72,9 +72,19 @@ Less than 1% of Cloudflare sites block search bots, while **17% enable some mech
 2. For Bing specifically, add the `NOARCHIVE` meta tag today if you want an immediate no-training signal; robots.txt-level support arrives early 2027.
 3. If your business depends on ad revenue from page views, the recommended preset (Disallow AI Training + Block-on-pages-with-ads for agents) is a reasonable starting point: it keeps humans and search while refusing training and blocking agent fetches where ads would be served.
 
-## Developments since the announcement (verified 2026-11-16)
+## Developments since the announcement — clarification needed
 
-The Sept 15 defaults held and hardened the ecosystem: ad-monetized new domains continue to ship with `Training=Disallow AI Training` + `Agent=Block on pages with ads` (~20 bots blocked by default on ad-bearing pages per third-party coverage). The monetization track evolved beyond pay-per-crawl: publishers are now paid when AI products actually **use** their content, not merely when it is fetched, with Cloudflare Wallets handling settlement (an extension of the July 2026 "Your site, your rules" Search/Agent/Training controls that brought the three-behavior model to all customers, including Free tier). Site owners manage everything under Security → Configure AI bot policies in the dashboard. The AI-summaries opt-out promised for "early next year" remains the next milestone to watch.
+The September 15 migration behavior, setting presets, and the Apple/Google/Bing crawler controls above were checked against Cloudflare's official post and the Apple and Google documentation on 2026-12-28. The following later-development claims in the original note were not independently confirmed and need source verification before they are treated as facts:
+
+- the claimed default of approximately 20 blocked bots on ad-bearing pages;
+- publisher payment through Cloudflare Wallets when AI products use content;
+- the dashboard path `Security → Configure AI bot policies`.
+
+The AI-summaries capability promised for "early next year" remains a roadmap item, not a completed feature.
+
+## Verification
+
+Official sources checked on 2026-12-28 confirm that `Disallow AI Training` is a Training-only setting, that `Block` and `Block on pages with ads` apply to mixed-use crawlers, and that the legacy migration table is as described above. Cloudflare states that the new controls are available to all customers on all plans. The unverified later-development claims above are flagged for clarification rather than presented as verified facts.
 
 ## References
 

@@ -14,7 +14,7 @@ keywords:
 ---
 # Ruby 4.1: ZJIT, Ractor-local GC, and new core APIs
 
-The RSS article is a curated overview of Ruby 4.1 changes rather than a complete changelog. **Release-status caveat:** the author says Ruby 4.1.0 is being released, but the official page linked by the article is `4.1.0-preview2`. Verify the final ruby-lang.org announcement and the current `NEWS.md` before treating this as a final-release upgrade guide.
+The RSS article is a curated overview of Ruby 4.1 changes rather than a complete changelog. **Release status (verified 2026-12-28):** Ruby 4.1.0 final was released on 25 December 2026. The final announcement confirms production-ready ZJIT, Ractor-local GC, and new `rdbg` batch-mode options. See the companion [rdbg batch-mode procedure](../../../how-to/programming/ruby/howto-rdbg-batch-mode-ai-agents.md).
 
 ## Changes worth evaluating
 
@@ -68,5 +68,7 @@ The official preview2 announcement also documents `Ractor#monitor` reporting `[r
 ## References
 
 - [Nithin Bekal: What's new in Ruby 4.1](https://nithinbekal.com/posts/ruby-4-1/)
+- [Ruby: Ruby 4.1.0 Released](https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/) — final release announcement
 - [Ruby: Ruby 4.1.0-preview2 Released](https://www.ruby-lang.org/en/news/2026/12/08/ruby-4-1-0-preview2-released/)
+- [ruby/debug v1.12.0: batch mode](https://github.com/ruby/debug/tree/v1.12.0#batch-mode-especially-for-ai-agents)
 - [Ruby: NEWS.md](https://docs.ruby-lang.org/en/master/NEWS_md.html)

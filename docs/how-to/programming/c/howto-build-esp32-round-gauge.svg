@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 768.0 458.0" width="768" height="458">
+<rect x="16.0" y="-4.0" width="768.0" height="458.0" fill="#ffffff"/>
+<rect x="40.0" y="80.0" width="200.0" height="80.0" rx="8" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="300.0" y="80.0" width="200.0" height="80.0" rx="8" fill="#e7f5ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="560.0" y="80.0" width="200.0" height="80.0" rx="8" fill="#d3f9d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="300.0" y="240.0" width="200.0" height="80.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="560.0" y="240.0" width="200.0" height="80.0" rx="8" fill="#e6fcff" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 240.0 120.0 L 300.0 120.0"/><line x1="300.0" y1="120.0" x2="287.4" y2="113.9"/><line x1="300.0" y1="120.0" x2="287.4" y2="126.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 500.0 120.0 L 560.0 120.0"/><line x1="560.0" y1="120.0" x2="547.4" y2="113.9"/><line x1="560.0" y1="120.0" x2="547.4" y2="126.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 400.0 240.0 L 400.0 160.0"/><line x1="400.0" y1="160.0" x2="393.9" y2="172.6"/><line x1="400.0" y1="160.0" x2="406.1" y2="172.6"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 660.0 320.0 L 660.0 240.0"/><line x1="660.0" y1="240.0" x2="653.9" y2="252.6"/><line x1="660.0" y1="240.0" x2="666.1" y2="252.6"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="32.8">Round Gauge data and control flow</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="50.0" y="106.2">BLE OBD adapter</tspan><tspan x="50.0" y="123.7">ELM327 commands</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="310.0" y="106.2">ESP32-S3</tspan><tspan x="310.0" y="123.7">LVGL 9.4 interface</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="570.0" y="106.2">SD card</tspan><tspan x="570.0" y="123.7">PMTiles / OpenStreetMap</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="310.0" y="266.2">Android 13+</tspan><tspan x="310.0" y="283.7">position + turn instructions</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="570.0" y="266.2">OpenFreeMap fallback</tspan><tspan x="570.0" y="283.7">roads over Bluetooth</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="391.2">Validation boundary: OBD link tested with a fake adapter</tspan><tspan x="40.0" y="408.7">Project is not yet tested in a car</tspan></text>
+</svg>

@@ -5,7 +5,7 @@ domain: cloud-infrastructure
 topic: finops
 source: HackerNews
 source_url: https://dev.to/minnogit/access-control-and-cost-monitoring-for-llm-models-on-aws-bedrock-20og
-date: 2026-10-27
+date: 2026-12-28
 keywords:
 - knowledge-base
 - finops
@@ -44,6 +44,11 @@ AWS Budgets custom cost budget: recurring monthly period, scope by tag `iamPrinc
 - **Gateway in between** (LiteLLM, API Gateway, custom service): cost lands on the gateway's role — pass **session tags** when the gateway assumes the role to keep per-user attribution.
 - **Long-lived IAM keys in an APK** are extractable — prefer temporary credentials (same attribution options).
 - Combine identity attribution with **application inference profiles** when you also need per-application splits (add the profiles' ARNs and the models' ARNs to the policy).
+
+## AWS documentation check (2026-12-28)
+- Identity-level attribution is automatic for both `bedrock-runtime` and `bedrock-mantle`; principal tags are optional organizational dimensions, not required for caller identity capture.
+- For IAM roles, a session tag overrides a principal tag with the same key. Gateways that need per-user attribution should pass session tags when assuming the role.
+- Cost Explorer and CUR 2.0 provide aggregated cost per usage type per day attributed by identity or tag, not per-request cost.
 
 ## Timeline (verified 2026-10-27)
 - **April 2026**: capability launched for the `bedrock-runtime` endpoint (IAM user/role cost allocation, Cost Explorer grouping, CUR 2.0 line-item level).

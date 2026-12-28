@@ -5,7 +5,7 @@ domain: programming
 topic: databases
 source: DEV.to Tech News
 source_url: https://dev.to/sachin_rajput_1361bca0230/preventing-race-conditions-in-inventory-management-using-database-transactions-b4g
-date: 2026-10-23
+date: 2026-12-28
 keywords:
 - knowledge-base
 - databases
@@ -45,6 +45,8 @@ RETURNING id, stock;
 - **No row is returned** → the product doesn't exist or has no stock left
 
 Under PostgreSQL's normal transactional behavior, concurrent updates to the same row are coordinated: a later update rechecks the condition after waiting for the conflicting update. This is stronger than reading stock into application memory and updating it later.
+
+At the default **Read Committed** isolation level, a concurrent updater waits for the first transaction to commit or roll back. If the first transaction commits, the second updater re-evaluates the `WHERE` condition against the updated row version before proceeding. `RETURNING` returns values for rows actually updated; an `UPDATE` command tag of `0` means no row was updated and is not itself an error. For complex multi-row invariants, consider **Serializable** isolation or explicit locking rather than assuming this simple row-level rule is sufficient.
 
 ## Step 3: keep the order workflow transactional
 
@@ -94,3 +96,5 @@ Repeat with larger stock values and more concurrent requests. **Automated integr
 ## References
 
 - [Preventing Race Conditions in Inventory Management Using Database Transactions (DEV.to)](https://dev.to/sachin_rajput_1361bca0230/preventing-race-conditions-in-inventory-management-using-database-transactions-b4g)
+- [PostgreSQL: UPDATE](https://www.postgresql.org/docs/current/sql-update.html)
+- [PostgreSQL: Transaction Isolation — Read Committed](https://www.postgresql.org/docs/current/transaction-iso.html#XACT-READ-COMMITTED)

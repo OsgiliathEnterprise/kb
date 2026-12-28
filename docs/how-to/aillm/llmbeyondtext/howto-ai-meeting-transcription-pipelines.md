@@ -6,7 +6,7 @@ domain: AI-LLM
 topic: LLM-Beyond-Text
 source: DEV.to Tech News
 source_url: https://dev.to/albert_nahas_cdc8469a6ae8/ai-meeting-transcription-in-2025-what-actually-works-3o6c
-date: 2026-10-28
+date: 2026-12-28
 keywords:
 - knowledge-base
 - LLM-Beyond-Text
@@ -82,6 +82,11 @@ Interim results enable live captions and trigger automations (e.g. "let's follow
 | Native platform (Zoom, Meet, Teams) | seamless, basic real-time captions | limited customization, variable diarization, weak export/search |
 | Dedicated apps (Otter, Fireflies, Recallix) | advanced diarization, topic extraction, action items, integrations (Slack, Notion, Zapier) | varying accuracy, privacy considerations, cost |
 | Custom (Whisper + pyannote + LLM) | maximum control, custom vocabularies, on-prem deployment | ML/DevOps expertise and ongoing maintenance required |
+
+**Implementation update (verified 2026-12-28):**
+
+- The current [WhisperX README](https://github.com/m-bain/whisperx) documents `pip install whisperx` or `uvx whisperx`, `--diarize --highlight_words True`, and `--interleaved_context`. Its context-aware batching mode uses `condition_on_previous_context` ([arXiv:2608.31170](https://arxiv.org/abs/2608.31170)).
+- Current WhisperX diarization requires an HF token and acceptance of `pyannote/speaker-diarization-community-1`; that gated community model is distinct from `pyannote/speaker-diarization-3.1` above.
 
 ## Further reading
 

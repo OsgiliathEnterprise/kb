@@ -14,7 +14,7 @@ keywords:
 ---
 # Merge PDFs Entirely in the Browser with pdf-lib
 
-`pdf-lib` can create a destination document, copy pages from each source document, and serialize the result without uploading files to a processing server.
+`pdf-lib` can create a destination document, copy pages from each source document, and serialize the result without uploading files to a processing server. The official documentation describes it as pure JavaScript with no native dependencies, usable in browsers, Node, Deno, and React Native; it also supports splitting and merging documents.
 
 ## 1. Implement the merge function
 
@@ -71,5 +71,6 @@ The privacy property depends on the whole application: do not add an upload endp
 ## References
 
 - [DEV.to article: merge PDFs in the browser with pdf-lib](https://dev.to/unzipworld/merge-pdfs-in-the-browser-with-pdf-lib-no-server-no-uploads-3mc6)
+- [pdf-lib official documentation](https://pdf-lib.js.org/)
 - [pdf-lib API documentation](https://pdf-lib.js.org/docs/api/)
 - [PDFDocument: load, copyPages, and save return types](https://pdf-lib.js.org/docs/api/classes/pdfdocument)

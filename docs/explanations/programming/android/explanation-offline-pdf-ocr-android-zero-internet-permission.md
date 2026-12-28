@@ -42,6 +42,8 @@ Cloud APIs, runtime language packs, and "download model on first launch" are all
 
 Install-time means models are present at first launch: no "OCR is still downloading" state, no first-run network dependency.
 
+The official Play Asset Delivery documentation distinguishes **install-time**, **fast-follow**, and **on-demand** packs. Only install-time packs are delivered with the app and immediately usable at launch; fast-follow and on-demand packs require download/readiness handling. Install-time packs also affect installation and update disk-space requirements: Android requires at least twice the combined asset-pack size, so a roughly 254 MB pack is a material installation constraint. Fast-follow and on-demand packs do not contribute to the app size shown on Google Play.
+
 Key distinction: **0-INTERNET does not mean the device never touches the network** — it means the *app* has no network capability and distribution is delegated to Play. That's the honest version of the claim.
 
 ## Why not ML Kit
@@ -80,4 +82,4 @@ One root cause surfaced as three separate product bugs. Lesson: when building on
 ## References
 
 - [How We Built PDF OCR with Zero INTERNET Permission on Android (DEV.to)](https://dev.to/securepdfeditor_7a1b7f42c/how-we-built-pdf-ocr-with-zero-internet-permission-on-android-3ikm)
-- [Google Play Asset Delivery](https://developer.android.com/guide/playcore/asset-delivery)
+- [Google Play Asset Delivery — install-time, fast-follow, and on-demand modes](https://developer.android.com/guide/playcore/asset-delivery)
