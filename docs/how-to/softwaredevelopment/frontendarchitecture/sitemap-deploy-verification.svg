@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 1138.0 318.0" width="1138" height="318">
+<rect x="16.0" y="-4.0" width="1138.0" height="318.0" fill="#ffffff"/>
+<rect x="40.0" y="80.0" width="170.0" height="90.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="270.0" y="80.0" width="170.0" height="90.0" rx="8" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="500.0" y="80.0" width="170.0" height="90.0" rx="8" fill="#ffe8cc" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="730.0" y="80.0" width="170.0" height="90.0" rx="8" fill="#ffd6d6" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="960.0" y="80.0" width="170.0" height="90.0" rx="8" fill="#d3f9d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 210.0 125.0 L 270.0 125.0"/><line x1="270.0" y1="125.0" x2="257.4" y2="118.9"/><line x1="270.0" y1="125.0" x2="257.4" y2="131.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 440.0 125.0 L 500.0 125.0"/><line x1="500.0" y1="125.0" x2="487.4" y2="118.9"/><line x1="500.0" y1="125.0" x2="487.4" y2="131.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 670.0 125.0 L 730.0 125.0"/><line x1="730.0" y1="125.0" x2="717.4" y2="118.9"/><line x1="730.0" y1="125.0" x2="717.4" y2="131.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 900.0 125.0 L 960.0 125.0"/><line x1="960.0" y1="125.0" x2="947.4" y2="118.9"/><line x1="960.0" y1="125.0" x2="947.4" y2="131.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="36.0">Sitemap deployment verification</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="50.0" y="129.4">Deploy intended HEAD</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="280.0" y="119.4">Fetch sitemap</tspan><tspan x="280.0" y="141.9">as a crawler</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="510.0" y="119.4">Compare version,</tspan><tspan x="510.0" y="141.9">URL count, and body</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="740.0" y="119.4">Detect 404 or</tspan><tspan x="740.0" y="141.9">stale deployment</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="970.0" y="119.4">Redeploy +</tspan><tspan x="970.0" y="141.9">submit IndexNow</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="244.4">A 200 status alone is insufficient: inspect the XML body and expected version. IndexNow key files must also return 200 to crawlers.</tspan></text>
+</svg>

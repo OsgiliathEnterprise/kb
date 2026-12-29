@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6.0 -4.0 948.0 423.0" width="948" height="423">
+<rect x="6.0" y="-4.0" width="948.0" height="423.0" fill="#ffffff"/>
+<rect x="30.0" y="80.0" width="170.0" height="100.0" rx="8" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="260.0" y="80.0" width="190.0" height="100.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="490.0" y="80.0" width="190.0" height="100.0" rx="8" fill="#e6fcff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="740.0" y="80.0" width="190.0" height="100.0" rx="8" fill="#ffe8cc" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="30.0" y="230.0" width="290.0" height="100.0" rx="8" fill="#d3f9d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="350.0" y="230.0" width="290.0" height="100.0" rx="8" fill="#f8f0fc" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="670.0" y="230.0" width="260.0" height="100.0" rx="8" fill="#ffe3e3" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 200.0 130.0 L 260.0 130.0"/><line x1="260.0" y1="130.0" x2="247.4" y2="123.9"/><line x1="260.0" y1="130.0" x2="247.4" y2="136.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 450.0 130.0 L 490.0 130.0"/><line x1="490.0" y1="130.0" x2="477.4" y2="123.9"/><line x1="490.0" y1="130.0" x2="477.4" y2="136.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 680.0 130.0 L 740.0 130.0"/><line x1="740.0" y1="130.0" x2="727.4" y2="123.9"/><line x1="740.0" y1="130.0" x2="727.4" y2="136.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="22" fill="#1e1e1e" text-anchor="start"><tspan x="30.0" y="37.6">Netflix CPD Suite: platform overhead, not model quality, was the main bottleneck</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="45.0" y="117.8">Media asset</tspan><tspan x="45.0" y="137.8">+ Conductor</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="275.0" y="112.8">FastAPI gateway</tspan><tspan x="275.0" y="132.8">typed route + ack</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="505.0" y="112.8">Maestro + Metaflow</tspan><tspan x="505.0" y="132.8">cheap CPU cache lookup</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="755.0" y="112.8">GPU steps</tspan><tspan x="755.0" y="132.8">on cache miss</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="45.0" y="262.8">Cache key</tspan><tspan x="45.0" y="282.8">flow / asset version / code version</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="365.0" y="257.8">Season coalescing</tspan><tspan x="365.0" y="277.8">1 running + 1 pending; supersets only</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="685.0" y="257.8">Exactly one terminal event</tspan><tspan x="685.0" y="277.8">SUCCEEDED / FAILED / CANCELLED</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="30.0" y="377.8">Cache hit skips GPU pods; correlation ID and isolated per-PR environments support debugging and real-asset tests.</tspan></text>
+</svg>

@@ -59,6 +59,10 @@ For Cursor, Antigravity, Windsurf, Claude Desktop, or similar clients, use this 
 
 The repository describes five tools: `search_ui_components`, `list_component_categories`, `get_component_prompt`, `get_component_source`, and `check_license_status`. The repository says `search_ui_components` supports bilingual keyword, category, and free/Pro filters, while `get_component_source` returns TSX, companion CSS keyframes, usage examples, and dependencies. It also says the free tier includes 120 core components and Pro/enterprise keys unlock the remaining assets; verify entitlement before relying on a specific asset.
 
+## Verified repository details
+
+The GitHub README states Node.js `>= 18` (recommended 20+) and documents `npx chilun-ui list --free`, `npx chilun-ui activate ...`, and the optional `CHILUN_LICENSE_KEY` environment variable. It describes 120 core components as permanently free and 50 Pro extension micro-widgets, dynamic data charts, and AI-exclusive components as licensed. It also gives VS Code/Copilot MCP configuration using `type: stdio`. These are repository-reported capabilities; the 11,997 asset count and individual component quality were not independently audited.
+
 ## References
 
 - [Original release and setup commands](https://dev.to/yawen_jiao/i-open-sourced-chilun-ui-11997-live-reactcss-ui-assets-with-llm-prompts-cli-mcp-server-3k4g)

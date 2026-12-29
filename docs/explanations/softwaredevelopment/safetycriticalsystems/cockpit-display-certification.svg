@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6.0 -4.0 948.0 423.0" width="948" height="423">
+<rect x="6.0" y="-4.0" width="948.0" height="423.0" fill="#ffffff"/>
+<rect x="30.0" y="80.0" width="200.0" height="100.0" rx="8" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="260.0" y="80.0" width="200.0" height="100.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="490.0" y="80.0" width="200.0" height="100.0" rx="8" fill="#e6fcff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="720.0" y="80.0" width="200.0" height="100.0" rx="8" fill="#d3f9d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="30.0" y="230.0" width="290.0" height="100.0" rx="8" fill="#ffe8cc" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="350.0" y="230.0" width="290.0" height="100.0" rx="8" fill="#f8f0fc" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="670.0" y="230.0" width="260.0" height="100.0" rx="8" fill="#ffe3e3" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 230.0 130.0 L 260.0 130.0"/><line x1="260.0" y1="130.0" x2="250.6" y2="125.4"/><line x1="260.0" y1="130.0" x2="250.6" y2="134.6"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 460.0 130.0 L 490.0 130.0"/><line x1="490.0" y1="130.0" x2="480.6" y2="125.4"/><line x1="490.0" y1="130.0" x2="480.6" y2="134.6"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 690.0 130.0 L 720.0 130.0"/><line x1="720.0" y1="130.0" x2="710.6" y2="125.4"/><line x1="720.0" y1="130.0" x2="710.6" y2="134.6"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="22" fill="#1e1e1e" text-anchor="start"><tspan x="30.0" y="37.6">Cockpit display certification: qualify the exact installed configuration</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="45.0" y="112.8">Optics + backlight</tspan><tspan x="45.0" y="132.8">polarizer / bonding / LEDs</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="275.0" y="112.8">Controller firmware</tspan><tspan x="275.0" y="132.8">startup / faults / fail-safe</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="505.0" y="112.8">Host + interfaces</tspan><tspan x="505.0" y="132.8">ICD / partitioning / fault tree</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="735.0" y="112.8">Evidence package</tspan><tspan x="735.0" y="132.8">test configuration + revisions</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="45.0" y="262.8">DO-160G sections 4-5</tspan><tspan x="45.0" y="282.8">thermal cycling / altitude / decompression</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="365.0" y="262.8">DO-160G section 8</tspan><tspan x="365.0" y="282.8">installation-specific vibration + fixture</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="685.0" y="257.8">DO-254 / DO-178C</tspan><tspan x="685.0" y="277.8">DAL A-E; DAL A: 100% MC/DC</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="30.0" y="377.8">Radiation: test sensitive driver/timing ICs and recovery on the shipped component set; family reports do not qualify a new build.</tspan></text>
+</svg>

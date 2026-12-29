@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 648.0 218.0" width="648" height="218">
+<rect x="16.0" y="-4.0" width="648.0" height="218.0" fill="#ffffff"/>
+<rect x="40.0" y="80.0" width="210.0" height="110.0" rx="8" fill="#fff3cd" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="330.0" y="80.0" width="250.0" height="110.0" rx="8" fill="#d4edda" stroke="#1e1e1e" stroke-width="1.5"/>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="36.0">Artifacto comment re-anchoring</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="112.8">sandboxed HTML</tspan><tspan x="55.0" y="132.8">selector + quote</tspan><tspan x="55.0" y="152.8">fractional click</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="345.0" y="112.8">reload: selector + quote</tspan><tspan x="345.0" y="132.8">deepest matching element</tspan><tspan x="345.0" y="152.8">UI status</tspan></text>
+</svg>

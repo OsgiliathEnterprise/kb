@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 6.0 538.0 438.0" width="538" height="438">
+<rect x="16.0" y="6.0" width="538.0" height="438.0" fill="#ffffff"/>
+<rect x="40.0" y="50.0" width="220.0" height="90.0" rx="0" fill="#c4e0f2" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="340.0" y="30.0" width="190.0" height="70.0" rx="0" fill="#d9ccff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="340.0" y="140.0" width="190.0" height="70.0" rx="0" fill="#d9ccff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="190.0" width="490.0" height="90.0" rx="0" fill="#f9e0a3" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="330.0" width="490.0" height="90.0" rx="0" fill="#cdeac0" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 260.0 80.0 L 340.0 80.0"/><line x1="340.0" y1="80.0" x2="327.4" y2="73.9"/><line x1="340.0" y1="80.0" x2="327.4" y2="86.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 260.0 110.0 L 340.0 170.0"/><line x1="340.0" y1="170.0" x2="333.6" y2="157.5"/><line x1="340.0" y1="170.0" x2="326.3" y2="167.4"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="150.0" y="97.8">Extendible hashing</tspan><tspan x="150.0" y="117.8">Pointer directory: 2^GD slots</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="435.0" y="67.8">Bucket A</tspan><tspan x="435.0" y="87.8">local depth LD</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="435.0" y="177.8">Bucket B</tspan><tspan x="435.0" y="197.8">local depth LD</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="285.0" y="237.8">Overflow: LD &lt; GD splits only the bucket</tspan><tspan x="285.0" y="257.8">LD == GD doubles the directory, then splits</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="285.0" y="377.8">Linear hashing</tspan><tspan x="285.0" y="397.8">Split pointer p walks 0, 1, 2, ...; no pointer directory</tspan></text>
+</svg>

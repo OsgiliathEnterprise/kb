@@ -25,6 +25,12 @@ Security firm Strix ran its autonomous hacking agent against `*.baseten.co` befo
 
 The critical subtlety: **cleaning a credential file from an image does not remove it if the build history still contains another copy**. The config blob's `history[].created_by` fields record how each layer was created — including expanded secret values in `RUN` commands — and that config is downloadable alongside the image.
 
+## Build-argument mechanism and follow-up (verified 2026-12-29)
+
+- Strix identifies the token-bearing build step as **March 3, 2023**. The pattern used `ARG GITHUB_TOKEN`, expanded the value in a `RUN` command, and wrote an authenticated `https://...@github.com/` URL into Git's global configuration with `url.<base>.insteadOf`.
+- Docker explicitly warns that `ARG` and `ENV` are inappropriate for secrets because they can be exposed in the final image. Build arguments may persist in image metadata, provenance attestations, and image history; the authenticated Git URL can also remain in the image's Git configuration even after the Dockerfile is changed.
+- The safe pattern is therefore broader than removing the `ARG`: use BuildKit secret mounts or temporary authentication that does not persist credentials, inspect both layers and config history, and revoke credentials already present in an existing image. Strix also recorded that Baseten rotated the token and that the pulled images were securely deleted.
+
 ## Remediation checklist (from the post)
 
 1. **See what someone can pull without logging in** — old tags, forgotten projects, public Harbor/registry projects included.
@@ -57,6 +63,9 @@ The same recon → anonymous-pull → history-inspection path is exactly what an
 
 - [Strix: We wanted to use Baseten for inference. We ended up with admin access to Baseten GitHub repos](https://www.strix.ai/blog/baseten-harbor-github-pat-takeover)
 - [TruffleHog (secret scanning, open source)](https://github.com/trufflesecurity/trufflehog)
-- [BuildKit secret mounts (`--secret`)](https://docs.docker.com/build/concepts/secrets/)
+- [BuildKit secret mounts (`--secret`)](https://docs.docker.com/build/building/secrets/)
+- [Docker build variables: why `ARG`/`ENV` must not carry secrets](https://docs.docker.com/build/building/variables/)
+- [NVD: CVE-2026-4404 (Harbor default credentials)](https://nvd.nist.gov/vuln/detail/CVE-2026-4404)
+- [GitLab advisory: CVE-2026-4404](https://advisories.gitlab.com/pkg/golang/github.com/goharbor/harbor/CVE-2026-4404/)
 - [Harbor docs: Configure the Harbor YML File (default `harbor_admin_password`)](https://goharbor.io/docs/2.0.0/install-config/configure-yml-file/)
 - [Harbor docs: Run the Installer Script (project/registry bring-up)](https://goharbor.io/docs/1.10/install-config/run-installer-script/)

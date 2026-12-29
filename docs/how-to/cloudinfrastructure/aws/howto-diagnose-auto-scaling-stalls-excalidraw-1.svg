@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6.0 36.0 688.0 298.0" width="688" height="298">
+<rect x="6.0" y="36.0" width="688.0" height="298.0" fill="#ffffff"/>
+<rect x="30.0" y="60.0" width="180.0" height="90.0" rx="0" fill="#c4e0f2" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="260.0" y="60.0" width="180.0" height="90.0" rx="0" fill="#d9ccff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="490.0" y="60.0" width="180.0" height="90.0" rx="0" fill="#f9e0a3" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="490.0" y="220.0" width="180.0" height="90.0" rx="0" fill="#cdeac0" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 210.0 105.0 L 260.0 105.0"/><line x1="260.0" y1="105.0" x2="247.4" y2="98.9"/><line x1="260.0" y1="105.0" x2="247.4" y2="111.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 440.0 105.0 L 490.0 105.0"/><line x1="490.0" y1="105.0" x2="477.4" y2="98.9"/><line x1="490.0" y1="105.0" x2="477.4" y2="111.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 580.0 150.0 L 580.0 220.0"/><line x1="580.0" y1="220.0" x2="586.1" y2="207.4"/><line x1="580.0" y1="220.0" x2="573.9" y2="207.4"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="120.0" y="107.8">Metric + alarm</tspan><tspan x="120.0" y="127.8">period × evaluation periods</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="350.0" y="107.8">Policy + desired capacity</tspan><tspan x="350.0" y="127.8">ceiling + suspended processes</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="580.0" y="107.8">Launch + scaling activity</tspan><tspan x="580.0" y="127.8">history</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="580.0" y="267.8">Health + warmup</tspan><tspan x="580.0" y="287.8">→ InService instances</tspan></text>
+</svg>

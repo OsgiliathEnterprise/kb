@@ -6,7 +6,7 @@ domain: programming
 topic: python
 source: DEV.to Tech News
 source_url: https://dev.to/natsumi_fb32bceb18/logging-aquarium-water-temperature-with-a-raspberry-pi-a-ds18b20-and-60-lines-of-python-4aab
-date: 2026-10-21
+date: 2026-12-29
 keywords:
 - knowledge-base
 - python
@@ -102,6 +102,11 @@ Design notes:
 - `f.flush()` after each row: the log survives a crash mid-run.
 - Out-of-band readings print a warning — wire that `print` to a notification channel if you want alerts.
 
+## Sensor accuracy and electrical limits
+
+- Analog's DS18B20 datasheet specifies 9–12-bit Celsius measurement, ±0.5°C from -10°C to +85°C, and a 3.0–5.5 V supply range. At 12-bit resolution, conversion can take up to 750 ms, so one-minute polling is reasonable for this logger.
+- The Raspberry Pi 1-Wire overlay defaults to GPIO4 (header pin 7); a 4.7 kΩ pull-up to 3.3 V is typical. The datasheet temperature range is not a waterproofing guarantee: use a rated probe, keep the Pi and wiring dry, and follow the probe manufacturer's tank-placement guidance.
+
 ## 3. Using the log
 
 With a minute-resolution log you can answer:
@@ -110,7 +115,47 @@ With a minute-resolution log you can answer:
 - whether the far end of the tank lags the heater
 - how long the heater actually runs per day — feed the log into a simple energy estimate (heater wattage × duty cycle from the temperature band crossings) to see what the tank really costs to keep warm.
 
+### Daily statistics
+
+Use pandas to summarise the CSV without changing the logger:
+
+```python
+from pathlib import Path
+import pandas as pd
+
+df = pd.read_csv(
+    Path.home() / "tank_temp.csv",
+    parse_dates=["timestamp"],
+).dropna(subset=["temp_c"])
+
+daily = df.set_index("timestamp")["temp_c"].resample("D").agg(
+    ["min", "max", "mean"]
+)
+daily["swing"] = daily["max"] - daily["min"]
+print(daily.round(2))
+```
+
+### Rough heater-energy estimate
+
+If you know the heater's rated power and can estimate its duty cycle from the temperature-band crossings, a daily estimate is:
+
+```python
+def daily_kwh(rated_watts: float, duty_cycle: float) -> float:
+    """Energy per day in kWh; duty_cycle is a fraction such as 0.35."""
+    return rated_watts * duty_cycle * 24 / 1000
+```
+
+This is only a rough estimate: tank heat loss, heater hysteresis, and room temperature all affect the duty cycle. A smart plug with measured energy use is more reliable than inferring power from temperature crossings alone.
+
+### Tank-safety checks
+
+- Place a fully submersible heater/probe according to the manufacturer's instructions, with water flow around it and without burying it in gravel.
+- Keep electrical connections and the Raspberry Pi dry, and retain an independent over-temperature cutoff.
+- The logger is observational; it should not be the sole heater controller.
+
 ## References
 
 - [Logging Aquarium Water Temperature with a Raspberry Pi, a DS18B20 and ~60 Lines of Python (DEV.to)](https://dev.to/natsumi_fb32bceb18/logging-aquarium-water-temperature-with-a-raspberry-pi-a-ds18b20-and-60-lines-of-python-4aab)
 - [Raspberry Pi 1-Wire interface — pinout and wiring reference (pinout.xyz)](https://pinout.xyz/pinout/1_wire)
+- [Analog Devices DS18B20 datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/DS18B20.pdf) — accuracy, supply range, resolution, and conversion timing
+- [Linux kernel 1-Wire documentation](https://docs.kernel.org/w1/w1.html) — kernel 1-Wire device model and `w1_slave` interface

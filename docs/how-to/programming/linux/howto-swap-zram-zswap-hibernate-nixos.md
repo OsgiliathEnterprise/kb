@@ -5,7 +5,7 @@ domain: programming
 topic: linux
 source: HackerNews
 source_url: https://blog.matthewbrunelle.com/swap-zram-zswap-and-hibernate-on-nixos/
-date: 2026-10-19
+date: 2026-12-29
 keywords:
 - knowledge-base
 - linux
@@ -65,7 +65,7 @@ NixOS now understands hibernate-on-swap-file nuances (offset computation) itself
 | Relationship to disk swap | Replaces it | Requires a real disk swap behind it |
 | Right choice here? | No — wrong for hibernate + disk swap | Yes |
 
-The author ran `zramSwap.enable` for months believing it was the recommended setup; it is actually the opposite of what [Chris Down's "Debunking zswap and zram myths"](https://chrisdown.name/2026-03-24/zswap-vs-zram-when-to-use-what.html) recommends (zswap *with* disk-backed swap). The confusion was only resolved when `boot.zswap` landed in nixpkgs ([PR #470366](https://github.com/NixOS/nixpkgs/pull/470366), April 2026) — before that, the option simply didn't exist.
+The author ran `zramSwap.enable` for months believing it was the recommended setup; it is actually the opposite of what [Chris Down's "Debunking zswap and zram myths"](https://chrisdown.name/2026/03/24/zswap-vs-zram-when-to-use-what.html) recommends (zswap *with* disk-backed swap). The confusion was only resolved when `boot.zswap` landed in nixpkgs ([PR #470366](https://github.com/NixOS/nixpkgs/pull/470366), April 2026) — before that, the option simply didn't exist.
 
 ## Compressor choice: lz4 → zstd
 
@@ -85,7 +85,7 @@ boot.kernel.sysctl."vm.swappiness" = 100;
 
 ## Swappiness: why 100
 
-`vm.swappiness` sets the relative cost of swapping vs filesystem paging. Chris Down's recommendation: **100 works well on SSDs**; the [kernel docs](https://docs.kernel.org/admin-guide/sysctl/vm.html#swappiness) agree you can go even higher on SSDs. It is "non-trivial to tune this value based on instinct alone" — test different values for your hardware. Open question from the article: there are no clear instructions anywhere for systematically testing/comparing swappiness values under workstation usage.
+`vm.swappiness` sets the relative cost of swapping vs filesystem paging. The [kernel documentation](https://docs.kernel.org/admin-guide/sysctl/vm.html#swappiness) defines a 0–200 range, defaults to 60, and says the optimal value is workload-dependent; at 100 the VM treats swap and filesystem IO as equally expensive. For in-memory swap such as zswap, values beyond 100 can be considered. Chris Down recommends **100 for SSDs as a starting point**, not a universal optimum. Test different values for your hardware; there are no clear instructions anywhere for systematically testing/comparing swappiness values under workstation usage.
 
 ## Diagram: memory pressure path with zswap + disk swap
 
@@ -96,20 +96,19 @@ boot.kernel.sysctl."vm.swappiness" = 100;
 - [ ] Decide swap backing: partition (simplest for hibernate) vs LUKS+btrfs subvolume file (NixOS handles offsets).
 - [ ] Use `boot.zswap.enable = true` — **not** `zramSwap.enable`.
 - [ ] Pick compressor: NixOS default `zstd` (ratio-first); `lz4` only if you measure compression as the bottleneck.
-- [ ] Set `vm.swappiness` (100 on SSDs is a solid start; test alternatives).
+- [ ] Set `vm.swappiness` (100 on SSDs is a starting point; test alternatives; kernel range 0–200, default 60, workload-dependent).
 - [ ] Verify suspend-then-hibernate works end-to-end: S3 wakes instantly, S4 resume restores state from swap.
 
 ## References
 
 - [Swap, ZRAM, Zswap and Hibernate on NixOS — Matthew Brunelle](https://blog.matthewbrunelle.com/swap-zram-zswap-and-hibernate-on-nixos/)
-- [In Defence of Swap — Chris Down](https://chrisdown.name/2018-01-02/in-defence-of-swap.html)
-- [Debunking zswap and zram myths — Chris Down](https://chrisdown.name/2026-03-24/zswap-vs-zram-when-to-use-what.html)
+- [In Defence of Swap — Chris Down](https://chrisdown.name/2018/01/02/in-defence-of-swap.html)
+- [Debunking zswap and zram myths — Chris Down](https://chrisdown.name/2026/03/24/zswap-vs-zram-when-to-use-what.html)
 - [disko luks-btrfs-subvolumes template](https://github.com/nix-community/disko/blob/master/example/luks-btrfs-subvolumes.nix)
 - [nixpkgs PR #470366 — boot.zswap option](https://github.com/NixOS/nixpkgs/pull/470366)
 - [Linux kernel docs: vm.swappiness](https://docs.kernel.org/admin-guide/sysctl/vm.html#swappiness)
 
-## Further Reading (added 2026-10-19 by KB Zookeeper audit)
+## Further Reading (verified 2026-12-29)
 
-- [Swap, ZRAM, Zswap and Hibernate on NixOS | Devtalk](https://devtalk.com/t/swap-zram-zswap-and-hibernate-on-nixos/250037) — Swap, ZRAM, Zswap and Hibernate on NixOS If you want to use hibernate you need swap space and that complicates your choice around ZRAM and ZSWAP.
-- [Swap, ZRAM, Zswap and Hibernate on NixOS](https://forum.devtalk.com/t/swap-zram-zswap-and-hibernate-on-nixos/250037) — Swap, ZRAM, Zswap and Hibernate on NixOS If you want to use hibernate you need swap space and that complicates your choice around ZRAM and ZSWAP.
-- [Swap, ZRAM, Zswap and Hibernate on NixOS | alt Hacker News](https://althacker.news/item?id=49820136) — A bettter Hacker News reader
+- [NixOS option search: boot.zswap](https://search.nixos.org/options?channel=unstable&query=boot.zswap&type=options)
+- [NixOS option search: boot.zswap.compressor (26.05)](https://search.nixos.org/options?channel=26.05&query=boot.zswap.compressor&type=options)

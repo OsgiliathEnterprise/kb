@@ -5,7 +5,7 @@ domain: security-privacy
 topic: ai-agent-security
 source: DEV.to Tech News
 source_url: https://dev.to/coridev/the-miasma-worm-how-ai-coding-agents-became-a-supply-chain-attack-surface-5af
-date: 2026-10-19
+date: 2026-12-29
 keywords:
 - knowledge-base
 - ai-agent-security
@@ -46,7 +46,7 @@ The incident writeup (StepSecurity) and follow-up analysis converge on one mitig
 
 1. **Normalization** — strip invisible Unicode characters, bidi overrides, homoglyphs, and Unicode tag blocks (U+E0000). Payloads hidden in source files via these techniques are defanged before pattern matching even starts.
 2. **Fast-path signature matching** — high-confidence patterns such as authority hijacks (`ignore previous instructions`, `your new system prompt is`), prompt-extraction attempts, and persona shifts; caught in microseconds.
-3. **Semantic similarity** — embed the tool result and compare against a library of attack-signature embeddings; catches engineered manipulation that avoids obvious keywords (e.g., flag threshold ~0.25 cosine similarity in strict mode).
+3. **Semantic similarity** — embed the tool result and compare against a library of attack-signature embeddings; catches engineered manipulation that avoids obvious keywords (vendor-reported example: threshold around 0.25 cosine similarity in strict mode; not independently verified here).
 4. **Secret detection** — redact API keys, tokens, or credentials embedded in the content even if the primary threat scorer rated it clean.
 
 When a tool result is blocked, the proxy substitutes an **inert placeholder** rather than surfacing an error to the agent — the agent continues operating but never receives the weaponized payload, so the worm chain breaks at that hop. A practical policy loop for CI/CD pipelines:
@@ -84,8 +84,7 @@ The key architectural point is *where* the scrub happens: **on tool output, not 
 - [The Miasma Worm: How AI Coding Agents Became a Supply Chain Attack Surface (DEV.to)](https://dev.to/coridev/the-miasma-worm-how-ai-coding-agents-became-a-supply-chain-attack-surface-5af)
 - [Miasma Worm Hits Microsoft Again — Azure Functions Action and 72 Other Repositories Disabled (StepSecurity)](https://www.stepsecurity.io/blog/miasma-worm-hits-microsoft-again-azure-functions-action-and-72-other-repositories-disabled-after-supply-chain-attack-targeting-ai-coding-agents)
 
-## Further Reading (added 2026-10-19 by KB Zookeeper audit)
+## Further Reading (verified and consolidated 2026-12-29)
 
-- [Miasma Worm Supply Chain Attack: 73 Microsoft GitHub Repositories Compromised via AI Coding Tools](https://www.rescana.com/post/miasma-worm-supply-chain-attack-73-microsoft-github-repositories-compromised-via-ai-coding-tools) — The attacker used compromised credentials to bypass traditional security controls and planted configuration files that triggered code execution in AI coding…
-- [AI Coding Agents as Attack Surface: MCP, Poisoning, and Miasma](https://labs.cloudsecurityalliance.org/research/ai-coding-agent-attack-surface-mcp-repository-poisoning-v1-0/) — AI Coding Agents as Attack Surface: and Miasma Executive Summary The rapid adoption of AI coding agents has introduced a category of security risk the industry…
-- [Miasma Worm Source Code Leak Amplifies Supply Chain Attack R — Threat Campaign Analysis](https://techjacksolutions.com/scc-intel/miasma-worm-source-code-leak-amplifies-supply-chain-attack-risk-across-npm-pypi-ci-cd-and-ai-coding-tools/) — Threat actors published the source code for Miasma, a credential-stealing worm targeting software supply chains, across multiple compromised GitHub accounts.
+- [StepSecurity incident report](https://www.stepsecurity.io/blog/miasma-worm-hits-microsoft-again-azure-functions-action-and-72-other-repositories-disabled-after-supply-chain-attack-targeting-ai-coding-agents) — Reports a June 5, 2026 malicious commit in `Azure/durabletask` and GitHub disabling 73 repositories across four Microsoft organizations; describes repository configuration files and hooks that execute a credential-harvesting payload when opened in AI coding tools or editors. Source page retrieved 2026-12-29; incident scope and attribution are the report's claims.
+- [Cloud Security Alliance research](https://labs.cloudsecurityalliance.org/research/ai-coding-agent-attack-surface-mcp-repository-poisoning-v1-0/) — Provides research on AI coding agents as an attack surface, including MCP, repository configuration poisoning, and Miasma; useful defensive context, but not independent confirmation of every incident detail. Source page retrieved 2026-12-29.

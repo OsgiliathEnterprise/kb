@@ -77,7 +77,7 @@ The same Actor can be exposed to Claude or Cursor through `@apify/actors-mcp-ser
 
 For a direct integration, implement the same normalization, retry, and audit-proof rules against the official endpoint instead of relying on the wrapper.
 
-Verification note (2026-12-22): the original article confirms the GR→EL, GB/XI, `requestIdentifier`, and national-gateway distinctions. The official VIES web page confirms that GB validation ceased on 2021-01-01 and that XI is used for Northern Ireland. It also warns of upgrade interruptions on 2026-12-22 from 19:00 to 23:59 CET; the REST endpoint itself remained unreachable during this review, so confirm the current EC API contract before production. The Apify Actor remains a third-party wrapper.
+Verification note (2026-12-28): the original article confirms the GR→EL, GB/XI, `requestIdentifier`, and national-gateway distinctions. The official VIES web page confirms that GB validation ceased on 2021-01-01 and that XI is used for Northern Ireland. A direct POST to the official REST endpoint with a dummy IE VAT number returned HTTP 200 and `valid: false` with an empty `requestIdentifier`; this confirms reachability only, not production availability, audit-proof behavior, or a valid VAT result. The Apify Actor remains a third-party wrapper.
 
 ## References
 

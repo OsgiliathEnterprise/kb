@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 56.0 808.0 278.0" width="808" height="278">
+<rect x="16.0" y="56.0" width="808.0" height="278.0" fill="#ffffff"/>
+<rect x="40.0" y="80.0" width="190.0" height="90.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="310.0" y="80.0" width="190.0" height="90.0" rx="8" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="580.0" y="80.0" width="220.0" height="90.0" rx="8" fill="#d3f9d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 230.0 125.0 L 310.0 125.0"/><line x1="310.0" y1="125.0" x2="297.4" y2="118.9"/><line x1="310.0" y1="125.0" x2="297.4" y2="131.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 500.0 125.0 L 580.0 125.0"/><line x1="580.0" y1="125.0" x2="567.4" y2="118.9"/><line x1="580.0" y1="125.0" x2="567.4" y2="131.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="114.4">Calendly delivery</tspan><tspan x="55.0" y="136.9">public HTTPS URL</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="325.0" y="109.4">Stable tunnel</tspan><tspan x="325.0" y="131.9">to local port 3000</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="595.0" y="109.4">Verify raw-body HMAC</tspan><tspan x="595.0" y="131.9">then return 2xx</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="244.4">Never return 410: Calendly deletes the subscription immediately.</tspan><tspan x="40.0" y="266.9">Other failures retry for up to 24 hours; acknowledge quickly and queue slow work.</tspan></text>
+</svg>

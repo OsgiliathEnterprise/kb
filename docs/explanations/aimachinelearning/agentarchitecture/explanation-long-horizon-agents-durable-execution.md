@@ -6,7 +6,7 @@ domain: ai-machine-learning
 topic: agent-architecture
 source: MartinFowler
 source_url: https://martinfowler.com/articles/durable-execution-agents.html
-date: 2026-11-11
+date: 2026-12-29
 keywords:
 - knowledge-base
 - agent-architecture
@@ -60,6 +60,14 @@ Durability recovers the *program*; it does not guarantee the *world* still match
 4. **Memory: what the agent keeps vs what the model sees** — the durable log is not the same as the model's context window; what gets folded back into prompts is a separate design decision.
 5. **Text that steers the agent** — replies arriving over sockets/emails are untrusted input that can steer the agent (prompt injection); durability records the injection faithfully.
 
+## Single-session compaction and context rot
+
+Durable state also matters inside a single terminal session. When a bare transcript approaches the context limit, lossy compaction can drop exact commit SHAs, architectural constraints, and earlier decisions, causing repeated bugs or test loops.
+
+A durable runtime can keep lifecycle state (`SUBMITTED`, `WORKING`, `INPUT_REQUIRED`, `COMPLETED`), branch ownership, commit SHAs, and artifacts outside the prompt transcript. After a restart or compaction, the agent reloads grounded state from disk instead of reconstructing it from a summary.
+
+The same separation appears in Agent2Agent-style handoffs: workers remain opaque to the orchestrator, structured **Artifacts** carry results instead of raw transcripts, and stateful **Tasks** grouped by `contextId` preserve state above an individual prompt window. Durable orchestration reduces context bloat and makes compaction non-fatal, but it does not eliminate the orchestrator's own finite context window.
+
 ## Architectural takeaways
 
 - Long-horizon agents are **distributed systems** plus non-determinism; classic integration patterns still apply.
@@ -82,3 +90,4 @@ Durability recovers the *program*; it does not guarantee the *world* still match
 - Cloudflare Workers durable objects / `step.do` API: [developers.cloudflare.com](https://developers.cloudflare.com/workers/)
 - Temporal (durable execution platform): [temporal.io](https://temporal.io)
 - Related Fowler article on data products: [martinfowler.com/articles/designing-data-products.html](https://martinfowler.com/articles/designing-data-products.html)
+- [RSS article: Why single-session coding agents hit context rot](https://dev.to/akkord_run/why-single-session-coding-agents-hit-context-rot-and-how-durable-execution-fixes-compaction-1ph5)

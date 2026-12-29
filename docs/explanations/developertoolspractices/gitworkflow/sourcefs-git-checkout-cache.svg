@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 998.0 318.0" width="998" height="318">
+<rect x="16.0" y="-4.0" width="998.0" height="318.0" fill="#ffffff"/>
+<rect x="40.0" y="80.0" width="190.0" height="100.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="280.0" y="80.0" width="190.0" height="100.0" rx="8" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="520.0" y="80.0" width="190.0" height="100.0" rx="8" fill="#d3f9d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="760.0" y="80.0" width="230.0" height="100.0" rx="8" fill="#e6fcff" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 230.0 130.0 L 280.0 130.0"/><line x1="280.0" y1="130.0" x2="267.4" y2="123.9"/><line x1="280.0" y1="130.0" x2="267.4" y2="136.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 470.0 130.0 L 520.0 130.0"/><line x1="520.0" y1="130.0" x2="507.4" y2="123.9"/><line x1="520.0" y1="130.0" x2="507.4" y2="136.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 710.0 130.0 L 760.0 130.0"/><line x1="760.0" y1="130.0" x2="747.4" y2="123.9"/><line x1="760.0" y1="130.0" x2="747.4" y2="136.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="36.0">SourceFS: cached objects, virtual files, verified checkout</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="50.0" y="117.8">Shallow partial clone</tspan><tspan x="50.0" y="137.8">commits + trees, no blobs</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="290.0" y="117.8">Backend object cache</tspan><tspan x="290.0" y="137.8">hash lookup + virtual files</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="530.0" y="117.8">Materialize on first open</tspan><tspan x="530.0" y="137.8">fetch + async upload misses</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="770.0" y="117.8">Rebuild .git + trees</tspan><tspan x="770.0" y="137.8">verify Merkle root hash</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="244.4">Pinned commits can bypass Git on a cache hit; branches and tags resolve the commit first. Reported metrics are vendor claims.</tspan></text>
+</svg>

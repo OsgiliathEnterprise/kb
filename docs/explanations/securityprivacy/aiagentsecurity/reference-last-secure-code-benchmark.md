@@ -5,7 +5,7 @@ domain: security-privacy
 topic: ai-agent-security
 source: 'arXiv: Last Secure Code Benchmark: Is the Code You Vibe Secure? (arXiv:2610.14766)'
 source_url: https://arxiv.org/abs/2610.14766
-date: 2026-10-19
+date: 2026-12-29
 keywords:
 - knowledge-base
 - ai-agent-security
@@ -47,15 +47,14 @@ A benchmark (cs.CR, 2026) for measuring whether frontier AI coding agents produc
 
 ## Relevance to Our Domain
 
-This is the reference to point at when a team says "our coding agent passes all the tests, so it's fine." The benchmark gives concrete numbers for the gap between functional and secure correctness, and its CVE-derived task design means the security failures are *production-relevant*, not toy. For the [AI coding agents](../../developertoolspractices/aicodingagents) notes, it establishes a baseline: as of October 2026, no frontier agent reliably produces secure code from vibe-style prompting.
+This is the reference to point at when a team says "our coding agent passes all the tests, so it's fine." The benchmark gives concrete numbers for the gap between functional and secure correctness, and its CVE-derived task design means the security failures are *production-relevant*, not toy. For the [AI coding agents](../../developertoolspractices/aicodingagents/) notes, it establishes a baseline: as of October 2026, no frontier agent reliably produces secure code from vibe-style prompting.
 
 ## References
 
 - Paper: https://arxiv.org/abs/2610.14766
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2610.14766 (citationCount: 0)
 
-## Further Reading (added 2026-10-19 by KB Zookeeper audit)
+## Further Reading (verified and consolidated 2026-12-29)
 
-- [Paper page - Last Secure Code Benchmark: Is the Code You Vibe Secure?](https://huggingface.co/papers/2610.14766) — We introduce the Last Secure Code Benchmark , a comprehensive evaluation of secure code generation by coding agents Built from 150 real vulnerabilities 
-- [Last Secure Code Benchmark: Is the Code You Vibe Secure?](https://last-secure-code-benchmark.github.io/) — Coding agents are good at making code run Last Secure Code Benchmark asks the harder question: is the code they write safe Each task hands the agent a…
-- [Last Secure Code Benchmark: Is the Code You Vibe Secure?](https://qubitsok.com/papers/2610.14766) — Last Secure Code Benchmark: Is the Code You Vibe Secure?. by Tianyi Wu, Chao Ge, Peng Chen et al.. Read summary and find related quantum jobs.
+- [arXiv abstract: Last Secure Code Benchmark](https://arxiv.org/abs/2610.14766) — Built from 150 real vulnerabilities, with 450 tasks across seven languages and 24 CWEs. Tasks request functionality without mentioning security, while hidden functional and security tests grade the result. Across six frontier agents, functional pass rates are 73.6%–91.3%, but the best functional-and-secure rate is 25.1% (the others are 16.4%–24.7%). Source page retrieved 2026-12-29.
+- [Benchmark project site](https://last-secure-code-benchmark.github.io/) — Project page; use the arXiv abstract for the reported methodology and results.
