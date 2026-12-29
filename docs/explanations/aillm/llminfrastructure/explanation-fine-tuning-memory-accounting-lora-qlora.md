@@ -45,6 +45,8 @@ LoRA leaves one big cost standing: the frozen base still needs 14 GB at fp16. [Q
 
 Gradients still flow through the 4-bit base into LoRA adapters kept at higher precision. The headline result: enough memory saved "to finetune a 65B parameter model on a single 48GB GPU while preserving full 16-bit finetuning task performance." The cost is time — 4-bit weights must be dequantized for every arithmetic operation, so QLoRA runs slower than plain LoRA. You're trading speed for memory.
 
+The primary-source abstract adds two memory mechanisms worth recording alongside double quantization: **NF4 (4-bit NormalFloat)**, described as information-theoretically optimal for normally distributed weights, and **paged optimizers**, which manage memory spikes during backpropagation. These are implementation details of QLoRA's memory-saving design, not changes to the 16-bytes-per-parameter baseline above.
+
 ![Diagram 1 — explanation-fine-tuning-memory-accounting-lora-qlora](explanation-fine-tuning-memory-accounting-lora-qlora-excalidraw-1.svg)
 
 ## The unifying question
@@ -68,8 +70,8 @@ Two developments have since changed which of the 16 bytes you actually pay:
 ## References
 
 - [Fine-tuning a 7B model needs 112 GB. The model is only 14 GB of it (DEV.to)](https://dev.to/narotra05hp/fine-tuning-a-7b-model-needs-112-gb-the-model-is-only-14-gb-of-it-ieb)
-- [ZeRO paper — arXiv:1910.02054](https://arxiv.org/abs/1910.02054)
-- [LoRA paper — arXiv:2106.09685](https://arxiv.org/abs/2106.09685)
-- [QLoRA paper — arXiv:2305.14314](https://arxiv.org/abs/2305.14314)
-- [GaLore paper — arXiv:2403.03507](https://arxiv.org/abs/2403.03507)
+- [ZeRO paper — arXiv:1910.02054](https://arxiv.org/abs/1910.02054) · [DOI](https://doi.org/10.48550/arXiv.1910.02054)
+- [LoRA paper — arXiv:2106.09685](https://arxiv.org/abs/2106.09685) · [DOI](https://doi.org/10.48550/arXiv.2106.09685)
+- [QLoRA paper — arXiv:2305.14314](https://arxiv.org/abs/2305.14314) · [DOI](https://doi.org/10.48550/arXiv.2305.14314)
+- [GaLore paper — arXiv:2403.03507](https://arxiv.org/abs/2403.03507) · [DOI](https://doi.org/10.48550/arXiv.2403.03507)
 - [Unsloth (Triton-kernel LoRA/QLoRA training)](https://github.com/unslothai/unsloth)

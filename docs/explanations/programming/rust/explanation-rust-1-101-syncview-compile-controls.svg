@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 648.0 228.0" width="648" height="228">
+<rect x="16.0" y="-4.0" width="648.0" height="228.0" fill="#ffffff"/>
+<rect x="40.0" y="80.0" width="220.0" height="120.0" rx="8" fill="#cce5ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="330.0" y="80.0" width="260.0" height="120.0" rx="8" fill="#d4edda" stroke="#1e1e1e" stroke-width="1.5"/>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="36.0">Rust SyncView access split</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="112.8">SyncView</tspan><tspan x="55.0" y="132.8">shared iteration</tspan><tspan x="55.0" y="152.8">interior mutability</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="345.0" y="112.8">into_inner</tspan><tspan x="345.0" y="132.8">owned receiver</tspan><tspan x="345.0" y="152.8">compile-time recv permission</tspan></text>
+</svg>

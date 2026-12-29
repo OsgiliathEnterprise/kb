@@ -70,6 +70,8 @@ assert equal_score("abed") is False
 
 The straightforward implementation uses slicing and summing at every split, so it is O(n²) in the worst case. A prefix-sum version would make the same decision in O(n), but that optimization is not needed for the challenge's short inputs.
 
+Worked check: for `fcba`, the scores are `6, 3, 2, 1`. Splitting after `f` gives `6` on both sides (`f` versus `cba`), so the function returns `True`. This example makes the non-empty split requirement explicit and agrees with the assertion above.
+
 ## References
 
 - [Weekly Challenge: Any short string (DEV.to, original article)](https://dev.to/simongreennet/weekly-challenge-any-short-string-22d7)

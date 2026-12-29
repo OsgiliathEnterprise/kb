@@ -3,9 +3,9 @@ title: How to Run Spring Batch Jobs with a MongoDB Job Repository (Spring Boot 4
 diataxis: How-to Guide
 domain: programming
 topic: java
-source: Spring Blog
-source_url: https://spring.io/blog/2026-06-21/spring-boot-41-and-spring-batch
-date: 2026-12-21
+source: Spring Boot documentation
+source_url: https://docs.spring.io/spring-boot/4.1/reference/io/spring-batch.html
+date: 2026-12-29
 keywords:
 - knowledge-base
 - java
@@ -139,12 +139,10 @@ The historical coupling between Spring Batch and a relational database was alway
 
 ## References
 
-- [MongoDB-backed Spring Batch jobs and more in Spring Boot 4.1 (Spring Blog)](https://spring.io/blog/2026-06-21/spring-boot-41-and-spring-batch)
 - [Spring Batch :: Spring Boot reference documentation](https://docs.spring.io/spring-boot/4.1/reference/io/spring-batch.html)
 - [Spring Batch :: latest stable Spring Boot reference (4.2.0)](https://docs.spring.io/spring-boot/reference/io/spring-batch.html)
 
-## Further Reading (added 2026-10-19 by KB Zookeeper audit)
+## Further Reading (verified and consolidated 2026-12-29)
 
-- [Building a Reactive Spring Boot Application with MongoDB, Batch Processing, and Testcontainers: A…](https://medium.com/@mbanaee61/building-a-reactive-spring-boot-application-with-mongodb-batch-processing-and-testcontainers-a-22ff13b42a86) — Building a Reactive Spring Boot Application with MongoDB, Batch Processing, A Comprehensive Guide Introduction: we’ll explore the development of a robust…
-- [How to run Spring Batch Jobs in certain order (Spring Boot)?](https://stackoverflow.com/questions/41364220/how-to-run-spring-batch-jobs-in-certain-order-spring-boot) — You can always use any ordered collection to put your jobs there and launch jobs by iterating over that collection.
-- [Spring Boot Integration With MongoDB Tutorial](https://www.mongodb.com/resources/products/compatibilities/spring-boot) — In this tutorial, we demonstrate Spring Boot integration with MongoDB, connect to Atlas cluster, and perform simple CRUD examples.
+- [Spring Boot 4.1 Spring Batch documentation](https://docs.spring.io/spring-boot/4.1/reference/io/spring-batch.html) — Documents auto-configured in-memory, JDBC, and MongoDB job stores; MongoDB schema initialization through `spring.batch.data.mongodb.schema.initialize=true`; startup job behavior; and how to disable auto-configuration. Source page retrieved 2026-12-29.
+- [Medium tutorial: Building a Reactive Spring Boot Application with MongoDB, Batch Processing, and Testcontainers](https://medium.com/@mbanaee61/building-a-reactive-spring-boot-application-with-mongodb-batch-processing-and-testcontainers-a-22ff13b42a86) — Secondary tutorial covering project setup, reactive MongoDB access, batch configuration, and Testcontainers-based tests. Source page retrieved 2026-12-29.

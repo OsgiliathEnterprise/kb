@@ -7,7 +7,7 @@ topic: agent-architecture
 source: 'arXiv: LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise
   AI (arXiv:2612.04831)'
 source_url: https://arxiv.org/abs/2612.04831
-date: 2026-12-04
+date: 2026-12-29
 keywords:
 - knowledge-base
 - agent-architecture
@@ -51,6 +51,16 @@ Evaluated with one frozen binary across five public benchmarks / six sets — **
 | PersonaMem-v2 128k | 75.92% mean (80.36% pass, 65.42% ≥ 0.9; 5,000 items) |
 | MemoryAgentBench | 75.92% micro-avg (66.96% four-cap pooled; 64.75% paper-grouped R@10; 63.64% R@5; 91.00% CR-SH; 10.00% CR-MH; 2,071 items) |
 
+## RSS enrichment — score interpretation (2026-12-29)
+
+The RSS reading guide adds an important boundary around the benchmark numbers:
+
+- LongMemEval-S and LongMemEval-M each contain **500 questions**; M uses longer histories, and the score is the share answered correctly.
+- Distinguish an ad-hoc demo, a public leaderboard run, and a frozen-binary audited evaluation. The reported LongMemOS figures are a **vendor run on a public suite**, not an independent lab reproduction.
+- A high answer-accuracy score does not establish point-in-time reconstruction, permission-boundary enforcement, or verified offline export.
+
+When evaluating a memory system, request the frozen artifact and scoring specification, then test dated reconstruction, retrieval authorization, and offline exit verification. The audit kit makes the evaluation repeatable; it does not open the closed-source runtime or make cross-vendor scores directly comparable.
+
 ## Performance / Resource Profile
 
 - **167 ms cold start** (frozen build); ~75 MB typical RSS; ~195 MB peak on BEAM-10M
@@ -70,6 +80,7 @@ A reference point for **deterministic, auditable agent memory**: the zero-LLM wr
 
 ## References
 
-- Paper: https://arxiv.org/abs/2612.04831
-- Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.04831
-- Zenodo: https://doi.org/10.5281/zenodo.24623205
+- [LongMemOS paper (arXiv:2612.04831)](https://arxiv.org/abs/2612.04831)
+- [Semantic Scholar record](https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.04831)
+- [Zenodo record](https://doi.org/10.5281/zenodo.24623205)
+- [RSS reading guide: Mem0 benchmark evaluation metrics](https://dev.to/longmemos/mem0-benchmark-evaluation-metrics-how-to-read-agent-memory-scores-541g)

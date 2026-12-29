@@ -6,7 +6,7 @@ domain: developer-tools-practices
 topic: browser-internals
 source: HackerNews
 source_url: https://lunarwatcher.codeberg.page/til/firefox/resumable-big-downloads.html
-date: 2026-10-19
+date: 2026-12-29
 keywords:
 - knowledge-base
 - browser-internals
@@ -83,8 +83,8 @@ After the change, the observable behavior is: interrupt a long download (network
 - [How can I resume an interrupted Firefox download? — Super User](https://superuser.com/questions/1103143/how-can-i-resume-an-interrupted-firefox-download) — the two-file (`.part` vs final name) mechanics
 - [Restart Interrupted Downloads — Firefox add-on](https://addons.mozilla.org/en-US/firefox/addon/restart-interrupted-downloads/) — automatic resumption alternative
 
-## Further Reading (added 2026-10-19 by KB Zookeeper audit)
+## Further Reading (verified and consolidated 2026-12-29)
 
-- [Making big downloads resumable in Firefox](https://www.headlinne.com/articles/making-big-downloads-resumable-in-firefox-hacker-news) — Setting network.http.response.timeout to 0 (or something very big) in about:config seems to make big downloads both resumable and at least a little more stable.
-- [Making Big Downloads Resumable In Firefox - QAtrial](https://qatrial.com/developer-open-source/making-big-downloads-resumable-in-firefox/) — “Setting network.http.response.timeout to 0 (or something very big) in about:config seems to make big downloads both resumable and at least a little more…
-- [Making big downloads resumable in Firefox | Remix Hacker News](https://news.mcan.sh/item/50061791) — userbinator 7 hours ago Resumable downloads in firefox generally appear to be fairly unstable though. My network.http.response.timeout is the default of 300.
+- [Original user report](https://lunarwatcher.codeberg.page/til/firefox/resumable-big-downloads.html) — Reports an informal observation that setting `network.http.response.timeout` to `0` or a very large value may help some large downloads resume. The server must support resumption; the report supplies no controlled dataset or measured success rate.
+- [QAtrial secondary report](https://qatrial.com/developer-open-source/making-big-downloads-resumable-in-firefox/) — AI-assisted summary of the same workaround. It explicitly says the explanation was not verified in Firefox source code and the change is not an officially confirmed fix. Source page retrieved 2026-12-29.
+- [Searchfox: `network.http.response.timeout`](https://searchfox.org/firefox-main/source/modules/libpref/init/all.js#1131) — Source-code location for the preference default; consult the linked Firefox version for exact context.

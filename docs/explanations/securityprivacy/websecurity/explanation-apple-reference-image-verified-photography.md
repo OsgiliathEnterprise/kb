@@ -49,9 +49,12 @@ The developed JPEG is hashed; that hash serves double duty as (a) the value subm
 
 Whenever the reference image is displayed, the client verifies the final JPEG signature and confirms the photo GUID is not on the current revocation list before showing it. After successful development, the secure digital negative automatically moves to the deleted photos folder (recoverable by the user; otherwise purged after 30 days). If a device is later found compromised, its images can be revoked and flagged retroactively without revealing which images came from the same sensor.
 
-## Diagram: two-phase pipeline
+## Implementation details verified against Apple's technical description (2026-12-29)
 
-![Diagram 1 — explanation-apple-reference-image-verified-photography](explanation-apple-reference-image-verified-photography-excalidraw-1.svg)
+- Timestamp requests use **Oblivious HTTP** (RFC 9458), so the timestamp service does not learn the requesting device's IP address. APNs heartbeat delivery provides RFC 3161 timestamp tokens signed with **ECDSA P-256 over SHA-256**.
+- The secure digital negative is stored on the device in **DNG format**, linked to the conventionally processed photo, and can be shared before development.
+- If the device is offline, background retries attempt to obtain the upper-bound token. During PCC development, a failed lower-bound timestamp is replaced with **2026-03-31** (the feature's earliest possible date); a missing or invalid upper bound is replaced with the current PCC development time.
+- Revocation and signing calls originate from PCC with only the information required for those operations; devices fetch updated revocation lists on a regular cadence.
 
 ## Adoption and user-facing notes (verified 2026-11-17, KB Zookeeper enrichment)
 
@@ -71,6 +74,7 @@ Whenever the reference image is displayed, the client verifies the final JPEG si
 
 - [Apple Security Research: Apple Reference Image — A New Approach for Verified Photography](https://security.apple.com/blog/apple-reference-image/)
 - [Apple Private Cloud Compute (background)](https://security.apple.com/blog/private-cloud-compute/)
+- [RFC 9458: Oblivious HTTP](https://www.rfc-editor.org/rfc/rfc9458)
 - [C2PA standard (industry provenance baseline)](https://c2pa.org/)
 - [MacRumors: Apple Reference Image on iPhone 18 Pro — What It Does and How to Use It (2026-09-18)](https://www.macrumors.com/how-to/use-apple-reference-image-iphone-18-pro/)
 - [Engadget: How the iPhone 18 Pro's Apple Reference Image tech works (2026-09-16)](https://www.engadget.com/2259654/how-iphone-18-pro-apple-reference-image-works/)

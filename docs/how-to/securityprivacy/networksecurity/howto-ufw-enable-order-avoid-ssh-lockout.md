@@ -6,7 +6,7 @@ domain: security-privacy
 topic: network-security
 source: DEV.to Tech News
 source_url: https://dev.to/bigdomainhost/ufw-without-the-lockout-the-order-of-commands-that-matters-3k82
-date: 2026-12-16
+date: '2026-12-16'
 keywords:
 - knowledge-base
 - network-security
@@ -132,3 +132,4 @@ And **avoid `ufw reset`** as a tidy-up: it disables the firewall and restores in
 - [Docker docs: Packet filtering and firewalls (Docker + ufw incompatibility)](https://docs.docker.com/engine/network/packet-filtering-firewalls)
 - [Docker docs: Docker with iptables — DOCKER-USER chain and conntrack matching](https://docs.docker.com/engine/network/firewall-iptables)
 - [Docker Bypasses UFW: Why It Happens and How to Fix It (packet-walkthrough with counters)](https://milanjovanovic.tech/blog/docker-bypasses-ufw)
+- [UFW says deny, but your Docker port is still open (DEV.to)](https://dev.to/uptimegremlin/ufw-says-deny-but-your-docker-port-is-still-open-3aie) — published-port audit commands, loopback/LAN binding, host-network containers, and DOCKER-USER conntrack matching

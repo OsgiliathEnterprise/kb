@@ -6,7 +6,7 @@ domain: system-design
 topic: Search
 source: DEV.to Tech News
 source_url: https://dev.to/imversion_tech/rag-freshness-strategies-for-syncing-data-in-production-2026-2j54
-date: 2026-10-22
+date: 2026-12-29
 keywords:
 - knowledge-base
 - Search
@@ -41,12 +41,13 @@ DOC_METADATA_FIELDS = [
     "parent_document_version",  # version of the doc at index time
     "source_timestamp",      # when the source last changed
     "content_hash",          # sha256 of the chunk text
+    "chunking_schema_version", # parser/chunk-boundary revision
     "embedding_model_version",# which model produced the vector
     "deletion_flag",         # tombstone marker (see step 4)
 ]
 ```
 
-The three fields that make incremental updates possible: `parent_document_version` (is this chunk from the latest version?), `content_hash` (did the text actually change?), and `embedding_model_version` (does this vector match the current model?).
+The fields that make incremental updates possible: `parent_document_version` (is this chunk from the latest version?), `content_hash` (did the text actually change?), `chunking_schema_version` (did parser/chunk boundaries change?), and `embedding_model_version` (does this vector match the current model?).
 
 ## Step 3 — Apply the update decision rules
 
@@ -101,6 +102,12 @@ Freshness is a property you measure, not assume:
 
 Operational plumbing that makes the SLAs achievable: **checkpoints** (the sync cursor is persisted, so an outage replays from the last good cursor), a **dead letter queue** (poison events don't block the stream), and **replay** (re-running a range of events is safe because the consumer is idempotent from step 1).
 
+## Recovery and reconciliation
+
+- Persist checkpoints at event intake, chunking, embedding, upsert, and tombstone application; after a crash, resume from the last committed cursor rather than replaying the entire corpus.
+- Give events stable idempotency keys and make upserts/deletes replay-safe. Webhook payloads can be duplicated or arrive out of order, so fetch canonical source state before re-embedding instead of trusting the payload alone.
+- After recovery, reconcile source-of-truth document versions against indexed metadata and backfill missing or stale slices before declaring freshness restored. Monitor replay depth and dead-letter volume alongside the freshness SLAs.
+
 ![Diagram 1 — howto-rag-freshness-incremental-indexing-sync-production](howto-rag-freshness-incremental-indexing-sync-production-excalidraw-1.svg)
 
 ## Pitfalls
@@ -114,4 +121,5 @@ Operational plumbing that makes the SLAs achievable: **checkpoints** (the sync c
 ## References
 
 - [RAG Freshness Strategies for Syncing Data in Production (DEV.to, original source)](https://dev.to/imversion_tech/rag-freshness-strategies-for-syncing-data-in-production-2026-2j54)
+- [Debezium documentation: row-level database change event streams](https://debezium.io/documentation/reference/)
 - Related KB note: [[How to implement a search bar with Elasticsearch (queries, indexing, ingestion)]] (the indexing side of this same pipeline — this note covers keeping that index fresh after it is built)

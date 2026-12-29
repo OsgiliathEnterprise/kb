@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 698.0 303.0" width="698" height="303">
+<rect x="16.0" y="-4.0" width="698.0" height="303.0" fill="#ffffff"/>
+<rect x="40.0" y="80.0" width="280.0" height="100.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="400.0" y="80.0" width="280.0" height="100.0" rx="8" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5"/>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="36.0">FinClip multiprocess startup paths</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="117.8">Host path</tspan><tspan x="55.0" y="137.8">FinAppClient.init</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="415.0" y="117.8">Mini App path</tspan><tspan x="415.0" y="137.8">callback registration</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="232.8">Same onCreate log ≠ same operation</tspan><tspan x="40.0" y="252.8">Track lifetime token + PID + process role</tspan></text>
+</svg>

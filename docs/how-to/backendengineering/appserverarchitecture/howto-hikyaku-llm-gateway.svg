@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 648.0 218.0" width="648" height="218">
+<rect x="16.0" y="-4.0" width="648.0" height="218.0" fill="#ffffff"/>
+<rect x="40.0" y="80.0" width="180.0" height="110.0" rx="8" fill="#cce5ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="300.0" y="80.0" width="300.0" height="110.0" rx="8" fill="#d4edda" stroke="#1e1e1e" stroke-width="1.5"/>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="36.0">hikyaku LLM gateway</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="112.8">client</tspan><tspan x="55.0" y="132.8">/v1/chat/completions</tspan><tspan x="55.0" y="152.8">stream</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="315.0" y="112.8">route: static or AI</tspan><tspan x="315.0" y="132.8">destination + fallback</tspan><tspan x="315.0" y="152.8">retries and timeouts</tspan></text>
+</svg>

@@ -70,8 +70,15 @@ The function was exercised with Node.js v22.22.3 using fake credentials and PII.
 
 Related privacy notes: [[explanation-abstraction-vs-withholding-agent-privacy]] and [[howto-enforce-openrouter-zdr-and-tee-routing]].
 
+## RSS enrichment — regex redaction gaps (2026-12-29)
+
+A second DEV.to article tests the `ai-prompt-pii-patterns` library: it has 15 regexes and its own test suite passes 85/85, but passing tests do not cover every input. Intentional misses include undashed SSNs, lowercase IBANs, non-NANP phone numbers, and free-form names or street addresses. Prefixed labels such as `aws_secret_access_key` and `my_password` can evade the generic assignment pattern because the `\b` boundary does not match after an underscore; `xapp-` Slack tokens are also uncovered. Four-part version strings can be false-positive IPv4 addresses, while Luhn checksums reduce card-number noise.
+
+Normalize input where possible, test the actual labels and prefixes in your stack, and review output before sending it. Keep the placeholder map local because it contains original values. `restoreResponse` only restores when the model preserves the exact placeholder; a rewritten placeholder such as `[EMAIL 1]` remains unrestored.
+
 ## References
 
+- [DEV.to: Where regex PII redaction quietly misses](https://dev.to/certsimlab/where-regex-pii-redaction-quietly-misses-notes-from-testing-an-open-source-prompt-masker-4j72)
 - [DEV.to: How to Safely Redact API Keys and PII Before Sending Prompts to LLMs — original RSS article](https://dev.to/pmcworkflow/how-to-safely-redact-api-keys-and-pii-before-sending-prompts-to-llms-2pj)
 - [OWASP Secrets Management Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html)
 - [OWASP LLM08:2026 Hidden Context Exposure](https://genai.owasp.org/llm2026/llm082026-hidden-context-exposure/)

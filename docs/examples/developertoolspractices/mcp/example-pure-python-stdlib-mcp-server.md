@@ -114,6 +114,10 @@ The example was executed with Python 3.14. The initialize response advertised pr
 
 Protocol compatibility: the example advertises `2025-03-26`, while the official MCP documentation now points to the `2026-07-28` documentation set. Treat this file as a minimal legacy-protocol example, not a complete current MCP server.
 
+## Protocol notes
+
+The official MCP introduction describes MCP as a standard for connecting AI applications to data sources, tools, and workflows. In this stdio example, each input line is one JSON-RPC request and each response is one output line; diagnostics must go to stderr so stdout remains protocol traffic. The `notifications/initialized` method intentionally returns no response. The example implements only initialize, tools/list, tools/call, and unknown-method handling; it does not implement the full MCP lifecycle, transport negotiation, or Streamable HTTP. Consult the documentation matching your client before changing `protocolVersion`.
+
 ## References
 
 - [Original DEV.to article](https://dev.to/gabriel_nio/building-zero-proxy-mcp-servers-in-pure-python-for-aws-finops-cloud-architecture-35ee)

@@ -5,7 +5,7 @@ domain: programming
 topic: frontend-javascript
 source: DEV.to Tech News
 source_url: https://dev.to/kandz/javascript-string-concatenation-vs-template-literals-vs-join-47kg
-date: 2026-10-29
+date: 2026-12-29
 keywords:
 - knowledge-base
 - frontend-javascript
@@ -57,6 +57,26 @@ const greeting = words.join(" ") + "!";
 
 Highly performant for large datasets because you aren't creating a new string in memory with every single concatenation operation.
 
+## Semantics beyond readability
+
+The methods are not always interchangeable when non-string values are involved:
+
+- The `+` operator first coerces both operands to primitives, then concatenates if either side is a string. Template literals convert embedded expressions directly to strings. For objects with different `valueOf()` and `toString()` results, this can produce different output.
+- `Array.prototype.join()` converts `null` and `undefined` elements to empty strings; sparse array slots are treated the same way. This differs from explicitly inserting those values into a template literal.
+
+```js
+const value = {
+  valueOf: () => 42,
+  toString: () => "text",
+};
+
+"" + value;       // "42" — valueOf() is used first
+`${value}`;       // "text" — direct string coercion
+[null, undefined, "x"].join(","); // ",,x"
+```
+
+Use explicit conversion or mapping when an array contains values whose `null`, `undefined`, or object-coercion behavior matters.
+
 ## Performance: old browsers vs modern engines
 
 - **Old browsers**: `+` was slow for large loops because strings are immutable — every concatenation creates a new string in memory. `Array.prototype.join()` was the standard performance fix.
@@ -89,3 +109,4 @@ Practical guidance (unchanged): prefer **template literals** for readability and
 - [JavaScript String Concatenation: + vs Template Literals vs .join() (DEV.to)](https://dev.to/kandz/javascript-string-concatenation-vs-template-literals-vs-join-47kg)
 - [MDN: Template literals](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals)
 - [MDN: Array.prototype.join()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/join)
+- [MDN: Addition (+)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Addition)

@@ -74,8 +74,9 @@ Ron Pressler's companion keynote ("Java — The Year of the Runtime!") frames st
 
 *OpenJDK JEP 533 re-verified 2026-12-21: Release 27, seventh preview; removed `awaitAll()` and replaced `onTimeout()` with `timeout()`.*
 
-## Further Reading (added 2026-10-19 by KB Zookeeper audit)
+## Further Reading (verified and consolidated 2026-12-29)
 
-- [Project Loom: Structured Concurrency in Java](https://rockthejvm.com/articles/structured-concurrency-in-java) — In this article, we will explore the concept of structured concurrency and how Project Loom simplifies writing concurrent code in Java
-- [Project Loom: Structured Concurrency - Java](https://foojay.io/today/project-loom-structured-concurrency-java/) — The structured concurrency feature was first introduced as an incubator in JEP-428 with the release of Java 19, and as an another preview in JEP-480 part of…
-- [Virtual Threads in Java (Project Loom): A New Era of Concurrency Post-Java 21. Java Interview](https://medium.com/@alxkm/virtual-threads-in-java-project-loom-a-new-era-of-concurrency-post-java-21-c371844d37a4) — Structured Concurrency (Preview) structured concurrency , available as a preview in Java 21. It treats a group of related tasks as a single unit of work.
+- [OpenJDK JEP 428 — Structured Concurrency (Incubator)](https://openjdk.org/jeps/428) — Introduced the API as an incubating feature in JDK 19; related tasks are treated as a single unit of work for cancellation, error handling, reliability, and observability. Source page retrieved 2026-12-29.
+- [OpenJDK JEP 453 — Structured Concurrency (Preview)](https://openjdk.org/jeps/453) — Moved the API to `java.util.concurrent` as a preview in JDK 21; `fork` methods return `Subtask` rather than `Future`. Source page retrieved 2026-12-29.
+- [OpenJDK JEP 480 — Structured Concurrency (Third Preview)](https://openjdk.org/jeps/480) — Re-previewed the API in JDK 23. Source page retrieved 2026-12-29.
+- [OpenJDK JEP 533 — Structured Concurrency (Seventh Preview)](https://openjdk.org/jeps/533) — Primary current reference for JDK 27 preview history and API changes. Source page retrieved 2026-12-29.

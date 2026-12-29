@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6.0 -4.0 968.0 453.0" width="968" height="453">
+<rect x="6.0" y="-4.0" width="968.0" height="453.0" fill="#ffffff"/>
+<rect x="30.0" y="80.0" width="280.0" height="100.0" rx="8" fill="#ffe3e3" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="350.0" y="80.0" width="280.0" height="100.0" rx="8" fill="#d3f9d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="670.0" y="80.0" width="280.0" height="100.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="30.0" y="230.0" width="450.0" height="110.0" rx="8" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="510.0" y="230.0" width="440.0" height="110.0" rx="8" fill="#e6fcff" stroke="#1e1e1e" stroke-width="1.5"/>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="22" fill="#1e1e1e" text-anchor="start"><tspan x="30.0" y="37.6">Fault notes did not improve agent file selection in this trial</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="45.0" y="112.8">With record</tspan><tspan x="45.0" y="132.8">8/18 kinds | 14/166 right files</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="365.0" y="112.8">No record</tspan><tspan x="365.0" y="132.8">11/18 kinds | 17/154 right files</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="685.0" y="112.8">Script, no model</tspan><tspan x="685.0" y="132.8">6/18 kinds</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="45.0" y="257.8">Pass mark fixed before answers</tspan><tspan x="45.0" y="277.8">&gt;=9 kinds; +3 vs no-note; +3 vs script</tspan><tspan x="45.0" y="297.8">(one raise from 8 to 9 before first answer)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="525.0" y="257.8">Hit rule: file existed; untouched by first two repairs;</tspan><tspan x="525.0" y="277.8">changed more than one day later</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="30.0" y="387.8">One repository; one run per kind. No gain measured; the uneven split does not prove that notes cause harm.</tspan></text>
+</svg>

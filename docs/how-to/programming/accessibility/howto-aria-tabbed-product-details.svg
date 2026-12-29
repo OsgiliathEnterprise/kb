@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 698.0 273.0" width="698" height="273">
+<rect x="16.0" y="-4.0" width="698.0" height="273.0" fill="#ffffff"/>
+<rect x="40.0" y="80.0" width="280.0" height="100.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="400.0" y="80.0" width="280.0" height="100.0" rx="8" fill="#d3f9d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 320.0 130.0 L 400.0 130.0"/><line x1="400.0" y1="130.0" x2="387.4" y2="123.9"/><line x1="400.0" y1="130.0" x2="387.4" y2="136.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="36.0">ARIA tabs: selection and visibility</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="117.8">tablist + tabs</tspan><tspan x="55.0" y="137.8">one selected tab</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="415.0" y="117.8">tabpanels</tspan><tspan x="415.0" y="137.8">hidden = !selected</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="232.8">Arrow keys move tabs; Tab moves to the panel</tspan></text>
+</svg>
