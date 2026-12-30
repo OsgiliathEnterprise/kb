@@ -6,7 +6,7 @@ domain: developer-tools-practices
 topic: ai-coding-agents
 source: 'arXiv: SWE-Bench Pro V2: A Cleaner, Harder-to-Game Coding Benchmark (arXiv:2610.24206)'
 source_url: https://arxiv.org/abs/2610.24206
-date: 2026-10-25
+date: 2026-12-30
 keywords:
 - knowledge-base
 - ai-coding-agents
@@ -52,9 +52,17 @@ Agent benchmarks decay in two ways: (1) the tasks themselves become stale or con
 
 Directly relevant to the coding-agent evaluation practice: anyone tracking coding-agent capability with SWE-Bench Pro should migrate to the V2 split and the hardened protocol, and treat the 404-hour human-verification pipeline as a template for auditing other agent benchmarks. The "blind re-implementation" step (second engineer solves from the text alone) is a cheap, high-signal QA technique worth borrowing for any agent task suite we author. Pairs with the broader agent-benchmarking notes (e.g., OverClaimBench) in this topic.
 
+## Version and provenance (verified 2026-12-30)
+
+- arXiv v1 was submitted on 16 October 2026; v2 was last revised on 11 November 2026. Cite the v2 record when reproducing the revised public split.
+- Authors: Soham Dan, Jeff Da, Sanyam Bhutani, Miguel Romero Calvo, Ivan Guevara, Fernando Carabedo, Jose Bernal, Julio Reyna, Luis Leandro Monsalve Mendez, Ying Liu, and Daniel Yue Zhang.
+- DOI: https://doi.org/10.48550/arXiv.2610.24206
+
 ## References
 
 - Paper: https://arxiv.org/abs/2610.24206
+- arXiv v2: https://arxiv.org/abs/2610.24206v2
+- DOI: https://doi.org/10.48550/arXiv.2610.24206
 - SWE-Bench Pro V1: https://arxiv.org/abs/2509.16941
 - Dataset: https://huggingface.co/datasets/ScaleAI/SWE-bench_Pro/viewer
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2610.24206

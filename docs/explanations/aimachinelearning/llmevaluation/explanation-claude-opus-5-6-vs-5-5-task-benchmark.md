@@ -49,11 +49,33 @@ The article also reports that Opus 5.6 made 35 measured design mismatches versus
 
 ![Diagram 1 — explanation-claude-opus-5-6-vs-5-5-task-benchmark](explanation-claude-opus-5-6-vs-5-5-task-benchmark-excalidraw-1.svg)
 
+## Follow-up comparison with Fable 5.2 (2026-12-29)
+
+A later New Stack article reran Fable 5.2 on the same three custom tasks. It also changed the code-review scoring so that each extra confirmed problem earns points. Reported results were:
+
+| Measure | Opus 5.6 | Fable 5.2 |
+| --- | ---: | ---: |
+| Fix real bugs score | 54 / 71 | 56 / 71 |
+| Code review score | 45.5 | 36.5 |
+| Design match score | 198.2 / 200 | 190.1 / 200 |
+| Total score | 297.7 | 282.6 |
+| Turns | 60 | 492 |
+| Input tokens | 5,627,455 | 48,564,205 |
+| Output tokens | 195,318 | 787,350 |
+| Reported cost | $11.77 | $61.31 |
+| Reported wall time | 2,168 s | 10,605 s |
+
+Fable fully fixed 14 of 21 bugs and found 23 of 25 planted review problems, compared with 13 for Opus. Opus nevertheless produced 26 extra confirmed review problems versus two for Fable, explaining the higher Opus review score under the revised rubric. The 45.5 Opus code-review score is therefore not directly comparable with the 19.5 score in the earlier table.
+
+These remain single-run, custom-harness results. They support task-specific conclusions, not a general model ranking, and the benchmark metrics were not independently reproduced in this run.
+
 ## Related notes
 
 - [Devin Neon vs Opus 5.5: session-level evaluation](explanation-devin-neon-vs-opus-session-evaluation.md) — a different evaluation that emphasizes working style rather than task scores.
+- [Reasoning Effort Dominates Cost: GPT-6.2 Astra vs Claude Fable 5.2](explanation-gpt62-astra-vs-fable52-token-economics.md) — separate production-billing cost analysis involving Fable 5.2.
 
 ## References
 
 - [The New Stack: Claude Opus 5.6 vs. Opus 5.5 — Anthropic said it's substantially better, so we tested it](https://thenewstack.io/claude-opus-5-6-tested/)
 - [The New Stack: Anthropic's new Claude Opus 5.6 beats Fable 5.2](https://thenewstack.io/anthropic-opus-sonnet-5-6/)
+- [The New Stack: Claude Opus 5.6 vs. Fable 5.2 — three custom coding tests](https://thenewstack.io/claude-opus-vs-fable/)

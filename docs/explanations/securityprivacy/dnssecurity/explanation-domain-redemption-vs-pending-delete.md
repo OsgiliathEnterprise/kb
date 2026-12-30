@@ -5,7 +5,7 @@ domain: security-privacy
 topic: dns-security
 source: DEV.to Tech News
 source_url: https://dev.to/namedaemon/redemption-period-vs-pending-delete-3mhb
-date: 2026-10-30
+date: 2026-12-30
 keywords:
 - knowledge-base
 - dns-security
@@ -48,12 +48,16 @@ At the end of redemption, the name enters `pendingDelete`. During this window:
 - When the window closes, the name is **dropped** and becomes available for **anyone** to register (first come, first served, often via backorders).
 - In registry data, the EPP status reads **`pendingDelete`**.
 
+## ICANN status-code nuances (verified 2026-12-30)
+
+ICANN's EPP status-code reference defines `redemptionPeriod` as a registry hold for **30 days** after the registrar requests deletion; if the domain is not restored, it is purged **five calendar days after the redemption period** and becomes available under the registry's policies. ICANN also notes that `pendingDelete` can be combined with `redemptionPeriod` or `pendingRestore`, so the complete status set—not `pendingDelete` alone—determines the applicable meaning. Server/registry codes take precedence over client codes. Use full WHOIS/RDAP data and registry-specific policy when deciding whether restoration or a backorder is possible.
+
 ## Why the distinction matters to buyers
 
 Only the **last stage** matters if you're trying to acquire an expired name:
 
 - If it's still in **redemption**, the current owner can still pay and keep it.
-- **Pending delete** is the moment to place a **backorder** — any earlier than that risks the owner redeeming it; any later risks someone else grabbing it at drop.
+- **Pending delete** is often the practical backorder window, subject to the registry's and backorder provider's rules — placing one earlier risks a late owner redemption; waiting too long risks someone else registering it at drop.
 
 ## How to tell which stage a domain is in
 
@@ -80,7 +84,7 @@ mid-August  ~30 days of redemption -> pendingDelete
 | --- | --- |
 | Your domain expired, site/email down | Check registry status: `redemptionPeriod` = contact the registrar now, ask the exact redemption fee — restoring is cheaper than losing the name |
 | Status is `pendingDelete` | Nothing to do about restoration — plan for the drop instead |
-| Want to acquire an expired name | Place the backorder in **pendingDelete**, not earlier; watch the drop calendar for the estimated date |
+| Want to acquire an expired name | **PendingDelete** is often the practical backorder window; verify the full status set and registry/provider rules, and treat drop calendars as estimates |
 | Monitoring your own domains | Track the registry status code (not just the registrar's "expired" banner) — the EPP status tells you which clock is running |
 
 ## Related notes

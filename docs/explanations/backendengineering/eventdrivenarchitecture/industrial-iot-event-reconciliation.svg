@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6.0 -4.0 1028.0 333.0" width="1028" height="333">
+<rect x="6.0" y="-4.0" width="1028.0" height="333.0" fill="#ffffff"/>
+<rect x="30.0" y="90.0" width="180.0" height="90.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="270.0" y="90.0" width="210.0" height="90.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="540.0" y="90.0" width="180.0" height="90.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="780.0" y="90.0" width="230.0" height="90.0" rx="8" fill="#d0bfff" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 210.0 135.0 L 270.0 135.0"/><line x1="270.0" y1="135.0" x2="257.4" y2="128.9"/><line x1="270.0" y1="135.0" x2="257.4" y2="141.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 480.0 135.0 L 540.0 135.0"/><line x1="540.0" y1="135.0" x2="527.4" y2="128.9"/><line x1="540.0" y1="135.0" x2="527.4" y2="141.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 720.0 135.0 L 780.0 135.0"/><line x1="780.0" y1="135.0" x2="767.4" y2="128.9"/><line x1="780.0" y1="135.0" x2="767.4" y2="141.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="22" fill="#1e1e1e" text-anchor="start"><tspan x="30.0" y="37.6">Industrial IoT: deduplicate events, then reconcile physical transfers</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="45.0" y="124.8">Sensor and</tspan><tspan x="45.0" y="144.8">movement events</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="285.0" y="124.8">Validate and dedupe</tspan><tspan x="285.0" y="144.8">by event_id</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="555.0" y="124.8">Persistent</tspan><tspan x="555.0" y="144.8">event store</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="795.0" y="124.8">Match departure</tspan><tspan x="795.0" y="144.8">and arrival</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="30.0" y="242.8">Keep event_time separate from received_time</tspan><tspan x="30.0" y="262.8">A digital record does not prove that physical motion occurred</tspan></text>
+</svg>

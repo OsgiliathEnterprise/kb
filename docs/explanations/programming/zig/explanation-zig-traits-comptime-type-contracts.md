@@ -17,6 +17,8 @@ Zig has no built-in type classes (Rust traits, Haskell typeclasses), and its two
 1. **Dynamic interfaces** — opaque pointer + vtable + dynamic dispatch. Gives you familiar type contracts, but the runtime vtable is a hard barrier for the compiler, so it can't apply the optimizations it would on monomorphic code.
 2. **Comptime duck typing** — `anytype` / type argument `T` with compile-time reflection or assumptions about `T`'s methods. Monomorphized like C++ templates, violations caught at compile time, but the contract is *implicit* — callers and callees must document and follow it by hand.
 
+For a **closed set of known implementations**, a tagged union is another useful option: each branch retains its concrete type, and `inline else` can specialize dispatch at compile time. It avoids a vtable, but every implementation must be known when the union is defined, so third parties cannot add implementations outside it.
+
 A userland **convention** (no libraries, no language feature) closes the gap: a **Trait** is a *compile-time struct that contains related functions over a given type* — OCaml-module-inspired (the word "module" is already taken in Zig).
 
 ## The pattern

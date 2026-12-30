@@ -6,7 +6,7 @@ domain: security-privacy
 topic: attack-lifecycle
 source: Anthropic Research
 source_url: https://www.anthropic.com/research/attack-surface-reduction
-date: 2026-10-23
+date: 2026-12-30
 keywords:
 - knowledge-base
 - attack-lifecycle
@@ -30,31 +30,31 @@ Projects were split into three categories: **Public** (no auth at all), **Gated*
 ## Results across 25 projects (5M+ LOC, 17k+ configuration items)
 
 - **11 of 11 gated projects** had code unintentionally reachable without authentication.
-- **93 pre-auth entry surfaces** and **37 pre-auth state records** (data that pre-auth code can read/write) were catalogued.
+- In the gated cohort, **93 unnecessary pre-authentication surfaces** were found in default configurations, plus **37 locations** where code executed or state was recorded before authentication.
 - **61 configuration combinations** silently weakened security controls; **162 undocumented configuration combinations** existed in total, of which **94 silently disabled controls** and **68 were internally inconsistent** (two settings that contradict each other, both "valid").
-- A **hostname deny-list fail-open pattern** appeared in **4 projects**: when the deny-list check itself fails (parse error, timeout, empty list), the default is *allow* — a deny-list that fails open is an allow-list with extra steps.
+- A **hostname deny-list fail-open pattern** appeared in **4 projects**: with reverse-DNS lookups disabled, the server compared a hostname pattern against the client's IP string; the pattern could never match, so the deny rule never fired. The mechanism and its prerequisites are detailed below.
 
 The consistent theme: the dangerous surfaces were not exotic. They were ordinary routes, default configs, and error paths that no review ever classified by *who* could reach them.
 
 ## The Claude skill: three passes, fresh contexts
 
-The analysis is packaged as a Claude skill running **three sequential passes**, each starting from a fresh context and carrying only a short summary of the previous pass — long single-context analyses degrade, and the passes have different failure modes that fresh contexts prevent:
+The primary post describes **three sequential passes**. Each starts with an empty context window except for a short piece of context from the prior pass. Every pass inventories entry points and confirms findings with a **dynamic trace**, not static code presence alone.
 
-1. **Entry point inventory + dynamic verification** — list candidate entry points, then *trace each one dynamically* (send a request, run the CLI) to confirm it's actually reachable. Static presence is not reachability; the dynamic check filters out dead code, unregistered routes, and config-gated paths.
-2. **Gate design + test-suite regression** — for each confirmed surface, design the access gate (auth check, capability check, config gate) and add a **regression test that fails if the surface becomes reachable without the gate**. This is the durable artifact: the analysis doesn't rot because the test suite encodes it.
-3. **Non-default configuration gates, left for humans** — surfaces that are only reachable under non-default configurations get a *suggested* gate and are escalated to a human. The skill deliberately stops where judgment is required: an AI deciding that a weird-but-legitimate config should be locked down can break real users.
+1. **Default configuration** — find code reachable in the shipped default configuration but not used by intended default functionality. Design a gate, then run the project's own tests plus a black-box regression suite and require identical results to the baseline. Set aside any gate that would change non-default behavior for human review.
+2. **Early reachability** — find security-sensitive, complex code that runs before a hard gate such as authentication, without victim interaction, or before a protocol state transition. Propose reordering the configuration check or adding a guard that enforces state ordering.
+3. **Configuration interaction** — assess combinations that silently switch a security control off or degrade its efficacy. Propose rejecting the combination at configuration load; leave ambiguous gate changes to a human.
 
 Two auxiliary techniques round out the methodology:
 
 - **OSS-Scanner integration** — the attack-surface-reduction skill is being integrated *into* Anthropic's OSS-Scanner (the opt-in vulnerability-finding service for open source), so the methodology runs alongside the scanner's dependency and known-vuln data.
-- **Runtime logs vs configuration comparison** — diff what the logs show the software *actually did* against what the configuration claims it should do. A mismatch is either a bug or an undocumented behavior — both are findings.
+- **Runtime logs vs configuration comparison** — Anthropic also says Claude can compare runtime logs with configurations to find enabled functionality that should be disabled, such as unused parsers, legacy protocols, or dashboards.
 
 ## Why "reduce reachability" beats "patch vulnerabilities"
 
-1. **Unknown-vuln coverage.** A pre-auth surface you removed is safe against every vulnerability in its handler, known or not. A patch covers exactly one bug.
-2. **Configuration space is the real surface.** 162 undocumented combinations means the "secure by default" claim only holds for the default config — and defaults drift (upgrades, migrations, user edits).
-3. **Test-encoded results.** Pass 2 converts findings into failing-if-removed regression tests, so the reduction is maintained automatically, not re-audited.
-4. **Bounded judgment.** The human escalation point (pass 3) keeps AI in its lane: exhaustive inventory and verification, human decisions on ambiguous gates.
+1. **Unknown-vuln coverage.** A pre-auth surface you removed reduces exposure to every vulnerability in its handler, known or not. A patch covers exactly one bug.
+2. **Configuration space is the real surface.** The 162 undocumented combinations show why a secure default must be checked against realistic configuration space — and defaults drift through upgrades, migrations, and user edits.
+3. **Test-encoded defaults.** The default-configuration pass requires identical project and black-box regression results. Gates that would alter non-default behavior are escalated rather than silently shipped.
+4. **Human review where judgment is needed.** Ambiguous gates and changes to non-default behavior remain human decisions.
 
 ## Applying this to your own codebase
 
@@ -81,8 +81,13 @@ Some of the affected projects document that hostname rules depend on DNS lookups
 ### Gate implementation details from the skill
 
 - Every finding is confirmed by a **dynamic trace** of the program (not static presence alone).
-- For default-configuration findings, the skill designs and implements the gate, then runs the **project's own test suite plus a black-box regression suite** and requires **results identical to the baseline** — the gate must not change default behavior.
-- Reported real-world impact: fixes from this line of work have shipped in **OpenSSH 10.6** defaults (per secondary coverage of the research).
+- For default-configuration findings, the skill designs and implements the gate, then runs the **project's own test suite plus a black-box regression suite** and requires **results identical to the baseline**. Gates that change non-default configuration behavior are set aside for a human decision.
+
+## OpenSSH case study from the primary post
+
+- In **OpenSSH 10.4**, roughly **4,500 lines** of new/experimental ML-DSA-44 signature code were reachable by an unauthenticated client in a default `sshd`, even when the algorithm was excluded. That was about **16% of OpenSSH's pre-authentication code**; parsing and certificate CA verification happened before the configuration allow-list check.
+- The **10.5** check still had two gaps: it compared the client's advertised algorithm with a different key-type string embedded in the key blob, and certificate CA signatures could be verified before the configured allow-list was consulted.
+- The final changes shipped in **10.6**: encoded key types and certificate CA algorithms are checked against allow-lists **before deserialization or signature verification**. Anthropic says this removed roughly **one fifth** of the code that had been reachable unauthenticated, almost all of it ML-DSA-related.
 
 ## References
 

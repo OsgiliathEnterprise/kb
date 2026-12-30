@@ -5,7 +5,7 @@ domain: programming
 topic: data-structures
 source: HackerNews
 source_url: https://ruurtjan.com/articles/p99-0ms-autocomplete-for-240-million-domain-names
-date: 2026-10-19
+date: 2026-12-30
 keywords:
 - knowledge-base
 - data-structures
@@ -40,7 +40,7 @@ The client-side trick that buys time:
 
 Data sources: **Tranco** top-1M popular domains (the head, suggested first) and **CZDS** full gTLD domain lists (the tail). Results returned in rank order.
 
-![Diagram 1 — howto-p99-zero-ms-autocomplete-two-tier-index](howto-p99-zero-ms-autocomplete-two-tier-index-excalidraw-1.svg)
+**Diagram:** the in-memory head trie returns top-ranked suggestions first; the SSD-backed tail index supplies the remaining rank-ordered names.
 - **Head — in-memory character trie:** stores the precomputed top-8 suggestions for *every* prefix; a lookup is a walk of a few pointers. Worst case `O(len typed)`.
 - **Tail — SSD-backed memory-mapped block index:** CZDS domains sorted and delta-compressed into fixed-size blocks with a tiny in-memory directory (~27 MB). A lookup binary-searches the directory, then linearly scans one 256-name block. ~240M names take ~2.5 GB on disk; hot pages stay cached by the OS. Worst case `O(len typed * log N)`.
 
@@ -58,6 +58,12 @@ Both query length and domain count are bounded, so both structures are effective
 2. **Precompute next-char buckets server-side** so one request covers multiple future keystrokes.
 3. **Tier your data:** a small hot in-memory structure (trie) for the head + a compact mmap index for the long tail; both bounded -> effectively constant time.
 4. **Let the CDN absorb hot paths** and measure end-to-end, not just API latency — network dominates once you're past ~10 ms of compute.
+
+## Additional source details (verified 2026-12-30)
+
+- The primary article dates the case study to June 22, 2026. It bounds a response to at most 312 names, about 5 kB before compression and 2.5 kB after compression.
+- CZDS covers domains for most gTLDs, not ccTLDs; the article uses Tranco for the popular head and CZDS for the tail.
+- The latency target is end-to-end, not just API latency; the author notes that CDN caching and geo load balancing would be needed for broader reach.
 
 ## References
 

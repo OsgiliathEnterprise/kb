@@ -7,7 +7,7 @@ topic: ai-agent-security
 source: 'arXiv: INFUSE: A Unified Surface Benchmark for Indirect Prompt Injection
   in Agentic Systems (arXiv:2610.20776)'
 source_url: https://arxiv.org/abs/2610.20776
-date: 2026-10-18
+date: 2026-12-30
 keywords:
 - knowledge-base
 - ai-agent-security
@@ -43,16 +43,23 @@ INFUSE (cs.CR / cs.AI, 2026) is a benchmark for **indirect prompt injection (IPI
 
 ## Results
 
-- Mean ASR across the 19 LLMs: **19.6%** — indirect injection succeeds on roughly one in five adversarial runs even in default configurations.
-- Prompt hardening cuts ASR from **58.2% → 14.3%** — substantial but far from elimination; the residual 14.3% is the floor a system-prompt-only defense leaves open.
+- Mean ASR across the 19 LLMs: **19.6%** under LLM-based evaluation and **15.4%** under heuristic verification — indirect injection succeeds on roughly one in five adversarial runs even in default configurations.
+- Per-model ASR-L ranges from **3.2% to 41.9%**, so the mean conceals substantial model-dependent exposure.
+- The evaluation produced **41,824 adversarial trajectories**, including **26,220 without defenses**, plus **720 benign reference runs**.
+- Prompt hardening cuts ASR from **58.2% → 14.3%** — substantial but far from elimination; the residual 14.3% is the floor a system-prompt-only defense leaves open. Existing guard models provide limited protection.
 - The per-LLM spread in the full results table (paper, Table 1) is the lookup reference for which models are most susceptible to each threat category.
+
+## Implementation and Reproduction
+
+The paper is by **Thuy Dung Nguyen, Jingyi Guo, Rana Seda Dubauskas, Sreepriya Damuluru, Taylor T. Johnson, and Kevin Leach**. The [INFUSE repository](https://github.com/judydnguyen/infuse) is MIT-licensed and targets Python 3.10+. It covers four injection surfaces (`FILE_CONTENT`, `CONFIG_FILE`, `FILENAME`, and `ARCHIVE_CONTENT`) and 11 defenses, and measures both **ASR** and whether the agent still completes the original task (**utility**). Docker must be running for `infuse run` and `infuse batch`; results are written under `./results/` unless `DATA_ROOT_PATH` is set.
 
 ## Relevance to Our Domain
 
-INFUSE is the citable baseline for "how exposed is our agent to injected instructions in external content?" The 19.6% mean ASR and the 14.3% post-hardening floor are the numbers to use when arguing that **system-prompt hardening is necessary but not sufficient** for IPI defense — input provenance labeling, tool-surface restrictions, and output filtering remain the load-bearing controls. The 5-category threat taxonomy is also reusable as a checklist when reviewing agent attack-surface design (see the [agent security](.) notes).
+INFUSE is the citable baseline for "how exposed is our agent to injected instructions in external content?" The 19.6% mean ASR and the 14.3% post-hardening floor are the numbers to use when arguing that **system-prompt hardening is necessary but not sufficient** for IPI defense — input provenance labeling, tool-surface restrictions, and output filtering remain the load-bearing controls. The 5-category threat taxonomy is also reusable as a checklist when reviewing agent attack-surface design. Because the repository scores utility as well as attack success, reproductions should report both: an attack can succeed while the agent fails the underlying task, or follow a malicious instruction while still completing the legitimate work.
 
 ## References
 
-- Paper: https://arxiv.org/abs/2610.20776
-- Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2610.20776 (citationCount: 0)
+- Paper: https://arxiv.org/abs/2610.20776 — DOI: https://doi.org/10.48550/arXiv.2610.20776
+- Reproduction repository: https://github.com/judydnguyen/infuse
+- Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2610.20776 (citationCount: 0 as of 2026-10-18)
 - Related work: adaptive attacks against IPI defenses (arXiv:2503.00061); HashJack URL-based IPI (Cato Networks); Writer.com data exfiltration case study (PromptArmor)

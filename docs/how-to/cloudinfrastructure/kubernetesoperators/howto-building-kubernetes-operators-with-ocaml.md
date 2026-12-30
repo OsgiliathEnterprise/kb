@@ -18,14 +18,14 @@ keywords:
 
 ## The library and Kubernetes support
 
-- `kube.0.1.3` supports **Kubernetes 1.34, 1.35, 1.36, 1.37** (integration-tested against real API servers). Older clusters may work through the generic client but aren't supported; the range doesn't imply coverage of every alpha feature.
+- The **GitHub v0.2.0 release** supports **Kubernetes 1.34 through 1.38** and passed the full integration scenario against real API servers. The opam package page still listed `kube.0.1.3` during the 2026-12-29 check; that release covers 1.34–1.37. Older clusters may work through the generic client but are not supported; compatibility does not imply coverage of every alpha feature.
 - It's a **native OCaml 5 implementation**, not a binding to Go's `client-go`. The HTTP/1.1 transport uses Unix sockets + the OCaml TLS library. Watches and controller workers run on system threads with cooperative cancellation.
-- Built-in resource records and JSON codecs are **generated from checksum-pinned Kubernetes OpenAPI schemas**. Each minor has a separate schema library (`kube.api.v1_34` … `kube.api.v1_37`) sharing the same runtime. The tutorials use `Kube_api_v1_36` for 1.36 resource types — that doesn't restrict operators to a 1.36 cluster.
+- Built-in resource records and JSON codecs are **generated from checksum-pinned Kubernetes OpenAPI schemas**. Each minor has a separate schema library (`kube.api.v1_34` … `kube.api.v1_38` in v0.2.0) sharing the same runtime. The tutorials use `Kube_api_v1_36` for 1.36 resource types — that doesn't restrict operators to a 1.36 cluster.
 - Above the client sit **LIST/WATCH caches, a work queue, and retries**. `Kube.Operator` handles process startup, credentials, shutdown, diagnostics, and optional leader election. Application code describes *what should exist*.
 
-## Version freshness check (2026-11-17)
+## Version freshness check (2026-12-29)
 
-`kube.0.1.3` is **still the latest opam release** (published 2026-09-10, Apache-2.0). Notable from the opam metadata: requires **OCaml ≥ 5.1** and **dune ≥ 3.15**; the crypto/TLS stack is pure-OCaml (`tls` ≥ 2.1.1, `x509`, `mirage-crypto-rng`, `ca-certs`), consistent with the "no Go bindings" claim — no FFI to `client-go` anywhere in the dependency set.
+GitHub's latest release is **v0.2.0**, tagged 2026-12-22; it adds the `kube.api.v1_38` bindings for Kubernetes 1.38. The [opam package page](https://opam.ocaml.org/packages/kube/) still showed **kube 0.1.3** (published 2026-09-10, Apache-2.0), so do not assume `opam install kube.0.2.0` is available: check opam before using a version-pinned install. The opam metadata requires **OCaml ≥ 5.1** and **dune ≥ 3.15**; the crypto/TLS stack is pure-OCaml (`tls` ≥ 2.1.1, `x509`, `mirage-crypto-rng`, `ca-certs`), consistent with the "no Go bindings" claim.
 
 ## Same pattern, different language
 
@@ -95,6 +95,26 @@ Config_maps.apply_owned ~cancel:request.cancel client
   (desired_config_map greeting)
 ```
 
+## Import an existing CRD
+
+The installed `ocaml-kube` command can also import an existing `apiextensions.k8s.io/v1` CRD instead of starting from OCaml types. It selects the CRD's unique storage version and generates an independent typed operator project:
+
+```bash
+ocaml-kube scaffold \
+  --crd deploy/widgets.example.dev.yaml \
+  --output widget-operator
+```
+
+Use `--version v1beta1` to select another served version. In CI, `--deny-raw` makes unsupported schema mappings fail instead of silently generating raw-JSON fallbacks:
+
+```bash
+ocaml-kube scaffold --deny-raw \
+  --crd deploy/widgets.example.dev.yaml \
+  --output widget-operator
+```
+
+The output must not already exist. The generator preserves the selected CRD schema, creates typed records/codecs, a controller and finalizer skeleton, RBAC, Deployment, sample, and container files; application-specific reconciliation is still required.
+
 ## Running against a cluster
 
 The smoke test stops the controllers and deletes the sample resources but leaves the cluster available. When finished:
@@ -113,4 +133,7 @@ These are small examples for learning the API and controller patterns; for compl
 - [Building Kubernetes operators with OCaml (DEV.to / thevilledev)](https://dev.to/thevilledev/building-kubernetes-operators-with-ocaml-1n1j)
 - [ocaml-kube repository](https://github.com/thevilledev/ocaml-kube)
 - [kube-ocaml-examples (three operator tutorials)](https://github.com/thevilledev/kube-ocaml-examples)
-- [kube on opam (0.1.3, latest — 2026-09-10)](https://opam.ocaml.org/packages/kube/)
+- [kube on opam (0.1.3 shown at the 2026-12-29 check)](https://opam.ocaml.org/packages/kube/)
+- [ocaml-kube v0.2.0 release (2026-12-22)](https://github.com/thevilledev/ocaml-kube/releases/tag/v0.2.0)
+- [Kubernetes compatibility matrix](https://github.com/thevilledev/ocaml-kube/blob/main/docs/compatibility.md)
+- [Operator scaffolding and CRD import](https://github.com/thevilledev/ocaml-kube/blob/main/docs/scaffolding.md)

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 828.0 218.0" width="828" height="218">
+<rect x="16.0" y="-4.0" width="828.0" height="218.0" fill="#ffffff"/>
+<rect x="40.0" y="80.0" width="180.0" height="110.0" rx="8" fill="#cce5ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="280.0" y="80.0" width="220.0" height="110.0" rx="8" fill="#fff3cd" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="560.0" y="80.0" width="260.0" height="110.0" rx="8" fill="#d4edda" stroke="#1e1e1e" stroke-width="1.5"/>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="36.0">OpenCode 2.7 Code Mode permission flow</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="112.8">Code Mode script</tspan><tspan x="55.0" y="132.8">fetch(opencode://...)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="295.0" y="112.8">opencode_api gate</tspan><tspan x="295.0" y="132.8">method + pathname rules</tspan><tspan x="295.0" y="152.8">blanket deny still wins</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="575.0" y="112.8">Curated internal API</tspan><tspan x="575.0" y="132.8">84 allowed routes (PR)</tspan><tspan x="575.0" y="152.8">external HTTP unchanged</tspan></text>
+</svg>

@@ -21,6 +21,8 @@ G1 is now the default garbage collector when none is specified on the command li
 - **No change needed** for most apps: if you don't set `-XX:+Use...GC`, you now get G1 in every environment.
 - **Escape hatch:** `-XX:+UseSerialGC` still gives you pure, unchanged Serial GC — use it if you observe notable differences for your profile. G1 is "not the best everywhere, but certainly the best to start off with."
 
+JEP 523's primary text also makes its scope explicit: **explicit collector selection always overrides the default**, no existing collector is deprecated or removed, and the change does not alter G1's own behavior. Its testing goal is that constrained-environment workloads should show no significant degradation in throughput, latency, memory footprint, or startup time after comparing G1 with Serial across varied workloads.
+
 ## G1 behavioral changes
 
 ### Heap sizing no longer fights itself: `MinHeapFreeRatio`/`MaxHeapFreeRatio` default to 0/100

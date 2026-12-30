@@ -396,6 +396,23 @@ def rewrite_internal_links(content: str, rel_dest: Path, basename_map: dict, kno
             stripped = [p for p in base.split('/') if p not in ('..', '.', '')]
             if stripped:
                 target_dir = '/'.join(stripped)
+                if target_dir not in known_dirs:
+                    # KB source directory names may contain hyphens or uppercase
+                    # letters that sanitize_dirname() removes in docs/. Resolve
+                    # the same directory link after applying those rules so the
+                    # rewritten docs-relative link does not remain broken. Also
+                    # sanitize the full resolved candidate to preserve its
+                    # Diátaxis prefix when the source link omits that prefix.
+                    sanitized_target_dir = '/'.join(
+                        sanitize_dirname(p) for p in stripped
+                    )
+                    sanitized_cand_dir = '/'.join(
+                        sanitize_dirname(p) for p in cand_dir.split('/')
+                    )
+                    for candidate in (sanitized_target_dir, sanitized_cand_dir):
+                        if candidate in known_dirs:
+                            target_dir = candidate
+                            break
                 if target_dir in known_dirs:
                     rel = os.path.relpath(target_dir, start=from_dir).replace(os.sep, '/')
                     if rel != base.rstrip('/'):

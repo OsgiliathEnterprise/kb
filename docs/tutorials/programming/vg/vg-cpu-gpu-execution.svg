@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6.0 -4.0 948.0 313.0" width="948" height="313">
+<rect x="6.0" y="-4.0" width="948.0" height="313.0" fill="#ffffff"/>
+<rect x="30.0" y="90.0" width="190.0" height="90.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="330.0" y="90.0" width="190.0" height="90.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="630.0" y="90.0" width="190.0" height="90.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 220.0 135.0 L 330.0 135.0"/><line x1="330.0" y1="135.0" x2="317.4" y2="128.9"/><line x1="330.0" y1="135.0" x2="317.4" y2="141.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 520.0 135.0 L 630.0 135.0"/><line x1="630.0" y1="135.0" x2="617.4" y2="128.9"/><line x1="630.0" y1="135.0" x2="617.4" y2="141.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 820.0 135.0 L 710.0 135.0"/><line x1="710.0" y1="135.0" x2="722.6" y2="141.1"/><line x1="710.0" y1="135.0" x2="722.6" y2="128.9"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="22" fill="#1e1e1e" text-anchor="start"><tspan x="30.0" y="37.6">VG: CPU calls GPU; runtime manages transfer and synchronization</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="45.0" y="124.8">cpu main()</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="345.0" y="124.8">gpu twice()</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="645.0" y="124.8">Array&lt;int&gt; a</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="220.0" y="115.4">call twice(&amp;a)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="520.0" y="115.4">parallel for</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="710.0" y="115.4">read; wait if needed</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="30.0" y="242.8">Vulkan target: asynchronous dispatch and managed barriers</tspan><tspan x="30.0" y="262.8">Native target: CPU compute only</tspan></text>
+</svg>

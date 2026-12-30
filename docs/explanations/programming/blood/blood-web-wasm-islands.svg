@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 828.0 178.0" width="828" height="178">
+<rect x="16.0" y="-4.0" width="828.0" height="178.0" fill="#ffffff"/>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="36.0">Blood Web delivery tiers</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="92.8">Tier 0: static HTML</tspan><tspan x="40.0" y="112.8">0 B JS + 0 B WASM</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="280.0" y="92.8">Tier 1: small JS runtime</tspan><tspan x="280.0" y="112.8">copy, tabs, theme</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="560.0" y="92.8">Tier 2: WASM islands</tspan><tspan x="560.0" y="112.8">zero-import wasm32</tspan></text>
+</svg>

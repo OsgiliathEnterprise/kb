@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 16.0 988.0 238.0" width="988" height="238">
+<rect x="16.0" y="16.0" width="988.0" height="238.0" fill="#ffffff"/>
+<rect x="40.0" y="40.0" width="190.0" height="70.0" rx="8" fill="#e8f4ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="280.0" y="40.0" width="190.0" height="70.0" rx="8" fill="#fff4e8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="520.0" y="40.0" width="190.0" height="70.0" rx="8" fill="#e8fff0" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="760.0" y="40.0" width="220.0" height="70.0" rx="8" fill="#ffe8e8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="520.0" y="160.0" width="460.0" height="70.0" rx="8" fill="#f0e8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="77.8">Order confirmed</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="295.0" y="77.8">Verify payment and transaction_id</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="535.0" y="77.8">Send purchase event once</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="775.0" y="77.8">Guard refreshes with sessionStorage</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="240.0" y="77.8">-&gt;</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="480.0" y="77.8">-&gt;</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="720.0" y="77.8">-&gt;</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="535.0" y="197.8">Reconcile paid backend orders with GA4 purchase events</tspan></text>
+</svg>

@@ -5,7 +5,7 @@ domain: programming
 topic: web-realtime
 source: DEV.to Tech News
 source_url: https://dev.to/sachin_rajput_1361bca0230/real-time-collaboration-with-socketio-how-to-sync-drawing-events-across-multiple-users-470g
-date: 2026-10-23
+date: 2026-12-30
 keywords:
 - knowledge-base
 - web-realtime
@@ -96,6 +96,18 @@ socket.on("draw", (payload) => {
 
 The server must verify the socket joined that board and that every coordinate/style value is valid before broadcasting. The originating client can **draw locally for responsiveness** while remote clients render the broadcast — *optimistic local rendering*.
 
+## Official Socket.IO v4 behavior to account for
+
+The [Socket.IO v4 documentation](https://socket.io/docs/v4/) confirms that rooms are a **server-only** concept and that `socket.to(room).emit(...)` excludes the sender, matching the optimistic local-rendering pattern above. On disconnection, a socket automatically leaves all rooms; room membership is not persistent state to recover manually.
+
+Delivery and buffering are different cases:
+
+- Broadcasting to currently disconnected clients does not deliver the event; the application must persist and recover missed operations.
+- By default, events emitted by a disconnected **client socket** are buffered until reconnection. This can produce a spike of events after recovery; check `socket.connected` or use volatile events where appropriate.
+- Room broadcasting works across multiple servers only with a compatible shared adapter, such as the Redis adapter. The default in-memory adapter is local to one server.
+
+These behaviors sharpen the recovery, ordering, and scaling tests below rather than changing the basic room example.
+
 ## Step 6: real-world edge cases
 
 - **Reconnection** — a disconnected user misses events; reconnecting the socket alone does not restore them. Define a recovery strategy: fetch a saved board **snapshot** and replay operations that happened after.
@@ -118,3 +130,7 @@ Treating recovery, ordering, performance, access control, and persistence as par
 ## References
 
 - [Real-Time Collaboration with Socket.IO: How to Sync Drawing Events Across Multiple Users (DEV.to)](https://dev.to/sachin_rajput_1361bca0230/real-time-collaboration-with-socketio-how-to-sync-drawing-events-across-multiple-users-470g)
+- [Socket.IO v4: Introduction](https://socket.io/docs/v4/)
+- [Socket.IO v4: Rooms](https://socket.io/docs/v4/rooms/)
+- [Socket.IO v4: Broadcasting events](https://socket.io/docs/v4/broadcasting-events/)
+- [Socket.IO v4: Offline behavior](https://socket.io/docs/v4/client-offline-behavior/)

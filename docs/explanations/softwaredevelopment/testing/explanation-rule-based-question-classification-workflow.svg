@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 948.0 298.0" width="948" height="298">
+<rect x="16.0" y="-4.0" width="948.0" height="298.0" fill="#ffffff"/>
+<rect x="40.0" y="80.0" width="180.0" height="70.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="260.0" y="80.0" width="180.0" height="70.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="480.0" y="80.0" width="180.0" height="70.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="700.0" y="80.0" width="180.0" height="70.0" rx="8" fill="#d0bfff" stroke="#1e1e1e" stroke-width="1.5"/>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="32.8">Screening questions: forms -&gt; rules -&gt; predictions -&gt; scored evaluation</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="52.0" y="103.2">Greenhouse forms</tspan><tspan x="52.0" y="120.7">1,027 questions / 46 companies</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="272.0" y="103.2">rules.py</tspan><tspan x="272.0" y="120.7">4 regexes checked in order</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="492.0" y="103.2">Predictions CSV</tspan><tspan x="492.0" y="120.7">columns: text,topic</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="712.0" y="103.2">score.py</tspan><tspan x="712.0" y="120.7">baseline + known misses</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="211.2">Keep exact wording with answers: a topic is not an answer. Batch 2 reported 75 on-topic questions and 67 caught.</tspan></text>
+</svg>

@@ -30,14 +30,16 @@ That set the question for [Roc](https://roc-lang.org/) — a functional language
 - **Method**: 144 benchmark cases (compression levels L1–L12 × 12 files), median across 15 runs per case, on two machines: 2021 M1 MacBook Pro and AMD Ryzen 9 3900X (Ubuntu).
 - **Reproducibility**: a [pinned benchmark script](https://gist.github.com/rtfeldman/7b6830809149867b79761ffb8e0456c3) (pins Roc compiler revision and roc-deflate version). Note from the author: the script was AI-generated and not vetted for security.
 
-## The result: under 10% slower
+## The result: single-digit median slowdowns, but input-dependent outcomes
 
-`roc-deflate` was slower than libdeflate in **all 144 cases**, but by little:
+On average, `roc-deflate` was slower than libdeflate across the 144 benchmark cases:
 
 | Machine | Median slowdown |
 | --- | --- |
 | AMD Ryzen 9 3900X (x64) | **8.9%** |
 | 2021 M1 MacBook Pro (arm64) | **2.6%** |
+
+The per-input results were not uniformly slower: the source reports a worst case **18% slower** and a best case **slightly over 18% faster**. The faster cases reflect differences between the two implementations, not a magical Roc-only optimization; the author explicitly says C still has the higher performance ceiling.
 
 Sample points (L1 compression, MB/s, median of 15 runs): samba 344.00 (C) vs 309.79 (Roc); nci 601.03 vs 529.49; x-ray 145.93 vs 134.66.
 
@@ -68,13 +70,22 @@ The check looks redundant, but failures become unreachable after the early retur
 
 In Roc, `a + b` desugars to `a.plus(b)`. For a `U64`, `plus` includes an overflow check; [`plus_wrap`](https://www.roc-lang.org/docs/main/Num/#U64.plus_wrap) does not. CPUs do wrapping integer arithmetic in one instruction (see [danluu.com/integer-overflow](https://danluu.com/integer-overflow)), so when the compiler *can't* prove overflow is impossible, `plus_wrap` buys a speedup. When it *can* prove it, both compile identically.
 
-## What's left
+## What the author said was left in October 2026
 
 - Room for improvement on **x64** specifically, and in the Roc compiler's optimization pipeline.
-- Streaming API support in roc-deflate.
-- Roc 0.1.0 (eight years in the making) is the next milestone; the author is focusing on it until release.
+- At the time of the source article, streaming API support was not yet implemented in roc-deflate.
+- Roc 0.1.0 was described as weeks away, with the author focusing on it until release. These are **historical source claims**, not independently verified current status as of 2026-12-30.
 
-**Key takeaway**: pure functional + a performance-minded compiler can close the gap to tuned C to single-digit percentages on a memory-bound compression kernel — and the remaining gap is mostly architecture-specific SIMD, which is the one thing a pure language can't touch.
+## Safety and security properties from the source
+
+The performance result comes with explicit trade-offs, not just speed:
+
+- **Memory safety:** Roc has no `unsafe`-style opt-out from memory safety or bounds checks.
+- **Purity and side effects:** pure functions use thin arrows such as `Bool -> Bool`; effectful functions use thick arrows such as `Bool => Bool`. The type system cannot be bypassed.
+- **Supply-chain boundaries:** Roc has no arbitrary FFI and Roc packages do not support build scripts, limiting what a compromised pure package can directly do.
+- **Determinism:** pure functions are designed to return the same values for the same arguments across targets, apart from outcomes such as running out of memory or failing to terminate.
+
+**Key takeaway**: on this memory-bound compression kernel, a performance-minded pure functional implementation achieved single-digit **median** gaps to tuned C on two machines, while input-dependent results and explicit safety/purity guarantees mattered as much as the headline average.
 
 ## Diagram
 
