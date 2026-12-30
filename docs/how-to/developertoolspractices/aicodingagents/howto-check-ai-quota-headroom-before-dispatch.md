@@ -76,6 +76,20 @@ Top up, switch plan, or shrink the task before you dispatch — not after you're
 
 When an account fits: `RECOMMEND: dispatch on 'acct-b' — it has headroom for this task.` Bring your own numbers with `--rates-file`.
 
+## Related Post-Mortem and Attribution Features
+
+The same stdlib-only CLI also reconstructs spending after the fact from local billing exports and session logs:
+
+```bash
+# Attribute estimated spend by Claude Code project directory.
+blackbox-bill report --by-project
+
+# Rank subagent token share using sidechain transcript messages.
+blackbox-bill report --by-agent --top 10
+```
+
+It reads `~/.claude/projects/**/*.jsonl` and `~/.codex/sessions/`, reports matched versus orphaned spend, normalizes free-form billing-pool labels into canonical pools, and maps unrecognized labels to `unknown` rather than silently dropping them. Tokenizer-aware figures are also available through `--tokenizer legacy|claude-4.7` or an explicit `--tokenizer-factor`. These are local, deterministic analyses: no network calls or API keys are required. The documented exit codes are `0` for success and `2` for usage errors such as an unreadable CSV or unknown plan; missing local-log directories produce warnings rather than failures.
+
 ## Honest limitations (from the author)
 
 - **Limits are self-declared.** The dashboard is exactly as right as your `limits.json`; if a plan cap changes and the file doesn't, the dashboard is wrong in the expected way — keep numbers conservative.
@@ -89,10 +103,6 @@ When an account fits: `RECOMMEND: dispatch on 'acct-b' — it has headroom for t
 - **Latest release: 0.3.0** (only 0.2.0 → 0.3.0 published so far) — the headroom/dispatch-simulate features in this note are current; no newer CLI to learn yet.
 - `requires-python: >=3.9`, zero third-party dependencies confirmed on the package metadata.
 - Upstream summary: *"Explain where your AI-coding-tool money went: billing black-box explainer with tokenizer-aware per-project and subagent cost attribution"* — the attribution layer (per-project / per-subagent splits from tokenizer counts) is the post-mortem half; `headroom` is the pre-flight half added in 0.3.0.
-
-## Diagram
-
-![Diagram 1 — howto-check-ai-quota-headroom-before-dispatch](howto-check-ai-quota-headroom-before-dispatch-excalidraw-1.svg)
 
 ## References
 

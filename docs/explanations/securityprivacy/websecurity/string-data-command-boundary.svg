@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 36.0 1028.0 308.0" width="1028" height="308">
+<rect x="16.0" y="36.0" width="1028.0" height="308.0" fill="#ffffff"/>
+<rect x="40.0" y="60.0" width="300.0" height="80.0" rx="0" fill="#f9e0a3" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="400.0" y="60.0" width="300.0" height="80.0" rx="0" fill="#c4e0f2" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="760.0" y="60.0" width="260.0" height="80.0" rx="0" fill="#ffd8d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="240.0" width="300.0" height="80.0" rx="0" fill="#d9ccff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="400.0" y="240.0" width="300.0" height="80.0" rx="0" fill="#cdeac0" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="760.0" y="240.0" width="260.0" height="80.0" rx="0" fill="#f9e0a3" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 340.0 100.0 L 400.0 100.0"/><line x1="400.0" y1="100.0" x2="387.4" y2="93.9"/><line x1="400.0" y1="100.0" x2="387.4" y2="106.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 700.0 100.0 L 760.0 100.0"/><line x1="760.0" y1="100.0" x2="747.4" y2="93.9"/><line x1="760.0" y1="100.0" x2="747.4" y2="106.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 340.0 280.0 L 400.0 280.0"/><line x1="400.0" y1="280.0" x2="387.4" y2="273.9"/><line x1="400.0" y1="280.0" x2="387.4" y2="286.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="190.0" y="102.5">Raw string</tspan><tspan x="190.0" y="120.0">SQL / shell / HTML</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="550.0" y="102.5">Interpreter</tspan><tspan x="550.0" y="120.0">commands + data share syntax</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="890.0" y="102.5">Injection / parsing</tspan><tspan x="890.0" y="120.0">ambiguity</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="190.0" y="282.4">Structured data</tspan><tspan x="190.0" y="299.9">array / ID / tagged union</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="550.0" y="282.4">Safe API</tspan><tspan x="550.0" y="299.9">parameterized / typed boundary</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle"><tspan x="890.0" y="282.4">Unicode confusables</tspan><tspan x="890.0" y="299.9">visual != semantic</tspan></text>
+</svg>

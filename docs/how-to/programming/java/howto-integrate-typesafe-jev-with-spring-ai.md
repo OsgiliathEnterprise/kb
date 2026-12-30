@@ -17,15 +17,16 @@ keywords:
 
 TypeSafe launched **Jev** on 2026-09-15: a "System One" model that refuses to generate text. You send it a `state` (any text or JSON) plus typed questions; it returns typed answers with calibrated probabilities in one round trip (~70–500 ms regardless of question count). Spring AI shipped a Java integration the same week, and community SDKs followed — so Jev can now sit inside a standard Spring pipeline as a cheap decision layer in front of (or instead of) an LLM.
 
-## The three question primitives
+## The question primitives
 
 | Type | Answers | Returns | Limits |
 | --- | --- | --- | --- |
 | `noul` | Is this true? | `noul` probability 0–1 | no separate confidence field; optional `true`/`false` criteria pair |
 | `choice` | Which of these options? | winning option + full distribution + `confidence` | up to 255 options (criteria is a **map** `{option: description}`) |
 | `score` | Which level on an ordered rubric? | probability-weighted position + `legend` + probabilities + confidence | 2–10 levels (criteria is an **array**, low end first; score can land *between* levels) |
+| `box` | Where is the target in an image? | four edges (`top`, `bottom`, `left`, `right`) + `confidence` | requires an image and `TypeSafe-Danger-Zone-Images: true`; no `criteria`; prototype-only, not production-ready |
 
-All questions in a request see the same state, evaluate independently and in parallel, and return under the caller-chosen keys — batching many decisions into one call is essentially free.
+All questions in a request see the same state, evaluate independently and in parallel, and return under the caller-chosen keys — batching many decisions into one call is essentially free. A Box always returns a location, even when the target is absent; pair it with a Noul asking whether the target exists and ignore the box when that Noul is low.
 
 ```json
 {
@@ -113,7 +114,7 @@ The guard advisor is the highest-leverage piece: guardrails are Jev's officially
 1. **`confidence` is distribution shape, not accuracy.** A concentrated probability distribution yields high confidence; a flat one means several outcomes are plausible. `noul` has *no* confidence field — its middle band (e.g. 0.35–0.65) represents business uncertainty and should route to review.
 2. **Never carry thresholds across primitives.** A Noul of 0.5 means "the model cannot tell", not "moderate". Complementary Nouls do not sum to 1, and a two-option Choice is *not* equivalent to two Nouls — TypeSafe's own published example shows the same question asked as Noul vs yes/no Choice pointing in opposite directions (noul=0.22 vs choice `no`=0.99).
 3. **Score levels are ordered, not metric.** You may threshold on expectation (`score > 1.5`); you must not treat "1.6 on a three-level scale" as "80% frustrated" and do arithmetic with it.
-4. **Add an `other`/escape-hatch option to Choices** — probabilities sum to 1, so without one, mass for unlisted answers lands on the least-wrong option *with respectable confidence*.
+4. **Handle inputs outside the Choice list explicitly** — probabilities sum to 1, so unlisted answers otherwise land on the least-wrong option. Current TypeSafe documentation recommends a companion Noul asking whether any option fits; an `other`/`none of the above` option is possible but may compete with the real options.
 5. **Confidence is your escalation policy.** Act above a threshold, escalate below it — the policy becomes a number in config instead of a paragraph in a prompt.
 
 ## Where Jev fits (and doesn't)
@@ -134,11 +135,15 @@ High-volume bounded decisions where a frontier LLM is overkill: support ticket r
 TypeSafe released **Jev 1.14.0** on 2026-10-14 (available under `jev-preview`), with small across-the-board improvements and the largest gain in **multi-lingual support**. The release also introduced experimental capabilities gated behind API-header flags — explicitly *not* production-vetted:
 
 - **Composable images** (`TypeSafe-Danger-Zone-Images: true`): Jev turns out to have been multimodal all along. Images are supplied via a find-and-replace in `assets` and can be placed anywhere the JSON interface accepts text — `state`, `instructions`, or even `criteria`. Caveat from TypeSafe: multimodal performance is below pure text; decompose questions into the simplest parts.
-- **`box` type**: the first primitive that is not a decision type — it returns a single bounding box. Available only on `jev-1.14.0`. Signals TypeSafe's expansion "beyond smart-if statements".
+- **`box` type**: the first primitive that is not a decision type — it returns a single bounding box. Available with `jev-1.14.0` or later and the images opt-in header. Signals TypeSafe's expansion "beyond smart-if statements".
 - **Longer context** (`TypeSafe-Danger-Zone-Long-Context: true`): the production context limit was an intentional reliability guardrail, now opt-in removable.
 - **Jaggedness opt-in**: you can allow TypeSafe to see your queries to help find model failures (they still claim not to train on them).
 
 Access also changed: API keys are now issued directly from the **TypeSafe console** (console.typesafe.ai) rather than by waitlist. For the Spring AI integration above, the primitives and API shape are unchanged — the danger-zone flags are header-level additions to the same `POST /v1/systemone` contract.
+
+## Current documentation check (2026-12-29)
+
+The official TypeSafe documentation now lists **Box** alongside Noul, Choice, and Score. Box responses use normalized image coordinates and require the images opt-in header; the documentation explicitly labels images/Box as not yet production-ready. It also notes that Choice can lean toward the first listed option, so shuffle important option lists and retest. The original Spring Blog URL returned HTTP 404 during this check; use the official TypeSafe references below for the current request and response contract.
 
 ## References
 
@@ -147,3 +152,6 @@ Access also changed: API keys are now issued directly from the **TypeSafe consol
 - [Jamil: I Built the First Java SDK for Jev (DEV.to)](https://dev.to/jamilxt/i-built-the-first-java-sdk-for-jev-typesafes-system-one-model-2m37)
 - [TypeSafe: Introducing System One Models and Jev](https://typesafe.ai/blog/introducing-system-one-models-and-jev)
 - [Learn Jev: Noul, Choice and Score primitives](https://learnjev.com/tutorials/three-primitives)
+- [TypeSafe AI: question primitives](https://docs.typesafe.ai/primitives)
+- [TypeSafe AI: Box primitive](https://docs.typesafe.ai/primitives/box)
+- [TypeSafe AI: System One HTTP API](https://docs.typesafe.ai/api/system-one)

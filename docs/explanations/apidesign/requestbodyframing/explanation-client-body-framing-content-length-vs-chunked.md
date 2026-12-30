@@ -6,7 +6,7 @@ domain: api-design
 topic: request-body-framing
 source: DEV.to Tech News
 source_url: https://dev.to/sergey_shinder_ab2d943365/we-streamed-our-claims-file-to-save-memory-and-the-insurers-gateway-asked-how-long-it-was-12c1
-date: 2026-10-28
+date: 2026-12-30
 keywords:
 - knowledge-base
 - request-body-framing
@@ -37,6 +37,11 @@ Download the file to the pod's local disk and pass `requests` an **open file**: 
 **Lesson**: changing how a program *holds* a file can silently change the *wire format*. When integrating with partner gateways, pin the framing explicitly (open file or precomputed length) and test against the real contract — headers included — not a lenient mock.
 
 ![Diagram 1 — explanation-client-body-framing-content-length-vs-chunked](explanation-client-body-framing-content-length-vs-chunked-excalidraw-1.svg)
+
+## Implementation details verified against current documentation (2026-12-30)
+
+- Pass an open file in **binary mode** when using `requests`; the library can then supply a byte `Content-Length`. A generator or iterator without a length produces chunk-encoded requests.
+- [RFC 9110 §15.5.12](https://httpwg.org/specs/rfc9110.html#status.411) defines `411 Length Required` for a request without a defined `Content-Length`; [MDN's chunked POST example](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/411) shows the same gateway behavior.
 
 ## Further reading
 

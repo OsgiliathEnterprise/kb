@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 768.0 258.0" width="768" height="258">
+<rect x="16.0" y="-4.0" width="768.0" height="258.0" fill="#ffffff"/>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="36.0">Aegis MCP gateway enforcement layers</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="92.8">1. Identity</tspan><tspan x="40.0" y="112.8">token to actor and groups</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="280.0" y="92.8">2. Action and scope</tspan><tspan x="280.0" y="112.8">read, mutate, destructive</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="540.0" y="92.8">3. Policy and approval</tspan><tspan x="540.0" y="112.8">deny overrides, single-use approval</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="192.8">4. Tamper-evident audit and fail-closed decision before any engine API call</tspan></text>
+</svg>

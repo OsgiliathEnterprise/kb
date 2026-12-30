@@ -5,7 +5,7 @@ domain: cloud-infrastructure
 topic: networking
 source: DEV.to Tech News
 source_url: https://dev.to/mihai_leanzero/atlassian-cloud-ip-ranges-2027-allowlist-and-webhook-ips-ife
-date: 2026-10-30
+date: 2026-12-30
 keywords:
 - knowledge-base
 - networking
@@ -14,7 +14,7 @@ keywords:
 ---
 # How to Update Your Atlassian Cloud IP Allowlist Before 1 January 2027
 
-On 1 January 2027, Atlassian Cloud adds **131.162.88.0/21** to the IP ranges it uses. If your webhook receiver sits behind a firewall with a pasted list of Atlassian IPs, that list goes out of date. The change is **additive only** — nothing stops working before January, but after that date a firewall missing the new block will drop webhooks, Connect lifecycle calls, and "other requests from Atlassian to your app" that originate from it.
+The source changelog describes a **1 January 2027** change adding **131.162.88.0/21** to the IP ranges it uses. The live JSON confirms the CIDR entries but has no explicit effective-date field, so verify that date before relying on it for automation. If your webhook receiver sits behind a firewall with a pasted list of Atlassian IPs, that list goes out of date. The change is **additive only** — nothing stops working before January, but after that date a firewall missing the new block will drop webhooks, Connect lifecycle calls, and "other requests from Atlassian to your app" that originate from it.
 
 ## The ranges to add
 
@@ -33,12 +33,12 @@ From the Atlassian developer changelog (posted 16 October 2026, copied into eigh
 
 The canonical file is https://ip-ranges.atlassian.com/ — Atlassian's own instruction: *"If you automate your allowlist updates from this file, no further action is required."* For a non-automated path, the **interactive allowlist tool** at https://ip-ranges.atlassian.com/tool.html lets you filter ranges by product and connection purpose (egress vs. ingress, from Atlassian's side of the connection), export the selected CIDRs as plain text/CSV/JSON, and look up which product/environment/direction a given IP belongs to.
 
-Snapshot read on 30 October 2026: `syncToken` 1793068228, `creationDate` 2026-10-27, **173 prefixes**, four of them new:
+Snapshot read on 30 October 2026: `syncToken` [redacted], `creationDate` 2026-10-27, **173 prefixes**, four of them new:
 
 ```bash
 $ curl -s https://ip-ranges.atlassian.com/ > ip-ranges.json
 $ jq -r '.syncToken, .creationDate, (.items|length)' ip-ranges.json
-1793068228
+[redacted]
 2026-10-27T02:30:28.885679
 173
 $ jq -r '.items[] | select(.cidr|startswith("131.162.")) \
@@ -48,6 +48,10 @@ $ jq -r '.items[] | select(.cidr|startswith("131.162.")) \
 131.162.90.0/23 egress  confluence,forge,jira,loom
 131.162.88.0/23 ingress confluence,forge,jira,loom
 ```
+
+## Current snapshot verification (2026-12-30)
+
+A fresh read of the machine-readable file on 30 December 2026 returned **175 prefixes**, `creationDate` **2026-12-15T20:26:28.535279**, and a current `syncToken` (value redacted). The four `131.162.*` entries described above are still present: `131.162.90.20/30`, `131.162.88.0/21`, `131.162.90.0/23`, and `131.162.88.0/23`. The 173-prefix snapshot above is therefore a historical comparison point, not a current sync-token snapshot; use a fresh `syncToken` when diffing an allowlist.
 
 If you allowlist **per product**, go by the file, not the changelog: the file tags the block for Jira/Confluence/Forge/Loom, while the changelog mentions REST APIs (Jira, Confluence, Cloud Admin, Opsgenie), GraphQL (Compass, Confluence, Jira), Forge and Rovo MCP — and never Loom. The file is also the thing Atlassian tells you to automate from.
 

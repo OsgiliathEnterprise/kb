@@ -5,7 +5,7 @@ domain: programming
 topic: frontend-javascript
 source: DEV.to Tech News
 source_url: https://dev.to/altofire/building-hldays-4-business-days-that-know-local-holidays-38kf
-date: 2026-10-30
+date: 2026-12-30
 keywords:
 - knowledge-base
 - frontend-javascript
@@ -14,7 +14,7 @@ keywords:
 ---
 # hldays: Business-Day Endpoints That Know Local (Municipality-Level) Holidays
 
-"Is this a working day?" sounds like a one-line function — check the weekday, check a holiday list. Then you ask it about **24 June in Porto**: Wednesday in 2026, not a national holiday, but it's São João, a *municipal* holiday — the city is closed. Ask the same question about Lisbon and the answer is opposite. That's why hldays (public API at `api.hldays.dev`) has business-day endpoints: the answer depends on *where you are*, down to the municipality.
+"Is this a working day?" sounds like a one-line function — check the weekday, check a holiday list. Then you ask it about **24 June in Porto**: Wednesday in 2026, not a national holiday, but it's São João, a *municipal* holiday — the city is closed on a paid plan. Ask the same question about Lisbon and the answer is opposite. That's why hldays (public API at `api.hldays.dev`) has business-day endpoints: the answer depends on *where* you are, down to the municipality. Municipal holidays require a paid plan; the free plan can return an incomplete answer with a `notice` (see the caveats below).
 
 ## The two endpoints
 
@@ -119,6 +119,12 @@ All six countries hldays covers today (Portugal, Brazil, Germany, UK, Greece, US
 | Municipal-level precision | Jurisdiction ids like `PT-M-1312` (or names like `porto`) — inherits region + country holidays automatically |
 | Non-standard weekends | Per-country `weekend` list in `country.yaml` (ISO weekday numbers) |
 
+## Current API and plan caveats (verified 2026-12-30)
+
+The live API description confirms six covered countries (`BR`, `DE`, `GB`, `GR`, `PT`, `US`), a supported year range of **2016–2099**, and the two business-day routes above. Its parameters include `types` (default `public,local`) and, for adding days, an integer `days` range of **-366 to 366**. Religious/cultural observances are paid-plan data and do not themselves make a date non-working.
+
+**Plan matters for municipal holidays.** A live keyless request for Porto on 24 June 2026 returned `business_day: true` with `notice.code: municipal_requires_paid_plan`: the free plan omits municipal holidays. A paid plan is required to include São João and produce `business_day: false`. Applications should inspect the response `notice` rather than treating the free-plan answer as a complete municipal calendar. The England add-days example still returned `2026-12-30` as expected.
+
 ## Related notes
 
 - [Browser APIs Replacing NPM Packages](../../../explanations/programming/frontendjavascript/explanation-browser-apis-replacing-npm-packages.md) — the same bet: the platform's built-ins (here a business-day calendar instead of date libraries) can replace an npm dependency.
@@ -128,5 +134,6 @@ All six countries hldays covers today (Portugal, Brazil, Germany, UK, Greece, US
 
 - [Building hldays #4: Business days that know local holidays (DEV.to)](https://dev.to/altofire/building-hldays-4-business-days-that-know-local-holidays-38kf)
 - [hldays API](https://api.hldays.dev/)
+- [hldays OpenAPI description](https://api.hldays.dev/openapi.json) — current endpoint parameters, supported years, and plan-related behavior
 - [Datewise](https://datewise.dev/) — a comparable business-day/holiday API with national-level coverage (247 countries, adjudicated against authoritative sources) and deep US state/territory data; a useful contrast to hldays' municipality-level granularity.
 - [holidays (Python library)](https://holidays.readthedocs.io/en/latest/api/) — self-hosted open-source holiday calendars for 60+ countries; handy for cross-checking a hosted API's jurisdiction coverage or as an offline fallback.

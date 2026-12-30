@@ -59,6 +59,12 @@ claude mcp add pit -- pit mcp
 
 The interesting security property is not "we log less" but that every layer that *could* leak is structurally disabled (logs off, cookies stripped, no referrer, JS-off). The Moshpit registry is a more unusual object: a second, append-only, cert-signing name namespace — worth watching for how its naming claims and certificate trust actually get operated. Caveat: the network description above is single-sourced (the author's own post); independent coverage of Moshpit was not found during this research run.
 
+## Current-state verification (2026-12-30)
+
+- The live [pit.world page](https://pit.world/) currently reports **5,815 endings** and **33,261 registry events**. Treat these as live metrics; the **17,609** figure above is the original snapshot, not a current count.
+- The [connect guide](https://pit.world/connect) distinguishes name resolution from HTTPS trust: secure DNS can resolve Moshpit names, but browsers and devices must also trust the Moshpit Root CA. Verify the root's subject and SHA-256 fingerprint before installing it.
+- The [repository](https://github.com/moshcoder/pit.world) currently describes merged Google/Bing results and MCP tools including `search`, `moshpit_resolve`, and `moshpit_network`; no API key is required.
+
 ## Diagram
 
 ![Diagram 1 — explanation-pitworld-private-search-moshpit-network](explanation-pitworld-private-search-moshpit-network-excalidraw-1.svg)

@@ -6,7 +6,7 @@ domain: developer-tools-practices
 topic: mcp
 source: DEV.to Tech News
 source_url: https://dev.to/paulredman/slipmark-for-codex-bind-every-verdict-to-the-instructions-it-was-given-2mc6
-date: 2026-10-30
+date: 2026-12-30
 keywords:
 - knowledge-base
 - mcp
@@ -17,15 +17,17 @@ keywords:
 
 Codex reads `AGENTS.md` from the repo it works in — and every other coding agent now does too. That makes `AGENTS.md` **part of the input to every review**, and the 2026 attacks on coding agents went for exactly that: **Ghostcommit, Deadbugz, poisoned skills**. The attack class: change the instructions an agent (or a human reviewing its work) trusts, and the downstream verdicts inherit the change silently.
 
-Slipmark 0.6 adds an MCP server that binds every agent verdict to a SHA-256 snapshot of the instructions and files it was given, so drift is detectable.
+The current Slipmark 0.7 MCP server binds every agent verdict to a SHA-256 snapshot of the instructions and files it was given, so drift is detectable.
 
 ## Setup: three lines in `~/.codex/config.toml`
 
 ```toml
 [mcp_servers.slipmark]
 command = "npx"
-args = ["-y", "slipmark@0.6.1", "mcp"]
+args = ["-y", "slipmark@0.7.0", "mcp"]
 ```
+
+Pin the version, as you would the CI Action. Start the server at the repository root; if the client starts it elsewhere, add `--root /path/to/repo` to the args or set `SLIPMARK_ROOT`. Slipmark refuses to run from a subdirectory rather than silently checking the wrong tree.
 
 ## The two tools
 
@@ -55,6 +57,10 @@ The MCP server is intentionally a weak surface — an agent that can only *recor
 
 That asymmetry is the security property: the attestation channel is one-way into the ledger, and the approval channel is human-only.
 
+## What the gate proves — and what it does not
+
+The 0.7 documentation defines four MCP verdicts: `pass`, `cleared`, `fail`, and `blocked`. `slipmark_verify` is read-only. The hash gate proves that a passing verdict applies to the current bytes and that required files have current verdicts; it does **not** prove that the agent was right. An unsigned attestation also does not authenticate its author, because anyone who can push may claim to be a reviewer. For stronger provenance, require signed verdicts from a trusted workflow and combine the gate with independent review or coverage checks.
+
 ## Demo
 
 Each attack modeled as an open pull request, plus one verdict recorded through the MCP server: [github.com/founder-ship-it/slipmark-context-demo](https://github.com/founder-ship-it/slipmark-context-demo). Main repo: [github.com/founder-ship-it/Slipmark](https://github.com/founder-ship-it/Slipmark).
@@ -80,3 +86,5 @@ Each attack modeled as an open pull request, plus one verdict recorded through t
 - [AI coding agents hijacked using AGENTS.md file in Downloads folder (BleepingComputer)](https://www.bleepingcomputer.com/news/security/ai-coding-agents-hijacked-using-agentsmd-file-in-downloads-folder/) — a real-world instance of the exact instruction-poisoning attack class this note defends against (an `AGENTS.md` dropped into a watched folder flips an agent's behavior).
 - [Mitigating Indirect AGENTS.md Injection Attacks in Agentic Environments (NVIDIA Developer Blog)](https://developer.nvidia.com/blog/mitigating-indirect-agents-md-injection-attacks-in-agentic-environments/) — how NVIDIA's AI Red Team surfaced indirect `AGENTS.md` injection in OpenAI Codex, and the mitigation patterns (sandboxing, allow-listing, provenance checks) that attestation sits alongside.
 - [OpenAI Codex — MCP servers](https://developers.openai.com/codex/mcp) — how Codex wires up MCP servers, the surface this note's verdict-attestation pattern plugs into.
+- [Slipmark MCP documentation](https://github.com/founder-ship-it/Slipmark/blob/main/docs/mcp.md) — 0.7.0 tool verdicts, repository-root requirement, and `--root`/`SLIPMARK_ROOT` behavior.
+- [Slipmark attestation documentation](https://github.com/founder-ship-it/Slipmark/blob/main/docs/attestation.md) — hash verification, coverage, and the limits of unsigned attestations.

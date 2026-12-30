@@ -7,7 +7,7 @@ topic: agent-architecture
 source: 'arXiv: Automating ML for Science: Can Frontier Agents Climb Scientific Hills
   in the Wild? (arXiv:2610.28763)'
 source_url: https://arxiv.org/abs/2610.28763
-date: 2026-10-25
+date: 2026-12-30
 keywords:
 - knowledge-base
 - agent-architecture
@@ -51,9 +51,19 @@ Leaderboards on closed benchmarks measure benchmark-play; science is open-ended.
 
 Useful calibration for the agent-architecture topic: the "automated researcher" framing is empirically *partially* true — agents reliably do the engineering layer of an ML research cycle and occasionally the ideation layer, but the three failure modes are exactly the ones a supervising engineer would catch. The skills result (2× improvement from ideation/experiment-management/checklist plug-ins) is directly actionable for anyone running agents on open-ended ML work. Pairs with the coding-agent benchmark notes and the memory/skill notes in this topic.
 
+## Repository-verified protocol and scope (2026-12-30)
+
+- The repository describes **20 benchmarks and 25 tasks across 11 domains**; the paper's benchmark count and the repository's task count are complementary, not contradictory.
+- `agent4sci run` separates **hill-climbing**, **held-out evaluation**, and **auditing**. During hill-climbing the test set is physically absent and is staged only for the evaluation container, reducing direct test contamination.
+- The runner is Apache-2.0 licensed and requires Docker, the NVIDIA Container Toolkit, and at least one GPU. Real runs use API keys from `.env`; `--dry-run` does not require keys.
+- The repository's PFDelta_2000 case study reports a **99.5% reduction in physics-violation loss** with condition-aware GPU refinement. This is a specific longer-budget case study, not a general Agent4Sci leaderboard result.
+- DOI: https://doi.org/10.48550/arXiv.2610.28763
+
 ## References
 
 - Paper: https://arxiv.org/abs/2610.28763
+- DOI: https://doi.org/10.48550/arXiv.2610.28763
+- Protocol: https://github.com/maszhongming/agent4sci/blob/main/docs/protocol.md
 - Code: https://github.com/maszhongming/agent4sci
 - Data: https://huggingface.co/datasets/MingZhong/agent4sci
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2610.28763

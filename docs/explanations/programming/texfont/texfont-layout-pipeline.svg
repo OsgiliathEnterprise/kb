@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6.0 -4.0 1028.0 333.0" width="1028" height="333">
+<rect x="6.0" y="-4.0" width="1028.0" height="333.0" fill="#ffffff"/>
+<rect x="30.0" y="90.0" width="190.0" height="90.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="280.0" y="90.0" width="210.0" height="90.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="540.0" y="90.0" width="210.0" height="90.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="800.0" y="90.0" width="210.0" height="90.0" rx="8" fill="#d0bfff" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 220.0 135.0 L 280.0 135.0"/><line x1="280.0" y1="135.0" x2="267.4" y2="128.9"/><line x1="280.0" y1="135.0" x2="267.4" y2="141.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 490.0 135.0 L 550.0 135.0"/><line x1="550.0" y1="135.0" x2="537.4" y2="128.9"/><line x1="550.0" y1="135.0" x2="537.4" y2="141.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 750.0 135.0 L 810.0 135.0"/><line x1="810.0" y1="135.0" x2="797.4" y2="128.9"/><line x1="810.0" y1="135.0" x2="797.4" y2="141.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="22" fill="#1e1e1e" text-anchor="start"><tspan x="30.0" y="37.6">TexFont: OpenType layout rules typeset LaTeX</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="45.0" y="124.8">Source</tspan><tspan x="45.0" y="144.8">$\frac{a}{b}$</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="295.0" y="124.8">Substitute runs</tspan><tspan x="295.0" y="144.8">\frac -&gt; c_frac</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="555.0" y="124.8">Invisible digits</tspan><tspan x="555.0" y="144.8">width, height, depth</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="815.0" y="124.8">Carries and anchors</tspan><tspan x="815.0" y="144.8">place 2D glyphs</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="30.0" y="242.8">158,816 substitution rules; reported 75,142/75,148 formulas typeset</tspan><tspan x="30.0" y="262.8">Limits: one line per formula; nesting up to 7 levels</tspan></text>
+</svg>

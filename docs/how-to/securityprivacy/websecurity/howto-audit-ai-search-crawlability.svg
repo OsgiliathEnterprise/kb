@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 1168.0 198.0" width="1168" height="198">
+<rect x="16.0" y="-4.0" width="1168.0" height="198.0" fill="#ffffff"/>
+<rect x="40.0" y="90.0" width="250.0" height="80.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="330.0" y="90.0" width="250.0" height="80.0" rx="8" fill="#d3f9d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="620.0" y="90.0" width="250.0" height="80.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="910.0" y="90.0" width="250.0" height="80.0" rx="8" fill="#e5dbff" stroke="#1e1e1e" stroke-width="1.5"/>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="34.4">AI search crawlability audit: response, policy, edge, structured data</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="121.2">1. /llms.txt status and MIME type</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="345.0" y="121.2">2. robots.txt groups and rules</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="635.0" y="121.2">3. WAF 403/429 and cold TTFB</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="925.0" y="121.2">4. Server-rendered JSON-LD graph</tspan></text>
+</svg>

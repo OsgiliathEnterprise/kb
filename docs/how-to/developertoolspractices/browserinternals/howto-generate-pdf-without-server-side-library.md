@@ -41,6 +41,8 @@ document.querySelector("#download-pdf")
 
 The user clicks *Download PDF*, the print dialog opens, they pick **Save as PDF** — done. The browser handles font rendering, page breaks, and the file format. On phones the same path goes through the share sheet.
 
+MDN specifies two practical behaviors worth accounting for: if the document is still loading, `print()` waits for it to finish before opening the dialog, and the call blocks while the dialog is open. For routine print-only changes, prefer `@media print` CSS; use `beforeprint`/`afterprint` DOM changes when CSS alone is insufficient.
+
 ### Print CSS quality checklist
 
 Small additions that fix most ugly-save-as-PDF outcomes (all inside `@media print` unless noted):

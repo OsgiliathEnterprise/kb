@@ -32,19 +32,34 @@ Each simulated agent does what a real one does: `initialize` → `tools/list` �
 
 ## Step 1 — Install mcpload
 
-Since v0.4.0 the release is a **single `mcpload` program** — the k6 engine (built with xk6-mcpload) is embedded and extracted to the user cache on first use, so there's no separate k6 binary to install. Official one-liners:
+Since v0.4.0 the release is a **single `mcpload` program** — the k6 engine (built with xk6-mcpload) is embedded and extracted to the user cache on first use, so there's no separate k6 binary to install. Current documentation offers several install paths:
 
 ```bash
-# macOS / Linux
+# Try without a global install (Node.js 18+)
+npx mcpload run --url http://localhost:5101/mcp
+
+# Global npm install
+npm install -g mcpload
+
+# macOS / Linux install script
 curl -fsSL https://raw.githubusercontent.com/atul121001/mcpload/main/install.sh | sh
 
-# Windows (PowerShell)
+# Homebrew
+brew install atul121001/tap/mcpload
+
+# Docker (mount the working directory for reports)
+docker run --rm -v "$PWD:/work" ghcr.io/atul121001/mcpload run --url http://localhost:5101/mcp
+```
+
+On Windows (PowerShell):
+
+```powershell
 irm https://raw.githubusercontent.com/atul121001/mcpload/main/install.ps1 | iex
 ```
 
-Manual download (v0.5.0, latest stable at time of writing): grab `mcpload_0.5.0_linux_amd64.tar.gz` (or `darwin_arm64`, `darwin_amd64`, `windows_amd64.zip`) from [GitHub Releases](https://github.com/atul121001/mcpload/releases/latest), unpack, and run `./mcpload version`. The archive holds the single program plus a `scenarios/` folder for reference; verify with `checksums.txt` (SHA-256). On macOS, if Gatekeeper complains, run `xattr -d com.apple.quarantine mcpload` once.
+During the 2026-12-29 check, [GitHub Releases](https://github.com/atul121001/mcpload/releases/latest) resolved to **v0.5.0**. Manual download: grab `mcpload_0.5.0_linux_amd64.tar.gz` (or `darwin_arm64`, `darwin_amd64`, `windows_amd64.zip`), unpack, and run `./mcpload version`. The archive holds the single program plus a `scenarios/` folder for reference; verify with `checksums.txt` (SHA-256). On macOS, if Gatekeeper complains, run `xattr -d com.apple.quarantine mcpload` once.
 
-> **Version note:** this walkthrough was written against v0.1.2, whose archives bundled a separate `k6` binary. The commands below are unchanged in current releases (verified against the v0.6.0 CLI reference) — only the install layout differs.
+> **Version note:** this walkthrough was written against v0.1.2, whose archives bundled a separate `k6` binary. The repository README describes **v0.6 as an early release** and says stdio support arrived in v0.6.0; verify the exact release tag before pinning a version. Current docs say SSE is not supported.
 
 ## Step 2 — Start the server in Docker
 
@@ -109,7 +124,7 @@ Throughput scaled linearly up to 40 agents; at 80, latency rose sharply but ther
 - **Sessions that never close.** Agents crash and drop connections. If your server keeps per-session state, the soak's cool-down shows whether it's ever freed.
 - **Bursts.** `--scenario burst` floods `initialize` and then ramps to 200 agents at once.
 
-A subtle failure mode worth checking (raised in the article's comments): child-process cleanup on agent cancellation. When an agent times out or crashes mid tool-call, the HTTP transport tears down cleanly but the server often leaves underlying workers (ripgrep, shell) running — memory looks stable while file descriptors and zombie slots run out. An explicit process-tree kill on transport disconnect is the fix; mcpload does not catch this today (it tracks container memory, not processes/fds).
+A subtle failure mode worth checking (raised in the article's comments): child-process cleanup on agent cancellation. When an agent times out or crashes mid tool-call, the HTTP transport tears down cleanly but the server may leave underlying workers (ripgrep, shell) running — memory looks stable while file descriptors and zombie slots run out. Current stdio documentation says mcpload stops the whole process tree it starts; for HTTP servers, explicitly verify child-process cleanup rather than assuming container memory sampling catches it.
 
 ## What's new since this was written (v0.4–v0.6)
 
@@ -136,8 +151,26 @@ There's a GitHub Action that runs the test on every pull request and posts a per
     p95-ms: '800'
 ```
 
+## Current documentation check (2026-12-29)
+
+The current repository documentation adds several important details beyond the original walkthrough:
+
+- **Transports:** remote HTTP and local stdio servers are supported (stdio since v0.6.0); SSE is not supported. A stdio target can be supplied directly:
+
+  ```bash
+  ./mcpload run --command "node server.mjs" --scenario isolation \
+    --env SLOW_TOOLS=generate_report --env PARALLEL=5
+  ```
+
+  For stdio, one simulated agent means one server process. `--command` is executed directly (not through a shell), and `lb-check`, `version-skew`, `--chaos-restart`, and `--calls-url` are not available for stdio targets.
+- **More failure modes:** current scenarios include `version-skew` for rolling deploys, `isolation` for one slow tool starving others, `long-lived` for session age, `reconnect-storm` for reconnect/restart behavior, and `oauth-refresh` for token expiry under load. The docs also describe automatic handling of the stateless MCP protocol dated 2026-07-28.
+- **Safety:** only load-test servers you own or are authorized to test. Stdio commands run with your permissions and environment; pass secrets through `--command-env`, not command-line arguments.
+
 ## References
 
 - [How to soak-test your MCP server before AI agents do it for you (DEV.to)](https://dev.to/atulmishra/how-to-soak-test-your-mcp-server-before-ai-agents-do-it-for-you-2jc3)
 - [mcpload repository](https://github.com/atul121001/mcpload)
 - [k6 — load testing platform](https://k6.io/)
+- [mcpload installation guide](https://github.com/atul121001/mcpload/blob/main/docs/guide/getting-started.md)
+- [mcpload scenarios and verdicts](https://github.com/atul121001/mcpload/blob/main/docs/guide/scenarios-and-verdicts.md)
+- [mcpload local stdio servers](https://github.com/atul121001/mcpload/blob/main/docs/guide/stdio.md)

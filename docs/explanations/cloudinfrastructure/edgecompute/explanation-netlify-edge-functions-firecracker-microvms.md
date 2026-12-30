@@ -4,7 +4,7 @@ title: Netlify Edge Functions on Firecracker MicroVMs — V8 Isolates to Hardwar
 diataxis: Explanation
 domain: cloud-infrastructure
 topic: edge-compute
-source: HackerNews (netlify.com)
+source: Netlify blog and Edge Functions documentation
 source_url: https://www.netlify.com/blog/edge-functions-firecracker-microvms/
 date: 2026-10-01
 keywords:
@@ -48,11 +48,16 @@ A warm invocation = routing to a compute node, entering the MicroVM, running the
 
 Unikraft positions Firecracker as "a VMM, not a platform": the open-source project gives you the isolation boundary; everything above it (guest OS, snapshots, orchestration, density) is what you'd otherwise build yourself. Their claims for the platform layer: cold boot and stateful scale-to-zero resume in under 10 ms, ~10 ms live-VM fork/branching, 100K+ microVMs per standard server (shared-memory networking instead of tap devices at that density), a Dockerfile-derived minimal Linux guest that boots in milliseconds versus ~330 ms for a stock Linux guest on raw Firecracker, and **Kraftlet** — a Virtual Kubelet-based node that schedules ordinary Kubernetes pods as strongly-isolated microVMs (demo: 100k pods on one box). Netlify's blog is the production reference case for this stack at edge scale.
 
-## Current state (verified 2026-12-02)
+## Current state (verified 2026-12-29)
 
-- The developer-facing runtime remains a **Deno-based Web API environment** (URL imports, npm packages, Node built-ins); the MicroVM swap stays invisible to function authors.
-- Published operation limits: **50 ms CPU execution time per request**, 20 MB code size after compression, 512 MB memory per set of deployed functions, 40 s response header timeout.
-- Feature limitations worth knowing before relying on edge functions: sites with Netlify Split Testing enabled do not execute them; cached edge functions shadow real static files on the same path; and Edge Functions are excluded from Netlify's HIPAA-compliant hosting offering.
+- The developer-facing runtime remains a **Deno-based Web API environment** (URL imports, npm packages, Node built-ins); the MicroVM swap stays invisible to function authors. npm package support is **out of beta**, with caveats around native binaries and importing files at runtime.
+- Published operation limits: **50 ms CPU execution time per request** (script execution only, excluding waits for resources or responses), 20 MB code size after compression, 512 MB memory per set of deployed functions, and 40 s response header timeout. Netlify says these limits came from the isolate-based model and may be revisited now that it controls the compute layer; the documented values above remain the current contract.
+- Feature limitations: Split Testing sites do not execute edge functions; Custom Headers, including basic-authentication headers, do not apply to them; prerendering does not apply to edge-function paths; rewrites are restricted to same-site URLs; cached edge functions shadow real static files; and there is no local caching. Edge Functions are also excluded from Netlify's HIPAA-compliant hosting offering.
+
+## Resilience and rollout (verified 2026-12-29)
+
+- Compute nodes run local DNS resolvers. Netlify records boot time, time to first port open, and time to start user code, and uses circuit breakers to reroute traffic and decommission problematic nodes.
+- A control plane tracks healthy compute nodes. New fleets scale in alongside the running fleet and take over traffic only after becoming healthy; edge and compute nodes can scale independently, supporting fast rollout and rollback.
 
 ## Diagram
 

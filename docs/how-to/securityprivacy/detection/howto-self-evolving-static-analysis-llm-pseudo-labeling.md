@@ -6,7 +6,7 @@ domain: security-privacy
 topic: detection
 source: 'arXiv: Self-Evolving Static Analysis via LLM Pseudo-Labeling (arXiv:2610.30184)'
 source_url: https://arxiv.org/abs/2610.30184
-date: 2026-10-25
+date: 2026-12-30
 keywords:
 - knowledge-base
 - detection
@@ -42,7 +42,14 @@ The key design property: **no ground truth is ever shown to either LLM** — the
 
 This is the first credible recipe for turning SAST rule maintenance from manual authoring into **automated discovery and repair** with a human-auditable output — the auditability matters for a detection workflow, since the artifact is executable queries, not an opaque model. For the detection topic in this KB, it sits alongside the network- and filesystem-baseline notes as an LLM-assisted, label-free coverage method: where those notes detect anomalies in *data*, SESA closes coverage gaps in *code-analysis rules*. Practical takeaway: the two-LLM critic loop (generator + pseudo-labeler, no ground truth) is the pattern to copy, not just the Joern details.
 
+## Source verification and caveats (2026-12-30)
+
+- The arXiv record lists Rui Melo, Andre Duarte, Aditya Oke, Shubham Gandhi, Nachiket Kotalwar, Rui Abreu, Lei Li, and Carolyn Rose. Its abstract uses the name **SESAA**; this note uses **SESA** as a short label for the same framework.
+- DOI: https://doi.org/10.48550/arXiv.2610.30184
+- The reported F1 comparison is not a ground-truth-free superiority claim: the strongest comparators were tuned with labels that SESAA did not receive. Treat the result as evidence about rule discovery and auditability, not as proof that pseudo-labeling matches supervised tuning.
+
 ## References
 
 - Paper: https://arxiv.org/abs/2610.30184
+- DOI: https://doi.org/10.48550/arXiv.2610.30184
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2610.30184

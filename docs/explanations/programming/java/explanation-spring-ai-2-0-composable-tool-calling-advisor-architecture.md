@@ -3,8 +3,8 @@ title: 'Spring AI 2.0: Composable, Agentic Tool Calling via the Advisor Chain'
 diataxis: Explanation
 domain: programming
 topic: java
-source: Spring Blog
-source_url: https://spring.io/blog/2026-06-15/spring-ai-composable-tool-calling
+source: Spring AI Reference
+source_url: https://docs.spring.io/spring-ai/reference/tools/tool-calling-advisor.html
 date: 2026-10-19
 keywords:
 - knowledge-base
@@ -171,6 +171,13 @@ var chatClient = ChatClient.builder(chatModel)
 
 For scenarios that genuinely need you to own each iteration — gating tool execution on an external approval step, forwarding intermediate progress to an SSE/WebSocket endpoint, applying conditional logic between turns, or stopping on a side-channel signal — set `AdvisorParams.toolCallingAdvisorAutoRegister(false)` on the request. You then become responsible for detecting tool calls in the `ChatResponse` and executing them via `ToolCallingManager`.
 
+## Operational details verified against the 2.0 reference
+
+- Recursive advisors create a fresh copy of the downstream chain for every round and accumulate token usage across all rounds. Advisors after the recursive advisor therefore observe every tool iteration, while advisors before it run once per outer call.
+- `returnDirect = true` ends the loop only when **all** tool calls in that iteration have the flag. If any called tool lacks it, the results go back to the model and the loop continues.
+- Tool-call confirmation is documented for **Spring AI 2.1+**, not as a 2.0 feature: when `ToolCallingManager` throws `ToolCallConfirmationRequiredException`, the advisor pauses without running the reply and returns awaiting-decision keys in response metadata. The application resumes the loop by sending the tool results through `ToolCallingManager`.
+- Global auto-registration can be disabled with `spring.ai.chat.client.tool-calling.enabled=false`. With internal conversation history disabled, the default next-instruction hook forwards only the system message and latest tool response; tool-call limits are still evaluated against the complete history for the current turn.
+
 ## Migration notes
 
 - `ToolCallAdvisor` was **renamed to `ToolCallingAdvisor`** — update any direct references.
@@ -182,15 +189,14 @@ The 2.0 design is deliberately incremental: start with a single `@Tool` annotati
 
 ## References
 
-- [Tool Calling in Spring AI 2.0: A Composable, Agentic Architecture (Christian Tzolov, Spring Blog)](https://spring.io/blog/2026-06-15/spring-ai-composable-tool-calling)
-- [ToolCallingAdvisor — Spring AI Reference](https://docs.spring.io/spring-ai/reference/api/tools/tool-calling-advisor.html)
-- [Recursive Advisors — Spring AI Reference](https://docs.spring.io/spring-ai/reference/api/advisors-recursive.html)
-- [Advisors API — Spring AI Reference](https://docs.spring.io/spring-ai/reference/api/advisors.html)
+- [ToolCallingAdvisor — Spring AI Reference](https://docs.spring.io/spring-ai/reference/tools/tool-calling-advisor.html)
+- [Recursive Advisors — Spring AI Reference](https://docs.spring.io/spring-ai/reference/advisors/recursive.html)
+- [Tool Calling Loop — Spring AI Reference](https://docs.spring.io/spring-ai/reference/tools/loop.html)
+- [Advisors API — Spring AI Reference](https://docs.spring.io/spring-ai/reference/advisors/)
 - [Spring-AI-Session community project](https://spring-ai-community.github.io/spring-ai-session/latest/)
 
-## Further Reading (added 2026-10-19 by KB Zookeeper audit)
+## Further Reading (updated 2026-12-29 by KB Zookeeper audit)
 
-- [Tool Calling in Spring AI 2.0: A Composable, Agentic Architecture](https://thenote.app/post/en/tool-calling-in-spring-ai-2-0-a-composable-agentic-architecture-yri1czp9eu) — Spring AI 2.0 revamps tool calling, making it a core, composable feature within advisor chains.
-Agents now leverage this capability to discover information and
+- [Tool Call Confirmation — Spring AI 2.1+ reference](https://docs.spring.io/spring-ai/reference/tools/confirmation.html) — human approval pauses the tool loop and resumes through `ToolCallingManager`.
 - [Spring Ecosystem Update: Spring AI 2.0 GA and Composable Tool Calling, 2026-06-29 | JavaRubberDuck](https://javarubberduck.com/java/news-2026-06-29-spring/)
 - [Spring AI, RAG, Embeddings, Advisors and Tool Calling](https://medium.com/@shalinshikhar18/spring-ai-rag-embeddings-advisors-and-tool-calling-617b6977f674)

@@ -47,7 +47,7 @@ A benchmark (cs.CR, 2026) for measuring whether frontier AI coding agents produc
 
 ## Relevance to Our Domain
 
-This is the reference to point at when a team says "our coding agent passes all the tests, so it's fine." The benchmark gives concrete numbers for the gap between functional and secure correctness, and its CVE-derived task design means the security failures are *production-relevant*, not toy. For the [AI coding agents](../../developertoolspractices/aicodingagents/) notes, it establishes a baseline: as of October 2026, no frontier agent reliably produces secure code from vibe-style prompting.
+This is the reference to point at when a team says "our coding agent passes all the tests, so it's fine." The benchmark gives concrete numbers for the gap between functional and secure correctness, and its CVE-derived task design means the security failures are *production-relevant*, not toy. For the [AI coding agents](../../developertoolspractices/aicodingagents) notes, it establishes a baseline: as of October 2026, no frontier agent reliably produces secure code from vibe-style prompting.
 
 ## References
 

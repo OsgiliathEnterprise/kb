@@ -43,6 +43,14 @@ Concurrent requests can arrive with the same key *before* the first request fini
 3. **Explicit replay header.** Replayed responses carry `Idempotency-Replayed: true` so clients can distinguish a replay from a fresh execution.
 4. **In-flight protection.** The `PROCESSING` state is claimed atomically so concurrent duplicates can't independently start the same checkout. For a **multi-instance** deployment the key claim must go through shared atomic storage (e.g. a DB row with `INSERT ... ON CONFLICT`, or a lock service) — a local in-memory lock is not enough when requests can land on different instances.
 
+## Protocol clarifications verified on 2026-12-30
+
+The current IETF specification work is **draft-ietf-httpapi-idempotency-key-header-09**, not RFC 9407 (RFC 9407 defines Tetrys, an unrelated network-coding protocol). The draft defines `Idempotency-Key` as an Item Structured Header Field whose value is a String and recommends a UUID or similarly random identifier.
+
+A key must not be reused with a different request payload. A resource may store a payload fingerprint to detect mismatch, but the fingerprint's coverage and duplicate-request behavior should be documented; a partial fingerprint can treat different requests as duplicates. The resource should also publish its key-expiration policy. These protocol considerations complement, but do not replace, atomic claim/in-flight handling and durable response storage in a multi-instance Spring Boot deployment.
+
+Stripe's public API documentation provides a useful implementation comparison: API v1 saves the first response after endpoint execution begins and returns that saved response on retries, while parameter mismatches are rejected. Stripe-specific retention and API-version behavior should not be copied blindly into a custom service.
+
 ## Acceptance test
 
 The decisive test encodes the original bug:
@@ -64,5 +72,5 @@ Rejecting a duplicate request does not make the checkout reliable. Idempotency m
 ## References
 
 - [I Fixed an Idempotency Bug in My Spring Boot E-Commerce Backend (DEV.to)](https://dev.to/shitanshu686/i-fixed-an-idempotency-bug-in-my-spring-boot-e-commerce-backend-l4i)
-- [RFC 9407: The Idempotency-Key Request Header Field](https://www.rfc-editor.org/rfc/rfc9407)
-- [How to Design Idempotent APIs (Stripe)](https://stripe.com/docs/api/idempotent_requests)
+- [IETF draft-ietf-httpapi-idempotency-key-header-09: The Idempotency-Key HTTP Header Field](https://datatracker.ietf.org/doc/draft-ietf-httpapi-idempotency-key-header/) — active Internet-Draft, updated 2026-11-21; not an RFC
+- [Idempotent requests (Stripe API v1 documentation)](https://docs.stripe.com/api/idempotent_requests)
