@@ -1,19 +1,18 @@
 ---
-title: How to Detect OSS Supply Chain Threats with Taxonomy-Aligned LLMs
+title: Autonomous OSS Threat Detection via Taxonomy-Aligned LLMs
 diataxis: How-to Guide
 domain: security-privacy
 topic: supply-chain
-source: 'arXiv: How to Detect OSS Supply Chain Threats with Taxonomy-Aligned LLMs
-  (arXiv:2610.01263)'
+source: 'arXiv: Autonomous OSS Threat Detection via Taxonomy-Aligned LLMs (arXiv:2610.01263)'
 source_url: https://arxiv.org/abs/2610.01263
-date: 2026-10-18
+date: 2026-12-31
 keywords:
 - knowledge-base
 - supply-chain
 - security-privacy
 - how-to
 ---
-# How to Detect OSS Supply Chain Threats with Taxonomy-Aligned LLMs
+# Autonomous OSS Threat Detection via Taxonomy-Aligned LLMs
 
 ## Problem
 

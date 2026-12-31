@@ -5,7 +5,7 @@ domain: programming
 topic: frontend-javascript
 source: DEV.to Tech News
 source_url: https://dev.to/gaurang_learn/pdf-toolkit-where-your-files-cant-leave-the-browser-and-the-csp-enforces-it-jgn
-date: 2026-10-19
+date: 2026-12-31
 keywords:
 - knowledge-base
 - frontend-javascript
@@ -14,7 +14,7 @@ keywords:
 ---
 # Browser-Only PDF Processing Enforced by Content-Security-Policy
 
-A working pattern for file-processing tools where "we don't upload your files" is not a promise but an enforced invariant. The example project (Dokwise) runs 16 PDF/image tools entirely in the browser — no backend, no account, offline after first load — and uses a strict CSP so that *any* attempt to send data out (from app code or from a dependency buried in `node_modules`) is blocked by the browser itself.
+A working pattern for file-processing tools where "we don't upload your files" is not a promise but an enforced invariant. The example project (Dokwise) runs 16 PDF/image tools entirely in the browser — no backend and no account — and uses a strict CSP so that *any* attempt to send data out (from app code or from a dependency buried in `node_modules`) is blocked by the browser itself. Offline operation requires caching the app assets and vendored OCR resources; OCR language data may be fetched on the first OCR run unless explicitly pre-cached.
 
 ## Architecture: static site + Web Workers
 
@@ -64,6 +64,21 @@ frame-src 'none';
 ```
 
 Every `fetch`, XHR, or WebSocket to a host not on the list **gets blocked by the browser** — regardless of whether the call comes from your code or from a transitive dependency. If a library quietly tries to phone home with user data, it fails loudly in the console instead of shipping silently. That is the difference between "trust us" and "the browser physically cannot send it anywhere except these hosts."
+
+## Source enrichment: CSP caught a real OCR CDN dependency (2026-12-31)
+
+The original article reports that `tesseract.js` downloads its worker, WASM core, and language data from a CDN by default. The Dokwise project vendored those assets (~30 MB) and configured same-origin paths:
+
+```javascript
+const worker = await Tesseract.createWorker('eng', Tesseract.OEM.LSTM_ONLY, {
+  workerPath: '/tessdata/worker.min.js',
+  corePath: '/tessdata/core',
+  langPath: '/tessdata',
+  gzip: true,
+});
+```
+
+The language data is excluded from install-time precaching and cached on first OCR use, after which OCR works offline. A strict CSP is therefore useful not only for blocking exfiltration but also for exposing unintended third-party runtime dependencies.
 
 ## Reusable takeaways
 

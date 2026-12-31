@@ -3,9 +3,9 @@ title: How to Stream LLM Tokens Through Kinesis Data Streams into SSE (Claude + 
 diataxis: How-to Guide
 domain: cloud-infrastructure
 topic: streaming
-source: DEV.to Tech News
-source_url: https://dev.to/dineshgowtham/how-to-stream-claude-agent-events-with-kinesis-data-streams-explained-simply-c2o
-date: 2026-10-23
+source: AWS documentation / DEV.to Tech News (source example corrected)
+source_url: https://docs.aws.amazon.com/lambda/latest/dg/with-kinesis.html
+date: 2026-12-31
 keywords:
 - knowledge-base
 - streaming
@@ -14,21 +14,18 @@ keywords:
 ---
 # How to Stream LLM Tokens Through Kinesis Data Streams into SSE (Claude + Lambda)
 
-A WebSocket can push each LLM token to the browser, but it carries three hidden costs:
+> **Correction reviewed 2026-12-31:** a registered enhanced fan-out (EFO) consumer receives records through `SubscribeToShard` over HTTP/2. `GetRecords` and `GetShardIterator` are the shared-throughput pull API; `ConsumerARN` is not a parameter of `GetShardIterator`. The manual polling example in the original DEV.to article is therefore not a valid EFO implementation.
 
-1. **Ephemeral connection** — if the client disconnects, in-flight tokens are lost
-2. **Single consumer** — only the WebSocket server receives the data; adding a logger, analytics, or backup consumer means duplicating work
-3. **Scaling limits** — one server must handle every concurrent chat
+## Recommended architecture
 
-A **Kinesis Data Stream** is a durable, auto-scaling pipe with millisecond latency. Each token becomes a durable record that *any number* of services can read.
+1. A proxy Lambda calls Claude with streaming enabled and writes each token chunk to Kinesis as a record, partitioned by `userId` to preserve per-chat ordering.
+2. Register an EFO consumer and configure a Lambda event source mapping for the Kinesis stream, or implement a direct `SubscribeToShard` consumer.
+3. The consumer Lambda decodes each record and publishes the token to a **separate long-lived SSE or WebSocket connection service**.
+4. The browser renders tokens on that connection.
 
-## Key concepts
+A Lambda invoked for a Kinesis batch is stateless and cannot keep a browser's SSE response open across invocations. Use API Gateway WebSocket or another SSE-capable connection manager for delivery; do not POST data with `Content-Type: text/event-stream` and expect it to create a browser stream.
 
-- **Shard** — unit of capacity: up to **1 MiB/s (≈1000 records/s) writes** and **2 MiB/s reads** per shard
-- **Enhanced fan-out (EFO)** — gives each consumer **dedicated throughput** (2 MB/s per shard, over an HTTP/2 retrieval API), avoiding the shared 2 MiB read pool. EFO only works when the consumer is **registered by ARN**; unregistered reads fall back to the shared pool with a ~200 ms latency penalty. *(Verified against AWS docs: EFO = up to 2 MB/s dedicated per shard; shard iterators expire 5 minutes after being returned.)*
-- **Iterator** — pointer to where a consumer starts reading. **Expires after 5 minutes**; refresh regularly.
-
-## Step 1: create the stream and register the consumer
+## Step 1: create the stream and register a consumer
 
 ```ts
 import {
@@ -37,176 +34,91 @@ import {
   RegisterStreamConsumerCommand,
 } from "@aws-sdk/client-kinesis";
 
-const kinesis = new KinesisClient({ region: "us-east-1" });
+const kinesis = new KinesisClient({ region: process.env.AWS_REGION });
 const STREAM_NAME = "claude-token-stream";
 const CONSUMER_NAME = "claude-lambda-consumer";
 
-async function createStream() {
-  await kinesis.send(
-    new CreateStreamCommand({ StreamName: STREAM_NAME, ShardCount: 2 })
-  );
-}
+await kinesis.send(new CreateStreamCommand({
+  StreamName: STREAM_NAME,
+  ShardCount: 2,
+}));
 
-async function registerConsumer() {
-  // Registering by ARN enables enhanced fan-out
-  await kinesis.send(
-    new RegisterStreamConsumerCommand({
-      StreamARN: `arn:aws:kinesis:us-east-1:123456789012:stream/${STREAM_NAME}`,
-      ConsumerName: CONSUMER_NAME,
-    })
-  );
-}
-
-// Run once (or guard with existence checks)
-await createStream();
-await registerConsumer();
+// Wait until the stream is ACTIVE before registering the consumer.
+await kinesis.send(new RegisterStreamConsumerCommand({
+  StreamARN: process.env.STREAM_ARN,
+  ConsumerName: CONSUMER_NAME,
+}));
 ```
 
-> Tip: after creating the stream, wait ~1 minute for it to become **ACTIVE** before registering the consumer, or the registration fails.
+Save the returned consumer ARN for `SubscribeToShard` or the event-source-mapping configuration.
 
-## Step 2: the producer — proxy Lambda that calls Claude and pushes tokens
+## Step 2: produce token records
+
+Use the Claude streaming response and buffer partial lines across network chunks before parsing each event. Write one UTF-8 record per token chunk with `PutRecord`, using `userId` as the partition key. Handle throttling with bounded exponential backoff and monitor `WriteProvisionedThroughputExceeded`.
 
 ```ts
 import { KinesisClient, PutRecordCommand } from "@aws-sdk/client-kinesis";
 
-const kinesis = new KinesisClient({ region: "us-east-1" });
-const CLAUDE_API = "https://api.anthropic.com/v1/complete";
-const STREAM_NAME = process.env.STREAM_NAME;
+const kinesis = new KinesisClient({ region: process.env.AWS_REGION });
 
-export const handler = async (event) => {
-  const body = JSON.parse(event.body);
-  const { prompt, userId } = body;
-
-  const response = await fetch(CLAUDE_API, {
-    method: "POST",
-    headers: { "Content-Type": "application/json", "x-api-key": process.env.CLAUDE_API_KEY },
-    body: JSON.stringify({ model: "claude-3-5-sonnet-20241001", prompt, max_tokens_to_sample: 1024, stream: true }),
-  });
-
-  // Each line of the raw stream is a JSON fragment with one token
-  const reader = response.body.getReader();
-  const decoder = new TextDecoder();
-
-  while (true) {
-    const { done, value } = await reader.read();
-    if (done) break;
-    const lines = decoder.decode(value).split("\n").filter((l) => l.trim());
-    for (const line of lines) {
-      const token = JSON.parse(line).completion;
-      // Partition by userId so per-chat ordering is preserved
-      await kinesis.send(
-        new PutRecordCommand({
-          StreamName: STREAM_NAME,
-          PartitionKey: userId,
-          Data: Buffer.from(token),
-        })
-      );
-    }
-  }
-
-  return { statusCode: 200, body: JSON.stringify({ message: "Chat started" }) };
-};
-```
-
-## Step 3: the consumer Lambda (Node.js 22) — read with EFO, forward via SSE
-
-```ts
-import {
-  KinesisClient,
-  GetRecordsCommand,
-  GetShardIteratorCommand,
-} from "@aws-sdk/client-kinesis";
-
-const kinesis = new KinesisClient({ region: "us-east-1" });
-const STREAM_NAME = process.env.STREAM_NAME;
-const CONSUMER_ARN = process.env.CONSUMER_ARN; // EFO consumer ARN
-
-const wait = (ms: number) => new Promise((res) => setTimeout(res, ms));
-
-export const handler = async (event, context) => {
-  const shards = await kinesis
-    .send(new DescribeStreamCommand({ StreamName: STREAM_NAME }))
-    .then((resp) => resp.StreamDescription.Shards);
-
-  for (const shard of shards) {
-    const iteratorCmd = new GetShardIteratorCommand({
-      StreamName: STREAM_NAME,
-      ShardId: shard.ShardId,
-      ShardIteratorType: "LATEST",   // start at newest token
-      ConsumerARN: CONSUMER_ARN,     // enables enhanced fan-out
-    });
-    let iterator = await kinesis.send(iteratorCmd).then((r) => r.ShardIterator);
-
-    while (true) {
-      try {
-        const { Records, NextShardIterator } = await kinesis.send(
-          new GetRecordsCommand({ ShardIterator: iterator, Limit: 100 })
-        );
-        iterator = NextShardIterator;
-
-        if (Records.length === 0) { await wait(200); continue; }
-
-        for (const rec of Records) {
-          const token = Buffer.from(rec.Data).toString("utf-8");
-          await forwardTokenSSE(token);
-        }
-      } catch (err) {
-        if (err.name === "ProvisionedThroughputExceededException") {
-          for (let attempt = 1; attempt <= 5; attempt++) {
-            await wait(Math.pow(2, attempt) * 100); // 200ms, 400ms, ...
-          }
-        } else if (err.name === "ExpiredIteratorException") {
-          const fresh = await kinesis.send(iteratorCmd);
-          iterator = fresh.ShardIterator;
-        } else {
-          throw err;
-        }
-      }
-    }
-  }
-};
-
-async function forwardTokenSSE(token: string) {
-  const clientUrl = process.env.CLIENT_SSE_ENDPOINT;
-  await fetch(clientUrl, {
-    method: "POST",
-    headers: { "Content-Type": "text/event-stream" },
-    body: `data: ${token}\n\n`,
-  });
+async function putToken(userId: string, token: string) {
+  await kinesis.send(new PutRecordCommand({
+    StreamName: process.env.STREAM_NAME,
+    PartitionKey: userId,
+    Data: Buffer.from(token, "utf8"),
+  }));
 }
 ```
 
-Key lines: `ShardIteratorType: "LATEST"` starts at the newest token (live chat); `ConsumerARN` is what actually enables EFO (without it you pay the ~200 ms shared-pool latency); the `while (true)` loop keeps the Lambda busy until its timeout — set the timeout to match your latency budget.
+## Step 3A: consume with a Lambda event source mapping
 
-## Gotchas (verified)
+AWS polls the stream and invokes the function with batches. Event source mappings process records **at least once**, so make forwarding idempotent using the Kinesis sequence number or another stable record identifier.
 
-| Issue | Why it hurts | How to avoid |
-| --- | --- | --- |
-| Shard write limit (1 MiB/s) | Token bursts exceed capacity → throttling | Start with 2–4 shards; monitor `WriteProvisionedThroughputExceeded` |
-| Iterator expiration (5 min) | Stale iterator → `ExpiredIteratorException` on `GetRecords` | Refresh every loop iteration, or catch and request a new one |
-| Empty `GetRecords` | Kinesis is eventually consistent; records appear milliseconds later | Loop with a short sleep (~200 ms) when no records |
-| Missing `stream: true` | Claude waits until the whole answer is ready | Always enable streaming on the completion call |
-| Constant partition key | All chats share one shard → hit the 1 MiB/s ceiling | Partition by `userId` |
-| Missing `Content-Type: text/event-stream` | Browser buffers the response; stream appears broken | Set the exact header on the SSE endpoint |
+```ts
+export const handler = async (event: any) => {
+  for (const record of event.Records ?? []) {
+    const k = record.kinesis;
+    const token = Buffer.from(k.data, "base64").toString("utf8");
+    await publishTokenIdempotently({
+      sequenceNumber: k.sequenceNumber,
+      partitionKey: k.partitionKey,
+      token,
+    });
+  }
+};
+```
 
-## End-to-end flow
+Configure standard shared-throughput or EFO consumption according to the [AWS Lambda Kinesis integration documentation](https://docs.aws.amazon.com/lambda/latest/dg/with-kinesis.html).
 
-1. Browser opens an SSE connection to `/chat/events`
-2. API Gateway routes to a thin proxy Lambda
-3. Proxy calls Claude with `stream=true`
-4. Each token chunk is written to Kinesis via `PutRecord` (partition key = userId)
-5. Consumer Lambda reads via EFO and forwards tokens to the browser's SSE endpoint
-6. Browser renders tokens live
+## Step 3B: consume EFO directly with SubscribeToShard
 
-## Observability
+```ts
+import { KinesisClient, SubscribeToShardCommand } from "@aws-sdk/client-kinesis";
 
-A streaming pipeline has many failure modes (Claude latency, Kinesis throttling, Lambda timeouts, network hiccups) — without visibility you see "missing tokens" but not why. Emit CloudWatch metrics (namespace e.g. `ClaudeKinesisPipeline`) for throttled requests, expired iterators, and forwarded-token counts; use `PutMetricData` from the consumer Lambda.
+const kinesis = new KinesisClient({ region: process.env.AWS_REGION });
 
-![Diagram 1 — howto-stream-llm-tokens-kinesis-lambda-sse](howto-stream-llm-tokens-kinesis-lambda-sse-excalidraw-1.svg)
+const subscription = kinesis.subscribeToShard(new SubscribeToShardCommand({
+  ConsumerARN: process.env.CONSUMER_ARN,
+  ShardId: "shardId-000000000000",
+  StartingPosition: { Type: "LATEST" },
+}));
+```
+
+Handle the returned event stream and renew the subscription when its future completes or fails. EFO provides dedicated throughput of up to 2 MiB/s per shard; it is a push model, not a `GetRecords` polling loop.
+
+## Delivery and failure handling
+
+- Keep the browser connection in a separate SSE/WebSocket service and route tokens by `userId` or connection ID.
+- Make consumer forwarding idempotent; retries can produce duplicate records.
+- Add backpressure, timeouts, dead-letter handling, and CloudWatch metrics for throttling and forwarding failures.
+- For shared-throughput `GetRecords`, use `NextShardIterator` on subsequent calls and refresh an iterator after it expires five minutes after being returned.
+- An empty `GetRecords` response can require another call; it does not by itself prove that records are eventually consistent.
 
 ## References
 
-- [How to Stream Claude Agent Events with Kinesis Data Streams, Explained Simply (DEV.to)](https://dev.to/dineshgowtham/how-to-stream-claude-agent-events-with-kinesis-data-streams-explained-simply-c2o)
-- [AWS: Develop enhanced fan-out consumers with the AWS SDK (dedicated throughput, 2 MB/s per shard)](https://docs.aws.amazon.com/streams/latest/dev/building-enhanced-consumers-api.html)
-- [AWS: Quotas and limits (shard iterator expires 5 minutes after being returned)](https://docs.aws.amazon.com/streams/latest/dev/service-sizes-and-limits.html)
-- [AWS blog: Kinesis Data Streams Adds Enhanced Fan-Out and HTTP/2](https://aws.amazon.com/blogs/aws/kds-enhanced-fanout/)
+- [AWS Lambda: Using Lambda to process records from Amazon Kinesis Data Streams](https://docs.aws.amazon.com/lambda/latest/dg/with-kinesis.html)
+- [AWS Kinesis: Develop enhanced fan-out consumers with dedicated throughput](https://docs.aws.amazon.com/streams/latest/dev/enhanced-consumers.html)
+- [AWS Kinesis: Develop enhanced fan-out consumers with the AWS SDK](https://docs.aws.amazon.com/streams/latest/dev/building-enhanced-consumers-api.html)
+- [AWS Kinesis API: GetRecords](https://docs.aws.amazon.com/kinesis/latest/APIReference/API_GetRecords.html)
+- [AWS Kinesis API: GetShardIterator](https://docs.aws.amazon.com/kinesis/latest/APIReference/API_GetShardIterator.html)
+- [Original DEV.to example (superseded where it conflicts with AWS documentation)](https://dev.to/dineshgowtham/how-to-stream-claude-agent-events-with-kinesis-data-streams-explained-simply-c2o)

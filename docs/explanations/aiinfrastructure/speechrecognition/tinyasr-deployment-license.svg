@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6.0 -4.0 948.0 378.0" width="948" height="378">
+<rect x="6.0" y="-4.0" width="948.0" height="378.0" fill="#ffffff"/>
+<rect x="40.0" y="100.0" width="220.0" height="90.0" rx="8" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="340.0" y="100.0" width="220.0" height="90.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="640.0" y="100.0" width="220.0" height="90.0" rx="8" fill="#d3f9d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="340.0" y="260.0" width="520.0" height="90.0" rx="8" fill="#e3fafc" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 260.0 145.0 L 340.0 145.0"/><line x1="340.0" y1="145.0" x2="327.4" y2="138.9"/><line x1="340.0" y1="145.0" x2="327.4" y2="151.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 560.0 145.0 L 640.0 145.0"/><line x1="640.0" y1="145.0" x2="627.4" y2="138.9"/><line x1="640.0" y1="145.0" x2="627.4" y2="151.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 750.0 190.0 L 750.0 260.0"/><line x1="750.0" y1="260.0" x2="756.1" y2="247.4"/><line x1="750.0" y1="260.0" x2="743.9" y2="247.4"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="22" fill="#1e1e1e" text-anchor="start"><tspan x="30.0" y="37.6">TinyASR: verify license, then deploy on-device</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="132.8">License gate</tspan><tspan x="55.0" y="152.8">GPL vs Apache: verify</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="355.0" y="132.8">INT4 model</tspan><tspan x="355.0" y="152.8">30–38 MiB download</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="655.0" y="132.8">Rust + C API</tspan><tspan x="655.0" y="152.8">WebAssembly runtime</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="355.0" y="292.8">PR #92 guard: if beam output has fewer than half</tspan><tspan x="355.0" y="312.8">the greedy tokens, keep the greedy transcript</tspan></text>
+</svg>

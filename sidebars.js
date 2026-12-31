@@ -26,6 +26,12 @@ const sidebars = {
         },
         {
           type: 'category',
+          label: 'Dlarchitectures',
+          link: {type: 'generated-index', title: 'Dlarchitectures', slug: 'tutorials/aimachinelearning/dlarchitectures'},
+          items: ['tutorials/aimachinelearning/dlarchitectures/tutorial-how-llms-work-forward-pass'],
+        },
+        {
+          type: 'category',
           label: 'Llmevaluation',
           link: {type: 'generated-index', title: 'Llmevaluation', slug: 'tutorials/aimachinelearning/llmevaluation'},
           items: ['tutorials/aimachinelearning/llmevaluation/tutorial-harbor-coding-agent-evaluation-oracle-nop'],
@@ -104,9 +110,15 @@ const sidebars = {
         },
         {
           type: 'category',
+          label: 'Statistics',
+          link: {type: 'generated-index', title: 'Statistics', slug: 'tutorials/datascience/statistics'},
+          items: ['tutorials/datascience/statistics/tutorial-supervised-vs-unsupervised-learning'],
+        },
+        {
+          type: 'category',
           label: 'Aicodingagents',
           link: {type: 'generated-index', title: 'Aicodingagents', slug: 'tutorials/developertoolspractices/aicodingagents'},
-          items: ['tutorials/developertoolspractices/aicodingagents/tutorial-ai-assisted-se-curriculum', 'tutorials/developertoolspractices/aicodingagents/tutorial-programgen-scalable-environment-construction-coding-agents'],
+          items: ['tutorials/developertoolspractices/aicodingagents/tutorial-ai-assisted-se-curriculum', 'tutorials/developertoolspractices/aicodingagents/tutorial-programgen-scalable-environment-construction-coding-agents', 'tutorials/developertoolspractices/aicodingagents/tutorial-test-a2a-agents-with-tamesu'],
         },
         {
           type: 'category',
@@ -161,6 +173,12 @@ const sidebars = {
           label: 'Frontendjavascript',
           link: {type: 'generated-index', title: 'Frontendjavascript', slug: 'tutorials/programming/frontendjavascript'},
           items: ['tutorials/programming/frontendjavascript/tutorial-offline-qr-inventory-scanner-browser'],
+        },
+        {
+          type: 'category',
+          label: 'Git',
+          link: {type: 'generated-index', title: 'Git', slug: 'tutorials/programming/git'},
+          items: ['tutorials/programming/git/tutorial-git-github-first-repository'],
         },
         {
           type: 'category',
@@ -364,6 +382,18 @@ const sidebars = {
         },
         {
           type: 'category',
+          label: 'Cmsoperations',
+          link: {type: 'generated-index', title: 'Cmsoperations', slug: 'how-to/backendengineering/cmsoperations'},
+          items: ['how-to/backendengineering/cmsoperations/howto-drupal-403-after-module-update'],
+        },
+        {
+          type: 'category',
+          label: 'Databaseoperations',
+          link: {type: 'generated-index', title: 'Databaseoperations', slug: 'how-to/backendengineering/databaseoperations'},
+          items: ['how-to/backendengineering/databaseoperations/howto-oracle-ash-literal-sql-fragmentation'],
+        },
+        {
+          type: 'category',
           label: 'Eventdrivenarchitecture',
           link: {type: 'generated-index', title: 'Eventdrivenarchitecture', slug: 'how-to/backendengineering/eventdrivenarchitecture'},
           items: ['how-to/backendengineering/eventdrivenarchitecture/howto-calendly-local-webhook-testing', 'how-to/backendengineering/eventdrivenarchitecture/howto-idempotent-job-queue-consumers-at-least-once', 'how-to/backendengineering/eventdrivenarchitecture/howto-idempotent-webhook-handlers-nodejs', 'how-to/backendengineering/eventdrivenarchitecture/howto-spring-kafka-cve-2026-59498', 'how-to/backendengineering/eventdrivenarchitecture/howto-spring-kafka-retries-dlt-idempotency', 'how-to/backendengineering/eventdrivenarchitecture/howto-telegram-bot-error-code-zero-troubleshooting', 'how-to/backendengineering/eventdrivenarchitecture/howto-telegram-bot-railway-deploy-overlap'],
@@ -372,7 +402,7 @@ const sidebars = {
           type: 'category',
           label: 'Httpframeworks',
           link: {type: 'generated-index', title: 'Httpframeworks', slug: 'how-to/backendengineering/httpframeworks'},
-          items: ['how-to/backendengineering/httpframeworks/howto-django-react-native-token-authentication', 'how-to/backendengineering/httpframeworks/howto-fastapi-versioned-routers-deprecation-headers', 'how-to/backendengineering/httpframeworks/howto-implement-annotation-rate-limiting-spring-boot-redis-lua', 'how-to/backendengineering/httpframeworks/howto-migrate-fastapi-sqlite-fts5-to-postgres', 'how-to/backendengineering/httpframeworks/howto-spring-boot-elasticsearch-product-search', 'how-to/backendengineering/httpframeworks/howto-spring-boot-redis-bucket4j-rate-limiting'],
+          items: ['how-to/backendengineering/httpframeworks/howto-django-react-native-token-authentication', 'how-to/backendengineering/httpframeworks/howto-fastapi-versioned-routers-deprecation-headers', 'how-to/backendengineering/httpframeworks/howto-implement-annotation-rate-limiting-spring-boot-redis-lua', 'how-to/backendengineering/httpframeworks/howto-migrate-fastapi-sqlite-fts5-to-postgres', 'how-to/backendengineering/httpframeworks/howto-node-err-http-headers-sent', 'how-to/backendengineering/httpframeworks/howto-spring-boot-elasticsearch-product-search', 'how-to/backendengineering/httpframeworks/howto-spring-boot-redis-bucket4j-rate-limiting'],
         },
         {
           type: 'category',
@@ -498,7 +528,7 @@ const sidebars = {
           type: 'category',
           label: 'Linuxadministration',
           link: {type: 'generated-index', title: 'Linuxadministration', slug: 'how-to/cloudinfrastructure/linuxadministration'},
-          items: ['how-to/cloudinfrastructure/linuxadministration/howto-redis-misconf-rdb-persistence', 'how-to/cloudinfrastructure/linuxadministration/howto-safe-linux-process-management-pgrep-pkill-systemctl', 'how-to/cloudinfrastructure/linuxadministration/howto-verify-vps-dns-https-ssh'],
+          items: ['how-to/cloudinfrastructure/linuxadministration/howto-configure-verify-linux-hugepages', 'how-to/cloudinfrastructure/linuxadministration/howto-install-anubis-steamos-sysext', 'how-to/cloudinfrastructure/linuxadministration/howto-redis-misconf-rdb-persistence', 'how-to/cloudinfrastructure/linuxadministration/howto-safe-linux-process-management-pgrep-pkill-systemctl', 'how-to/cloudinfrastructure/linuxadministration/howto-verify-vps-dns-https-ssh'],
         },
         {
           type: 'category',
@@ -616,6 +646,12 @@ const sidebars = {
         },
         {
           type: 'category',
+          label: 'Statistics',
+          link: {type: 'generated-index', title: 'Statistics', slug: 'how-to/datascience/statistics'},
+          items: ['how-to/datascience/statistics/howto-compare-google-trends-beyond-five-keywords'],
+        },
+        {
+          type: 'category',
           label: 'Agentdocumentation',
           link: {type: 'generated-index', title: 'Agentdocumentation', slug: 'how-to/developertoolspractices/agentdocumentation'},
           items: ['how-to/developertoolspractices/agentdocumentation/howto-agent-skill-effectiveness-ablation'],
@@ -630,7 +666,7 @@ const sidebars = {
           type: 'category',
           label: 'Browserinternals',
           link: {type: 'generated-index', title: 'Browserinternals', slug: 'how-to/developertoolspractices/browserinternals'},
-          items: ['how-to/developertoolspractices/browserinternals/howto-fade-web-audio-test-tones', 'how-to/developertoolspractices/browserinternals/howto-generate-pdf-without-server-side-library', 'how-to/developertoolspractices/browserinternals/howto-resumable-downloads-firefox-response-timeout', 'how-to/developertoolspractices/browserinternals/howto-tinybrowser-headless-browser-cdp-webdriver'],
+          items: ['how-to/developertoolspractices/browserinternals/howto-connect-crimson-browser-mcp', 'how-to/developertoolspractices/browserinternals/howto-fade-web-audio-test-tones', 'how-to/developertoolspractices/browserinternals/howto-generate-pdf-without-server-side-library', 'how-to/developertoolspractices/browserinternals/howto-resumable-downloads-firefox-response-timeout', 'how-to/developertoolspractices/browserinternals/howto-tinybrowser-headless-browser-cdp-webdriver'],
         },
         {
           type: 'category',
@@ -664,6 +700,12 @@ const sidebars = {
         },
         {
           type: 'category',
+          label: 'Mobilefirmware',
+          link: {type: 'generated-index', title: 'Mobilefirmware', slug: 'how-to/developertoolspractices/mobilefirmware'},
+          items: ['how-to/developertoolspractices/mobilefirmware/howto-pixel-7a-lynx-factory-image-vs-custom-rom', 'how-to/developertoolspractices/mobilefirmware/howto-redmi-note-13-pro-garnet-rom-selection'],
+        },
+        {
+          type: 'category',
           label: 'Observability',
           link: {type: 'generated-index', title: 'Observability', slug: 'how-to/developertoolspractices/observability'},
           items: ['how-to/developertoolspractices/observability/howto-check-website-uptime-tls-links', 'how-to/developertoolspractices/observability/howto-preserve-lambda-resource-labels', 'how-to/developertoolspractices/observability/howto-roll-out-ai-sre-four-steps', 'how-to/developertoolspractices/observability/howto-smartctl-json-drive-monitoring', 'how-to/developertoolspractices/observability/howto-structured-json-logs-loki-alloy', 'how-to/developertoolspractices/observability/howto-trace-guided-log-pruning'],
@@ -694,9 +736,15 @@ const sidebars = {
         },
         {
           type: 'category',
+          label: 'Webquality',
+          link: {type: 'generated-index', title: 'Webquality', slug: 'how-to/developertoolspractices/webquality'},
+          items: ['how-to/developertoolspractices/webquality/howto-sort-link-report-results'],
+        },
+        {
+          type: 'category',
           label: 'Workflowautomation',
           link: {type: 'generated-index', title: 'Workflowautomation', slug: 'how-to/developertoolspractices/workflowautomation'},
-          items: ['how-to/developertoolspractices/workflowautomation/howto-gmail-job-tracker-google-sheets-apps-script', 'how-to/developertoolspractices/workflowautomation/howto-google-sheets-job-follow-up-formulas', 'how-to/developertoolspractices/workflowautomation/howto-inspect-video-room-access', 'how-to/developertoolspractices/workflowautomation/howto-n8n-multimodal-rag-ingestion', 'how-to/developertoolspractices/workflowautomation/howto-qualify-inbound-leads-by-domain-apify-n8n', 'how-to/developertoolspractices/workflowautomation/howto-run-n8n-stage-prod-two-environments', 'how-to/developertoolspractices/workflowautomation/howto-self-host-n8n-vps-docker-compose', 'how-to/developertoolspractices/workflowautomation/howto-validate-excel-equipment-checklist-rows', 'how-to/developertoolspractices/workflowautomation/howto-workspaces-cli-automation'],
+          items: ['how-to/developertoolspractices/workflowautomation/howto-gmail-job-tracker-google-sheets-apps-script', 'how-to/developertoolspractices/workflowautomation/howto-google-sheets-job-follow-up-formulas', 'how-to/developertoolspractices/workflowautomation/howto-inspect-video-room-access', 'how-to/developertoolspractices/workflowautomation/howto-integrate-wechat-chatapi-n8n-chatwoot', 'how-to/developertoolspractices/workflowautomation/howto-monitor-ats-job-postings-public-apis', 'how-to/developertoolspractices/workflowautomation/howto-n8n-multimodal-rag-ingestion', 'how-to/developertoolspractices/workflowautomation/howto-qualify-inbound-leads-by-domain-apify-n8n', 'how-to/developertoolspractices/workflowautomation/howto-run-n8n-stage-prod-two-environments', 'how-to/developertoolspractices/workflowautomation/howto-self-host-n8n-vps-docker-compose', 'how-to/developertoolspractices/workflowautomation/howto-validate-excel-equipment-checklist-rows', 'how-to/developertoolspractices/workflowautomation/howto-verify-browser-email-automation', 'how-to/developertoolspractices/workflowautomation/howto-workspaces-cli-automation'],
         },
         {
           type: 'category',
@@ -727,6 +775,12 @@ const sidebars = {
           label: 'Authorization',
           link: {type: 'generated-index', title: 'Authorization', slug: 'how-to/identitysecurity/authorization'},
           items: ['how-to/identitysecurity/authorization/howto-abac-iam-tags-ai-agent-access', 'how-to/identitysecurity/authorization/howto-server-side-account-ownership-checks'],
+        },
+        {
+          type: 'category',
+          label: 'Privacyrequests',
+          link: {type: 'generated-index', title: 'Privacyrequests', slug: 'how-to/identitysecurity/privacyrequests'},
+          items: ['how-to/identitysecurity/privacyrequests/howto-request-claude-data-preservation'],
         },
         {
           type: 'category',
@@ -946,6 +1000,12 @@ const sidebars = {
         },
         {
           type: 'category',
+          label: 'Fileintegrity',
+          link: {type: 'generated-index', title: 'Fileintegrity', slug: 'how-to/securityprivacy/fileintegrity'},
+          items: ['how-to/securityprivacy/fileintegrity/howto-fiv-file-integrity-verification'],
+        },
+        {
+          type: 'category',
           label: 'Fuzzing',
           link: {type: 'generated-index', title: 'Fuzzing', slug: 'how-to/securityprivacy/fuzzing'},
           items: ['how-to/securityprivacy/fuzzing/howto-autonomous-fuzzing-coding-agents-swe-fuzz', 'how-to/securityprivacy/fuzzing/howto-build-asan-fuzz-harness-for-your-parser', 'how-to/securityprivacy/fuzzing/howto-dogfuzz-api-documentation-constraint-aware-fuzzing', 'how-to/securityprivacy/fuzzing/howto-hopper-plus-llm-hybrid-library-fuzzing', 'how-to/securityprivacy/fuzzing/howto-reprocue-poc-synthesis-ai-kernel-reviews', 'how-to/securityprivacy/fuzzing/howto-reproshift-cross-version-crash-reproducer-migration', 'how-to/securityprivacy/fuzzing/howto-sysweaver-userspace-utility-mining-kernel-fuzzing'],
@@ -1032,7 +1092,7 @@ const sidebars = {
           type: 'category',
           label: 'Vulnerabilitymanagement',
           link: {type: 'generated-index', title: 'Vulnerabilitymanagement', slug: 'how-to/securityprivacy/vulnerabilitymanagement'},
-          items: ['how-to/securityprivacy/vulnerabilitymanagement/how-to-hashtrace-hashdos-detection-cpp', 'how-to/securityprivacy/vulnerabilitymanagement/howto-agentic-audit-rust-bindings', 'how-to/securityprivacy/vulnerabilitymanagement/howto-agenttrickster-issue-induced-vulnerabilities-coding-agents', 'how-to/securityprivacy/vulnerabilitymanagement/howto-aliot-llm-multi-agent-iot-fuzzing', 'how-to/securityprivacy/vulnerabilitymanagement/howto-apache-roller-cve-2026-134176-upgrade', 'how-to/securityprivacy/vulnerabilitymanagement/howto-assay-validate-oob-patches-counterexamples-runtime-evidence', 'how-to/securityprivacy/vulnerabilitymanagement/howto-assess-fl-studio-project-file-code-execution', 'how-to/securityprivacy/vulnerabilitymanagement/howto-assess-patch-nginx-http2-rce-fleet', 'how-to/securityprivacy/vulnerabilitymanagement/howto-assess-patch-ruby-case-conversion-advisories', 'how-to/securityprivacy/vulnerabilitymanagement/howto-autonomous-exploitability-validation-agent', 'how-to/securityprivacy/vulnerabilitymanagement/howto-cfvul-mitigate-fix-reversal', 'how-to/securityprivacy/vulnerabilitymanagement/howto-chainagent-exploit-chain-discovery', 'how-to/securityprivacy/vulnerabilitymanagement/howto-chrome-159-fileapi-sandbox-escape', 'how-to/securityprivacy/vulnerabilitymanagement/howto-contain-cve-2026-160131-libreoffice-convert', 'how-to/securityprivacy/vulnerabilitymanagement/howto-driftkaller-drift-aware-poc-migration', 'how-to/securityprivacy/vulnerabilitymanagement/howto-hyenas-repository-wide-vulnerability-discovery-agents', 'how-to/securityprivacy/vulnerabilitymanagement/howto-identify-vulnerability-introducing-commits-d-szz', 'how-to/securityprivacy/vulnerabilitymanagement/howto-llm-scan-policy-ci-sast', 'how-to/securityprivacy/vulnerabilitymanagement/howto-mitel-acronis-kev-patch-and-compromise-check', 'how-to/securityprivacy/vulnerabilitymanagement/howto-mjolnir-root-of-trust-agentic-vuln-discovery', 'how-to/securityprivacy/vulnerabilitymanagement/howto-patch-dotnet-aspnet-runtime-compile-rce-cve-2026-142748', 'how-to/securityprivacy/vulnerabilitymanagement/howto-patch-js-jobs-cve-2026-156691', 'how-to/securityprivacy/vulnerabilitymanagement/howto-patch-mcp-http-request-limits', 'how-to/securityprivacy/vulnerabilitymanagement/howto-patch-proxmox-spiceterm-cve-2026-157312', 'how-to/securityprivacy/vulnerabilitymanagement/howto-pathconfuzz-constraint-guided-fuzzing-web-apps', 'how-to/securityprivacy/vulnerabilitymanagement/howto-pre-launch-secrets-webhooks-backups', 'how-to/securityprivacy/vulnerabilitymanagement/howto-review-tomcat-cluster-encryptinterceptor-cve-2026-59084', 'how-to/securityprivacy/vulnerabilitymanagement/howto-scannolo-bounded-agency-web-scanning', 'how-to/securityprivacy/vulnerabilitymanagement/howto-score-context-management-exploit-agents', 'how-to/securityprivacy/vulnerabilitymanagement/howto-toctou-race-reproduction-security-discovery', 'how-to/securityprivacy/vulnerabilitymanagement/howto-vulfix2rule-fix-derived-detection-rules', 'how-to/securityprivacy/vulnerabilitymanagement/howto-zerotier-december-2026-incident-response'],
+          items: ['how-to/securityprivacy/vulnerabilitymanagement/how-to-hashtrace-hashdos-detection-cpp', 'how-to/securityprivacy/vulnerabilitymanagement/howto-agentic-audit-rust-bindings', 'how-to/securityprivacy/vulnerabilitymanagement/howto-agenttrickster-issue-induced-vulnerabilities-coding-agents', 'how-to/securityprivacy/vulnerabilitymanagement/howto-aliot-llm-multi-agent-iot-fuzzing', 'how-to/securityprivacy/vulnerabilitymanagement/howto-apache-roller-cve-2026-134176-upgrade', 'how-to/securityprivacy/vulnerabilitymanagement/howto-assay-validate-oob-patches-counterexamples-runtime-evidence', 'how-to/securityprivacy/vulnerabilitymanagement/howto-assess-fl-studio-project-file-code-execution', 'how-to/securityprivacy/vulnerabilitymanagement/howto-assess-patch-nginx-http2-rce-fleet', 'how-to/securityprivacy/vulnerabilitymanagement/howto-assess-patch-ruby-case-conversion-advisories', 'how-to/securityprivacy/vulnerabilitymanagement/howto-autonomous-exploitability-validation-agent', 'how-to/securityprivacy/vulnerabilitymanagement/howto-cfvul-mitigate-fix-reversal', 'how-to/securityprivacy/vulnerabilitymanagement/howto-chainagent-exploit-chain-discovery', 'how-to/securityprivacy/vulnerabilitymanagement/howto-chrome-159-fileapi-sandbox-escape', 'how-to/securityprivacy/vulnerabilitymanagement/howto-contain-cve-2026-160131-libreoffice-convert', 'how-to/securityprivacy/vulnerabilitymanagement/howto-driftkaller-drift-aware-poc-migration', 'how-to/securityprivacy/vulnerabilitymanagement/howto-hyenas-repository-wide-vulnerability-discovery-agents', 'how-to/securityprivacy/vulnerabilitymanagement/howto-identify-vulnerability-introducing-commits-d-szz', 'how-to/securityprivacy/vulnerabilitymanagement/howto-llm-scan-policy-ci-sast', 'how-to/securityprivacy/vulnerabilitymanagement/howto-mitel-acronis-kev-patch-and-compromise-check', 'how-to/securityprivacy/vulnerabilitymanagement/howto-mjolnir-root-of-trust-agentic-vuln-discovery', 'how-to/securityprivacy/vulnerabilitymanagement/howto-patch-dotnet-aspnet-runtime-compile-rce-cve-2026-142748', 'how-to/securityprivacy/vulnerabilitymanagement/howto-patch-js-jobs-cve-2026-156691', 'how-to/securityprivacy/vulnerabilitymanagement/howto-patch-mcp-http-request-limits', 'how-to/securityprivacy/vulnerabilitymanagement/howto-patch-proxmox-spiceterm-cve-2026-157312', 'how-to/securityprivacy/vulnerabilitymanagement/howto-pathconfuzz-constraint-guided-fuzzing-web-apps', 'how-to/securityprivacy/vulnerabilitymanagement/howto-pre-launch-secrets-webhooks-backups', 'how-to/securityprivacy/vulnerabilitymanagement/howto-reconcile-external-tls-inventory-zoomeye', 'how-to/securityprivacy/vulnerabilitymanagement/howto-review-tomcat-cluster-encryptinterceptor-cve-2026-59084', 'how-to/securityprivacy/vulnerabilitymanagement/howto-scannolo-bounded-agency-web-scanning', 'how-to/securityprivacy/vulnerabilitymanagement/howto-score-context-management-exploit-agents', 'how-to/securityprivacy/vulnerabilitymanagement/howto-toctou-race-reproduction-security-discovery', 'how-to/securityprivacy/vulnerabilitymanagement/howto-vulfix2rule-fix-derived-detection-rules', 'how-to/securityprivacy/vulnerabilitymanagement/howto-zerotier-december-2026-incident-response'],
         },
         {
           type: 'category',
@@ -1063,6 +1123,12 @@ const sidebars = {
           label: 'Internationalization',
           link: {type: 'generated-index', title: 'Internationalization', slug: 'how-to/softwaredevelopment/internationalization'},
           items: ['how-to/softwaredevelopment/internationalization/howto-check-hreflang-and-html-lang'],
+        },
+        {
+          type: 'category',
+          label: 'Systemadministration',
+          link: {type: 'generated-index', title: 'Systemadministration', slug: 'how-to/softwaredevelopment/systemadministration'},
+          items: ['how-to/softwaredevelopment/systemadministration/howto-luks-remote-unlock-device-timeout'],
         },
         {
           type: 'category',
@@ -1108,6 +1174,12 @@ const sidebars = {
         },
         {
           type: 'category',
+          label: 'Payments',
+          link: {type: 'generated-index', title: 'Payments', slug: 'how-to/systemdesign/payments'},
+          items: ['how-to/systemdesign/payments/howto-monitor-chargeback-ratios-per-mid'],
+        },
+        {
+          type: 'category',
           label: 'Search',
           link: {type: 'generated-index', title: 'Search', slug: 'how-to/systemdesign/search'},
           items: ['how-to/systemdesign/search/howto-rag-freshness-incremental-indexing-sync-production'],
@@ -1140,6 +1212,12 @@ const sidebars = {
         },
         {
           type: 'category',
+          label: 'Speechrecognition',
+          link: {type: 'generated-index', title: 'Speechrecognition', slug: 'explanations/aiinfrastructure/speechrecognition'},
+          items: ['explanations/aiinfrastructure/speechrecognition/explanation-tinyasr-license-deployment-beam-fallback'],
+        },
+        {
+          type: 'category',
           label: 'Diffusionlanguagemodels',
           link: {type: 'generated-index', title: 'Diffusionlanguagemodels', slug: 'explanations/aillm/diffusionlanguagemodels'},
           items: ['explanations/aillm/diffusionlanguagemodels/explanation-block-boundary-curse-reversal-curse', 'explanations/aillm/diffusionlanguagemodels/explanation-consistency-models-one-step-generation', 'explanations/aillm/diffusionlanguagemodels/explanation-diffusiongemma-block-autoregressive-text-diffusion', 'explanations/aillm/diffusionlanguagemodels/explanation-divr-regeneration-diffusion-lms', 'explanations/aillm/diffusionlanguagemodels/explanation-how-to-build-a-diffusion-language-model', 'explanations/aillm/diffusionlanguagemodels/explanation-reference-one-schedule-does-not-fit-all-tcda', 'explanations/aillm/diffusionlanguagemodels/explanation-zaya1-5-self-speculative-diffusion'],
@@ -1166,7 +1244,7 @@ const sidebars = {
           type: 'category',
           label: 'Llminfrastructure',
           link: {type: 'generated-index', title: 'Llminfrastructure', slug: 'explanations/aillm/llminfrastructure'},
-          items: ['explanations/aillm/llminfrastructure/explanation-bigrabbit-concurrent-local-moe-serving', 'explanations/aillm/llminfrastructure/explanation-cerebras-wafer-pipeline-trillion-parameter-models', 'explanations/aillm/llminfrastructure/explanation-claude-message-threads-beta', 'explanations/aillm/llminfrastructure/explanation-claude-vs-gpt-prompt-cache-ttl-cost', 'explanations/aillm/llminfrastructure/explanation-coda-lossless-kv-cache-offloading', 'explanations/aillm/llminfrastructure/explanation-deepseek-search-fetch-api', 'explanations/aillm/llminfrastructure/explanation-fairinference-token-latency-fairness-llm-serving', 'explanations/aillm/llminfrastructure/explanation-fine-tuning-memory-accounting-lora-qlora', 'explanations/aillm/llminfrastructure/explanation-ggml-1-0-stable-tensor-api', 'explanations/aillm/llminfrastructure/explanation-janas-moe-ssd-streaming-llm-inference', 'explanations/aillm/llminfrastructure/explanation-kv-cache-memory-math-12-open-models', 'explanations/aillm/llminfrastructure/explanation-kv-cache-quantization-ctk-ctv-asymmetric-collapse', 'explanations/aillm/llminfrastructure/explanation-llm-inference-parallelism-compute-communication-tradeoffs', 'explanations/aillm/llminfrastructure/explanation-llm-lossless-compression-ilogs', 'explanations/aillm/llminfrastructure/explanation-openai-jalapeno-chip-first-benchmarks', 'explanations/aillm/llminfrastructure/explanation-prefixbench-h100-prefix-reuse-ttft', 'explanations/aillm/llminfrastructure/explanation-qwen3-embedding-cloud-tpu-vllm', 'explanations/aillm/llminfrastructure/explanation-reference-snoopie-multi-gpu-communication-profiler', 'explanations/aillm/llminfrastructure/explanation-scale-to-zero-vs-always-on-gpu-break-even', 'explanations/aillm/llminfrastructure/explanation-tpu-sync-kv-cache-transfer', 'explanations/aillm/llminfrastructure/explanation-vram-budget-kv-cache-sizing-formulas'],
+          items: ['explanations/aillm/llminfrastructure/explanation-bigrabbit-concurrent-local-moe-serving', 'explanations/aillm/llminfrastructure/explanation-cerebras-wafer-pipeline-trillion-parameter-models', 'explanations/aillm/llminfrastructure/explanation-claude-message-threads-beta', 'explanations/aillm/llminfrastructure/explanation-claude-vs-gpt-prompt-cache-ttl-cost', 'explanations/aillm/llminfrastructure/explanation-coda-lossless-kv-cache-offloading', 'explanations/aillm/llminfrastructure/explanation-deepseek-search-fetch-api', 'explanations/aillm/llminfrastructure/explanation-fairinference-token-latency-fairness-llm-serving', 'explanations/aillm/llminfrastructure/explanation-fine-tuning-memory-accounting-lora-qlora', 'explanations/aillm/llminfrastructure/explanation-ggml-1-0-stable-tensor-api', 'explanations/aillm/llminfrastructure/explanation-ggml-custom-kv-cache-eviction', 'explanations/aillm/llminfrastructure/explanation-janas-moe-ssd-streaming-llm-inference', 'explanations/aillm/llminfrastructure/explanation-kv-cache-memory-math-12-open-models', 'explanations/aillm/llminfrastructure/explanation-kv-cache-quantization-ctk-ctv-asymmetric-collapse', 'explanations/aillm/llminfrastructure/explanation-llm-inference-parallelism-compute-communication-tradeoffs', 'explanations/aillm/llminfrastructure/explanation-llm-lossless-compression-ilogs', 'explanations/aillm/llminfrastructure/explanation-openai-jalapeno-chip-first-benchmarks', 'explanations/aillm/llminfrastructure/explanation-prefixbench-h100-prefix-reuse-ttft', 'explanations/aillm/llminfrastructure/explanation-qwen3-embedding-cloud-tpu-vllm', 'explanations/aillm/llminfrastructure/explanation-reference-snoopie-multi-gpu-communication-profiler', 'explanations/aillm/llminfrastructure/explanation-scale-to-zero-vs-always-on-gpu-break-even', 'explanations/aillm/llminfrastructure/explanation-token-limits-pricing-and-tokenization', 'explanations/aillm/llminfrastructure/explanation-tpu-sync-kv-cache-transfer', 'explanations/aillm/llminfrastructure/explanation-vram-budget-kv-cache-sizing-formulas'],
         },
         {
           type: 'category',
@@ -1196,7 +1274,7 @@ const sidebars = {
           type: 'category',
           label: 'Vectordatabases',
           link: {type: 'generated-index', title: 'Vectordatabases', slug: 'explanations/aillm/vectordatabases'},
-          items: ['explanations/aillm/vectordatabases/explanation-flowshard-out-of-core-gpu-graph-ann', 'explanations/aillm/vectordatabases/explanation-superemeans-ivf-clustering-speedup', 'explanations/aillm/vectordatabases/explanation-vector-db-replication-vs-sharding', 'explanations/aillm/vectordatabases/explanation-why-rag-hallucinates-when-retrieval-succeeds'],
+          items: ['explanations/aillm/vectordatabases/explanation-flowshard-out-of-core-gpu-graph-ann', 'explanations/aillm/vectordatabases/explanation-hnsw-go-ilp-simd-batching', 'explanations/aillm/vectordatabases/explanation-qdrant-local-bm25-multiprocessing', 'explanations/aillm/vectordatabases/explanation-superemeans-ivf-clustering-speedup', 'explanations/aillm/vectordatabases/explanation-vector-db-replication-vs-sharding', 'explanations/aillm/vectordatabases/explanation-why-rag-hallucinates-when-retrieval-succeeds'],
         },
         {
           type: 'category',
@@ -1215,6 +1293,12 @@ const sidebars = {
           label: 'Agenttraining',
           link: {type: 'generated-index', title: 'Agenttraining', slug: 'explanations/aimachinelearning/agenttraining'},
           items: ['explanations/aimachinelearning/agenttraining/explanation-automaster-skill-guided-fine-tuning-autonomous-post-training', 'explanations/aimachinelearning/agenttraining/explanation-bait-probing-reward-agentic-rl-defense', 'explanations/aimachinelearning/agenttraining/explanation-beyond-self-consistency-test-time-recursive-self-improvement', 'explanations/aimachinelearning/agenttraining/explanation-budget-internalization-fixed-budget-rlvr', 'explanations/aimachinelearning/agenttraining/explanation-codegenerative-verifier-rl-reward-coding-agents', 'explanations/aimachinelearning/agenttraining/explanation-do-llm-agents-still-need-to-be-told-how-to-self-improve', 'explanations/aimachinelearning/agenttraining/explanation-experience-handoff-rl-recursive-self-improvement', 'explanations/aimachinelearning/agenttraining/explanation-focalrl-local-action-repair', 'explanations/aimachinelearning/agenttraining/explanation-guro-rl-generative-uncertainty-robust-offline-rl', 'explanations/aimachinelearning/agenttraining/explanation-harnessworld-lookahead-recursive-self-improvement', 'explanations/aimachinelearning/agenttraining/explanation-intellect-4-open-weight-agentic-rl', 'explanations/aimachinelearning/agenttraining/explanation-lore-learning-to-orchestrate-exploration', 'explanations/aimachinelearning/agenttraining/explanation-maco-rl-mixed-task-reinforcement-learning', 'explanations/aimachinelearning/agenttraining/explanation-minimalist-recursive-self-improvement-minrsi', 'explanations/aimachinelearning/agenttraining/explanation-modharness-rl-evolving-harness-programs', 'explanations/aimachinelearning/agenttraining/explanation-optimistic-verifiers-reward-hacking', 'explanations/aimachinelearning/agenttraining/explanation-outcome-gated-reread-credit-arg-grpo', 'explanations/aimachinelearning/agenttraining/explanation-reference-rsi-prime-training-models-to-train-models', 'explanations/aimachinelearning/agenttraining/explanation-resolution-hypothesis-agent-evolution', 'explanations/aimachinelearning/agenttraining/explanation-rl-reinforces-only-observed-success', 'explanations/aimachinelearning/agenttraining/explanation-rlvr-trace-reliability-long-horizon-agents', 'explanations/aimachinelearning/agenttraining/explanation-sleep-time-training-persistent-agent-improvement', 'explanations/aimachinelearning/agenttraining/explanation-splice-option-splicing-long-horizon-agent-rl', 'explanations/aimachinelearning/agenttraining/explanation-state-of-rl4se-task-oriented-review', 'explanations/aimachinelearning/agenttraining/explanation-trait-selection-decomposition-rl-dynamics', 'explanations/aimachinelearning/agenttraining/explanation-vsft-verbally-tune-agents-test-time', 'explanations/aimachinelearning/agenttraining/reference-wam-vla-controlled-comparison'],
+        },
+        {
+          type: 'category',
+          label: 'Classicalml',
+          link: {type: 'generated-index', title: 'Classicalml', slug: 'explanations/aimachinelearning/classicalml'},
+          items: ['explanations/aimachinelearning/classicalml/explanation-heuristic-learning-fisher-ridge'],
         },
         {
           type: 'category',
@@ -1476,6 +1560,12 @@ const sidebars = {
         },
         {
           type: 'category',
+          label: 'Edgecomputing',
+          link: {type: 'generated-index', title: 'Edgecomputing', slug: 'explanations/cloudinfrastructure/edgecomputing'},
+          items: ['explanations/cloudinfrastructure/edgecomputing/explanation-computer-please-durable-object-linux'],
+        },
+        {
+          type: 'category',
           label: 'Finops',
           link: {type: 'generated-index', title: 'Finops', slug: 'explanations/cloudinfrastructure/finops'},
           items: ['explanations/cloudinfrastructure/finops/explanation-ai-powered-finops-focus-architecture', 'explanations/cloudinfrastructure/finops/explanation-fuxielastic-elastic-resource-serverless-alibaba', 'explanations/cloudinfrastructure/finops/explanation-joint-sla-admission-risk-allocation-cloud-provisioning', 'explanations/cloudinfrastructure/finops/explanation-reference-gpu-price-measure-benchmark-sensitivity', 'explanations/cloudinfrastructure/finops/explanation-scylladb-tiny-data-red-canary'],
@@ -1634,13 +1724,13 @@ const sidebars = {
           type: 'category',
           label: 'Aicodingagents',
           link: {type: 'generated-index', title: 'Aicodingagents', slug: 'explanations/developertoolspractices/aicodingagents'},
-          items: ['explanations/developertoolspractices/aicodingagents/explanation-agent-context-files-architectural-claims', 'explanations/developertoolspractices/aicodingagents/explanation-ai-slop-pull-requests-oss-study', 'explanations/developertoolspractices/aicodingagents/explanation-bash-write-targets-static-extraction', 'explanations/developertoolspractices/aicodingagents/explanation-cancellation-not-reclamation-agent-eval-resource-accounting', 'explanations/developertoolspractices/aicodingagents/explanation-chord-parallel-agent-workspaces', 'explanations/developertoolspractices/aicodingagents/explanation-claude-code-autocompact-400k-default', 'explanations/developertoolspractices/aicodingagents/explanation-claude-code-bun-aot-compilation', 'explanations/developertoolspractices/aicodingagents/explanation-codex-cli-managed-daemon-trust-concerns', 'explanations/developertoolspractices/aicodingagents/explanation-codex-multi-repo-add-dir-vs-worktrees', 'explanations/developertoolspractices/aicodingagents/explanation-coding-agent-failure-prediction-confounds', 'explanations/developertoolspractices/aicodingagents/explanation-coding-agent-over-editing-delta-residue-attribution', 'explanations/developertoolspractices/aicodingagents/explanation-coding-agents-user-claim-verification-tpr-bench', 'explanations/developertoolspractices/aicodingagents/explanation-compose-orchestrating-coding-agents-multi-repo-migrations', 'explanations/developertoolspractices/aicodingagents/explanation-confluent-kafka-java-rust-agent-translation', 'explanations/developertoolspractices/aicodingagents/explanation-copilot-cloud-agent-delegation-price', 'explanations/developertoolspractices/aicodingagents/explanation-cut-agent-tool-schemas-47-percent-yaml-duplicate-key-trap', 'explanations/developertoolspractices/aicodingagents/explanation-decision-cards-human-approval', 'explanations/developertoolspractices/aicodingagents/explanation-dont-over-engineer-it-minimal-change-prompt', 'explanations/developertoolspractices/aicodingagents/explanation-efficiency-throughput-gap-github-copilot-okta', 'explanations/developertoolspractices/aicodingagents/explanation-emoji-fingerprints-ai-coding-agents-pull-requests', 'explanations/developertoolspractices/aicodingagents/explanation-evidence-interpretation-coding-agents', 'explanations/developertoolspractices/aicodingagents/explanation-execution-profiles-llm-code-optimization', 'explanations/developertoolspractices/aicodingagents/explanation-green-ci-swallowed-errors-warning-suppression-traps', 'explanations/developertoolspractices/aicodingagents/explanation-higher-scoring-coding-models-did-not-get-more-work-done', 'explanations/developertoolspractices/aicodingagents/explanation-markdown-is-not-a-firewall', 'explanations/developertoolspractices/aicodingagents/explanation-memosync-developer-agent-metamemory', 'explanations/developertoolspractices/aicodingagents/explanation-minimax-code-harness-engineering-agent-efficiency', 'explanations/developertoolspractices/aicodingagents/explanation-opencode-2-6-rust-desktop-rune-rewrite', 'explanations/developertoolspractices/aicodingagents/explanation-opencode-2-7-code-mode-api-permissions', 'explanations/developertoolspractices/aicodingagents/explanation-opencode-persistent-js-repl-psychoscript', 'explanations/developertoolspractices/aicodingagents/explanation-overclaimbench-quantifying-agent-overclaiming', 'explanations/developertoolspractices/aicodingagents/explanation-predict-the-product-world-models-coding-agents', 'explanations/developertoolspractices/aicodingagents/explanation-rasoi-visual-diffs-structural-agent-changes', 'explanations/developertoolspractices/aicodingagents/explanation-readie-low-latency-code-sandboxes', 'explanations/developertoolspractices/aicodingagents/explanation-reference-ai-generated-code-issues-taxonomy', 'explanations/developertoolspractices/aicodingagents/explanation-reference-autoembed-coding-agents-train-embedding-models', 'explanations/developertoolspractices/aicodingagents/explanation-reference-buggymle-difficulty-graded-mle-bench', 'explanations/developertoolspractices/aicodingagents/explanation-reference-clarifysdk-clarification-coding-assistants', 'explanations/developertoolspractices/aicodingagents/explanation-reference-code-slop-long-horizon-coding-agents', 'explanations/developertoolspractices/aicodingagents/explanation-reference-dfarena-dataframe-coding-agent-study', 'explanations/developertoolspractices/aicodingagents/explanation-reference-gameswe-live-game-runtime-benchmark', 'explanations/developertoolspractices/aicodingagents/explanation-reference-her-bench-agent-harness-evolution', 'explanations/developertoolspractices/aicodingagents/explanation-reference-mergeready-bench-coding-agent-evaluation', 'explanations/developertoolspractices/aicodingagents/explanation-reference-reproboundary-coding-agent-paper-reproduction', 'explanations/developertoolspractices/aicodingagents/explanation-reference-reviewbench-m-repo-maintainability-benchmark', 'explanations/developertoolspractices/aicodingagents/explanation-reference-shellbench-model-vs-harness-benchmark', 'explanations/developertoolspractices/aicodingagents/explanation-reference-six-pitfalls-coding-agent-cost-measurement', 'explanations/developertoolspractices/aicodingagents/explanation-reference-skill-uptake-audit-availability-vs-utility', 'explanations/developertoolspractices/aicodingagents/explanation-reference-specengineeringbench-autonomous-spec-engineers', 'explanations/developertoolspractices/aicodingagents/explanation-reference-sudo-l7-staff-engineer-coding-benchmark', 'explanations/developertoolspractices/aicodingagents/explanation-reference-swe-gpu-bench', 'explanations/developertoolspractices/aicodingagents/explanation-reference-swe-gym-data-audit-coding-agents', 'explanations/developertoolspractices/aicodingagents/explanation-reference-unagi-developer-performance-agentic-coding', 'explanations/developertoolspractices/aicodingagents/explanation-review-checks-instead-of-code-agent-era', 'explanations/developertoolspractices/aicodingagents/explanation-rex-terminal-multiplexer-coding-agents', 'explanations/developertoolspractices/aicodingagents/explanation-strands-stash-context-as-files-workspace', 'explanations/developertoolspractices/aicodingagents/explanation-trajectory-informed-code-review', 'explanations/developertoolspractices/aicodingagents/explanation-valkey-ai-agents-backporting-provenance', 'explanations/developertoolspractices/aicodingagents/explanation-vscode-1-148-agent-host-dev-containers-keep-awake', 'explanations/developertoolspractices/aicodingagents/explanation-where-tokens-go-decision-models-harness-optimizations', 'explanations/developertoolspractices/aicodingagents/reference-deeperswe-swe-carve-benchmark', 'explanations/developertoolspractices/aicodingagents/reference-sciprogrambench-coding-agent-rebuild-benchmark', 'explanations/developertoolspractices/aicodingagents/reference-swe-bench-pro-v2-coding-benchmark'],
+          items: ['explanations/developertoolspractices/aicodingagents/explanation-agent-context-files-architectural-claims', 'explanations/developertoolspractices/aicodingagents/explanation-ai-slop-pull-requests-oss-study', 'explanations/developertoolspractices/aicodingagents/explanation-bash-write-targets-static-extraction', 'explanations/developertoolspractices/aicodingagents/explanation-cancellation-not-reclamation-agent-eval-resource-accounting', 'explanations/developertoolspractices/aicodingagents/explanation-chord-parallel-agent-workspaces', 'explanations/developertoolspractices/aicodingagents/explanation-claude-code-autocompact-400k-default', 'explanations/developertoolspractices/aicodingagents/explanation-claude-code-bun-aot-compilation', 'explanations/developertoolspractices/aicodingagents/explanation-claude-code-hooks-usage-cost-telemetry', 'explanations/developertoolspractices/aicodingagents/explanation-codex-cli-managed-daemon-trust-concerns', 'explanations/developertoolspractices/aicodingagents/explanation-codex-multi-repo-add-dir-vs-worktrees', 'explanations/developertoolspractices/aicodingagents/explanation-coding-agent-failure-prediction-confounds', 'explanations/developertoolspractices/aicodingagents/explanation-coding-agent-over-editing-delta-residue-attribution', 'explanations/developertoolspractices/aicodingagents/explanation-coding-agents-user-claim-verification-tpr-bench', 'explanations/developertoolspractices/aicodingagents/explanation-compose-orchestrating-coding-agents-multi-repo-migrations', 'explanations/developertoolspractices/aicodingagents/explanation-confluent-kafka-java-rust-agent-translation', 'explanations/developertoolspractices/aicodingagents/explanation-copilot-cloud-agent-delegation-price', 'explanations/developertoolspractices/aicodingagents/explanation-cut-agent-tool-schemas-47-percent-yaml-duplicate-key-trap', 'explanations/developertoolspractices/aicodingagents/explanation-decision-cards-human-approval', 'explanations/developertoolspractices/aicodingagents/explanation-dont-over-engineer-it-minimal-change-prompt', 'explanations/developertoolspractices/aicodingagents/explanation-efficiency-throughput-gap-github-copilot-okta', 'explanations/developertoolspractices/aicodingagents/explanation-emoji-fingerprints-ai-coding-agents-pull-requests', 'explanations/developertoolspractices/aicodingagents/explanation-evidence-interpretation-coding-agents', 'explanations/developertoolspractices/aicodingagents/explanation-execution-profiles-llm-code-optimization', 'explanations/developertoolspractices/aicodingagents/explanation-green-ci-swallowed-errors-warning-suppression-traps', 'explanations/developertoolspractices/aicodingagents/explanation-higher-scoring-coding-models-did-not-get-more-work-done', 'explanations/developertoolspractices/aicodingagents/explanation-markdown-is-not-a-firewall', 'explanations/developertoolspractices/aicodingagents/explanation-memosync-developer-agent-metamemory', 'explanations/developertoolspractices/aicodingagents/explanation-minimax-code-harness-engineering-agent-efficiency', 'explanations/developertoolspractices/aicodingagents/explanation-opencode-2-6-rust-desktop-rune-rewrite', 'explanations/developertoolspractices/aicodingagents/explanation-opencode-2-7-code-mode-api-permissions', 'explanations/developertoolspractices/aicodingagents/explanation-opencode-persistent-js-repl-psychoscript', 'explanations/developertoolspractices/aicodingagents/explanation-overclaimbench-quantifying-agent-overclaiming', 'explanations/developertoolspractices/aicodingagents/explanation-predict-the-product-world-models-coding-agents', 'explanations/developertoolspractices/aicodingagents/explanation-rasoi-visual-diffs-structural-agent-changes', 'explanations/developertoolspractices/aicodingagents/explanation-readie-low-latency-code-sandboxes', 'explanations/developertoolspractices/aicodingagents/explanation-reference-ai-generated-code-issues-taxonomy', 'explanations/developertoolspractices/aicodingagents/explanation-reference-autoembed-coding-agents-train-embedding-models', 'explanations/developertoolspractices/aicodingagents/explanation-reference-buggymle-difficulty-graded-mle-bench', 'explanations/developertoolspractices/aicodingagents/explanation-reference-clarifysdk-clarification-coding-assistants', 'explanations/developertoolspractices/aicodingagents/explanation-reference-code-slop-long-horizon-coding-agents', 'explanations/developertoolspractices/aicodingagents/explanation-reference-dfarena-dataframe-coding-agent-study', 'explanations/developertoolspractices/aicodingagents/explanation-reference-gameswe-live-game-runtime-benchmark', 'explanations/developertoolspractices/aicodingagents/explanation-reference-her-bench-agent-harness-evolution', 'explanations/developertoolspractices/aicodingagents/explanation-reference-mergeready-bench-coding-agent-evaluation', 'explanations/developertoolspractices/aicodingagents/explanation-reference-reproboundary-coding-agent-paper-reproduction', 'explanations/developertoolspractices/aicodingagents/explanation-reference-reviewbench-m-repo-maintainability-benchmark', 'explanations/developertoolspractices/aicodingagents/explanation-reference-shellbench-model-vs-harness-benchmark', 'explanations/developertoolspractices/aicodingagents/explanation-reference-six-pitfalls-coding-agent-cost-measurement', 'explanations/developertoolspractices/aicodingagents/explanation-reference-skill-uptake-audit-availability-vs-utility', 'explanations/developertoolspractices/aicodingagents/explanation-reference-specengineeringbench-autonomous-spec-engineers', 'explanations/developertoolspractices/aicodingagents/explanation-reference-sudo-l7-staff-engineer-coding-benchmark', 'explanations/developertoolspractices/aicodingagents/explanation-reference-swe-gpu-bench', 'explanations/developertoolspractices/aicodingagents/explanation-reference-swe-gym-data-audit-coding-agents', 'explanations/developertoolspractices/aicodingagents/explanation-reference-unagi-developer-performance-agentic-coding', 'explanations/developertoolspractices/aicodingagents/explanation-review-checks-instead-of-code-agent-era', 'explanations/developertoolspractices/aicodingagents/explanation-rex-terminal-multiplexer-coding-agents', 'explanations/developertoolspractices/aicodingagents/explanation-strands-stash-context-as-files-workspace', 'explanations/developertoolspractices/aicodingagents/explanation-trajectory-informed-code-review', 'explanations/developertoolspractices/aicodingagents/explanation-valkey-ai-agents-backporting-provenance', 'explanations/developertoolspractices/aicodingagents/explanation-vscode-1-148-agent-host-dev-containers-keep-awake', 'explanations/developertoolspractices/aicodingagents/explanation-where-tokens-go-decision-models-harness-optimizations', 'explanations/developertoolspractices/aicodingagents/reference-deeperswe-swe-carve-benchmark', 'explanations/developertoolspractices/aicodingagents/reference-sciprogrambench-coding-agent-rebuild-benchmark', 'explanations/developertoolspractices/aicodingagents/reference-swe-bench-pro-v2-coding-benchmark'],
         },
         {
           type: 'category',
           label: 'Browserinternals',
           link: {type: 'generated-index', title: 'Browserinternals', slug: 'explanations/developertoolspractices/browserinternals'},
-          items: ['explanations/developertoolspractices/browserinternals/explanation-bookworm-pdf-reader-architecture', 'explanations/developertoolspractices/browserinternals/explanation-browser-seal-script-rendering', 'explanations/developertoolspractices/browserinternals/explanation-unkernel-linux-kernel-webassembly', 'explanations/developertoolspractices/browserinternals/explanation-wasm-3ds-emulator-browser-webgl-bottlenecks', 'explanations/developertoolspractices/browserinternals/explanation-zero-login-multilingual-web-architecture'],
+          items: ['explanations/developertoolspractices/browserinternals/explanation-bookworm-pdf-reader-architecture', 'explanations/developertoolspractices/browserinternals/explanation-browser-seal-script-rendering', 'explanations/developertoolspractices/browserinternals/explanation-ladybird-windows-alpha', 'explanations/developertoolspractices/browserinternals/explanation-unkernel-linux-kernel-webassembly', 'explanations/developertoolspractices/browserinternals/explanation-wasm-3ds-emulator-browser-webgl-bottlenecks', 'explanations/developertoolspractices/browserinternals/explanation-zero-login-multilingual-web-architecture', 'explanations/developertoolspractices/browserinternals/explanation-zigzag-native-mac-browser-architecture'],
         },
         {
           type: 'category',
@@ -1665,6 +1755,12 @@ const sidebars = {
           label: 'Gitworkflow',
           link: {type: 'generated-index', title: 'Gitworkflow', slug: 'explanations/developertoolspractices/gitworkflow'},
           items: ['explanations/developertoolspractices/gitworkflow/explanation-ast-based-merge-conflict-prediction-tree-sitter', 'explanations/developertoolspractices/gitworkflow/explanation-git-stash-untracked-files', 'explanations/developertoolspractices/gitworkflow/explanation-pando-git-backend-causal-consistency', 'explanations/developertoolspractices/gitworkflow/explanation-reference-fast-lca-version-control-commit-graph', 'explanations/developertoolspractices/gitworkflow/explanation-sourcefs-git-checkout-caching'],
+        },
+        {
+          type: 'category',
+          label: 'Hardwareinterfaces',
+          link: {type: 'generated-index', title: 'Hardwareinterfaces', slug: 'explanations/developertoolspractices/hardwareinterfaces'},
+          items: ['explanations/developertoolspractices/hardwareinterfaces/explanation-usb-c-spec-pitfalls'],
         },
         {
           type: 'category',
@@ -1700,7 +1796,7 @@ const sidebars = {
           type: 'category',
           label: 'Remotedevelopment',
           link: {type: 'generated-index', title: 'Remotedevelopment', slug: 'explanations/developertoolspractices/remotedevelopment'},
-          items: ['explanations/developertoolspractices/remotedevelopment/explanation-vscode-ssh-agent-architecture'],
+          items: ['explanations/developertoolspractices/remotedevelopment/explanation-strict-screen-sharing-pipeline', 'explanations/developertoolspractices/remotedevelopment/explanation-vscode-ssh-agent-architecture'],
         },
         {
           type: 'category',
@@ -1742,7 +1838,7 @@ const sidebars = {
           type: 'category',
           label: 'Emulation',
           link: {type: 'generated-index', title: 'Emulation', slug: 'explanations/gamedev/emulation'},
-          items: ['explanations/gamedev/emulation/explanation-dolphin-2612-jit-cache'],
+          items: ['explanations/gamedev/emulation/explanation-dolphin-2612-jit-cache', 'explanations/gamedev/emulation/explanation-windows-nt-playstation-2-architecture'],
         },
         'explanations/general/explanation-2026-11-17',
         'explanations/general/explanation-2026-11-18',
@@ -1966,6 +2062,12 @@ const sidebars = {
         },
         {
           type: 'category',
+          label: 'Wasm',
+          link: {type: 'generated-index', title: 'Wasm', slug: 'explanations/programming/wasm'},
+          items: ['explanations/programming/wasm/explanation-unute-formally-verified-wasm-compiler'],
+        },
+        {
+          type: 'category',
           label: 'Webassembly',
           link: {type: 'generated-index', title: 'Webassembly', slug: 'explanations/programming/webassembly'},
           items: ['explanations/programming/webassembly/explanation-libreoffice-wasm-electron-embed-pitfalls'],
@@ -2142,7 +2244,7 @@ const sidebars = {
           type: 'category',
           label: 'Quantumcryptography',
           link: {type: 'generated-index', title: 'Quantumcryptography', slug: 'explanations/securityprivacy/quantumcryptography'},
-          items: ['explanations/securityprivacy/quantumcryptography/explanation-classical-obfuscation-quantum-channels', 'explanations/securityprivacy/quantumcryptography/explanation-distributed-shor-secp256k1-block-time', 'explanations/securityprivacy/quantumcryptography/explanation-ecc-n-over-3-security-margin-december-2026', 'explanations/securityprivacy/quantumcryptography/explanation-gemini-dedicated-cryptanalysis-safeguards', 'explanations/securityprivacy/quantumcryptography/explanation-nsa-advisory-pqc-algorithm-level-reading', 'explanations/securityprivacy/quantumcryptography/explanation-nssa-pqc-immediate-transition-advisory-dec2026', 'explanations/securityprivacy/quantumcryptography/explanation-p256-break-what-is-known-december-2026', 'explanations/securityprivacy/quantumcryptography/explanation-pq-safe-anthropic-lattice-cryptanalysis', 'explanations/securityprivacy/quantumcryptography/explanation-pqc-crypto-inventory-crypto-agility', 'explanations/securityprivacy/quantumcryptography/explanation-pqc-data-centre-fat-tree-jellyfish-benchmark', 'explanations/securityprivacy/quantumcryptography/explanation-pqc-right-answers-december-2026-tls-signatures', 'explanations/securityprivacy/quantumcryptography/explanation-qma-qcma-oracle-separation-quantum-cryptography', 'explanations/securityprivacy/quantumcryptography/explanation-reference-grover-algorithm-password-cracking-cost-model', 'explanations/securityprivacy/quantumcryptography/explanation-reference-pq-signatures-polkadot-substrate-benchmark', 'explanations/securityprivacy/quantumcryptography/explanation-reference-pqcimplement-bench-nist-pqc-llm', 'explanations/securityprivacy/quantumcryptography/explanation-tailscale-pqc-hybrid-handshake-mlkem768'],
+          items: ['explanations/securityprivacy/quantumcryptography/explanation-classical-obfuscation-quantum-channels', 'explanations/securityprivacy/quantumcryptography/explanation-distributed-shor-secp256k1-block-time', 'explanations/securityprivacy/quantumcryptography/explanation-ecc-n-over-3-security-margin-december-2026', 'explanations/securityprivacy/quantumcryptography/explanation-gemini-dedicated-cryptanalysis-safeguards', 'explanations/securityprivacy/quantumcryptography/explanation-nist-cryptographic-algorithm-transitions-2026', 'explanations/securityprivacy/quantumcryptography/explanation-nsa-advisory-pqc-algorithm-level-reading', 'explanations/securityprivacy/quantumcryptography/explanation-nssa-pqc-immediate-transition-advisory-dec2026', 'explanations/securityprivacy/quantumcryptography/explanation-p256-break-what-is-known-december-2026', 'explanations/securityprivacy/quantumcryptography/explanation-pq-safe-anthropic-lattice-cryptanalysis', 'explanations/securityprivacy/quantumcryptography/explanation-pqc-crypto-inventory-crypto-agility', 'explanations/securityprivacy/quantumcryptography/explanation-pqc-data-centre-fat-tree-jellyfish-benchmark', 'explanations/securityprivacy/quantumcryptography/explanation-pqc-right-answers-december-2026-tls-signatures', 'explanations/securityprivacy/quantumcryptography/explanation-qma-qcma-oracle-separation-quantum-cryptography', 'explanations/securityprivacy/quantumcryptography/explanation-reference-grover-algorithm-password-cracking-cost-model', 'explanations/securityprivacy/quantumcryptography/explanation-reference-pq-signatures-polkadot-substrate-benchmark', 'explanations/securityprivacy/quantumcryptography/explanation-reference-pqcimplement-bench-nist-pqc-llm', 'explanations/securityprivacy/quantumcryptography/explanation-tailscale-pqc-hybrid-handshake-mlkem768'],
         },
         {
           type: 'category',
@@ -2182,6 +2284,12 @@ const sidebars = {
         },
         {
           type: 'category',
+          label: 'Terminalsecurity',
+          link: {type: 'generated-index', title: 'Terminalsecurity', slug: 'explanations/securityprivacy/terminalsecurity'},
+          items: ['explanations/securityprivacy/terminalsecurity/explanation-terminal-escape-sequence-fingerprinting'],
+        },
+        {
+          type: 'category',
           label: 'Tlsssl',
           link: {type: 'generated-index', title: 'Tlsssl', slug: 'explanations/securityprivacy/tlsssl'},
           items: ['explanations/securityprivacy/tlsssl/explanation-cctld-hijack-counterfeit-tls-certificates', 'explanations/securityprivacy/tlsssl/explanation-cloudflare-public-ca-mtc-post-quantum', 'explanations/securityprivacy/tlsssl/explanation-emudhra-weak-ecdsa-keys-small-private-d', 'explanations/securityprivacy/tlsssl/explanation-go-emudhra-distrusted-intermediates-cve-2026-111943', 'explanations/securityprivacy/tlsssl/explanation-magnolia-post-quantum-mtc-ca', 'explanations/securityprivacy/tlsssl/explanation-post-quantum-migration-deadlines-december-2026', 'explanations/securityprivacy/tlsssl/explanation-pqc-top1000-readiness-survey-dec2026', 'explanations/securityprivacy/tlsssl/explanation-ssl-tls-three-jobs', 'explanations/securityprivacy/tlsssl/explanation-tls-1-3-handshake-1rtt-0rtt', 'explanations/securityprivacy/tlsssl/explanation-vanity-rsa-modulus-badcert', 'explanations/securityprivacy/tlsssl/explanation-xray-core-pinned-cert-mitm-bypass'],
@@ -2196,13 +2304,13 @@ const sidebars = {
           type: 'category',
           label: 'Vulnerabilitymanagement',
           link: {type: 'generated-index', title: 'Vulnerabilitymanagement', slug: 'explanations/securityprivacy/vulnerabilitymanagement'},
-          items: ['explanations/securityprivacy/vulnerabilitymanagement/explanation-adaptive-agents-layered-defenses-live-exercise', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-aipocalypse-software-adoption-ai-vulnerability-discovery', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-aix-nim-command-injection-cve-2026-121835', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-argot-nlir-zero-day-discovery', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-authentik-cve-2026-160087-federated-jwt', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-cve-2026-136270-glibc-output-charset', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-cve-2026-146045-nvme-fabrics-controller-type', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-cve-2026-21608-record-boundaries', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-cve-2026-91510-exposure-vs-compromise', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-dynamic-weird-machine-programming-openai', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-ghes-prereceive-sandbox-escape-cve-2026-112740', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-ghostscript-upload2shell-cve-2026-125396', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-gpgme-double-free-cve-2026-129975', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-gpt-6-2-cyber-binary-patching', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-hardening-js-against-llm-vuln-detection', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-human-reviewers-llm-security-patches-experiment', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-internet-exposure-measurement-server-header-recon', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-ivanti-itsm-deserialization-cve-2026-12745', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-java4shell-openjdk-base64-rce', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-kvm-guest-to-host-escape-cve-2026-99312', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-machine-speed-vulnerability-discovery', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-nginx-http2-rce-cve-2026-123633-123007', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-nids-model-transferability-hera', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-openssl-evp-encodeblock-buffer-overflow-cve-2026-121481', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-procreverser-multi-agent-microarch-reverse-engineering', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-reference-chainvul-root-cause-chain-vulnerability-benchmark', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-reference-crossploit-cross-version-poc-migration-benchmark', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-reference-cybergym-evaluation-reliability', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-reference-deepbinary-windows-kernel-vuln-discovery', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-reference-githubad-full-history-fix-commit-corpus', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-reference-llm-reverse-engineering-obfuscated-binaries', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-reference-security-fix-dynamics-linux-kernel', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-reference-steelyourheart-llm-vuln-detection-shortcut-benchmark', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-ruby-regexp-case-conversion-heap-overflows', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-sbind-behavioral-containment-1-day-detection', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-shirudo-ebpf-runtime-shields', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-sok-claim-level-evidence-map-llm-vuln-discovery', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-sok-llm-vuln-research-autonomy', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-sorona-unauthorized-bug-bounty-disclosure', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-stagagate-rsi-gated-self-improvement-vulnerability-agents', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-synology-sa-26-21-dsm-oauth-cve-2026-120382', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-vex-claims-transparency-verifiability', 'explanations/securityprivacy/vulnerabilitymanagement/reference-cyberplayground-agentic-vulnerability-discovery-benchmark'],
+          items: ['explanations/securityprivacy/vulnerabilitymanagement/explanation-adaptive-agents-layered-defenses-live-exercise', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-aipocalypse-software-adoption-ai-vulnerability-discovery', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-aix-nim-command-injection-cve-2026-121835', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-argot-nlir-zero-day-discovery', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-authentik-cve-2026-160087-federated-jwt', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-cve-2026-136270-glibc-output-charset', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-cve-2026-146045-nvme-fabrics-controller-type', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-cve-2026-21608-record-boundaries', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-cve-2026-81735-ui-tars-npm', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-cve-2026-91510-exposure-vs-compromise', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-dynamic-weird-machine-programming-openai', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-ghes-prereceive-sandbox-escape-cve-2026-112740', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-ghostscript-upload2shell-cve-2026-125396', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-gpgme-double-free-cve-2026-129975', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-gpt-6-2-cyber-binary-patching', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-hardening-js-against-llm-vuln-detection', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-human-reviewers-llm-security-patches-experiment', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-internet-exposure-measurement-server-header-recon', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-ivanti-itsm-deserialization-cve-2026-12745', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-java4shell-openjdk-base64-rce', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-kvm-guest-to-host-escape-cve-2026-99312', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-machine-speed-vulnerability-discovery', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-nginx-http2-rce-cve-2026-123633-123007', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-nids-model-transferability-hera', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-openssl-evp-encodeblock-buffer-overflow-cve-2026-121481', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-procreverser-multi-agent-microarch-reverse-engineering', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-reference-chainvul-root-cause-chain-vulnerability-benchmark', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-reference-crossploit-cross-version-poc-migration-benchmark', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-reference-cybergym-evaluation-reliability', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-reference-deepbinary-windows-kernel-vuln-discovery', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-reference-githubad-full-history-fix-commit-corpus', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-reference-llm-reverse-engineering-obfuscated-binaries', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-reference-security-fix-dynamics-linux-kernel', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-reference-steelyourheart-llm-vuln-detection-shortcut-benchmark', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-ruby-regexp-case-conversion-heap-overflows', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-sbind-behavioral-containment-1-day-detection', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-shirudo-ebpf-runtime-shields', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-sok-claim-level-evidence-map-llm-vuln-discovery', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-sok-llm-vuln-research-autonomy', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-sorona-unauthorized-bug-bounty-disclosure', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-stagagate-rsi-gated-self-improvement-vulnerability-agents', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-synology-sa-26-21-dsm-oauth-cve-2026-120382', 'explanations/securityprivacy/vulnerabilitymanagement/explanation-vex-claims-transparency-verifiability', 'explanations/securityprivacy/vulnerabilitymanagement/reference-cyberplayground-agentic-vulnerability-discovery-benchmark'],
         },
         {
           type: 'category',
           label: 'Websecurity',
           link: {type: 'generated-index', title: 'Websecurity', slug: 'explanations/securityprivacy/websecurity'},
-          items: ['explanations/securityprivacy/websecurity/explanation-apple-reference-image-verified-photography', 'explanations/securityprivacy/websecurity/explanation-cisco-ise-cve-2026-76423-rest-api-auth-bypass', 'explanations/securityprivacy/websecurity/explanation-cloudflare-disallow-ai-training-mixed-use-crawlers', 'explanations/securityprivacy/websecurity/explanation-cve-2026-150577-ats-duplicate-chunked-transfer-encoding', 'explanations/securityprivacy/websecurity/explanation-cve-2026-70094-ai-ide-workspace-trust', 'explanations/securityprivacy/websecurity/explanation-data-only-attacks-einstein', 'explanations/securityprivacy/websecurity/explanation-drupal-cve-2026-96362-batch-version-based-scanning-limits', 'explanations/securityprivacy/websecurity/explanation-edge-logic-only-full-chain-pwn2own-2026', 'explanations/securityprivacy/websecurity/explanation-eff-just-the-links-search-parameters', 'explanations/securityprivacy/websecurity/explanation-feature-flags-are-not-authorization', 'explanations/securityprivacy/websecurity/explanation-geohunter-generative-engine-optimization-network', 'explanations/securityprivacy/websecurity/explanation-god-mode-border-immigration-api-compromise', 'explanations/securityprivacy/websecurity/explanation-jquery-4-1-0-redos-selector-identifier-fix', 'explanations/securityprivacy/websecurity/explanation-kestra-cve-2026-49869-suffix-match-auth-bypass', 'explanations/securityprivacy/websecurity/explanation-libheif-heic-rce-chain-openai-sso-takeover', 'explanations/securityprivacy/websecurity/explanation-nemesiis-cve-2026-142748-aspnet-code-injection', 'explanations/securityprivacy/websecurity/explanation-open-redirect-php-laravel', 'explanations/securityprivacy/websecurity/explanation-passkeys-attestation-aaguid-domain-binding-phishing', 'explanations/securityprivacy/websecurity/explanation-pitworld-private-search-moshpit-network', 'explanations/securityprivacy/websecurity/explanation-preconsent-tracker-leaks-gtm-sendbeacon', 'explanations/securityprivacy/websecurity/explanation-safari-itp-server-set-cookies-analytics', 'explanations/securityprivacy/websecurity/explanation-serverless-client-side-vault-design', 'explanations/securityprivacy/websecurity/explanation-string-operations-injection-unicode', 'explanations/securityprivacy/websecurity/explanation-telegram-desktop-cve-2026-107181-ipc-injection-account-takeover', 'explanations/securityprivacy/websecurity/explanation-telnetd-cve-2026-32746-linemode-slc-buffer-overflow', 'explanations/securityprivacy/websecurity/explanation-third-party-js-supply-chain-optimizely-csp', 'explanations/securityprivacy/websecurity/explanation-third-party-script-authority-optimizely-skimming', 'explanations/securityprivacy/websecurity/explanation-troomi-bola-authorization-failure', 'explanations/securityprivacy/websecurity/explanation-ublock-origin-element-picker-uxss', 'explanations/securityprivacy/websecurity/explanation-webrtc-card-skimmer-blackfriday-2026', 'explanations/securityprivacy/websecurity/explanation-weekly-security-advisories-node2shell-php2shell-pillow', 'explanations/securityprivacy/websecurity/explanation-wordpress-cve-2026-87902-patch-windows', 'explanations/securityprivacy/websecurity/explanation-zoom-zlt-h264-decoder-zero-day-rce', 'explanations/securityprivacy/websecurity/reference-nipok-se-open-banking-authentication'],
+          items: ['explanations/securityprivacy/websecurity/explanation-apple-reference-image-verified-photography', 'explanations/securityprivacy/websecurity/explanation-cisco-ise-cve-2026-76423-rest-api-auth-bypass', 'explanations/securityprivacy/websecurity/explanation-cloudflare-disallow-ai-training-mixed-use-crawlers', 'explanations/securityprivacy/websecurity/explanation-cve-2026-150577-ats-duplicate-chunked-transfer-encoding', 'explanations/securityprivacy/websecurity/explanation-cve-2026-70094-ai-ide-workspace-trust', 'explanations/securityprivacy/websecurity/explanation-data-only-attacks-einstein', 'explanations/securityprivacy/websecurity/explanation-drupal-cve-2026-96362-batch-version-based-scanning-limits', 'explanations/securityprivacy/websecurity/explanation-edge-logic-only-full-chain-pwn2own-2026', 'explanations/securityprivacy/websecurity/explanation-eff-just-the-links-search-parameters', 'explanations/securityprivacy/websecurity/explanation-feature-flags-are-not-authorization', 'explanations/securityprivacy/websecurity/explanation-geohunter-generative-engine-optimization-network', 'explanations/securityprivacy/websecurity/explanation-god-mode-border-immigration-api-compromise', 'explanations/securityprivacy/websecurity/explanation-identity-verification-vs-authentication', 'explanations/securityprivacy/websecurity/explanation-jquery-4-1-0-redos-selector-identifier-fix', 'explanations/securityprivacy/websecurity/explanation-kestra-cve-2026-49869-suffix-match-auth-bypass', 'explanations/securityprivacy/websecurity/explanation-libheif-heic-rce-chain-openai-sso-takeover', 'explanations/securityprivacy/websecurity/explanation-nemesiis-cve-2026-142748-aspnet-code-injection', 'explanations/securityprivacy/websecurity/explanation-one-pixel-stripe-card-skimmer', 'explanations/securityprivacy/websecurity/explanation-open-redirect-php-laravel', 'explanations/securityprivacy/websecurity/explanation-passkeys-attestation-aaguid-domain-binding-phishing', 'explanations/securityprivacy/websecurity/explanation-pitworld-private-search-moshpit-network', 'explanations/securityprivacy/websecurity/explanation-preconsent-tracker-leaks-gtm-sendbeacon', 'explanations/securityprivacy/websecurity/explanation-safari-itp-server-set-cookies-analytics', 'explanations/securityprivacy/websecurity/explanation-serverless-client-side-vault-design', 'explanations/securityprivacy/websecurity/explanation-string-operations-injection-unicode', 'explanations/securityprivacy/websecurity/explanation-telegram-desktop-cve-2026-107181-ipc-injection-account-takeover', 'explanations/securityprivacy/websecurity/explanation-telnetd-cve-2026-32746-linemode-slc-buffer-overflow', 'explanations/securityprivacy/websecurity/explanation-third-party-js-supply-chain-optimizely-csp', 'explanations/securityprivacy/websecurity/explanation-third-party-script-authority-optimizely-skimming', 'explanations/securityprivacy/websecurity/explanation-troomi-bola-authorization-failure', 'explanations/securityprivacy/websecurity/explanation-ublock-origin-element-picker-uxss', 'explanations/securityprivacy/websecurity/explanation-webrtc-card-skimmer-blackfriday-2026', 'explanations/securityprivacy/websecurity/explanation-weekly-security-advisories-node2shell-php2shell-pillow', 'explanations/securityprivacy/websecurity/explanation-wordpress-cve-2026-87902-patch-windows', 'explanations/securityprivacy/websecurity/explanation-zoom-zlt-h264-decoder-zero-day-rce', 'explanations/securityprivacy/websecurity/reference-nipok-se-open-banking-authentication'],
         },
         {
           type: 'category',
@@ -2304,7 +2412,7 @@ const sidebars = {
           type: 'category',
           label: 'Payments',
           link: {type: 'generated-index', title: 'Payments', slug: 'explanations/systemdesign/payments'},
-          items: ['explanations/systemdesign/payments/explanation-ach-return-codes-r01-r85', 'explanations/systemdesign/payments/explanation-agentic-payment-control-layer'],
+          items: ['explanations/systemdesign/payments/explanation-ach-return-codes-r01-r85', 'explanations/systemdesign/payments/explanation-agentic-payment-control-layer', 'explanations/systemdesign/payments/explanation-chargeback-deadline-state-machine', 'explanations/systemdesign/payments/explanation-deferred-charge-audit-trail'],
         },
         {
           type: 'category',
@@ -2402,7 +2510,7 @@ const sidebars = {
           type: 'category',
           label: 'Statistics',
           link: {type: 'generated-index', title: 'Statistics', slug: 'examples/datascience/statistics'},
-          items: ['examples/datascience/statistics/example-kelly-criterion-median-vs-mean'],
+          items: ['examples/datascience/statistics/example-kelly-criterion-median-vs-mean', 'examples/datascience/statistics/example-protein-isoelectric-point-javascript'],
         },
         {
           type: 'category',
@@ -2421,6 +2529,12 @@ const sidebars = {
           label: 'Mcp',
           link: {type: 'generated-index', title: 'Mcp', slug: 'examples/developertoolspractices/mcp'},
           items: ['examples/developertoolspractices/mcp/example-mcpkit-openapi-agent-readiness', 'examples/developertoolspractices/mcp/example-pure-python-stdlib-mcp-server'],
+        },
+        {
+          type: 'category',
+          label: 'Testautomation',
+          link: {type: 'generated-index', title: 'Testautomation', slug: 'examples/developertoolspractices/testautomation'},
+          items: ['examples/developertoolspractices/testautomation/example-video-eval-timestamp-regression'],
         },
         {
           type: 'category',
@@ -2532,9 +2646,15 @@ const sidebars = {
         },
         {
           type: 'category',
+          label: 'Rust',
+          link: {type: 'generated-index', title: 'Rust', slug: 'examples/programming/rust'},
+          items: ['examples/programming/rust/example-terminal-graphics-kit-tgk'],
+        },
+        {
+          type: 'category',
           label: 'Typescript',
           link: {type: 'generated-index', title: 'Typescript', slug: 'examples/programming/typescript'},
-          items: ['examples/programming/typescript/example-metar-visibility-ceiling-parser'],
+          items: ['examples/programming/typescript/example-jlpt-score-cefr-validator', 'examples/programming/typescript/example-metar-visibility-ceiling-parser'],
         },
         {
           type: 'category',
@@ -2613,6 +2733,12 @@ const sidebars = {
           label: 'Browsertesting',
           link: {type: 'generated-index', title: 'Browsertesting', slug: 'examples/softwaredevelopment/browsertesting'},
           items: ['examples/softwaredevelopment/browsertesting/example-run-rails-system-tests-without-chrome-lightpanda'],
+        },
+        {
+          type: 'category',
+          label: 'Internationalization',
+          link: {type: 'generated-index', title: 'Internationalization', slug: 'examples/softwaredevelopment/internationalization'},
+          items: ['examples/softwaredevelopment/internationalization/example-arabic-keyboard-layout-conversion'],
         },
         {
           type: 'category',

@@ -5,7 +5,7 @@ domain: cloud-infrastructure
 topic: streaming
 source: HackerNews
 source_url: https://picomq.com/docs
-date: 2026-10-19
+date: 2026-12-30
 keywords:
 - knowledge-base
 - streaming
@@ -15,9 +15,9 @@ keywords:
 # PicoMQ: Durable Streams over HTTP on Object Storage
 
 PicoMQ is a durable stream server: clients create named streams, append records,
-and read them back over plain HTTP. Records are stored on S3-compatible object
-storage; cluster coordination runs through a SQL database. A node is a single
-binary with **no local state worth backing up**.
+and read them back over HTTP or the Kafka protocol. Records are stored on
+S3-compatible object storage; cluster coordination runs through a SQL database.
+A node is a single binary with **no local state worth backing up**.
 
 ## The core idea
 
@@ -37,10 +37,14 @@ stream is just a registry entry plus its objects. Coordination goes through SQL
 - **SQL as the control plane.** Cluster metadata is an ordered command log in
   Postgres (or SQLite for a single node). Nodes tail it and rebuild the same
   state.
-- **Two wire protocols.** The Pico protocol (record batches, numeric
-  sequences) and the Durable Streams open protocol — same engine underneath.
-- **Just HTTP.** Create with `PUT`, append with `POST`, read with `GET`, tail
-  with long polling or SSE. Any HTTP client is a PicoMQ client.
+- **Three wire protocols.** The native Pico protocol (record batches and numeric
+  sequences), the Durable Streams open protocol, and the Kafka wire protocol use
+  the same engine underneath.
+- **HTTP and Kafka.** Create with `PUT`, append with `POST`, read with `GET`, and
+  tail with long polling or SSE. Kafka producers and consumers can use the same
+  streams as HTTP clients.
+- **Partitions and consumer groups.** Topics can have many partitions, and one
+  group coordinator serves both Kafka and HTTP consumer groups.
 - **Live stream transfer.** Stream ownership moves between nodes without losing
   writes, with seconds of handoff.
 - **Fencing everywhere.** Node epochs and stream epochs stop zombie processes
@@ -93,6 +97,10 @@ real-time delivery to many concurrent readers.
 ## References
 
 - [PicoMQ docs](https://picomq.com/docs)
+- [PicoMQ design: metadata](https://picomq.com/docs/design/metadata)
+- [PicoMQ design: memory and backpressure](https://picomq.com/docs/design/memory)
+- [PicoMQ design: failover](https://picomq.com/docs/design/failover)
+- [PicoMQ design: transfers](https://picomq.com/docs/design/transfers)
 - [PicoMQ GitHub](https://github.com/picomq/picomq)
 - [RuntimeWire: Adesh Nalpet Adimurthy open-sources PicoMQ for durable HTTP streams (Aug 2026)](https://runtimewire.com/article/adesh-nalpet-adimurthy-picomq-durable-http-streams-object-storage)
 - [Electric: Announcing Hosted Durable Streams (Jan 2026)](https://github.com/electric-sql/electric/blob/main/website/blog/posts/2026-01-22-announcing-hosted-durable-streams.md)

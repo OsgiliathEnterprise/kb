@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6.0 -4.0 1088.0 218.0" width="1088" height="218">
+<rect x="6.0" y="-4.0" width="1088.0" height="218.0" fill="#ffffff"/>
+<rect x="40.0" y="110.0" width="220.0" height="80.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="310.0" y="110.0" width="220.0" height="80.0" rx="8" fill="#e6fcfa" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="580.0" y="110.0" width="220.0" height="80.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="850.0" y="110.0" width="220.0" height="80.0" rx="8" fill="#e6fcfa" stroke="#1e1e1e" stroke-width="1.5"/>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="22" fill="#1e1e1e" text-anchor="start"><tspan x="30.0" y="37.6">HugePages reduce page-table and TLB pressure; verify NUMA placement</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="52.0" y="136.8">4 KiB pages</tspan><tspan x="52.0" y="156.8">262,144 pages / 1 GiB</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="22" fill="#1e1e1e" text-anchor="start"><tspan x="265.0" y="155.6">→</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="322.0" y="136.8">2 MiB HugePages</tspan><tspan x="322.0" y="156.8">512 pages / 1 GiB</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="22" fill="#1e1e1e" text-anchor="start"><tspan x="535.0" y="155.6">→</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="592.0" y="136.8">1 GiB gigantic page</tspan><tspan x="592.0" y="156.8">1 page / 1 GiB</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="22" fill="#1e1e1e" text-anchor="start"><tspan x="805.0" y="155.6">→</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="862.0" y="136.8">verify /proc/meminfo + NUMA nodes</tspan></text>
+</svg>

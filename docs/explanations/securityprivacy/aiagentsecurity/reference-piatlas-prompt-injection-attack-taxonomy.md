@@ -7,7 +7,7 @@ topic: ai-agent-security
 source: 'arXiv: SoK: PIAtlas: Decomposing the Unbounded Prompt Injection Attack Space
   (arXiv:2610.24999)'
 source_url: https://arxiv.org/abs/2610.24999
-date: 2026-10-25
+date: 2026-12-31
 keywords:
 - knowledge-base
 - ai-agent-security

@@ -7,7 +7,7 @@ topic: llm-serving
 source: 'arXiv: KVCompass: A Discovery Plane for Internet-Scale Prefix Cache Sharing
   in LLM Serving (arXiv:2610.24179)'
 source_url: https://arxiv.org/abs/2610.24179
-date: 2026-10-25
+date: 2026-12-31
 keywords:
 - knowledge-base
 - llm-serving

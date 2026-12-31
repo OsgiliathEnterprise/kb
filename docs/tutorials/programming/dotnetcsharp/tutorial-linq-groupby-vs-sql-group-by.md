@@ -203,8 +203,14 @@ var query = context.Students
 
 This matters for the mental model in this tutorial: for years the only outer-join construct in LINQ was built *on top of* `GroupJoin` — the group-based operator — which reinforced the false "GroupBy ≈ GROUP BY" intuition. With `LeftJoin`/`RightJoin`, group-based operators (`GroupBy`, `GroupJoin`) finally stop doubling as join operators, and each LINQ operator maps to what it actually does. (Caveat: query syntax `from … select …` cannot yet express left/right joins.)
 
+## Official API verification (2026-12-30)
+
+Microsoft's `Enumerable.GroupBy` documentation confirms that the basic overload returns `IEnumerable<IGrouping<TKey, TSource>>`: each group exposes its key and its elements. The `ToLookup` documentation describes a one-to-many dictionary and states that values within each group retain their order from the source sequence. These language-level API facts are separate from EF Core's query-translation rules above.
+
 ## References
 
+- [Microsoft Learn: Enumerable.GroupBy](https://learn.microsoft.com/en-us/dotnet/api/system.linq.enumerable.groupby)
+- [Microsoft Learn: Enumerable.ToLookup](https://learn.microsoft.com/en-us/dotnet/api/system.linq.enumerable.tolookup)
 - [DEV.to: LINQ GroupBy — The Operator Everyone Uses Wrong](https://dev.to/homolibere/linq-groupby-the-operator-everyone-uses-wrong-59d5)
 - [dotnet/efcore#19929 — Query: Support GroupBy when it is final operator (EF Core 7.0)](https://github.com/dotnet/efcore/issues/19929)
 - [Microsoft Learn: What's New in EF Core 10](https://learn.microsoft.com/en-us/ef/core/what-is-new/ef-core-10.0/whatsnew)

@@ -5,7 +5,7 @@ domain: programming
 topic: frontend-javascript
 source: DEV.to Tech News
 source_url: https://dev.to/mog/i-built-a-free-tool-to-check-open-graph-tags-across-a-whole-site-nnp
-date: 2026-10-29
+date: 2026-12-31
 keywords:
 - knowledge-base
 - frontend-javascript
@@ -39,7 +39,7 @@ The setup looks straightforward, but each platform handles the metadata differen
 | **Relative `og:image` URL** | `/preview.png` works in your browser but breaks on every platform — scrapers need an absolute URL. It has to be a full `https://` URL. |
 | **Image too heavy for WhatsApp** | X accepts images up to **5 MB**, but WhatsApp drops anything over **600 KB** and shows a preview with no image. A card that passes X can still look broken on WhatsApp. |
 | **No large image on Discord** | Discord only shows the big image when `twitter:card` is `summary_large_image`, even though it otherwise reads your Open Graph tags. |
-| **Stale cached preview after a fix** | Platforms cache previews. After fixing a card, share the URL with `?v=2` appended to force a fresh fetch. |
+| **Stale cached preview after a fix** | Platforms cache previews. After fixing a card, a new URL query such as `?v=2` may request a fresh fetch; alternatively edit/repost the link. Platform behavior varies. |
 
 None of these are hard to fix individually once you know about them.
 
@@ -80,3 +80,4 @@ Notes on the article's own numbers:
 - [I built a free tool to check Open Graph tags across a whole site (DEV.to)](https://dev.to/mog/i-built-a-free-tool-to-check-open-graph-tags-across-a-whole-site-nnp) — the source article (X validator retirement, per-platform limits, caching behavior)
 - [Open Graph protocol (ogp.me)](https://ogp.me/) — the official tag reference
 - [env.dev: OpenGraph Image Sizes 2026 — per-platform cheat sheet](https://env.dev/guides/opengraph-image-sizes)
+- [ogimage.info bulk site scan](https://ogimage.info/site-scan) — first 10 page checks free; the source site reports 500 page checks for $19. Platform-limit claims should still be checked against current platform documentation.

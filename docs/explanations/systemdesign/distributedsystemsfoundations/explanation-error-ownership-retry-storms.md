@@ -22,6 +22,21 @@ In a call chain A→B→C→D→E→F→G where every hop retries once, an error
 
 Retry budgets soften this: with budget B at every hop the growth becomes **(1+B)^d × N**. A 10% budget caps a 6-deep chain at ~1.33× baseline — but it still retries *everywhere*, including nodes far from the fault, and gives no visibility into cross-service amplification.
 
+## Availability trade-off
+
+Uber's worked example shows why retries are not automatically beneficial. With a 10% retry budget, the example reports the following perceived availability after retries:
+
+| Base availability | Base error rate | Error rate after retries | Availability after retries |
+| --- | --- | --- | --- |
+| 99.9% | 0.1% | 0.0001% | 99.9999% |
+| 99% | 1% | 0.01% | 99.99% |
+| 95% | 5% | 0.25% | 99.75% |
+| 90% | 10% | 1% | 99% |
+| 80% | 20% | 12% | 88% |
+| 70% | 30% | 23% | 77% |
+
+These calculations assume independent errors and that retries lead to recovery. Under overload, correlated failures, bad database hosts, or sharding problems, retries may not improve availability and can instead increase load.
+
 ## The key idea: symptom vs cause (error ownership)
 
 A service that calls N outbounds and returns an error because one outbound failed is only a **symptom** — the real cause is downstream. But if *no* outbound failed and it still errored, the service itself is the **cause** and therefore the *owner*. Ownership determines who may retry:

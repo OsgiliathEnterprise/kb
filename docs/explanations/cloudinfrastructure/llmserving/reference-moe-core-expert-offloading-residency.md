@@ -6,7 +6,7 @@ domain: cloud-infrastructure
 topic: llm-serving
 source: arXiv
 source_url: https://arxiv.org/abs/2610.01950
-date: 2026-10-22
+date: 2026-12-31
 keywords:
 - knowledge-base
 - llm-serving
@@ -35,12 +35,12 @@ During prefill, complete expert layers are staged into alternating buffers so de
 
 ## Results
 
-- Mean time-per-output-token (TPOT) **38.0–44.8 ms** for MoE-CORE vs **1268.9–1269.1 ms** for the evaluated vLLM Prefetch configuration on DeepSeek-V4-Flash-W4A8; on GLM-5.2-W4A8C8, **206.6–220.5 ms vs 5941.5–5941.8 ms**. The main comparison matches output caps (1K/128 tokens) across **five workloads per model**, so the gap is not an artifact of workload choice.
+- Mean time-per-output-token (TPOT) **38.0–44.8 ms** for MoE-CORE vs **1268.9–1269.1 ms** for the evaluated vLLM Prefetch configuration on DeepSeek-V4-Flash-W4A8; on GLM-5.2-W4A8C8, **206.6–220.5 ms vs 5941.5–5941.8 ms**. The abstract reports **1K- and 128-token output caps for MoE-CORE and vLLM Prefetch, respectively**, across **five workloads per model**. Treat these as configuration-specific measurements, not a universal matched-cap or hardware-independent comparison.
 - Under an 84 GB NPU-memory cap, the best measured DeepSeek GSM8K configuration reaches **TPOT 21.5 ms** using approximate expert substitution plus multi-token prediction (MTP) at depth 2.
 
 ## Relevance to Our Domain
 
-For teams serving large MoE models on memory-constrained accelerators (NPUs, compact appliances), MoE-CORE is a concrete reference design: alternating-buffer prefill staging, nonuniform per-layer cache with routing-history-aware replacement, and cross-layer prefetching — plus an approximate-substitution escape hatch when exact execution doesn't fit. The headline result (orders-of-magnitude lower TPOT than vLLM Prefetch under the same caps) is a useful benchmark for anyone evaluating offloading strategies in LLM serving stacks.
+For teams serving large MoE models on memory-constrained accelerators (NPUs, compact appliances), MoE-CORE is a concrete reference design: alternating-buffer prefill staging, nonuniform per-layer cache with routing-history-aware replacement, and cross-layer prefetching — plus an approximate-substitution escape hatch when exact execution doesn't fit. The headline result (orders-of-magnitude lower TPOT than the evaluated vLLM Prefetch configuration) is a useful benchmark for anyone evaluating offloading strategies in LLM serving stacks, subject to the configuration-specific caveat above.
 
 ## Ecosystem and Positioning (verified 2026-10-22)
 

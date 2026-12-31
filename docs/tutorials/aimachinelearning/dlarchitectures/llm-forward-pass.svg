@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6.0 -4.0 1048.0 708.0" width="1048" height="708">
+<rect x="6.0" y="-4.0" width="1048.0" height="708.0" fill="#ffffff"/>
+<rect x="40.0" y="100.0" width="220.0" height="80.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="225.0" width="220.0" height="80.0" rx="8" fill="#e6fcfa" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="350.0" width="220.0" height="80.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="475.0" width="220.0" height="80.0" rx="8" fill="#e6fcfa" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="600.0" width="220.0" height="80.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="22" fill="#1e1e1e" text-anchor="start"><tspan x="30.0" y="37.6">LLM forward pass: tokens → embeddings → attention/MLP layers → next-token probabilities</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="52.0" y="126.8">token IDs</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="22" fill="#1e1e1e" text-anchor="start"><tspan x="150.0" y="199.6">↓</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="52.0" y="251.8">embedding table WE</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="22" fill="#1e1e1e" text-anchor="start"><tspan x="150.0" y="324.6">↓</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="52.0" y="376.8">Q/K/V + RoPE + causal mask + softmax</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="22" fill="#1e1e1e" text-anchor="start"><tspan x="150.0" y="449.6">↓</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="52.0" y="501.8">residual attention + MLP layers</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="22" fill="#1e1e1e" text-anchor="start"><tspan x="150.0" y="574.6">↓</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="52.0" y="626.8">output logits → softmax → sample next token</tspan></text>
+</svg>

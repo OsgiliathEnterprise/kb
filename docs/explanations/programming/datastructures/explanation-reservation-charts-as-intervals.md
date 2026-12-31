@@ -5,7 +5,7 @@ domain: programming
 topic: data-structures
 source: DEV.to Tech News
 source_url: https://dev.to/gapseat/finding-empty-berths-on-fully-booked-indian-trains-reservation-charts-as-intervals-1anf
-date: 2026-10-24
+date: 2026-12-31
 keywords:
 - knowledge-base
 - data-structures
@@ -88,6 +88,10 @@ Flutter app (`flutter_bloc` state, `get_it` DI) plus a static website. Audience-
 - **TalkBack** support across the main vacancy-search journey.
 
 **Limits, honestly**: a vacancy result is a snapshot of the published chart — berths can be booked through current booking or allotted by the TTE afterwards. The app doesn't book; you book through IRCTC or a counter.
+
+## Using the chart data safely
+
+GapSeat's current checker states that the first reservation chart is typically prepared about **8 hours before departure**, with a second chart about **30 minutes before departure**. Recheck near boarding because cancellations can change berth gaps. A visible vacancy is not a held berth; confirm the booking or TTE allotment through official railway channels.
 
 ## Diagram
 

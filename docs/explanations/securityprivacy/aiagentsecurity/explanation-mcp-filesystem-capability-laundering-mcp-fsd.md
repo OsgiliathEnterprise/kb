@@ -6,7 +6,7 @@ topic: ai-agent-security
 source: 'arXiv: MCP-FSD: Detecting Filesystem Capability Laundering in MCP Servers
   at Scale (arXiv:2610.22301)'
 source_url: https://arxiv.org/abs/2610.22301
-date: 2026-10-18
+date: 2026-12-30
 keywords:
 - knowledge-base
 - ai-agent-security
@@ -46,11 +46,19 @@ MCP-FSD operates at three levels: (1) a large-scale crawl of public MCP server r
 
 ## Relevance to Our Domain
 
-MCP is now the standard integration surface for AI agents (see the [MCP](../../../how-to/developertoolspractices/mcp) notes in this KB). This paper shifts the MCP security question from "which servers have bugs" to "what does the ecosystem structurally allow." For anyone running an MCP fleet, the practical takeaway is that a **declared tool surface is not a security boundary**: filesystem-capable servers need root scoping, egress controls, and — for git-backed servers — filter/hook inspection, because a clean-looking `.git/config` can carry a sandbox escape. The prevalence numbers (16.4% filesystem-capable, 150 vulnerable) give a concrete prior for MCP fleet risk assessments.
+MCP is now the standard integration surface for AI agents (see the MCP index in this KB). This paper shifts the MCP security question from "which servers have bugs" to "what does the ecosystem structurally allow." For anyone running an MCP fleet, the practical takeaway is that a **declared tool surface is not a security boundary**: filesystem-capable servers need root scoping, egress controls, and — for git-backed servers — filter/hook inspection, because a clean-looking `.git/config` can carry a sandbox escape. The prevalence numbers (16.4% filesystem-capable, 150 vulnerable) give a concrete prior for MCP fleet risk assessments.
+
+## Source-verified details (2026-12-30)
+
+- The paper's actual title is **“My Credentials, Please: Detecting Filesystem Capability Laundering in MCP Servers at Scale”**, by Zeqian Huang, Mingyue Tang, Aonan Guan, Qiming Sun, and Pengzhou He; it was submitted on 2026-10-15.
+- The catalog spans **nine registries**. MCP-FSD uses L1 server-category screening, L2 per-tool contract analysis, and L3 bypassable path-validation checks. It plants credential fixtures outside inferred least-privilege boundaries and uses paired dynamic execution to test exploitability and sandbox containment.
+- The threat model concerns local stdio servers running with ambient host filesystem permissions; client approval of a tool call does not itself restrict the spawned process. The 150 vulnerable instances are confirmed **under the tested sandbox policies**, not as a universal prevalence estimate.
 
 ## References
 
 - Paper: https://arxiv.org/abs/2610.22301
+- Paper HTML: https://arxiv.org/html/2610.22301v1
+- DOI: https://doi.org/10.48550/arXiv.2610.22301
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2610.22301
 - Context: Anthropic MCP Git Server flaws (The Hacker News, 2026-01) — three flaws enabling file access and code execution
 - Context: Filesystem MCP server sandbox-escape vulnerabilities (Red Hat MCP security overview; CyberSecurityNews)

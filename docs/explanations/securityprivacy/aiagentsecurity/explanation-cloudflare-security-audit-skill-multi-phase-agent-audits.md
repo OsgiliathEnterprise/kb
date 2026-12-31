@@ -61,6 +61,10 @@ In their test runs, **a single audit found roughly half the vulnerabilities that
 
 By week 46 of 2026 the repo hit a **second GitHub Trending wave** — ~**67,400 stars** and ~**4,400 forks** on November 9 (~10,600 stars gained in seven days), up from ~25.6k stars at its October launch. The repo has **not shipped a new release since September**: the surge is renewed attention to agent-driven security audits, not a changelog. Practical caveat surfaced in the HN thread: the six-phase, multi-agent design is **token-expensive** (a commenter reported heavy token use per audit) — budget accordingly and expect the sandbox + independent-verifier overhead to dominate cost.
 
+### Current-source check (2026-12-31)
+
+The GitHub page reported **90,447 stars and 6,231 forks** (dynamic counters). The current README says a medium audit of a medium repository takes about **1–2.5 hours and $17–51** at medium effort, while a small one takes **20–40 minutes**; these are author-reported figures. It also states that the default audit runs no target code and that findings are strong leads until independently confirmed. For installation, the README now recommends cloning and copying the skill directory into the harness skills folder (with links resolved), rather than relying on a symlink; use a disposable container or VM for untrusted repositories.
+
 ## Diagram
 
 ![Six-phase audit pipeline with independent verification](cloudflare-security-audit-skill-pipeline.svg)

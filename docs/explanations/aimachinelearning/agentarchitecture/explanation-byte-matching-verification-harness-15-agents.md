@@ -4,9 +4,9 @@ title: Orchestrating 15+ Coding Agents for Months — Byte-Matching as the Verif
 diataxis: Explanation
 domain: ai-machine-learning
 topic: agent-architecture
-source: HackerNews
-source_url: https://momo5502.com/posts/2026-10-09-game-decompilation/
-date: 2026-10-11
+source: Heumann / personal post-mortem
+source_url: https://heumann.dev/posts/2026-10-09-game-decompilation/
+date: 2026-12-31
 keywords:
 - knowledge-base
 - agent-architecture
@@ -16,6 +16,10 @@ keywords:
 # Orchestrating 15+ Coding Agents for Months — Byte-Matching as the Verification Harness
 
 A team spent ~3 months (estimated 600–700 billion tokens) decompiling a first-person shooter to C++ with autonomous coding agents, scaling from 4 agents to 15+. End state: 99% of the game's functions present in reconstructed source, **83% byte-exact**, the game runs flawlessly with all original features. The infrastructure is the transferable part: how you keep long-running autonomous agents honest when nobody is in the room.
+
+## Project goal and scope
+
+The source says the goal was an accurate, readable, compilable C++ reconstruction, with original behavior prioritized over modernization and portability. It also cautions that the exact token total is uncertain because session logs were lost; 600–700 billion tokens is an estimate, not a measured total.
 
 ## Setup
 
@@ -67,5 +71,5 @@ The first response to the script was **writing inline assembly** — which defea
 
 ## References
 
-- [500B Tokens Later: Letting AI Agents Decompile a First-Person Shooter](https://momo5502.com/posts/2026-10-09-game-decompilation/)
+- [500+ Billion Tokens Later: Letting AI Agents Decompile a First-Person Shooter](https://heumann.dev/posts/2026-10-09-game-decompilation/)
 - [ida-mcp (Hex-Rays)](https://github.com/HexRaysSA/ida-mcp)

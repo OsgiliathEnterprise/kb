@@ -61,7 +61,12 @@ Repair attempts also need a boundary: 3.8% of changes needed a further pass; the
 - Leaders can distinguish changes that *passed the configured path* from changes *still waiting for evidence* — instead of the assurance level varying silently case by case.
 - The cost (a paused merge) is cheap compared to merging on the author's say-so.
 
+## Source caveats added 2026-12-31
+
+The DEV.to source links the original AFT Group article but supplies no underlying dataset, sample sizes, reporting periods, or definitions for its operational percentages. Its phase trend (verified evidence 90.5% → 93.7%; further-pass rate 5.1% → 2.5%) and planning comparison (77.8% acceptance with an approved plan versus 72.7% without) are associations, not proof of causation. Keep the fail-closed policy, but do not present these figures as reproducible benchmarks.
+
 ## References
 
+- [Original AFT Group Engineering Insights article](https://aftgroup.co.uk/insights/why-ai-written-changes-require-independently-verified-ci-evidence)
 - [Why an AI-written change waits for CI evidence (DEV.to, AFT Group)](https://dev.to/aft-group/why-an-ai-written-change-waits-for-ci-evidence-3b4d)
 - [Where did the unfinished changes go? (companion post on agent delivery visibility)](https://dev.to/aft-group/where-did-the-unfinished-changes-go-35k2)

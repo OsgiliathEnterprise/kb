@@ -7,7 +7,7 @@ topic: LLM-Infrastructure
 source: 'arXiv: Characterizing Parallelism Strategies in LLM Inference: Fundamental
   Compute-Communication Trade-offs (arXiv:2610.05305)'
 source_url: https://arxiv.org/abs/2610.05305
-date: 2026-10-18
+date: 2026-12-30
 keywords:
 - knowledge-base
 - LLM-Infrastructure
@@ -52,8 +52,14 @@ The prefill/decode split enters because the two phases have different arithmetic
 
 This is the theory behind the [LLM serving](../../cloudinfrastructure/llmserving) notes: when a serving deployment is choosing TP/PP/HB, the paper gives the *reasons* instead of just benchmark numbers. The prefill/decode asymmetry has a direct operational consequence — heterogeneous or phase-specialized serving (separate prefill and decode pools, or HB configurations tuned per phase) is justified by the model, not folklore. For capacity planning: interconnect bandwidth is the parameter that determines whether TP's collective overhead or PP's bubble overhead dominates, so the framework's first input should always be the actual interconnect spec of the target platform.
 
+## Primary-source verification (2026-12-30)
+
+The arXiv record lists **Javad Mirzaei and Jeebak Mitra** as authors, submitted **4 October 2026**. Its abstract confirms the latency decomposition into computation, inter-GPU communication, and pipeline-bubble overhead, and the distinct prefill/decode behavior described above. The DOI is https://doi.org/10.48550/arXiv.2610.05305.
+
 ## References
 
 - Paper: https://arxiv.org/abs/2610.05305
+- DOI: https://doi.org/10.48550/arXiv.2610.05305
+- Authors: Javad Mirzaei and Jeebak Mitra
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2610.05305
 - Context: TP/PP/HB practice references — AWS Neuron parallelism app notes; PyTorch distributed pipeline parallelism tutorials

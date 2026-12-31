@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6.0 -4.0 1048.0 833.0" width="1048" height="833">
+<rect x="6.0" y="-4.0" width="1048.0" height="833.0" fill="#ffffff"/>
+<rect x="40.0" y="100.0" width="220.0" height="80.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="225.0" width="220.0" height="80.0" rx="8" fill="#e6fcfa" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="350.0" width="220.0" height="80.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="475.0" width="220.0" height="80.0" rx="8" fill="#e6fcfa" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="600.0" width="220.0" height="80.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="725.0" width="220.0" height="80.0" rx="8" fill="#e6fcfa" stroke="#1e1e1e" stroke-width="1.5"/>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="22" fill="#1e1e1e" text-anchor="start"><tspan x="30.0" y="37.6">tamesu A2A testing: simulate peers, assert delegation and failure behavior</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="52.0" y="126.8">agent card + skills</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="22" fill="#1e1e1e" text-anchor="start"><tspan x="150.0" y="199.6">↓</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="52.0" y="251.8">task states</tspan><tspan x="52.0" y="271.8">submitted → working → completed</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="22" fill="#1e1e1e" text-anchor="start"><tspan x="150.0" y="324.6">↓</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="52.0" y="376.8">simulate shipping + billing</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="22" fill="#1e1e1e" text-anchor="start"><tspan x="150.0" y="449.6">↓</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="52.0" y="501.8">assert delegated_to / artifacts</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="22" fill="#1e1e1e" text-anchor="start"><tspan x="150.0" y="574.6">↓</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="52.0" y="626.8">fuzz_tools: error or hostile</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="22" fill="#1e1e1e" text-anchor="start"><tspan x="150.0" y="699.6">↓</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="52.0" y="751.8">repeat for CI</tspan></text>
+</svg>
