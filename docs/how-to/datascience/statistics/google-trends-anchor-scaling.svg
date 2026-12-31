@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6.0 -4.0 1358.0 218.0" width="1358" height="218">
+<rect x="6.0" y="-4.0" width="1358.0" height="218.0" fill="#ffffff"/>
+<rect x="40.0" y="110.0" width="220.0" height="80.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="310.0" y="110.0" width="220.0" height="80.0" rx="8" fill="#e6fcfa" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="580.0" y="110.0" width="220.0" height="80.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="850.0" y="110.0" width="220.0" height="80.0" rx="8" fill="#e6fcfa" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="1120.0" y="110.0" width="220.0" height="80.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="22" fill="#1e1e1e" text-anchor="start"><tspan x="30.0" y="37.6">Google Trends anchor method: align scales using a shared keyword</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="52.0" y="136.8">batch 1</tspan><tspan x="52.0" y="156.8">anchor = 40</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="22" fill="#1e1e1e" text-anchor="start"><tspan x="265.0" y="155.6">→</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="322.0" y="136.8">batch 2</tspan><tspan x="322.0" y="156.8">anchor = 80</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="22" fill="#1e1e1e" text-anchor="start"><tspan x="535.0" y="155.6">→</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="592.0" y="136.8">factor = 40 / 80 = 0.5</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="22" fill="#1e1e1e" text-anchor="start"><tspan x="805.0" y="155.6">→</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="862.0" y="136.8">rescale new terms</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="22" fill="#1e1e1e" text-anchor="start"><tspan x="1075.0" y="155.6">→</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="1132.0" y="136.8">normalize to overall max = 100</tspan></text>
+</svg>

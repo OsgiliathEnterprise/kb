@@ -7,7 +7,7 @@ topic: browser-internals
 source: 'DEV.to Tech News: Nintendo 3DS in a Browser: Two Days of AI-Assisted Porting,
   Then the Hard Parts'
 source_url: https://dev.to/yury_gagarin_b26c9247af7c/nintendo-3ds-in-a-browser-two-days-of-ai-assisted-porting-then-the-hard-parts-3ai2
-date: 2026-10-18
+date: 2026-12-31
 keywords:
 - knowledge-base
 - browser-internals
@@ -27,6 +27,7 @@ The question: could a Nintendo 3DS emulator run on an iPhone at a useful speed? 
 - **Chrome on Apple Silicon Mac**: Super Mario 3D Land and Mario Kart 7 at **60 fps** emulation speed in tested scenes. Sound, keyboard input, on-screen controls work.
 - **iPhone**: menus and light scenes at ~**55–63 fps**; the heavy World 1-1 scene only **16–22 fps**.
 - Compatibility varies; new shader compiles cause noticeable pauses; some games do not get past startup; full save states not implemented (game-save persistence is).
+- **Provenance/license:** the source says AI wrote most of the new port code, the project is **GPL-3.0-or-later**, and no commercial game data is hosted. The port builds on Panda3DS and Dynarmic rather than implementing an emulator from scratch.
 
 ## Surprise #1: headless testing hid a graphics bottleneck
 

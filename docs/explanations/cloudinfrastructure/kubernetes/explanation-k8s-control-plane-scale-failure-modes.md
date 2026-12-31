@@ -6,7 +6,7 @@ domain: cloud-infrastructure
 topic: kubernetes
 source: TheNewStack
 source_url: https://thenewstack.io/scaling-kubernetes-control-planes/
-date: 2026-10-19
+date: 2026-12-31
 keywords:
 - knowledge-base
 - kubernetes
@@ -68,7 +68,7 @@ Two fixes for the heartbeat load, and they compose:
 
 Horizontal scaling means every layer agrees on how objects are divided. Pick the wrong axis and your controller spends its life reaching for objects in someone else's shard.
 
-- [KEP-5866](https://github.com/kubernetes/enhancements/issues/5866) introduces **hash-range filtering for API traffic** — the foundation. It shipped as an **alpha in Kubernetes 1.37**: clients can request a filtered shard of objects from the API server using hash-based partitioning on metadata fields ([Kubernetes API concepts](https://kubernetes.io/docs/reference/using-api/api-concepts/)).
+- [KEP-5866](https://github.com/kubernetes/enhancements/issues/5866) introduces **server-side sharded LIST and WATCH**. The KEP metadata reviewed on 2026-12-31 lists alpha in **v1.36**, beta in **v1.38**, stage `beta`, and status `implementable`. Clients use `shardSelector=shardRange(...)` with UID or namespace field paths; verify the feature gate and release documentation for your cluster version.
 - Coordination, resharding, and sharding the controller manager are **out of scope** — and all three still need work.
 
 ### Seam 4 — cache residency (_what an apiserver actually keeps in memory; relieves state_)
@@ -118,4 +118,5 @@ Related: [Kubeflow on EKS](../../../how-to/cloudinfrastructure/kubernetes/howto-
 - [Scale isn't one number: three ways a Kubernetes control plane runs out of room](https://thenewstack.io/scaling-kubernetes-control-planes/) — Joe Betz (CNCF), TheNewStack, Oct 18, 2026
 - [KEP-4743 — storage interface boundary](https://github.com/kubernetes/enhancements/issues/4743)
 - [KEP-5866 — hash-range filtering for API traffic](https://github.com/kubernetes/enhancements/issues/5866)
-- [Kubernetes 1.37 API concepts — alpha filtered-shard requests](https://kubernetes.io/docs/reference/using-api/api-concepts/)
+- [KEP-5866 metadata — stage, milestones, and feature gate](https://github.com/kubernetes/enhancements/blob/master/keps/sig-api-machinery/5866-server-side-sharded-list-and-watch/kep.yaml)
+- [Kubernetes API concepts](https://kubernetes.io/docs/reference/using-api/api-concepts/)

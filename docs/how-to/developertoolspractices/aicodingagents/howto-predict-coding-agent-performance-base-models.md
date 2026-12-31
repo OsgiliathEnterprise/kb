@@ -1,19 +1,20 @@
 ---
-title: How to Predict Post-Training Coding-Agent Performance from Base Models
+title: 'Before They Can Solve: Predicting Post-Training Coding-Agent Performance from
+  Base Models'
 diataxis: How-to Guide
 domain: developer-tools-practices
 topic: ai-coding-agents
-source: 'arXiv: How to Predict Post-Training Coding-Agent Performance from Base Models
-  (arXiv:2610.10478)'
+source: 'arXiv: Before They Can Solve: Predicting Post-Training Coding-Agent Performance
+  from Base Models (arXiv:2610.10478)'
 source_url: https://arxiv.org/abs/2610.10478
-date: 2026-10-18
+date: 2026-12-31
 keywords:
 - knowledge-base
 - ai-coding-agents
 - developer-tools-practices
 - how-to
 ---
-# How to Predict Post-Training Coding-Agent Performance from Base Models
+# Before They Can Solve: Predicting Post-Training Coding-Agent Performance from Base Models
 
 ## Problem
 

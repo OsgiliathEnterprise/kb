@@ -58,6 +58,12 @@ Both implementations passed the shared conformance suite in the repository's rep
 - Keep the review policy deterministic. A model-generated score must not be the only authority for a consequential decision.
 - The article is Part 1 and emphasizes the shared contract; the repository README contains additional implementation findings and measured build timings.
 
+## Part 2: resume without another model call
+
+The Part 2 walkthrough focuses on the suspended reviewer loop. When the run resumes, restored `Note` state and configuration are used to reevaluate review edges; the workflow returns to the approval node and consumes the stored human decision. The resumed request **calls the model zero times**.
+
+This matters for conformance and cost tests: resume should be a deterministic state transition, not an implicit regeneration of the note or reviewer response. Preserve the run ID, checkpoint contents, and prior decision so duplicate or repeated approval requests cannot create a new model call.
+
 ## Related
 
 - [[explanation-spring-ai-agent-modelgraphagent-typed-graph]] — deeper Spring AI Agent graph, checkpoint, streaming, and A2A concepts.
@@ -66,5 +72,7 @@ Both implementations passed the shared conformance suite in the repository's rep
 ## References
 
 - [DZone: Agentic Workflows in Java — Spring AI Agent vs LangChain4j, Part 1](https://dzone.com/articles/spring-ai-agent-langchain4j-part1)
+- [DZone: Spring AI Agent vs LangChain4j, Part 2 — resume behavior](https://dzone.com/articles/spring-ai-agent-langchain4j-part2)
 - [java-ai-agentic-rosetta repository and conformance-suite README](https://github.com/nicolasduminil/java-ai-agentic-rosetta)
-- [RSS feed item used for discovery](https://feeds.dzone.com/link/23558/17578497/spring-ai-agent-langchain4j-part1)
+- [RSS feed item used for discovery, Part 1](https://feeds.dzone.com/link/23558/17578497/spring-ai-agent-langchain4j-part1)
+- [RSS feed item used for discovery, Part 2](https://feeds.dzone.com/link/23558/17578831/spring-ai-agent-langchain4j-part2)

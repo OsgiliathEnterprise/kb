@@ -4,7 +4,7 @@ title: Postgres Isn't Slow, Your Storage Is — NVMe vs EBS Benchmarks and Produ
 diataxis: Explanation
 domain: programming
 topic: databases
-source: HackerNews
+source: ClickHouse POSETTE 2026 talk recap (page dated 2026-08-20)
 source_url: https://clickhouse.com/blog/posette-talk-recap-postgres-isnt-slow-your-storage-is
 date: 2026-10-12
 keywords:

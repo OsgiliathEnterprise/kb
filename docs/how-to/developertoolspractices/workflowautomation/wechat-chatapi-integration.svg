@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6.0 -4.0 1398.0 248.0" width="1398" height="248">
+<rect x="6.0" y="-4.0" width="1398.0" height="248.0" fill="#ffffff"/>
+<rect x="40.0" y="120.0" width="260.0" height="100.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="400.0" y="120.0" width="260.0" height="100.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="760.0" y="120.0" width="260.0" height="100.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="1120.0" y="120.0" width="260.0" height="100.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="22" fill="#1e1e1e" text-anchor="start"><tspan x="30.0" y="37.6">ChatAPI WeChat integration for n8n and Chatwoot</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="152.8">Personal WeChat</tspan><tspan x="55.0" y="172.8">cloud session</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="28" fill="#1e1e1e" text-anchor="start"><tspan x="325.0" y="177.4">→</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="415.0" y="152.8">REST + HMAC webhooks</tspan><tspan x="415.0" y="172.8">Remote MCP OAuth 2.1</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="28" fill="#1e1e1e" text-anchor="start"><tspan x="685.0" y="177.4">→</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="775.0" y="152.8">n8n community node</tspan><tspan x="775.0" y="172.8">or Chatwoot bridge</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="28" fill="#1e1e1e" text-anchor="start"><tspan x="1045.0" y="177.4">→</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="1135.0" y="152.8">Human-approved</tspan><tspan x="1135.0" y="172.8">drafts and records</tspan></text>
+</svg>

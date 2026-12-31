@@ -6,7 +6,7 @@ domain: AI-LLM
 topic: LLM-Infrastructure
 source: arXiv
 source_url: https://arxiv.org/abs/2609.18112
-date: 2026-10-19
+date: 2026-12-31
 keywords:
 - knowledge-base
 - LLM-Infrastructure

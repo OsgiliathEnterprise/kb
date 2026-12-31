@@ -67,6 +67,7 @@ $ echo $?
 ## Notes
 
 - Token math is `round(chars / 4)` — an order-of-magnitude gauge, not a billing meter. It answers "which skill is eating my window?", not "what exactly did this cost".
+- The source author reports **10 passing smoke tests**, including budget simulation and gate exit codes; treat that as an author-reported check, not an independent audit.
 - It measures skills, `CLAUDE.md` rules, `MEMORY.md`, and MCP configs together — the full per-turn tax in one pass, unlike the official interactive `/skill-doctor`.
 
 ## Official tooling overlap (verified 2026-10-17)

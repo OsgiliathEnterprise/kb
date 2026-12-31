@@ -5,7 +5,7 @@ domain: security-privacy
 topic: web-security
 source: arXiv
 source_url: https://arxiv.org/abs/2610.00977
-date: 2026-10-16
+date: 2026-12-30
 keywords:
 - knowledge-base
 - web-security
@@ -42,8 +42,15 @@ The agent first builds a graph linking routes to their backend code. It then wor
 
 This is a concrete, reproducible procedure for security engineers who want LLM agents to audit web backends for authorization flaws: build the route→code graph, apply invariant falsification per route, verify with an LLM judge. The "invariant falsification" framing generalizes beyond BAC to any property that code should satisfy but may silently omit — a useful pattern for broader static-analysis-assisted auditing in DevSecOps pipelines.
 
+## Source-verified evaluation details (2026-12-30)
+
+- BAC-Bench contains 30 advisories across 25 repositories and 9 frameworks: **18 Python, 9 TypeScript, and 3 JavaScript** items. Each instance has vulnerable and fixed commits and uses patched-commit differential credit.
+- The paper reports **19/30 recall** (17/30 under paired credit) and **51% verifier-adjudicated precision**. These are benchmark-specific results, not a guarantee for other applications.
+- The route graph includes both routes and guards; invariant falsification is intended to produce findings for maintainer review rather than fully autonomous remediation.
+
 ## References
 
 - Paper: https://arxiv.org/abs/2610.00977 (submitted 2026-10-01; [HTML version](https://arxiv.org/html/2610.00977v1))
+- DOI: https://doi.org/10.48550/arXiv.2610.00977
 - Semantic Scholar: https://api.semanticscholar.org/graph/v1/paper/arXiv:2610.00977
 - OWASP Top 10 A01 — Broken Access Control (the risk class ABSENTIA targets): https://owasp.org/Top10/A01_2021-Broken_Access_Control/

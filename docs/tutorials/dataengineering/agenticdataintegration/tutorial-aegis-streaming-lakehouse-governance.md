@@ -57,10 +57,24 @@ The article's `step 2` and `step 3` labels are its own classification/policy cou
 
 Treat these as claims from the article's demo until you run the stack against your own Kafka, Flink, Iceberg, and Spark instances. The incident story is composite, and the gateway's security depends on its actual policy, approval, and audit implementation.
 
+## Part 2: destructive-action approval workflow
+
+Part 2 demonstrates `flink_cancel_job` end to end:
+
+1. The operator's plain call is held with `APPROVAL_REQUIRED`; nothing is canceled.
+2. A preview tool returns a signed dry-run receipt for the exact live job.
+3. A caller who is not in an approver group receives HTTP 403. The article also distinguishes this from a requester/approver separation check.
+4. An independent approver approves; the requester then obtains a **single-use** approval token.
+5. The retry supplies `_meta` entries `io.github.vaquarkhan.aegis/approvalToken` and `io.github.vaquarkhan.aegis/dryRunReceipt`.
+6. Replaying the same approval is denied, and Flink itself confirms the job moved from `RUNNING` to `CANCELED`.
+7. The hash-chained audit journal detects edits to the decision history.
+
+The approval record also binds the tool, target resource, argument digest, and binding hash so a changed job ID cannot reuse an approval. Backend credentials remain inside the gateway; the agent cannot turn the tool into an arbitrary URL or method.
+
 ## References
 
 - [RSS feed link for part 1](https://feeds.dzone.com/link/23558/17578439/aegis-mcp-gateway-lakehouse-governance)
-- [DZone: Secure AI Agent Access to a Lakehouse With Aegis MCP Gateway](https://dzone.com/articles/aegis-mcp-gateway-lakehouse-governance)
-- [Part 2: approval workflow](https://dzone.com/articles/aegis-mcp-gateway-approval-workflow)
+- [DZone: Aegis MCP Gateway, Part 1](https://dzone.com/articles/aegis-mcp-gateway-lakehouse-part1)
+- [DZone: Aegis MCP Gateway, Part 2 — policy, approvals, and audit logs](https://dzone.com/articles/aegis-mcp-gateway-lakehouse-part2)
 - [Part 3: AWS and Cognito](https://dzone.com/articles/aegis-mcp-gateway-lakehouse-part3)
 - [Aegis tutorial repository and Markdown source copies](https://github.com/vaquarkhan/aegis-platform-mcp-tutorial)

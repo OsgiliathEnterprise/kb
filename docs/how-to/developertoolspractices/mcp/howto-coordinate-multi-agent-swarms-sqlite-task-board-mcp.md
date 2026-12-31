@@ -6,7 +6,7 @@ domain: developer-tools-practices
 topic: mcp
 source: DEV.to Tech News
 source_url: https://dev.to/johann_schiffer/how-to-coordinate-multi-agent-ai-swarms-without-cloud-deadlocks-a-distributed-task-board-mcp-server-djb
-date: 2026-10-22
+date: 2026-12-31
 keywords:
 - knowledge-base
 - mcp
@@ -43,7 +43,7 @@ Claude Code (and any MCP host) configuration:
 }
 ```
 
-All agents point at the **same database file** (shared volume for Docker agents, shared FS for local processes). That file is the entire coordination state.
+All agents point at the **same database file** (shared volume for Docker agents, shared FS for local processes). That file is the entire coordination state. The DEV.to article shows the entry point `python -m agentmesh.cli run`; use the command supplied by your pinned AgentMesh release rather than assuming a global `agentmesh` executable.
 
 ## Step 2 — The atomic claim (the part that matters)
 
@@ -53,7 +53,8 @@ The whole concurrency story is this transaction:
 def claim_task(conn, task_id, agent_id):
     """Atomic claim: BEGIN IMMEDIATE + conditional update.
     Only one agent can win; losers see rowcount == 0 and move on."""
-    with conn:  # WAL mode + BEGIN IMMEDIATE
+    with conn:
+        conn.execute("BEGIN IMMEDIATE")
         cur = conn.execute(
             """UPDATE tasks
                SET status = 'claimed', claimant = ?, claimed_at = now(),
@@ -63,6 +64,8 @@ def claim_task(conn, task_id, agent_id):
         )
         return cur.rowcount == 1  # False → someone else got it
 ```
+
+The `now()` expressions are pseudocode; adapt them to the timestamp functions and types used by the pinned schema.
 
 Two properties make this correct without any external lock:
 
@@ -78,10 +81,14 @@ def promote_blocked(conn):
     """Promote blocked tasks whose deps are all done."""
     for row in conn.execute("SELECT id, depends_on FROM tasks WHERE status = 'blocked'"):
         deps = json.loads(row["depends_on"])
-        open_deps = conn.execute(
-            """SELECT count(*) FROM tasks
-               WHERE id IN (?) AND status NOT IN ('done')""", deps,
-        ).fetchone()[0]
+        placeholders = ",".join("?" for _ in deps)
+        if placeholders:
+            open_deps = conn.execute(
+                f"""SELECT count(*) FROM tasks
+                   WHERE id IN ({placeholders}) AND status NOT IN ('done')""", deps,
+            ).fetchone()[0]
+        else:
+            open_deps = 0
         if open_deps == 0:
             conn.execute("UPDATE tasks SET status = 'pending' WHERE id = ?", (row["id"],))
 ```
@@ -132,8 +139,19 @@ Because claiming is atomic and the board is the single source of truth, you can 
 - **Long-running tasks with coarse heartbeats** — a 60s lease is tight for tasks that take 10 minutes; scale `lease_timeout_sec` to your work or rely on heartbeats.
 - **Cross-machine agents with no shared volume** — the design assumes the DB file is reachable by every agent; that's the one place "distributed" is doing heavy lifting.
 
+## Additional lease and timestamp failure modes — Rhizome MCP
+
+The Rhizome MCP post-mortem adds two important checks to the lease pattern above:
+
+- **Evaluate expiry inside the claim transaction.** In Rhizome 1.5.1, a retry could revive an expired attempt if cleanup had not yet changed its stored `active` status. The 1.5.2 fix checks `expiry.After(now)`, commits the expiry, and only then returns `ErrAttemptNotActive`. Returning an error directly from the write callback would roll back the expiry update, so the implementation defers the error until after commit.
+- **Use fixed-width UTC timestamps in SQLite.** Variable-width `time.RFC3339Nano` values can sort incorrectly as `TEXT`: `'2026-07-23T12:00:00Z'` compares greater than `'2026-07-23T12:00:00.5Z'` under binary collation. Rhizome switched to exactly nine fractional digits so lexicographic order matches chronological order.
+
+Regression tests should freeze the database, advance a fake clock past the deadline, verify that the attempt becomes expired, and confirm that the deadline and token hash do not change. A partial unique index plus `BEGIN IMMEDIATE` still prevents two active attempts, but it cannot detect an expired lease by itself.
+
 ## References
 
 - [How to Coordinate Multi-Agent AI Swarms Without Cloud Deadlocks — a Distributed Task Board MCP Server (DEV.to, original source)](https://dev.to/johann_schiffer/how-to-coordinate-multi-agent-ai-swarms-without-cloud-deadlocks-a-distributed-task-board-mcp-server-djb)
+- [Five Months of Building a Go and SQLite Task Tracker for AI Agents — Rhizome MCP post-mortem](https://dev.to/odrin/five-months-of-building-a-go-and-sqlite-task-tracker-for-ai-agents-heres-what-broke-3bo8)
 - [johannschiffer/agentmesh-mcp on GitHub](https://github.com/johannschiffer/agentmesh-mcp)
+- [SQLite FAQ: concurrent access and NFS locking](https://sqlite.org/faq.html#q5)
 - Related KB notes: [[MCP Protocol Era Downgrades — Why Your Server Silently Serves the Old Spec (2026-07-28)]] (protocol behavior when scaling MCP servers), [[How to Soak-Test Your MCP Server Before AI Agents Do It for You (mcpload)]] (load-testing the server side)

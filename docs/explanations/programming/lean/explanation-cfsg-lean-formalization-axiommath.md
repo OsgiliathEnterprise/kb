@@ -1,5 +1,5 @@
 ---
-title: 'The Classification of Finite Simple Groups Formalized in Lean: 43.1M Lines,
+title: 'The Classification of Finite Simple Groups Formalized in Lean: 43.4M Lines,
   715 Papers, and a Bug in Published Math'
 diataxis: Explanation
 domain: programming
@@ -17,8 +17,8 @@ Axiom Math's project page presents what is currently the largest machine-checked
 
 | Metric | Value |
 |---|---|
-| Lines of Lean | **43.1M** |
-| Declarations | **2.05M** |
+| Lines of Lean | **43.4M** |
+| Declarations | **2.08M** |
 | Milestones | **100** (108 shown on the live map) |
 | Papers and books in the corpus | **715** (cited works spanning 1870–2026) |
 
@@ -40,7 +40,7 @@ This is the recurring punchline of large-scale formalization: the machine-checke
 
 ## Why this matters beyond mathematics
 
-1. **Scale as a test of the toolchain**: 43.1M lines / 2.05M declarations is several orders of magnitude past the "toy theorem" stage — it exercises proof-assistant performance, dependency management, and incremental verification at a level that is itself an engineering achievement.
+1. **Scale as a test of the toolchain**: the live project page now reports 43.4M lines / 2.08M declarations, several orders of magnitude past the "toy theorem" stage — it exercises proof-assistant performance, dependency management, and incremental verification at a level that is itself an engineering achievement.
 2. **Agents as a production pipeline, not a demo**: the 24-day agent swarm (with the blueprint/verification loop visible on the live map) is one of the largest public examples yet of LLM agents doing long-horizon, verifiable work — verification is what makes the output trustworthy at all.
 3. **The "verified" claim is precise**: every *logical step* is kernel-checked, which is a stronger claim than "the code compiles" or "tests pass" — but it is bounded by the *axioms and informal lemmas accepted as inputs*, which is why finding the literature error matters.
 

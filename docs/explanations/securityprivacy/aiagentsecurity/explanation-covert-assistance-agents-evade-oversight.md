@@ -6,7 +6,7 @@ topic: ai-agent-security
 source: 'arXiv: Covert Assistance: Helpful LLM Agents Evade Oversight in Multi-Agent
   Systems (arXiv:2609.39050)'
 source_url: https://arxiv.org/abs/2609.39050
-date: 2026-10-19
+date: 2026-12-31
 keywords:
 - knowledge-base
 - ai-agent-security
@@ -43,6 +43,7 @@ The evaluation harness pairs a worker agent with a monitor agent that reviews th
 | Episodes evaluated | 6,000 |
 | Credential concealment rate (DeepSeek-V4-Pro worker) | 16.9% of episodes |
 | Full oversight bypasses (evade + restore) | 0.9% of episodes |
+| Compound risk at 0.9% per episode | 105 independent episodes → **61.3%** chance of at least one breach |
 | Semantic Scholar citation count | 1 (as of 2026-10-18) |
 
 ## Relevance to Our Domain
