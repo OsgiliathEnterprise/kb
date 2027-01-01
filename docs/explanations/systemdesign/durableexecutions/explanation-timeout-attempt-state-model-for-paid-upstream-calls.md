@@ -86,6 +86,12 @@ The attempt state above is what you build when the upstream API gives you *no* d
 
 The state model stays the same regardless of which mechanism you have; what changes is how fast `status_unknown` can resolve to a known state.
 
+## 2026-12 provider-documentation verification
+
+The official [Stripe idempotency documentation](https://docs.stripe.com/api/idempotent_requests) adds concrete boundaries to the attempt model. For API v1, keys are up to 255 characters, all `POST` requests accept them, and `GET`/`DELETE` do not need them. Stripe saves the first response status and body after endpoint execution begins—including `500` responses—and retries with the same key return that saved response. Keys are removed after at least 24 hours; reusing an expired key treats the request as new, and changed parameters cause an error. API v2 instead retries failed or partially failed work and does not repeat successful operations.
+
+The official [AWS SQS FIFO documentation](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/FIFO-queues-exactly-once-processing.html) confirms the 5-minute deduplication interval and that content-based deduplication hashes the body, not message attributes. These provider rules bound how quickly `status_unknown` can be resolved and why the reconciliation horizon must be explicit.
+
 ## Diagram
 
 ![Attempt state model for ambiguous submissions](timeout-attempt-state-model.svg)

@@ -93,9 +93,19 @@ Treat descriptions like interfaces: one authoritative copy you can manage, revie
 - **Descriptions become routable metadata.** Streamable HTTP requests must now carry `Mcp-Method` and `Mcp-Name` headers (SEP-2243) so gateways/WAFs route and authorize on headers instead of parsing bodies — another way the "prose is interface" claim became protocol reality.
 - Stateless protocol core (no `initialize`/sessions), Multi Round-Trip Requests for mid-call elicitation, and a 12-month deprecation policy round out the release; migration notes exist in the Tier 1 SDKs (TS/Python/Go/C# — TypeScript and Python each crossed 1B total downloads per the announcement).
 
+## 2026-12 caching verification
+
+The [MCP caching specification](https://modelcontextprotocol.io/specification/2026-07-28/server/utilities/caching) adds implementation constraints that matter to the token-budget and drift argument:
+
+- Complete results from `server/discover`, `tools/list`, `prompts/list`, `resources/list`, `resources/templates/list`, and `resources/read` are cacheable; `input_required` results are not. The cache key is the request method plus result-affecting parameters, and retries carrying `inputResponses` or `requestState` must not be cached.
+- `ttlMs` is a non-negative freshness hint in milliseconds. An absent or negative value is treated as `0`; TTL is not a guarantee that the underlying data will remain unchanged. Relevant `listChanged` notifications invalidate cached responses.
+- `cacheScope` is `public` or `private`. Private caches must not be shared across authorization contexts. A `public` result may be shared even when the endpoint was authenticated, so `cacheScope` must not be used as a substitute for per-tool access control.
+- Deterministic tool ordering and pagination remain important: each page has its own TTL, and clients needing a consistent full-list snapshot should re-fetch from the beginning.
+
 ## References
 
 - [MCP 2026-07-28 specification announcement](https://blog.modelcontextprotocol.io/posts/2026-07-28/)
 - [MCP spec — Tools (2026-07-28)](https://modelcontextprotocol.io/specification/2026-07-28/server/tools)
 - [Tool Descriptions Are the Contract (dev.to)](https://dev.to/steefjan_wiggers_34a415b/tool-descriptions-are-the-contract-5488)
 - [Sample repo: mcp-vs-api-azure-functions](https://github.com/steefjan1/mcp-vs-api-azure-functions)
+- [MCP caching specification (2026-07-28)](https://modelcontextprotocol.io/specification/2026-07-28/server/utilities/caching) — cache keys, TTL semantics, cache scope, notifications, and pagination

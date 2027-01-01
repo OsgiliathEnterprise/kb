@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6.0 -4.0 778.0 348.0" width="778" height="348">
+<rect x="6.0" y="-4.0" width="778.0" height="348.0" fill="#ffffff"/>
+<rect x="30.0" y="90.0" width="210.0" height="100.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="270.0" y="90.0" width="240.0" height="100.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="550.0" y="90.0" width="210.0" height="100.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="30.0" y="240.0" width="730.0" height="80.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="36.0">DICOM field to shell command data flow</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="45.0" y="121.2">DICOM InstitutionName</tspan><tspan x="45.0" y="138.7">tag (0008,0080)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="285.0" y="116.2">Orthanc reception hook</tspan><tspan x="285.0" y="133.7">unsanitized shell concatenation</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="565.0" y="121.2">Additional process</tspan><tspan x="565.0" y="138.7">CTF command execution</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="50.0" y="271.2">Defense: use an argv array without a shell, validate fields, disable the hook, and run required helpers as an unprivileged user.</tspan></text>
+</svg>

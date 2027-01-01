@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 788.0 348.0" width="788" height="348">
+<rect x="16.0" y="-4.0" width="788.0" height="348.0" fill="#ffffff"/>
+<rect x="40.0" y="90.0" width="220.0" height="100.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="300.0" y="90.0" width="220.0" height="100.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="560.0" y="90.0" width="220.0" height="100.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="40.0" y="240.0" width="740.0" height="80.0" rx="8" fill="#e5dbff" stroke="#1e1e1e" stroke-width="1.5"/>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="36.0">Kubernetes v1.38 drain conditions</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="121.2">Start</tspan><tspan x="55.0" y="138.7">DrainInProgress=True</tspan><tspan x="55.0" y="156.2">Drained=False</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="315.0" y="121.2">Completed</tspan><tspan x="315.0" y="138.7">False / True</tspan><tspan x="315.0" y="156.2">KubectlDrainCompleted</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="575.0" y="121.2">Failed or timeout</tspan><tspan x="575.0" y="138.7">False / False</tspan><tspan x="575.0" y="156.2">KubectlDrainFailed</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="271.2">Uncordon clears both conditions to False. Drained=True means only the selected drain criteria were met.</tspan></text>
+</svg>

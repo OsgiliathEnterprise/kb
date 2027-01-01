@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6.0 -4.0 758.0 348.0" width="758" height="348">
+<rect x="6.0" y="-4.0" width="758.0" height="348.0" fill="#ffffff"/>
+<rect x="30.0" y="90.0" width="210.0" height="100.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="270.0" y="90.0" width="210.0" height="100.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="510.0" y="90.0" width="210.0" height="100.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="30.0" y="240.0" width="690.0" height="80.0" rx="8" fill="#e5dbff" stroke="#1e1e1e" stroke-width="1.5"/>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="36.0">Scoped AI voice assistant data flow</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="45.0" y="121.2">Audio capture</tspan><tspan x="45.0" y="138.7">on-device speech recognition</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="285.0" y="121.2">Transcription</tspan><tspan x="285.0" y="138.7">scope and refusal check</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="525.0" y="121.2">Retrieve stored data</tspan><tspan x="525.0" y="138.7">model phrases only</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="50.0" y="271.2">Speak the answer or explicit refusal. Measure each stage and test unknown facts, out-of-scope requests, silence detection, and network loss.</tspan></text>
+</svg>

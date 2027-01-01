@@ -111,6 +111,13 @@ A production-ready design separates these components:
 
 Separating these prevents the language model from becoming the policy engine, identity provider, executor, and audit system at the same time.
 
+## 2026-12 standards refresh
+
+- The [NIST AI Risk Management Framework 1.0](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf) organizes risk work into **Govern, Map, Measure, and Manage** and emphasizes human centricity. Use those functions to assign ownership, map action risk, measure control effectiveness, and manage approval exceptions rather than treating approval as a one-off UI feature.
+- The [MCP 2026-07-28 tools specification](https://modelcontextprotocol.io/specification/2026-07-28/server/tools) provides a concrete protocol-level analogue: for trust and safety, it says there **SHOULD** always be a human in the loop with the ability to deny tool invocations. Applications **SHOULD** show which tools are exposed, indicate invocations clearly, and present confirmation prompts for operations.
+
+These sources reinforce the note's bounded-autonomy model: human oversight should be deterministic, visible, auditable, and positioned before sensitive or irreversible actions, without forcing approval on every low-risk operation.
+
 ## Final takeaway
 
 HITL agents should not be designed as autonomous systems with an approval button added later. Approval, permissions, auditability, and reversibility must be part of the architecture **from the beginning**. The strongest enterprise systems automate low-risk work, escalate uncertain or sensitive actions, and preserve clear accountability for every decision — bounded autonomy within well-defined boundaries.
@@ -125,3 +132,5 @@ HITL agents should not be designed as autonomous systems with an approval button
 - [NeuralTrust — Human-in-the-Loop AI Agents: 2026 Guide](https://neuraltrust.ai/blog/human-in-the-loop-ai-agents) (tier approvals by risk, show the approver what will actually happen, make the default safe, enforce limits outside the model)
 - [StackAI — Designing approval workflows for safe and scalable automation](https://www.stackai.com/insights/human-in-the-loop-ai-agents-how-to-design-approval-workflows-for-safe-and-scalable-automation)
 - [Human in the Loop AI Agents: Approval Gates, Interrupts, and Escalation](https://www.openlegion.ai/en/learn/human-in-the-loop-ai-agents) (interrupt patterns in LangGraph and OpenAI Agents SDK, confidence thresholds, escalation policies)
+- [NIST AI Risk Management Framework 1.0](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf) — Govern, Map, Measure, Manage, and human-centric risk management
+- [MCP 2026-07-28 tools specification](https://modelcontextprotocol.io/specification/2026-07-28/server/tools) — human denial capability, visible tool exposure, invocation indicators, and confirmation prompts

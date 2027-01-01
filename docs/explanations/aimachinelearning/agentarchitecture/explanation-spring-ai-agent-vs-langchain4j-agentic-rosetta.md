@@ -64,6 +64,30 @@ The Part 2 walkthrough focuses on the suspended reviewer loop. When the run resu
 
 This matters for conformance and cost tests: resume should be a deterministic state transition, not an implicit regeneration of the note or reviewer response. Preserve the run ID, checkpoint contents, and prior decision so duplicate or repeated approval requests cannot create a new model call.
 
+## Part 4: configuration and measured conformance
+
+The Part 4 walkthrough adds the runtime configuration and the results of the shared conformance suite. Both modules use `qwen2.5:7b` through Ollama with temperature 0 and a 512-token generation limit. Spring AI uses the newer `spring.ai.ollama.chat.*` property namespace; Spring AI 2.1.0 moved these options from `spring.ai.ollama.chat.options.*`. Other shared settings include a 10-minute HTTP read timeout, virtual threads, Problem Details, and graceful shutdown.
+
+```properties
+spring.ai.ollama.base-url=http://localhost:11434
+spring.ai.ollama.chat.model=${ollama.model:qwen2.5:7b}
+spring.ai.ollama.chat.temperature=0
+spring.ai.ollama.chat.num-predict=512
+spring.ai.ollama.init.pull-model-strategy=never
+spring.http.clients.read-timeout=10m
+spring.threads.virtual.enabled=true
+spring.mvc.problemdetails.enabled=true
+server.shutdown=graceful
+```
+
+The LangChain4j module declares `RESPONSE_FORMAT_JSON_SCHEMA` as a supported capability so the Ollama chat model can constrain the reviewer response to the requested schema. Its base URL, model, temperature, token limit, and timeout use `langchain4j.ollama.chat-model.*` properties.
+
+The conformance suite runs six tests against both implementations. It checks blank-subject and malformed-payload `400` responses, unknown-run `404` responses, approval and rejection state transitions, and a `409` response when a run is decided twice. A loop-bound test sets `report.review.threshold=11`, above every possible score from 0 to 10, and verifies that the configured maximum iteration count still bounds the workflow.
+
+Testcontainers reuses a local image named `agentic-rosetta-ollama:qwen2.5-7b` when present; otherwise it starts `ollama/ollama`, pulls the 4.7 GB model, and commits the container to an image so later builds do not download it again. Spring AI tests use `@ServiceConnection`, while LangChain4j tests set the base URL with `@DynamicPropertySource`. Both use a JDK HTTP client with a 10-minute read timeout for slow CPU model calls.
+
+The source reports all six tests passing on both libraries. In the reported Java 25 / CPU-only builds, the five `AbstractReportAgentIT` tests took 128 seconds for Spring AI versus 104 seconds for LangChain4j, and the loop-bound test took 116–119 seconds versus 85–86 seconds. The executable jars contained 111 versus 53 libraries and were 52.2 MB versus 27.9 MB. The author suggests tool registration and reviewer prompt size as a likely explanation for the duration difference, but the measurements do not prove that causal attribution. Build three times with `./mvnw verify` before treating timings as stable.
+
 ## Related
 
 - [[explanation-spring-ai-agent-modelgraphagent-typed-graph]] — deeper Spring AI Agent graph, checkpoint, streaming, and A2A concepts.
@@ -76,3 +100,5 @@ This matters for conformance and cost tests: resume should be a deterministic st
 - [java-ai-agentic-rosetta repository and conformance-suite README](https://github.com/nicolasduminil/java-ai-agentic-rosetta)
 - [RSS feed item used for discovery, Part 1](https://feeds.dzone.com/link/23558/17578497/spring-ai-agent-langchain4j-part1)
 - [RSS feed item used for discovery, Part 2](https://feeds.dzone.com/link/23558/17578831/spring-ai-agent-langchain4j-part2)
+- [DZone: Spring AI Agent vs LangChain4j, Part 4 — configuration and conformance results](https://dzone.com/articles/spring-ai-agent-langchain4j-part4)
+- [RSS feed item used for discovery, Part 4](https://feeds.dzone.com/link/23558/17579436/spring-ai-agent-langchain4j-part4)
