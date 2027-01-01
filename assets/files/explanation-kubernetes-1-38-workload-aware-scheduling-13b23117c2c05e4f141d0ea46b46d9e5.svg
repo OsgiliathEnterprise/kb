@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36.0 -4.0 948.0 450.0" width="948" height="450">
+<rect x="36.0" y="-4.0" width="948.0" height="450.0" fill="#ffffff"/>
+<rect x="60.0" y="90.0" width="220.0" height="90.0" rx="8" fill="#d0bfff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="340.0" y="90.0" width="220.0" height="90.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="620.0" y="90.0" width="240.0" height="90.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="620.0" y="240.0" width="240.0" height="90.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="340.0" y="240.0" width="220.0" height="90.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="60.0" y="240.0" width="220.0" height="90.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 280.0 135.0 L 340.0 135.0"/><line x1="340.0" y1="135.0" x2="327.4" y2="128.9"/><line x1="340.0" y1="135.0" x2="327.4" y2="141.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 560.0 135.0 L 620.0 135.0"/><line x1="620.0" y1="135.0" x2="607.4" y2="128.9"/><line x1="620.0" y1="135.0" x2="607.4" y2="141.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 740.0 180.0 L 740.0 240.0"/><line x1="740.0" y1="240.0" x2="746.1" y2="227.4"/><line x1="740.0" y1="240.0" x2="733.9" y2="227.4"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 620.0 285.0 L 560.0 285.0"/><line x1="560.0" y1="285.0" x2="572.6" y2="291.1"/><line x1="560.0" y1="285.0" x2="572.6" y2="278.9"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 340.0 285.0 L 280.0 285.0"/><line x1="280.0" y1="285.0" x2="292.6" y2="291.1"/><line x1="280.0" y1="285.0" x2="292.6" y2="278.9"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="28" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="42.4">K8s v1.38 Workload-Aware Scheduling (WAS) core, all Beta</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="170.0" y="127.8">Workload controller</tspan><tspan x="170.0" y="147.8">(Job / Deployment)</tspan><tspan x="170.0" y="167.8">via workloadbuilder</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="450.0" y="127.8">Workload + PodGroup /</tspan><tspan x="450.0" y="147.8">CompositePodGroup API</tspan><tspan x="450.0" y="167.8">scheduling.k8s.io/v1beta1</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="740.0" y="127.8">kube-scheduler</tspan><tspan x="740.0" y="147.8">PodGroup cycle:</tspan><tspan x="740.0" y="167.8">place all-or-none (gang)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="740.0" y="277.8">PlacementFeasible</tspan><tspan x="740.0" y="297.8">extension point (now</tspan><tspan x="740.0" y="317.8">configurable)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="450.0" y="277.8">Preemption: victim-aware</tspan><tspan x="450.0" y="297.8">node ranking</tspan><tspan x="450.0" y="317.8">(DefaultPreemption+Reserve)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle"><tspan x="170.0" y="277.8">Topology-aware scheduling</tspan><tspan x="170.0" y="297.8">KEP-5732 (Beta,</tspan><tspan x="170.0" y="317.8">TopologyAwareLabels)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="384.4">Gates off by default: GenericWorkload, TopologyAwareWorkloadScheduling,</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="60.0" y="410.4">CompositePodGroup, WorkloadWithJob (Beta) / WorkloadWithDeployment (Alpha)</tspan></text>
+</svg>

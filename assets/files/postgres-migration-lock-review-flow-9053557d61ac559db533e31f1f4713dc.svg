@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4.0 -4.0 1538.1 348.0" width="1538" height="348">
+<rect x="-4.0" y="-4.0" width="1538.1" height="348.0" fill="#ffffff"/>
+<rect x="20.0" y="80.0" width="165.0" height="110.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="200.0" y="80.0" width="165.0" height="110.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="380.0" y="80.0" width="165.0" height="110.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="560.0" y="80.0" width="165.0" height="110.0" rx="8" fill="#d0bfff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="740.0" y="80.0" width="165.0" height="110.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="20.0" y="230.0" width="880.0" height="90.0" rx="8" fill="#e9ecef" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 185.0 135.0 L 198.0 135.0"/><line x1="198.0" y1="135.0" x2="190.8" y2="131.5"/><line x1="198.0" y1="135.0" x2="190.8" y2="138.5"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 365.0 135.0 L 378.0 135.0"/><line x1="378.0" y1="135.0" x2="370.8" y2="131.5"/><line x1="378.0" y1="135.0" x2="370.8" y2="138.5"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 545.0 135.0 L 558.0 135.0"/><line x1="558.0" y1="135.0" x2="550.8" y2="131.5"/><line x1="558.0" y1="135.0" x2="550.8" y2="138.5"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 725.0 135.0 L 738.0 135.0"/><line x1="738.0" y1="135.0" x2="730.8" y2="131.5"/><line x1="738.0" y1="135.0" x2="730.8" y2="138.5"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="15" fill="#1e1e1e" text-anchor="start"><tspan x="20.0" y="32.0">PostgreSQL migration lock review: 5 mechanical steps before any human sign-off</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="28.0" y="101.6">1. Enumerate every statement</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="28.0" y="119.6">+ its documented lock level</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="208.0" y="101.6">2. Flag row-touching work</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="208.0" y="119.6">(scan / rewrite / backfill)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="388.0" y="101.6">3. Split long work from</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="388.0" y="119.6">short lock (NOT VALID +</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="388.0" y="137.6">VALIDATE, CONCURRENTLY,</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="388.0" y="155.6">batched backfill)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="568.0" y="101.6">4. Bound the wait:</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="568.0" y="119.6">SET lock_timeout='2s'</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="568.0" y="137.6">+ retry in same txn</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="748.0" y="101.6">5. Check behaviour on YOUR</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="748.0" y="119.6">major (PG 11/12/18 differ)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="30.0" y="250.4">Rule of thumb: a lock held for a catalog write is harmless; a lock held for a full scan or rewrite is an outage waiting</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="30.0" y="274.4">for the queue behind it. Every dangerous statement has a two-step form (short intent lock + long weak-lock</tspan><tspan x="30.0" y="290.6">work) on modern majors - if yours has none, that is a maintenance window, decided BEFORE the deploy.</tspan></text>
+</svg>

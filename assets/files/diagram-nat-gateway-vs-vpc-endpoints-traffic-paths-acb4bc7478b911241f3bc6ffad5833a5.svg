@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -14.0 898.0 428.0" width="898" height="428">
+<rect x="16.0" y="-14.0" width="898.0" height="428.0" fill="#ffffff"/>
+<rect x="40.0" y="90.0" width="180.0" height="50.0" rx="8" fill="#a5d8ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="340.0" y="90.0" width="180.0" height="50.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="600.0" y="90.0" width="120.0" height="50.0" rx="8" fill="#ffc9c9" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="780.0" y="90.0" width="110.0" height="50.0" rx="8" fill="#d3f9d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="340.0" y="220.0" width="180.0" height="50.0" rx="8" fill="#ffec99" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="600.0" y="220.0" width="180.0" height="50.0" rx="8" fill="#d3f9d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="780.0" y="220.0" width="110.0" height="50.0" rx="8" fill="#d3f9d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="340.0" y="340.0" width="340.0" height="50.0" rx="8" fill="#e9ecef" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 220.0 115.0 L 340.0 115.0"/><line x1="340.0" y1="115.0" x2="327.4" y2="108.9"/><line x1="340.0" y1="115.0" x2="327.4" y2="121.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 520.0 115.0 L 600.0 115.0"/><line x1="600.0" y1="115.0" x2="587.4" y2="108.9"/><line x1="600.0" y1="115.0" x2="587.4" y2="121.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 720.0 115.0 L 780.0 115.0"/><line x1="780.0" y1="115.0" x2="767.4" y2="108.9"/><line x1="780.0" y1="115.0" x2="767.4" y2="121.1"/></g>
+<g stroke="#2f9e44" stroke-width="1.5" fill="none"><path d="M 130.0 140.0 L 130.0 245.0"/><line x1="130.0" y1="245.0" x2="136.1" y2="232.4"/><line x1="130.0" y1="245.0" x2="123.9" y2="232.4"/></g>
+<g stroke="#2f9e44" stroke-width="1.5" fill="none"><path d="M 220.0 245.0 L 340.0 245.0"/><line x1="340.0" y1="245.0" x2="327.4" y2="238.9"/><line x1="340.0" y1="245.0" x2="327.4" y2="251.1"/></g>
+<g stroke="#2f9e44" stroke-width="1.5" fill="none"><path d="M 520.0 245.0 L 600.0 245.0"/><line x1="600.0" y1="245.0" x2="587.4" y2="238.9"/><line x1="600.0" y1="245.0" x2="587.4" y2="251.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="22" fill="#1e1e1e" text-anchor="start"><tspan x="80.0" y="27.6">S3 Traffic Paths from a Private Subnet: metered hop vs free route</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="110.4">Private subnet</tspan><tspan x="55.0" y="126.7">EC2 / Glue job</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="355.0" y="106.4">NAT Gateway</tspan><tspan x="355.0" y="122.7">$ /hour + ~$0.045/GB</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="615.0" y="114.4">Internet</tspan><tspan x="615.0" y="130.7">Gateway</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="795.0" y="114.4">Amazon S3</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="352.0" y="236.4">Route table</tspan><tspan x="352.0" y="252.7">S3 prefix route first</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="612.0" y="236.4">S3 Gateway Endpoint</tspan><tspan x="612.0" y="252.7">no hourly / no data fee</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="795.0" y="244.4">Amazon S3</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="352.0" y="355.6">Interface Endpoints (PrivateLink): broader service list,</tspan><tspan x="352.0" y="370.6">but hourly per AZ + data-processing charges - price it first</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="340.0" y="165.4">Path A (default 0.0.0.0/0 -&gt; NAT): every GB metered</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="13" fill="#1e1e1e" text-anchor="start"><tspan x="340.0" y="295.4">Path B: free private route for S3 / DynamoDB</tspan></text>
+</svg>

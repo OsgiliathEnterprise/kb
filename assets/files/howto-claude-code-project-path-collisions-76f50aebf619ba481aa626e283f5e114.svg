@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 888.0 188.0" width="888" height="188">
+<rect x="16.0" y="-4.0" width="888.0" height="188.0" fill="#ffffff"/>
+<rect x="40.0" y="70.0" width="240.0" height="90.0" rx="8" fill="#fff3bf" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="340.0" y="70.0" width="240.0" height="90.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="640.0" y="70.0" width="240.0" height="90.0" rx="8" fill="#d3f9d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 280.0 115.0 L 340.0 115.0"/><line x1="340.0" y1="115.0" x2="327.4" y2="108.9"/><line x1="340.0" y1="115.0" x2="327.4" y2="121.1"/></g>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 580.0 115.0 L 640.0 115.0"/><line x1="640.0" y1="115.0" x2="627.4" y2="108.9"/><line x1="640.0" y1="115.0" x2="627.4" y2="121.1"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="32.8">Claude Code project storage</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="101.2">Working path</tspan><tspan x="55.0" y="118.7">shop-api / shop_api / shop.api</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="355.0" y="101.2">Derived name</tspan><tspan x="355.0" y="118.7">non-alphanumeric -&gt; -</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="655.0" y="101.2">projects/PROJECT/</tspan><tspan x="655.0" y="118.7">transcripts + memory</tspan></text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4.0 -4.0 1074.4 398.0" width="1074" height="398">
+<rect x="-4.0" y="-4.0" width="1074.4" height="398.0" fill="#ffffff"/>
+<rect x="20.0" y="60.0" width="430.0" height="210.0" rx="8" fill="#ffe3e3" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="480.0" y="60.0" width="430.0" height="210.0" rx="8" fill="#d3f9d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="20.0" y="300.0" width="890.0" height="70.0" rx="8" fill="#e7f5ff" stroke="#1e1e1e" stroke-width="1.5"/>
+<g stroke="#1e1e1e" stroke-width="1.5" fill="none"><path d="M 450.0 165.0 L 480.0 165.0"/><line x1="480.0" y1="165.0" x2="470.6" y2="160.4"/><line x1="480.0" y1="165.0" x2="470.6" y2="169.6"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="15" fill="#1e1e1e" text-anchor="start"><tspan x="20.0" y="32.0">Double booking: naive check-then-insert race vs select_for_update() on the parent Car row</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="30.0" y="81.2">NAIVE: if not exists(overlap): create()</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="35.0" y="109.6">Txn A: SELECT ... EXISTS -&gt; False</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="35.0" y="131.6">Txn B: SELECT ... EXISTS -&gt; False   (same ms)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="35.0" y="153.6">Txn A: INSERT booking -&gt; OK</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="35.0" y="175.6">Txn B: INSERT booking -&gt; OK  &lt;-- two confirmed</tspan></text>
+
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="35.0" y="219.6">The guard row may not exist yet, so</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="35.0" y="241.6">locking bookings cannot serialise them.</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="490.0" y="81.2">FIXED: transaction.atomic() {</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="495.0" y="109.6">  car = Car.objects.select_for_update().get(pk)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="495.0" y="131.6">  # PG row lock on the PARENT row serialises</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="495.0" y="153.6">  # all checkouts for THIS car; other cars</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="495.0" y="175.6">  # stay fully parallel.</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="495.0" y="197.6">  if exists(overlap in confirmed|active): raise</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="495.0" y="219.6">  INSERT booking</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="495.0" y="241.6">}  # lock released on commit/rollback</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="30.0" y="321.2">Half-open interval overlap test: [s1,e1) overlaps [s2,e2)  &lt;=&gt;  s1 &lt; e2 AND e1 &gt; s2</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="12" fill="#1e1e1e" text-anchor="start"><tspan x="30.0" y="345.6">Touching trips (A ends 10:00, B starts 10:00) do NOT conflict. DB-level belt &amp; braces: EXCLUDE USING gist (car_id WITH =, tsrange WITH &amp;&amp;) via btree_gist.</tspan></text>
+</svg>

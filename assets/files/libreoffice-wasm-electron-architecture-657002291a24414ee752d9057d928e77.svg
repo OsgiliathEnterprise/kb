@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 1048.0 643.5" width="1048" height="644">
+<rect x="16.0" y="-4.0" width="1048.0" height="643.5" fill="#ffffff"/>
+<rect x="40.0" y="90.0" width="260.0" height="80.0" rx="8" fill="#d3f9d8" stroke="#2f9e44" stroke-width="1.5"/>
+<rect x="400.0" y="90.0" width="300.0" height="100.0" rx="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="1.5"/>
+<rect x="780.0" y="90.0" width="260.0" height="80.0" rx="8" fill="#fff3bf" stroke="#e8590c" stroke-width="1.5"/>
+<rect x="40.0" y="280.0" width="260.0" height="100.0" rx="8" fill="#f1f3f5" stroke="#495057" stroke-width="1.5"/>
+<rect x="400.0" y="280.0" width="300.0" height="100.0" rx="8" fill="#ffc9c9" stroke="#e03131" stroke-width="1.5"/>
+<rect x="780.0" y="280.0" width="260.0" height="100.0" rx="8" fill="#e5dbff" stroke="#6741d9" stroke-width="1.5"/>
+<rect x="400.0" y="460.0" width="640.0" height="80.0" rx="8" fill="#d0ebff" stroke="#1971c2" stroke-width="1.5"/>
+<g stroke="#495057" stroke-width="1.5" fill="none"><path d="M 300.0 130.0 L 400.0 130.0"/><line x1="400.0" y1="130.0" x2="387.4" y2="123.9"/><line x1="400.0" y1="130.0" x2="387.4" y2="136.1"/></g>
+<g stroke="#495057" stroke-width="1.5" fill="none"><path d="M 700.0 130.0 L 780.0 130.0"/><line x1="780.0" y1="130.0" x2="767.4" y2="123.9"/><line x1="780.0" y1="130.0" x2="767.4" y2="136.1"/></g>
+<g stroke="#495057" stroke-width="1.5" fill="none"><path d="M 550.0 190.0 L 550.0 280.0"/><line x1="550.0" y1="280.0" x2="556.1" y2="267.4"/><line x1="550.0" y1="280.0" x2="543.9" y2="267.4"/></g>
+<g stroke="#495057" stroke-width="1.5" fill="none"><path d="M 300.0 330.0 L 400.0 330.0"/><line x1="400.0" y1="330.0" x2="387.4" y2="323.9"/><line x1="400.0" y1="330.0" x2="387.4" y2="336.1"/></g>
+<g stroke="#495057" stroke-width="1.5" fill="none"><path d="M 700.0 330.0 L 780.0 330.0"/><line x1="780.0" y1="330.0" x2="767.4" y2="323.9"/><line x1="780.0" y1="330.0" x2="767.4" y2="336.1"/></g>
+<g stroke="#495057" stroke-width="1.5" fill="none"><path d="M 910.0 380.0 L 910.0 460.0"/><line x1="910.0" y1="460.0" x2="916.1" y2="447.4"/><line x1="910.0" y1="460.0" x2="903.9" y2="447.4"/></g>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="22" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="37.6">AI WorkDeck: LibreOffice WASM inside Electron — component layout</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="50.0" y="108.8">Electron host</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="50.0" y="132.8">window / UI / editor.html (DPR pin)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="410.0" y="118.8">Office worker</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="410.0" y="142.8">LibreOffice 24.2.8 WASM (zetaoffice)</tspan><tspan x="410.0" y="162.8">UNO API; Embind glue patched</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="790.0" y="108.8">Redline diff engine</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="790.0" y="132.8">Myers / numeric tokens / anchors</tspan><tspan x="790.0" y="152.8">right-to-left under lockModel</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="50.0" y="308.8">.docx fixtures</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="50.0" y="332.8">OOXML round-trip guard</tspan><tspan x="50.0" y="352.8">w:ins / w:del / rPrChange / pPrChange</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="410.0" y="308.8">Engine pool + heap probe</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="410.0" y="332.8">get_engine_heap; recycleAt: 0.7</tspan><tspan x="410.0" y="352.8">silent engine swap when idle</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="790.0" y="308.8">Local MCP server</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="790.0" y="332.8">127.0.0.1:5269/mcp + stdio bridge</tspan><tspan x="790.0" y="352.8">propose_revision (proposal-only)</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="410.0" y="478.8">Clients: Claude Code / Cursor / Codex / Claude Desktop</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="16" fill="#1e1e1e" text-anchor="start"><tspan x="410.0" y="502.8">redlines signed with clientInfo.name (e.g. 'Claude Code · MCP')</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#495057" text-anchor="start"><tspan x="40.0" y="581.2">Heap ceiling: 1 GB WASM linear memory per engine; working set ~1.3-1.6 GiB each.</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#495057" text-anchor="start"><tspan x="40.0" y="609.2">Embind ASSERTIONS stack-capture cost ~40% of worker CPU until stripped at asset-fetch time.</tspan></text>
+</svg>
