@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16.0 -4.0 1078.0 188.0" width="1078" height="188">
+<rect x="16.0" y="-4.0" width="1078.0" height="188.0" fill="#ffffff"/>
+<rect x="40.0" y="90.0" width="220.0" height="70.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="310.0" y="90.0" width="220.0" height="70.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="580.0" y="90.0" width="220.0" height="70.0" rx="8" fill="#d3f9d8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="850.0" y="90.0" width="220.0" height="70.0" rx="8" fill="#e5dbff" stroke="#1e1e1e" stroke-width="1.5"/>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="18" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="34.4">Home Assistant local voice: measure each stage</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="55.0" y="121.2">1. Wake word</tspan><tspan x="55.0" y="138.7">placement + acoustics</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="325.0" y="121.2">2. Speech-to-text</tspan><tspan x="325.0" y="138.7">smallest reliable Whisper</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="595.0" y="121.2">3. Intent</tspan><tspan x="595.0" y="138.7">areas + unique names</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="865.0" y="121.2">4. Text-to-speech</tspan><tspan x="865.0" y="138.7">short deterministic replies</tspan></text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6.0 -4.0 778.0 348.0" width="778" height="348">
+<rect x="6.0" y="-4.0" width="778.0" height="348.0" fill="#ffffff"/>
+<rect x="30.0" y="90.0" width="210.0" height="100.0" rx="8" fill="#d0ebff" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="270.0" y="90.0" width="240.0" height="100.0" rx="8" fill="#ffd8a8" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="550.0" y="90.0" width="210.0" height="100.0" rx="8" fill="#b2f2bb" stroke="#1e1e1e" stroke-width="1.5"/>
+<rect x="30.0" y="240.0" width="730.0" height="80.0" rx="8" fill="#e5dbff" stroke="#1e1e1e" stroke-width="1.5"/>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="20" fill="#1e1e1e" text-anchor="start"><tspan x="40.0" y="36.0">AWS task manager: S3, EC2, RDS</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="45.0" y="121.2">Browser</tspan><tspan x="45.0" y="138.7">S3 static frontend</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="285.0" y="116.2">EC2 public subnet</tspan><tspan x="285.0" y="133.7">Nginx -&gt; Gunicorn -&gt; Flask</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="565.0" y="121.2">RDS MySQL</tspan><tspan x="565.0" y="138.7">private subnets</tspan></text>
+<text font-family="Excalifont, 'Segoe UI', sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start"><tspan x="50.0" y="271.2">Public route: 0.0.0.0/0 -&gt; Internet Gateway. RDS port 3306 source: EC2 security group. Restrict SSH and enable HTTPS in production.</tspan></text>
+</svg>
